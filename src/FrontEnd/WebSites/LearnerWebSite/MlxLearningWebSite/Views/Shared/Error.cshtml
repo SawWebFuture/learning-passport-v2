@@ -1,0 +1,33 @@
+﻿@using Microsoft.Learning.Mlx.FrontEnd;
+@using System.Web;
+@using Microsoft.Extensions.Configuration;
+@inject IConfiguration Configuration;
+@{
+    ViewBag.Title = "Error";
+    Layout = "~/Views/Shared/" + @Configuration["Features:CustomLayoutPage"] + ".cshtml";
+}
+<div class="page-content">
+    <div id="shell">
+        @if (ViewBag.Error != null)
+        {
+            <h3>@ViewBag.Error</h3>
+        }
+        else
+        {
+            <span class="errormsg">@LocResources.GlobalResource.Sh_Error_UnexcEr</span>
+            <br />
+            <div>@LocResources.GlobalResource.Sh_Error_ContAdmin</div>
+            Microsoft.Extensions.Primitives.StringValues queryVal;
+            if (Context.Request.Query.TryGetValue("error", out queryVal) &&
+                queryVal.FirstOrDefault() != null)
+            {
+                string errorMessage = queryVal.FirstOrDefault();
+                <div style="color:red">
+                    @LocResources.GlobalResource.Sh_Error_Msg : @errorMessage
+                </div>
+            }
+        }
+    </div>
+</div>
+
+

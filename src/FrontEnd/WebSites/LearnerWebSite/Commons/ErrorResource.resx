@@ -1,0 +1,1184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorAccessDeniedForUpdatingOrgSettings" xml:space="preserve">
+    <value>User does not have permissions to change Organization Settings</value>
+    <comment>Insufficient permissions to change organization settings</comment>
+  </data>
+  <data name="ErrorActionNotSupported" xml:space="preserve">
+    <value>The current notification action is not yet supported</value>
+  </data>
+  <data name="ErrorCannotChangeNonEditableField" xml:space="preserve">
+    <value>Not able to change value of the non-editable field.</value>
+    <comment>This profile field is not editable</comment>
+  </data>
+  <data name="ErrorCopyBlobException" xml:space="preserve">
+    <value>Exception occured while uploading Image File(s).</value>
+  </data>
+  <data name="ErrorCourseModuleNotFound" xml:space="preserve">
+    <value>No associated course found with module id : {0}</value>
+  </data>
+  <data name="ErrorCourseNotFound" xml:space="preserve">
+    <value>No course found with id : {0}</value>
+  </data>
+  <data name="ErrorCourseIsNotSelfEnrolled" xml:space="preserve">
+    <value>You do not have permission to access this content. Please contact your administrator for more details.</value>
+  </data>
+  <data name="ErrorSelfRemovalFromAdminListNotAllowed" xml:space="preserve">
+    <value>Admin Can't remove him self from Admin List.</value>
+  </data>
+  <data name="ErrorCourseUsageDataNotFound" xml:space="preserve">
+    <value>Could not submit Course usage data</value>
+  </data>
+  <data name="ErrorCustomProfileChangingTypeNotAllowed" xml:space="preserve">
+    <value>The type of the field should be same as the one existing</value>
+    <comment>Changing type from string to dropdown or vice-versa is not supported</comment>
+  </data>
+  <data name="ErrorCustomProfileDuplicateField" xml:space="preserve">
+    <value>The profile field with same name has been passed multiple times</value>
+    <comment>The profile field name should only be included once in the list of fields</comment>
+  </data>
+  <data name="ErrorCustomProfileEmptyPossibleValuesForDropdownType" xml:space="preserve">
+    <value>Values under possible values for the Dropdown field type should be unique and at least one value should be present</value>
+    <comment>Possible values for the profile field of type Dropdown should contain at least one value</comment>
+  </data>
+  <data name="ErrorCustomProfileFieldAlreadyExists" xml:space="preserve">
+    <value>A profile field with the same name already exists</value>
+    <comment>The profile field name needs to be unique</comment>
+  </data>
+  <data name="ErrorCustomProfileFieldNameNotAllowed" xml:space="preserve">
+    <value>The name of the custom field cannot be same as the basic field</value>
+    <comment>The names of the static profile fields cannot be reused by the custom fields</comment>
+  </data>
+  <data name="ErrorCustomProfileIncorrectMappingId" xml:space="preserve">
+    <value>The provided value of MappingId for all new fields should be 0</value>
+    <comment>The value of unique Id to identify profile fields should be 0 for all new fields</comment>
+  </data>
+  <data name="ErrorCustomProfileInvalidDisplayOrder" xml:space="preserve">
+    <value>The value of Display order of the profile fields should be unique and positive</value>
+    <comment>Display order of the profile fields should be unique and positive</comment>
+  </data>
+  <data name="ErrorCustomProfileInvalidFieldName" xml:space="preserve">
+    <value>Name of each profile field should be a string with length greater than 1</value>
+    <comment>The profile field should be string with minimum length 1</comment>
+  </data>
+  <data name="ErrorCustomProfileInvalidFieldNameContainSplCharacters" xml:space="preserve">
+    <value>Field name cannot contain the following : dot (.), comma (,)</value>
+    <comment>The profile field should not have dot (.), comma (,) in it</comment>
+  </data>
+  <data name="ErrorCustomProfileInvalidFields" xml:space="preserve">
+    <value>Invalid value passed for profile fields</value>
+    <comment>The profile fields data to be updated is incorrect in the incoming request</comment>
+  </data>
+  <data name="ErrorCustomProfilePossibleValuesNotEmpty" xml:space="preserve">
+    <value>The possible values column should be null for the parameter of type string</value>
+    <comment>The possible values section should be null for the field of type string.</comment>
+  </data>
+  <data name="ErrorCustomProfileUnsupportedFieldType" xml:space="preserve">
+    <value>The profile field type should be "String" or "Dropdown" for the field.</value>
+    <comment>The profile field type is not supported</comment>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>This file extension is not supported</value>
+    <comment>This file extension is not supported</comment>
+  </data>
+  <data name="ErrorForumMessageInvalid" xml:space="preserve">
+    <value>Forum post should have at least 1 character and not all white spaces.</value>
+  </data>
+  <data name="ErrorForumPostLengthTooLarge" xml:space="preserve">
+    <value>The length of the post is more than maximum allowed limit of {0} characters</value>
+  </data>
+  <data name="ErrorGeneratingToken" xml:space="preserve">
+    <value>Error occurred in generating token </value>
+  </data>
+  <data name="ErrorGettingRefreshToken" xml:space="preserve">
+    <value>Not able to refresh the token</value>
+    <comment>Not able to obtain a new token from input refresh token</comment>
+  </data>
+  <data name="ErrorIdentityNotConfigured" xml:space="preserve">
+    <value>Identity for the deployment not configured correctly</value>
+    <comment>Identity is not correctly configured in the Application Settings</comment>
+  </data>
+  <data name="ErrorInvalidBlobUrlFormat" xml:space="preserve">
+    <value>Blob url has an invalid format</value>
+  </data>
+  <data name="ErrorInvalidIdentityProvider" xml:space="preserve">
+    <value>Invalid Identity passed</value>
+    <comment>Identity type passed is invalid. Pass a valid value such as PHONE</comment>
+  </data>
+  <data name="ErrorInvalidNotification" xml:space="preserve">
+    <value>No notification found with id : {0} for user : {1}</value>
+    <comment>The notification for the given user does not exist</comment>
+  </data>
+  <data name="ErrorInvalidParameterName" xml:space="preserve">
+    <value>Invalid parameter provided.</value>
+    <comment>The parameter provided in the profile update request is not valid</comment>
+  </data>
+  <data name="ErrorInvalidParentPostId" xml:space="preserve">
+    <value>Invalid Id submitted for parent of this post</value>
+  </data>
+  <data name="ErrorInvalidUser" xml:space="preserve">
+    <value>User not valid</value>
+  </data>
+  <data name="ErrorInvalidUserIdListFormat" xml:space="preserve">
+    <value>User identifier list is not in valid format. Please provide user identifiers in comma separated  format</value>
+    <comment>The value of the user identifier list should be in comma separated form</comment>
+  </data>
+  <data name="ErrorLessonNotFound" xml:space="preserve">
+    <value>No lesson found with id : {0}</value>
+  </data>
+  <data name="ErrorMalformedNotificationDetails" xml:space="preserve">
+    <value>Malformed Details JSON for the current scenario</value>
+  </data>
+  <data name="ErrorMandatoryParametersMissing" xml:space="preserve">
+    <value>Value missing for mandatory parameters.</value>
+    <comment>The value is missing for these mandatory parameters</comment>
+  </data>
+  <data name="ErrorMandatoryValueMissing" xml:space="preserve">
+    <value>Value of the mandatory parameter not provided correctly</value>
+    <comment>The value of the profile field is mandatory and should be provided</comment>
+  </data>
+  <data name="ErrorMaximumDepthReached" xml:space="preserve">
+    <value>Invalid parent: Cannot have a reply of a comment as a parent</value>
+  </data>
+  <data name="ErrorProvidedValueOutOfValidFields" xml:space="preserve">
+    <value>The value provided should be one of the allowed values.</value>
+    <comment>The value of this field can only be one of the defined values</comment>
+  </data>
+  <data name="ErrorUnableToAcquireLock" xml:space="preserve">
+    <value>Unable to acquire lock</value>
+    <comment>Unable to acquire lock to run a critical section of code</comment>
+  </data>
+  <data name="ErrorUpdatingCourseModuleStatus" xml:space="preserve">
+    <value>Error occured while updating course module status</value>
+  </data>
+  <data name="ErrorVideoEncodingFailed" xml:space="preserve">
+    <value>Error while encoding content for {0}. Please delete the lesson and try again</value>
+    <comment>Error while encoding content for lesson.</comment>
+  </data>
+  <data name="ErrorUserCourseLessonEditDenied" xml:space="preserve">
+    <value>User does not have editing permission for course having lesson with id : {0}</value>
+  </data>
+  <data name="ErrorUserCourseModulePermissionDenied" xml:space="preserve">
+    <value>User permission denied for course associated with module id : {0}</value>
+  </data>
+  <data name="ErrorUserCoursePermissionDenied" xml:space="preserve">
+    <value>User permission denied for course with id : {0}</value>
+  </data>
+  <data name="ErrorUserNotFound" xml:space="preserve">
+    <value>User not found</value>
+  </data>
+  <data name="ErrorValueShouldBeString" xml:space="preserve">
+    <value>Value provided should be of type string for parameter.</value>
+    <comment>The value of the profile field should be of type string</comment>
+  </data>
+  <data name="ErrorInvalidUserSearch" xml:space="preserve">
+    <value>User search input should have minimum length of 4 characters.</value>
+    <comment>The user search input should have minimum length of 4 characters. </comment>
+  </data>
+  <data name="ErrorInvalidParameterValue" xml:space="preserve">
+    <value>Invalid query parameter value provided for {0}</value>
+  </data>
+  <data name="ErrorNoContent" xml:space="preserve">
+    <value>No content available for this request</value>
+  </data>
+  <data name="ErrorUserAttemptsExceededAllowedAttempts" xml:space="preserve">
+    <value>User attempts exceeded the total allowed attempts</value>
+  </data>
+  <data name="ErrorOccuredWhileSubmittingAnswers" xml:space="preserve">
+    <value>Error occurred which submitting answers</value>
+  </data>
+  <data name="ErrorImgTooBig" xml:space="preserve">
+    <value>Image is too big! Please upload images that are less than 500 KB in size!</value>
+  </data>
+  <data name="ErrorInvalidFile" xml:space="preserve">
+    <value>Invalid file provided</value>
+  </data>
+  <data name="ErrorInvalidBulkUploadFileType" xml:space="preserve">
+    <value>Invalid file type provided! Currently Supported formats for bulk upload are Json and Zip.</value>
+  </data>
+  <data name="ErrorNoQuestionsFoundInQuiz" xml:space="preserve">
+    <value>No questions were found in quiz</value>
+  </data>
+  <data name="ErrorUnsupportedMediaType" xml:space="preserve">
+    <value>Unsupported media content provided</value>
+  </data>
+  <data name="ErrorExpectedAtleastOneOption" xml:space="preserve">
+    <value>Expected atleast one option for question {0}</value>
+  </data>
+  <data name="ErrorInvalidHeader" xml:space="preserve">
+    <value>Invalid Header</value>
+  </data>
+  <data name="ErrorItemDoesNotExist" xml:space="preserve">
+    <value>Item does not exist</value>
+  </data>
+  <data name="ErrorProfileImageMissing" xml:space="preserve">
+    <value>User Profile image not provided</value>
+  </data>
+  <data name="ErrorInvalidPicture" xml:space="preserve">
+    <value>Image not valid</value>
+  </data>
+  <data name="ErrorInvalidGroup" xml:space="preserve">
+    <value>Group is not valid</value>
+  </data>
+  <data name="ErrorXSSVulnerabilityFound" xml:space="preserve">
+    <value>The value is vulnerable to XSS Attacks.</value>
+  </data>
+  <data name="ErrorInvalidUrlFormat" xml:space="preserve">
+    <value>Url has an invalid format</value>
+  </data>
+  <data name="ErrorChangeAuthorizationPolicyResourcesNotFound" xml:space="preserve">
+    <value>Resources required to update authorization policy missing for lesson id "{0}".</value>
+  </data>
+  <data name="ErrorChangeAuthorizationPolicyCourseIdNotFound" xml:space="preserve">
+    <value>Course Id corresponding Lesson id "{0}" not available for changing authorization policy</value>
+    <comment>Course Id corresponding to this lesson not available</comment>
+  </data>
+  <data name="ErrorCSVFileInvalid" xml:space="preserve">
+    <value>Error: CSV file contains one or more entries that are not valid. Example - Value: "{0}", at row number: "{1}", in column: "{2}", Expected values: "{3}"</value>
+    <comment>CSV file has invalid values</comment>
+  </data>
+  <data name="ErrorDuplicateQuestionSubmited" xml:space="preserve">
+    <value>Submitted quiz contains duplicate QuestionIds</value>
+  </data>
+  <data name="ErrorInvalidParameterInProfile" xml:space="preserve">
+    <value>Invalid query parameter value provided.</value>
+  </data>
+  <data name="ErrorPermissionDeniedForOperation" xml:space="preserve">
+    <value>User does not have permission for this operation</value>
+  </data>
+  <data name="ErrorAppSettingsRetrieval" xml:space="preserve">
+    <value>Unable to get current App settings</value>
+  </data>
+  <data name="ErrorKeyVaultCertificateRetrieval" xml:space="preserve">
+    <value>Unable to get certificate version data</value>
+  </data>
+  <data name="ErrorKeyVaultCertificateVersionListRetrieval" xml:space="preserve">
+    <value>Unable to get list of Certificate versions</value>
+  </data>
+  <data name="ErrorUserCategoryPermissionDenied" xml:space="preserve">
+    <value>User permission denied for category</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Error reading or parsing data. Please check that data is in correct format.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Error validating data in rows</value>
+  </data>
+  <data name="ErrorGettingIdTokenForWhiteList" xml:space="preserve">
+    <value>Error in Getting Id Token for Whitelist.</value>
+  </data>
+  <data name="ErrorFFmpegEncodingJobFailed" xml:space="preserve">
+    <value>FFmpeg Encoding Job failed with state: {0} and error: {1}.</value>
+  </data>
+  <data name="ErrorMediaServiceThumbnailTaskFailed" xml:space="preserve">
+    <value>Thumbnail task failed with state: {0} and error: {1}.</value>
+  </data>
+  <data name="ErrorAzureMediaServiceJobFailed" xml:space="preserve">
+    <value>Azure Media Service job failed. {0} {1}</value>
+  </data>
+  <data name="ErrorInsertingOrganizationCache" xml:space="preserve">
+    <value>Exception occurred in cache removal while inserting organization.</value>
+  </data>
+  <data name="ErrorUpdateCustomProfileFieldsCache" xml:space="preserve">
+    <value>Exception occurred while updating custom profile fields in cache removal.</value>
+  </data>
+  <data name="ErrorRemovingOrganizationConfigCache" xml:space="preserve">
+    <value>Exception occurred while removing organization config from cache.</value>
+  </data>
+  <data name="ErrorDeleteOrganizationCache" xml:space="preserve">
+    <value>Exception occurred in removal from cache while deleting organization.</value>
+  </data>
+  <data name="ErrorCourseMetadataRemovalCache" xml:space="preserve">
+    <value>Exception occurred in cache while removing course metadata for courseId : {0}</value>
+  </data>
+  <data name="ErrorRemovingSelfEnroledCourseCache" xml:space="preserve">
+    <value>Exception occurred in removing self enrolled courses from cache for courseId : {0}</value>
+  </data>
+  <data name="ErrorRemovingCategoryCoursesInCache" xml:space="preserve">
+    <value>Exception occurred while removing courses from cache for category having id : {0}</value>
+  </data>
+  <data name="ErrorAssetNotFound" xml:space="preserve">
+    <value>Asset not found</value>
+  </data>
+  <data name="ErrorFileSizeNotSupportedSingle" xml:space="preserve">
+    <value>We allow a maximum upload size of 10mb for word and powerpoint and 5mb for excel files. In case you wish to upload a larger file, please convert the same to pdf format.</value>
+  </data>
+  <data name="ErrorNoDefaultHTMLFileFoundInZip" xml:space="preserve">
+    <value>No index.html or home.html page found in the root directory of the Zip File.</value>
+  </data>
+  <data name="ErrorSingleFileTypeNotSupportedInZip" xml:space="preserve">
+    <value>{0} type is not supported in Zip File.</value>
+  </data>
+  <data name="ErrorMultipleFileTypeNotSupportedInZip" xml:space="preserve">
+    <value>{0} types are not supported in Zip File.</value>
+  </data>
+  <data name="ErrorFileSizeNotSupportedBulk" xml:space="preserve">
+    <value>One or more files exceed the allowed maximum upload size of 10mb for word and powerpoint and 5mb for excel files. In case you wish to upload a larger file, please convert the same to pdf format.</value>
+  </data>
+  <data name="ErrorCSVParsingRegexMatchTimeout" xml:space="preserve">
+    <value>The CSV could not be parsed due to line breaks and regex match count timeout.</value>
+  </data>
+  <data name="ErrorParsingCSVRows" xml:space="preserve">
+    <value>One or more rows could not be parsed due to invalid data</value>
+  </data>
+  <data name="ErrorCSVParsingHeader" xml:space="preserve">
+    <value>One or more header(s) are invalid/ missing.</value>
+  </data>
+  <data name="IncorrectFolderStructureForBulkUpload" xml:space="preserve">
+    <value>The uploaded folder structure is incorrect. Please check the sample file for reference.</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>Country Code is missing or incorrect.</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>Value of Identity Provider missing in CSV</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>The required headers not specified for the identity provider.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>Error: One or more headers in the CSV are missing or incorrect.</value>
+  </data>
+  <data name="NullOutputParameter" xml:space="preserve">
+    <value>One or more output parameters are null</value>
+  </data>
+  <data name="ErrorInvalidProgressSyncMetadata" xml:space="preserve">
+    <value>No module found with metadata: {0}</value>
+  </data>
+  <data name="ErrorCategoryNotFound" xml:space="preserve">
+    <value>No category found with id: {0}</value>
+  </data>
+  <data name="ErrorTextTrackNotFound" xml:space="preserve">
+    <value>Text track for the language does not exist.</value>
+  </data>
+  <data name="ErrorBootstrapKCs" xml:space="preserve">
+    <value>An exception occurred while bootstrapping {0} quizz(es) on retry iteration {1}.</value>
+  </data>
+  <data name="ErrorBootstrapLessons" xml:space="preserve">
+    <value>An exception occurred while bootstrapping {0} lesson(s) on retry iteration {1}.</value>
+  </data>
+  <data name="ErrorBootstrapUserAnswersToKC" xml:space="preserve">
+    <value>An exception occurred while bootstrapping {0} users quizzes answer(s) on retry iteration {1}.</value>
+  </data>
+  <data name="ErrorBootstrapUsersLessonProgress" xml:space="preserve">
+    <value>An exception occurred while bootstrapping {0} users lessons progress entrie(s) on retry iteration {1}.</value>
+  </data>
+  <data name="ErrorSearchServiceInvalidConfiguration" xml:space="preserve">
+    <value>Search service is either disabled or has invalid configuration.</value>
+  </data>
+  <data name="ErrorInLoadingLandingPage" xml:space="preserve">
+    <value>Got error while retrieving the landing page</value>
+  </data>
+  <data name="ErrorCannotChangeHiddenField" xml:space="preserve">
+    <value>Not able to change value of the hidden field.</value>
+  </data>
+  <data name="ErrorFetchingKeyVaultSecret" xml:space="preserve">
+    <value>Error occurred while fetching key vault secret name '{0}' and uri '{1}'.</value>
+    <comment>Not able to get secret from key Vault</comment>
+  </data>
+  <data name="InvalidErrorPublishParameters" xml:space="preserve">
+    <value>Parameters required to publish Error details are invalid.</value>
+    <comment>Invalid parameters for publishing error details.</comment>
+  </data>
+  <data name="InvalidTelemetryPublishParameters" xml:space="preserve">
+    <value>Parameters required to publish Telemetry details are invalid.</value>
+    <comment>Invalid parameters for publishing telemetry details.</comment>
+  </data>
+  <data name="ErrorUniqueTemplateNameViolation" xml:space="preserve">
+    <value>This certificate template name is already in use. Please use a different name.</value>
+  </data>
+  <data name="ErrorCertificateTemplateNotFound" xml:space="preserve">
+    <value>Certificate Template not found.</value>
+  </data>
+  <data name="ErrorCertificateTemplateGeneric" xml:space="preserve">
+    <value>Error. Please refresh the page and try again.</value>
+  </data>
+  <data name="ErrorCreateCourseGeneric" xml:space="preserve">
+    <value>Could not create course, please try again.</value>
+  </data>
+  <data name="ErrorUpdateBlobsCacheControl" xml:space="preserve">
+    <value>An exception occurred while updating cache control header values for {0} blobs on retry iteration {1}.</value>
+  </data>
+  <data name="ErrorMediaServicePolicyCertRetrieval" xml:space="preserve">
+    <value>Error occured while fetching media access policy certificate.</value>
+  </data>
+  <data name="ErrorOrganizationNotFound" xml:space="preserve">
+    <value>Organization not found.</value>
+  </data>
+  <data name="ErrorUniqueOrganizationNameViolation" xml:space="preserve">
+    <value>Organization name should be unique.</value>
+  </data>
+  <data name="ErrorGenericAddOrganizationAdmin" xml:space="preserve">
+    <value>Could not add Organization Administrator. Please try again.</value>
+  </data>
+  <data name="ErrorOrganizationListEmpty" xml:space="preserve">
+    <value>Organization list cannot be empty.</value>
+  </data>
+  <data name="ErrorInvalidServiceAuthClient" xml:space="preserve">
+    <value>Invalid Service auth client</value>
+    <comment>Client is not present in the list of valid service auth clients</comment>
+  </data>
+  <data name="ErrorDuplicateDisplayOrder" xml:space="preserve">
+    <value>Display order of courses are not unique</value>
+  </data>
+  <data name="ErrorLearningPathCourseMappingAlreadyExists" xml:space="preserve">
+    <value>Course is already assigned to the Learning Path</value>
+  </data>
+  <data name="ErrorLearningPathCourseMappingDoesNotExists" xml:space="preserve">
+    <value>Course is not assigned to the Learning Path</value>
+  </data>
+  <data name="ErrorLearningPathCourseNotFound" xml:space="preserve">
+    <value>No courses found for Learning Path with id : {0}</value>
+  </data>
+  <data name="ErrorMediaCourseNotFound" xml:space="preserve">
+    <value>No course(s) with a published media lesson found.</value>
+  </data>
+  <data name="ErrorAMSv3Migration" xml:space="preserve">
+    <value>One or more exceptions occurred during AMSv3 migration.</value>
+  </data>
+  <data name="ErrorUserContactNotFound" xml:space="preserve">
+    <value>Current user contact does not exist. Please provide a valid current contact.</value>
+  </data>
+  <data name="ErrorUserContactPreexists" xml:space="preserve">
+    <value>New user contact already exists in the system. Please provide a valid new contact.</value>
+  </data>
+  <data name="ErrorCurrentUserContactEmpty" xml:space="preserve">
+    <value>Current user contact cannot be empty. Please provide a valid current contact.</value>
+  </data>
+  <data name="ErrorNewUserContactEmpty" xml:space="preserve">
+    <value>New user contact cannot be empty. Please provide a valid new contact.</value>
+  </data>
+  <data name="ErrorUserContactUpdateGeneric" xml:space="preserve">
+    <value>Could not update the user's contact. Please try again.</value>
+  </data>
+  <data name="ErrorGenericUpdateOrganizationAdmin" xml:space="preserve">
+    <value>Organization Administrator update failed. Please try again.</value>
+  </data>
+  <data name="ErrorGenericDeleteOrganizationAdmin" xml:space="preserve">
+    <value>Organization Administrator deletion failed. Please try again.</value>
+  </data>
+  <data name="ErrorOrganizationRemovalCache" xml:space="preserve">
+    <value>Exception occurred in cache while removing Organization data.</value>
+  </data>
+  <data name="ErrorGenericAddGroup" xml:space="preserve">
+    <value>One or more exceptions occurred while creating Group.</value>
+  </data>
+  <data name="ErrorGenericAddLearningPath" xml:space="preserve">
+    <value>One or more exceptions occurred while creating Learning Path.</value>
+  </data>
+  <data name="ErrorMissingAnswersUploadQuestions" xml:space="preserve">
+    <value>One or more questions do not have a marked answer. Please upload again after specifying the answers.</value>
+  </data>
+  <data name="ErrorAMSv3MigrationLesson" xml:space="preserve">
+    <value>An error occurred during AMSv3 migration of media lesson with course id {0} and lesson id {1}</value>
+  </data>
+  <data name="ErrorInvalidUserContactsList" xml:space="preserve">
+    <value>One or more user contacts in the provided list does not exist.</value>
+  </data>
+  <data name="ErrorUserCourseCompletion" xml:space="preserve">
+    <value>An error occurred while completing the specified course for user with contact {0}</value>
+  </data>
+  <data name="ErrorAutoEnrollCourseUserDeletion" xml:space="preserve">
+    <value>Users cannot be removed from this course. This course is enabled with “Automatically enroll all learners” option hence, is by default available to all the learners on the platform.</value>
+  </data>
+  <data name="ErrorCourseUserDeletionGeneric" xml:space="preserve">
+    <value>Error in deleting user from the course. Please try again.</value>
+  </data>
+  <data name="ErrorUserContactRemovalCache" xml:space="preserve">
+    <value>An unknown error occurred while removing contact based user data from cache.</value>
+  </data>
+  <data name="ErrorDatabaseDeploymentInvalidParameters" xml:space="preserve">
+    <value>Parameters provided for database deployment are invalid.</value>
+    <comment>Valid parameters for database deployment are not provided.</comment>
+  </data>
+  <data name="ErrorPhoneClientCreationInvalidParameters" xml:space="preserve">
+    <value>Parameters required to create phone client are invalid.</value>
+    <comment>Invalid parameters provided for creating phone login client</comment>
+  </data>
+  <data name="ErrorEditRulesNoDifference" xml:space="preserve">
+    <value>There is no change in the rule. Please edit and try again.</value>
+  </data>
+  <data name="ErrorEditRulesValueRemoved" xml:space="preserve">
+    <value>Rules once added cannot be removed from a smart group.</value>
+  </data>
+  <data name="ErrorMultipleRulesEdit" xml:space="preserve">
+    <value>You can only edit one rule at a time in the smart group.</value>
+  </data>
+  <data name="ErrorDeleteGroupUsersNotAllowed" xml:space="preserve">
+    <value>A group with users cannot be deleted. Please remove all the users from the group before deleting it.</value>
+  </data>
+  <data name="ErrorRemoveUsersFromGroupLimitExceeded" xml:space="preserve">
+    <value>You can only remove {0} users from a group at a time.</value>
+  </data>
+  <data name="ErrorLearningPathRemovalCache" xml:space="preserve">
+    <value>Exception occurred in cache while removing learning path data for learningPathId : {0}</value>
+  </data>
+  <data name="ErrorStartupFailed" xml:space="preserve">
+    <value>One or more errors occurred during application startup.</value>
+  </data>
+  <data name="ErrorLearningPathNotFound" xml:space="preserve">
+    <value>No learning path found with id : {0}</value>
+  </data>
+  <data name="ErrorCPFNameNeedsToBeUnique" xml:space="preserve">
+    <value>Profile field name needs to be unique for each language. Language code '{0}', duplicate value '{1}'.</value>
+  </data>
+  <data name="ErrorCPFDuplicatePossibleValues" xml:space="preserve">
+    <value>Possible values contain duplicate values '{0}'. CustomProfileField '{1}'.</value>
+  </data>
+  <data name="ErrorCPFOptionsFileDownloadFailed" xml:space="preserve">
+    <value>Possible values file download failed for profile field '{0}'. File url '{1}'.</value>
+  </data>
+  <data name="ErrorInvalidUserContact" xml:space="preserve">
+    <value>Invalid user contact provided in the request.</value>
+  </data>
+  <data name="ErrorDeleteProgressGeneric" xml:space="preserve">
+    <value>Error while deleting progress of the user</value>
+  </data>
+  <data name="ErrorCPFDuplicateMappingId" xml:space="preserve">
+    <value>Custom profile fields contains duplicate mapping id '{0}'.</value>
+  </data>
+  <data name="ErrorCPFDuplicateOption" xml:space="preserve">
+    <value>Duplicate possible value '{0}' found in '{1}'.</value>
+  </data>
+  <data name="ErrorCPFInternalServerError" xml:space="preserve">
+    <value>Unknown error encountered. Please contact support if the problem persists.</value>
+  </data>
+  <data name="ErrorCPFUnauthorizedUser" xml:space="preserve">
+    <value>User cannot '{0}' custom profile fields.</value>
+  </data>
+  <data name="ErrorCPFUnknownDataType" xml:space="preserve">
+    <value>Unkown data type. Supported types are '{0}'.</value>
+  </data>
+  <data name="ErrorCPFMissingName" xml:space="preserve">
+    <value>Missing required custom profile field property 'Name'.</value>
+  </data>
+  <data name="ErrorInvalidQuestionAnswerQuestionsCSV" xml:space="preserve">
+    <value>The correct answer in row number {0} is not valid. Please update the value and try uploading the file again.</value>
+  </data>
+  <data name="ErrorInvalidQuestionChoicePopulated" xml:space="preserve">
+    <value>The value for the column Choice {0} in row {1} is missing. Please update the value and try uploading the file again.</value>
+  </data>
+  <data name="ErrorInvalidQuestionHeader" xml:space="preserve">
+    <value>Header(s) {0} are incorrect in the uploaded file. Please refer to the header structure in the downloadable sample CSV file.</value>
+  </data>
+  <data name="ErrorInvalidQuestionType" xml:space="preserve">
+    <value>The question type in row number {0} is not valid. Please update the value and try uploading the file again.</value>
+  </data>
+  <data name="ErrorMandatoryQuestionHeadersMissing" xml:space="preserve">
+    <value>Header(s) {0} are missing from the uploaded file. Please refer to the header structure in the downloadable sample CSV file.</value>
+  </data>
+  <data name="ErrorMandatoryQuestionValueMissing" xml:space="preserve">
+    <value>The value corresponding to mandatory header {0} is missing on rownumber {1}</value>
+  </data>
+  <data name="ErrorParsingQuestionRowColumn" xml:space="preserve">
+    <value>Unable to parse the column {0} from row {1} in the uploaded file. Please check the value and try uploading the file again.</value>
+  </data>
+  <data name="ErrorParsingQuestionsGeneric" xml:space="preserve">
+    <value>Unable to parse the uploaded file. Please check the values in the rows and try uploading the file again</value>
+  </data>
+  <data name="ErrorQuestionTypeNotSupported" xml:space="preserve">
+    <value>The question type is not valid. Please check the question type and try uploading the file again.</value>
+  </data>
+  <data name="ErrorCPFCanNotUpdateProfileFieldType" xml:space="preserve">
+    <value>Can not update profile field type from '{0}' to '{1}' for profile field '{2}'.</value>
+  </data>
+  <data name="ErrorCPFInvalidSelectTypeValue" xml:space="preserve">
+    <value>Please select from the provided options. Value passed '{0}' is out of possible values.</value>
+  </data>
+  <data name="ErrorCPFInvalidTextfieldValue" xml:space="preserve">
+    <value>Value '{0}' does not satisfy validate regex {1}.</value>
+  </data>
+  <data name="ErrorCPFMappingIdNotFound" xml:space="preserve">
+    <value>Profile field with mapping id '{0}' not found.</value>
+  </data>
+  <data name="ErrorCPFMendatoryProfileFieldMissing" xml:space="preserve">
+    <value>Value of mandatory profile fields '{0}' is missing.</value>
+  </data>
+  <data name="ErrorCPFHiddenProfileFieldUpdated" xml:space="preserve">
+    <value>Current user role can not update profile field.</value>
+  </data>
+  <data name="ErrorCPFNonEditableProfileFieldUpdated" xml:space="preserve">
+    <value>Non editable profile field '{0}' can not be updated.</value>
+  </data>
+  <data name="ErrorCPFNameContainSplCharacters" xml:space="preserve">
+    <value>Field name cannot contain the following : dot (.) or comma (,)</value>
+  </data>
+  <data name="ErrorCPFDisplayOrderInvalidEnd" xml:space="preserve">
+    <value>Display order can not be greater than {0}.</value>
+  </data>
+  <data name="ErrorCPFDisplayOrderInvalidStart" xml:space="preserve">
+    <value>Display order should start from {0}.</value>
+  </data>
+  <data name="ErrorCPFDuplicateDisplayOrder" xml:space="preserve">
+    <value>Profile fields contains duplicate display order '{0}'.</value>
+  </data>
+  <data name="ErrorCPFDuplicateName" xml:space="preserve">
+    <value>Custom profile field with name '{0}' already exists.</value>
+  </data>
+  <data name="ErrorCPFLanguageCodeMissing" xml:space="preserve">
+    <value>Missing profile field name language code, mapping id '{0}'.</value>
+  </data>
+  <data name="ErrorCPFMissingSearchTerm" xml:space="preserve">
+    <value>Missing search term.</value>
+  </data>
+  <data name="ErrorCPFNameMissing" xml:space="preserve">
+    <value>Profile field name is missing for mapping id '{0}'.</value>
+  </data>
+  <data name="ErrorCPFUnsupportedOperationOnProfileFieldType" xml:space="preserve">
+    <value>Unsupported operation on profile field type '{0}'.</value>
+  </data>
+  <data name="ErrorParsingCorrectAnswerQuestionCSV" xml:space="preserve">
+    <value>An error occurred while parsing one or more correct answers in the CSV. Please provide valid correct answers and retry.</value>
+  </data>
+  <data name="ErrorParsingOptionalHeadersQuestionsCSV" xml:space="preserve">
+    <value>Error parsing one or more optional headers(s) in the CSV. Please check the optional header(s) and try again.</value>
+  </data>
+  <data name="ErrorCPFEmptyOptionsFile" xml:space="preserve">
+    <value>Empty or incorrect options file was uploaded.</value>
+  </data>
+  <data name="ErrorUserContactProvideValidPhoneNumber" xml:space="preserve">
+    <value>Please provide Valid Phone Number.</value>
+  </data>
+  <data name="ErrorCPFDuplicateValues" xml:space="preserve">
+    <value>Duplicate values are not allowed '{0}'. Please select from valid set of possible values.</value>
+  </data>
+  <data name="ErrorCPFDefaultNameMissing" xml:space="preserve">
+    <value>Default translation of custom profile filed '{0}' is missing.</value>
+  </data>
+  <data name="ErrorUniqueTenantIdViolation" xml:space="preserve">
+    <value>Tenant Id already exists with Org Name : {0}</value>
+  </data>
+  <data name="ErrorLessonContentUpdate" xml:space="preserve">
+    <value>Lesson Content can't be updated.</value>
+  </data>
+  <data name="ErrorLoginFailure" xml:space="preserve">
+    <value>Invalid login attempt.</value>
+    <comment>Invalid login details provided.</comment>
+  </data>
+  <data name="ErrorEdgeDeviceUpdate" xml:space="preserve">
+    <value>Edge device update error.</value>
+  </data>
+  <data name="ErrorUniqueEdgeDeviceViolation" xml:space="preserve">
+    <value>Edge Device with name/prefix already exists. </value>
+  </data>
+  <data name="ErrorEdgeDeviceNotFound" xml:space="preserve">
+    <value>Edge device not found.</value>
+  </data>
+  <data name="ErrorInvalidMatchCriterionQuestionsCSV" xml:space="preserve">
+    <value>The match criterion for one or more blanks on row number {0} is not valid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestionsCSV" xml:space="preserve">
+    <value>The Blank is missing in row number {0}. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidNumberOfChoicesQuestionsCSV" xml:space="preserve">
+    <value>The number of choices in row number {0} are not valid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorAdditionalInfoSerialization" xml:space="preserve">
+    <value>The match criterion / additional info for fill blank question is in incorrect format. Please correct the format and retry.</value>
+  </data>
+  <data name="ErrorAdditionalInfoNonNullValue" xml:space="preserve">
+    <value>The value of match criterion/ additional info for this question type has to be null. Please correct and retry.</value>
+  </data>
+  <data name="ErrorAnswerDeserialization" xml:space="preserve">
+    <value>The correct answers provided are not in expected format. Please correct and retry.</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>The correct answer(s) for the question are missing. Please provide and retry.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>The fill blank type question text should have at least one blank. Please correct and retry.</value>
+  </data>
+  <data name="ErrorBlankCountAnswerCountMismatch" xml:space="preserve">
+    <value>There is a mismatch in the number of blanks and answers. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidBlankIdentifier" xml:space="preserve">
+    <value>One or more value separators are incorrect. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidBlankMatchCriterion" xml:space="preserve">
+    <value>The match criterion for one or more blanks is invalid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidBlankType" xml:space="preserve">
+    <value>The blank type for one or more blanks is invalid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidChoicesFillBlank" xml:space="preserve">
+    <value>The fill blank question should not have any options/ choices. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidTrueFalseOption" xml:space="preserve">
+    <value>The value of option(s) for True False type question are incorrect. Please correct and retry.</value>
+  </data>
+  <data name="ErrorMandatoryQuestionAttributesMissing" xml:space="preserve">
+    <value>The question text and/ or correct answer(s) are missing. Please populate and try again.</value>
+  </data>
+  <data name="ErrorQuestionOptionsDeserialization" xml:space="preserve">
+    <value>The options are in incorrect format. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidAnswerExplanationCountQuestionsCSV" xml:space="preserve">
+    <value>The number of answer explanations exceeds the maximum number of {0} on row number {1}. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidQuestionTypeAnswerSubmission" xml:space="preserve">
+    <value>The question type is invalid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorAnswersExplanations" xml:space="preserve">
+    <value>The number of answer explanations exceeds the number of answer options/ blanks. Please correct and retry.</value>
+  </data>
+  <data name="ErrorFillBlankPossibleAnswerCSV" xml:space="preserve">
+    <value>Correct answer(s) provided are empty/ invalid on row number {1}. Please correct and retry.</value>
+  </data>
+  <data name="ErrorFillBlankPossibleAnswer" xml:space="preserve">
+    <value>Correct answer(s) provided are empty/ invalid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidAnswerOptions" xml:space="preserve">
+    <value>Answer option(s) are empty/ invalid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorTrueFalseAnswerExplanationNotSupported" xml:space="preserve">
+    <value>Answer explanations should be empty for true false type question. Please correct and retry.</value>
+  </data>
+  <data name="ErrorTrueFalseAnswerExplanationNotSupportedCSV" xml:space="preserve">
+    <value>Answer explanations should be empty for true false type question on row number {0}. Please clear them and retry.</value>
+  </data>
+  <data name="ErrorUserCreationFailed" xml:space="preserve">
+    <value>Error while adding user.</value>
+  </data>
+  <data name="ErrorGetEdgeDevices" xml:space="preserve">
+    <value>Error while attempting to fetch edge devices</value>
+  </data>
+  <data name="IncorrectScormFileStructure" xml:space="preserve">
+    <value>Incorrect structure for SCORM content.</value>
+  </data>
+  <data name="InvalidScormManifest" xml:space="preserve">
+    <value>The SCORM manifest file contains errors.</value>
+  </data>
+  <data name="UnsupportedScormVersion" xml:space="preserve">
+    <value>This version of SCORM is not yet supported.</value>
+  </data>
+  <data name="ErrorQuestionAnswerExplanationDeserialization" xml:space="preserve">
+    <value>The answer explanations are in incorrect format. Please correct and retry.</value>
+  </data>
+  <data name="ErrorBlankCountAnswerCountMismatchQuestionsCSV" xml:space="preserve">
+    <value>Row number {0} has a mis-match in the number of blanks and answers provided. Please correct and retry.</value>
+  </data>
+  <data name="ErrorBlankCountMatchCriterionCountMismatch" xml:space="preserve">
+    <value>The question has a mis-match in the number of blanks and match criteria. Please correct and retry.</value>
+  </data>
+  <data name="ErrorBlankCountMatchCriterionCountMismatchQuestionsCSV" xml:space="preserve">
+    <value>Row number {0} has a mis-match in the number of blanks and match criteria. Please correct and retry.</value>
+  </data>
+  <data name="ErrorInvalidValueOfChoicesQuestionsCSV" xml:space="preserve">
+    <value>The value(s) of choice(s) in row number {0} are not valid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorAdditionalInfoNullValue" xml:space="preserve">
+    <value>The value of Additional Info for this question type cannot be null. Please populate/provide and retry.</value>
+  </data>
+  <data name="ErrorInvalidAnswerQuestion" xml:space="preserve">
+    <value>The value of answer is invalid. Please correct and retry.</value>
+  </data>
+  <data name="ErrorMatchCriterionNonNullQuestionsCSV" xml:space="preserve">
+    <value>The value of match criterion on row number {0} for this question type cannot be non-empty. Please remove the value(s) and retry.</value>
+  </data>
+  <data name="ErrorMultipleAnswersNotSupportedExactMatch" xml:space="preserve">
+    <value>More than one correct answers are not supported for exact match type blank. Please remove and retry.</value>
+  </data>
+  <data name="ErrorMultipleAnswersNotSupportedExactMatchQuestionsCSV" xml:space="preserve">
+    <value>More than one correct answers are not supported for exact match type blank on row number {0}. Please remove and retry.</value>
+  </data>
+  <data name="ErrorContentSyncCourseDelete" xml:space="preserve">
+    <value>Error occurred while attempting to delete course from Edge devices</value>
+  </data>
+  <data name="ScormDefaultOrganizationItemMissing" xml:space="preserve">
+    <value>Default Organization should have atleast one item.</value>
+  </data>
+  <data name="ScormDefaultOrganizationMissing" xml:space="preserve">
+    <value>Default Organization not found.</value>
+  </data>
+  <data name="ScormDefaultOrganizationTitleMissing" xml:space="preserve">
+    <value>Default Organization title can't be empty.</value>
+  </data>
+  <data name="ScormItemDataError" xml:space="preserve">
+    <value>Each item should have title and identitifer defined.</value>
+  </data>
+  <data name="ScormLeafItemDataError" xml:space="preserve">
+    <value>Each leaf level item should a valid identitiferRef defined.</value>
+  </data>
+  <data name="ScormOrganizationMissing" xml:space="preserve">
+    <value>Organization not present.</value>
+  </data>
+  <data name="ScormResourceDependencyError" xml:space="preserve">
+    <value>Resources contain cyclic dependency.</value>
+  </data>
+  <data name="ScormResourceFileHrefMissing" xml:space="preserve">
+    <value>Each resource file should have href defined.</value>
+  </data>
+  <data name="ScormResourceFileMissing" xml:space="preserve">
+    <value>Each resource should have atleast one file.</value>
+  </data>
+  <data name="ScormResourceHrefMissing" xml:space="preserve">
+    <value>Each independent resource should have href defined.</value>
+  </data>
+  <data name="ScormResourceIdentifierMissing" xml:space="preserve">
+    <value>Each resource should have identifier defined.</value>
+  </data>
+  <data name="ScormResourceMissing" xml:space="preserve">
+    <value>There should be atleast one resource.</value>
+  </data>
+  <data name="ErrorJobNotFound" xml:space="preserve">
+    <value>No job found with id : {0}</value>
+  </data>
+  <data name="AggregateException" xml:space="preserve">
+    <value>Multiple errors encountered. Returning first '{0}' errors and stopping further processing the request. There can be more errors.</value>
+  </data>
+  <data name="EmptyRequestBody" xml:space="preserve">
+    <value>Request body is empty.</value>
+  </data>
+  <data name="MissingContentTypeHeader" xml:space="preserve">
+    <value>Content-Type header is required.</value>
+  </data>
+  <data name="OrgByIdNotFound" xml:space="preserve">
+    <value>No organization by id: {0} found.</value>
+  </data>
+  <data name="OrgByNameNotFound" xml:space="preserve">
+    <value>No organization by name: {0} found.</value>
+  </data>
+  <data name="OrgValidationFailed" xml:space="preserve">
+    <value>Organization validation failed.</value>
+  </data>
+  <data name="UnauthorizedUser" xml:space="preserve">
+    <value>Current user role can not {0} {1}.</value>
+  </data>
+  <data name="UserContactsValidationFailed" xml:space="preserve">
+    <value>User contacts validation failed.</value>
+  </data>
+  <data name="UserCsvValidationFailed" xml:space="preserve">
+    <value>User CSV file validation failed.</value>
+  </data>
+  <data name="UserJsonValidationFailed" xml:space="preserve">
+    <value>User JSON validation failed.</value>
+  </data>
+  <data name="UserValidationFailed" xml:space="preserve">
+    <value>User validation failed. {0}</value>
+  </data>
+  <data name="InvalidGlobalSettingsJSON" xml:space="preserve">
+    <value>Provided Global Settings JSON is invalid.</value>
+  </data>
+  <data name="OrganizationSettingsNotFound" xml:space="preserve">
+    <value>Settings not found for provided organization id</value>
+  </data>
+  <data name="ErrorCPFAssociationValueNotSpecified" xml:space="preserve">
+    <value>The association value is not specified.</value>
+    <comment>When searching/listing associatedCPF options, the association value which determines the set of options to operate on, must be specified.</comment>
+  </data>
+  <data name="ErrorCPFMaxCountLimitReached" xml:space="preserve">
+    <value>The number of custom profile fields exceeds {0}.</value>
+  </data>
+  <data name="ErrorCPFInheritAssociatedProfileFieldProperty" xml:space="preserve">
+    <value>'{0}' property of associated profile field must be inherited from top level profile field.</value>
+  </data>
+  <data name="ContactIdentifierException" xml:space="preserve">
+    <value>Contact identifier cannot be null and it is required element</value>
+  </data>
+  <data name="ErrorCPFAssociationValueCount" xml:space="preserve">
+    <value>Atleast 1 option for top level association value '{0}' must be specified.</value>
+  </data>
+  <data name="ErrorCPFCannotDeleteNestedField" xml:space="preserve">
+    <value>Unable to delete custom profile field with mappingId {0} due to active dependency.</value>
+  </data>
+  <data name="ErrorCPFDependentFieldInheritMandatory" xml:space="preserve">
+    <value>Dependent field with mappingId {0} must inherit mandatory property from top level field</value>
+  </data>
+  <data name="ErrorCPFInvalidTopLevelFieldType" xml:space="preserve">
+    <value>{0} profile field cannot have dependent custom profile fields.</value>
+  </data>
+  <data name="ErrorCPFNestedFieldsAlwaysEditable" xml:space="preserve">
+    <value>Nested profile fields must always be editable.</value>
+  </data>
+  <data name="ErrorCPFNestedFieldsAlwaysVisible" xml:space="preserve">
+    <value>Nested profile fields must always be visible.</value>
+  </data>
+  <data name="ErrorCPFStrayAssociationValue" xml:space="preserve">
+    <value>'{0}' is not a valid top level association value.</value>
+  </data>
+  <data name="ErrorCPFTopLevelFieldNotSpecified" xml:space="preserve">
+    <value>Top level custom profile field with mappingId {0} not specified.</value>
+  </data>
+  <data name="ErrorSGRTopLevelFieldNotSpecified" xml:space="preserve">
+    <value>Top level field for profile field with mappingId {0} must be specified.</value>
+  </data>
+  <data name="ErrorBootstrapCourseUserRegistrationProgress" xml:space="preserve">
+    <value>An exception occurred while bootstrapping {0} course users registration entrie(s) on retry iteration {1}.</value>
+  </data>
+  <data name="ErrorInvalidParameterPairValue" xml:space="preserve">
+    <value>Invalid query parameter value provided for {0} and {1}</value>
+  </data>
+  <data name="ErrorInvalidParametersProvidedFor" xml:space="preserve">
+    <value>Invalid parameters passed for {0}</value>
+  </data>
+  <data name="ErrorPermissionDeniedOnResource" xml:space="preserve">
+    <value>Current user does not have permission for this operation on {0} having value {1}</value>
+  </data>
+  <data name="InternalServerError" xml:space="preserve">
+    <value>Unexpected error has occured.</value>
+  </data>
+  <data name="ErrorResourceNotFound" xml:space="preserve">
+    <value>No resource found with parameter {0} having value {1}</value>
+  </data>
+  <data name="ErrorDeleteUnpublishedCourseEdgeDevice" xml:space="preserve">
+    <value>Attmepting to delete unpublished Course with Course Id - {0}. So course delete operation does not need to take place on edge devices.</value>
+  </data>
+  <data name="ErrorInvalidOperationOfflineCloud" xml:space="preserve">
+    <value>This is invalid Operation where OfflineCloud flag isn't enabled.</value>
+  </data>
+  <data name="ErrorNoAsyncJobFound" xml:space="preserve">
+    <value>No jobs found for any of the provided Tracking IDs.</value>
+  </data>
+  <data name="ErrorNotificationDisabled" xml:space="preserve">
+    <value>Notification functionality is disabled.</value>
+  </data>
+  <data name="ErrorNoLessonFoundForAltMedia" xml:space="preserve">
+    <value>Lesson with alternative media Id {0} not found</value>
+  </data>
+  <data name="ErrorAbsentAnswer" xml:space="preserve">
+    <value>Answer given for question id {0} not present.</value>
+  </data>
+  <data name="ErrorAnswerMismatch" xml:space="preserve">
+    <value>No. of answers for question id {0} do not match.</value>
+  </data>
+  <data name="ErrorInvalidRequestBodyAttribute" xml:space="preserve">
+    <value>The {0} attribute provided in request body is invalid or unprocessable.</value>
+  </data>
+  <data name="ErrorAbsentQuizzes" xml:space="preserve">
+    <value>Not all Quiz id(s) present in course having identifier {0}</value>
+  </data>
+  <data name="ErrorRemoveCourseEnrollmentAutoEnroll" xml:space="preserve">
+    <value>Course enrollment removal for auto-enrolled courses is an invalid operation</value>
+  </data>
+  <data name="ErrorRemoveCourseEnrollmentGroupEnroll" xml:space="preserve">
+    <value>The operation could not be completed as the user is enrolled to the course via group</value>
+  </data>
+  <data name="ErrorRemoveLearningPathEnrollmentGroupEnroll" xml:space="preserve">
+    <value>The operation could not be completed as the user is enrolled to the learning path via group</value>
+  </data>
+  <data name="ErrorSelfEnrollWrongCourseRegistrationFlow" xml:space="preserve">
+    <value>The operation failed as the course's registration flow is not set to self enroll</value>
+  </data>
+  <data name="ErrorEmptyUserList" xml:space="preserve">
+    <value>Empty user list passed</value>
+  </data>
+  <data name="ErrorUpsertUser" xml:space="preserve">
+    <value>Failed to add/update users</value>
+  </data>
+  <data name="ErrorCourseLessonMismatch" xml:space="preserve">
+    <value>Lesson id(s) {0} not present in course {1}.</value>
+  </data>
+  <data name="ErrorCourseWithoutLessonQuiz" xml:space="preserve">
+    <value>The course doesn't contain any lesson or quiz</value>
+  </data>
+  <data name="ErrorDefaultOrgContentMigration" xml:space="preserve">
+    <value>Cannot move default org category. Global Content is enabled.</value>
+  </data>
+  <data name="ErrorInvalidRegistrationStatus" xml:space="preserve">
+    <value>The registration status: {0} is invalid.</value>
+  </data>
+  <data name="ErrorLessonProgressImport" xml:space="preserve">
+    <value>Import Progress for Lessons Failed</value>
+  </data>
+  <data name="ErrorMediaServiceAuthToken" xml:space="preserve">
+    <value>Unable to fetch media service authentication token</value>
+  </data>
+  <data name="ErrorCourseUserAdditionDisallowed" xml:space="preserve">
+    <value>New users can not be added using course assignment flow</value>
+  </data>
+  <data name="ErrorCourseUserAssignment" xml:space="preserve">
+    <value>Failed to assign course to users.</value>
+  </data>
+  <data name="ErrorSingleCourseUserAssignment" xml:space="preserve">
+    <value>{0} can not be assigned to user {1}.</value>
+  </data>
+  <data name="ErrorAbsentLessons" xml:space="preserve">
+    <value>Not all Quiz id(s) present in course having identifier {0}</value>
+  </data>
+  <data name="ErrorContentHeaderRequired" xml:space="preserve">
+    <value>Content-Type header is required.</value>
+  </data>
+  <data name="ErrorCSVNoContent" xml:space="preserve">
+    <value>CSV file has no contents or not readable. Please open and check the csv file and try again.</value>
+  </data>
+  <data name="ErrorEmptyRequestBody" xml:space="preserve">
+    <value>Empty request body.</value>
+  </data>
+  <data name="ErrorUserDataRead" xml:space="preserve">
+    <value>Failed to read user data.</value>
+  </data>
+  <data name="ErrorMissingRequiredHeader" xml:space="preserve">
+    <value>Missing one of the required headers: {0}</value>
+  </data>
+  <data name="ErrorUserValidationFailure" xml:space="preserve">
+    <value>Failed to validate user details</value>
+  </data>
+  <data name="ErrorUserNotFoundInOrg" xml:space="preserve">
+    <value>User at position: '{0}' not found in organization '{1}'</value>
+  </data>
+  <data name="ErrorInvalidSummaryGenerationStatus" xml:space="preserve">
+    <value>Invalid Summary Generation Status.</value>
+  </data>
+  <data name="ErrorNoSummaryFoundForLesson" xml:space="preserve">
+    <value>No Summary was found for given lesson {0}. Please Regenerate</value>
+  </data>
+  <data name="ErrorSummaryGenerationDisabled" xml:space="preserve">
+    <value>Summary generation flow is not enabled. Please enable it from app settings</value>
+  </data>
+  <data name="ErrorGenerateOfflineLogsZip" xml:space="preserve">
+    <value>Error generating logs</value>
+  </data>
+  <data name="GetConversationalBotAnswersTimeout" xml:space="preserve">
+    <value>Get conversational bot request timed out.</value>
+  </data>
+  <data name="StudyBuddyLearnerBotError" xml:space="preserve">
+    <value>Study buddy learner bot error</value>
+  </data>
+  <data name="ChatGptUrlNotFound" xml:space="preserve">
+    <value>ChatGptModelUrl not found in the configurations.</value>
+  </data>
+  <data name="ErrorLessonExtraction" xml:space="preserve">
+    <value>Error extracting text from the lesson: {0}</value>
+  </data>
+  <data name="LessonNotIndexedError" xml:space="preserve">
+    <value>Lesson not indexed: {0}</value>
+  </data>
+  <data name="VideoUpdationFailed" xml:space="preserve">
+    <value>Video Progress Updation Failed For User</value>
+  </data>
+  <data name="AssessYourselfFeatureFailed" xml:space="preserve">
+    <value>[AssessYourselfFeature] Failed to generate questions.</value>
+  </data>
+  <data name="OpenAIAPIRateLimitExceeded" xml:space="preserve">
+    <value>The system is unable to process the request at this time. Kindly re attempt in 5 minutes.</value>
+  </data>
+  <data name="ClientLogError" xml:space="preserve">
+    <value>Client log error.</value>
+  </data>
+  <data name="ErrorInvalidContentTypeHeader" xml:space="preserve">
+    <value>The provided Content-Type header is invalid.</value>
+  </data>
+  <data name="SASTokenValidationFailed" xml:space="preserve">
+    <value>The request has no SAS token attached</value>
+  </data>
+  <data name="HLSManifestValidation" xml:space="preserve">
+    <value>Only HLS manifest is supported</value>
+  </data>
+</root>

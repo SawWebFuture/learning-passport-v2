@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(EnvironmentConfig)" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{84FD5BD0-2F29-4804-8AC1-15374BA389CA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Tests</RootNamespace>
+    <AssemblyName>Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{3AC096D0-A1C2-E12C-1390-A8335801FDAB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <IsCodedUITest>False</IsCodedUITest>
+    <TestProjectType>UnitTest</TestProjectType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' " />
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' " />
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\MlxLearningWebSite\bin\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer">
+      <HintPath>..\MlxLearningWebSite\bin\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.QualityTools.UnitTestFramework">
+      <HintPath>$(PkgMsTest_Corext)\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AuditLogTests.cs" />
+    <Compile Include="CollegeAdminSecurityTests.cs" />
+    <Compile Include="RangeCollectionTests.cs" />
+    <Compile Include="AdminCrudOperationsTests.cs" />
+    <Compile Include="SecurityTests.cs" />
+    <Compile Include="TestEntities.cs" />
+    <Compile Include="CourseAdminSecurityTests.cs" />
+    <Compile Include="UniversityAdminSecurityTests.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="OrderedTest1.orderedtest">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\MiddleTier\DataAccess\Mlx.DataAccess\Mlx.DataAccess.csproj">
+      <Project>{2402b4d5-fd09-40f3-b22a-bf914ae74f1f}</Project>
+      <Name>Mlx.DataAccess</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\..\MiddleTier\Entities\AdminEntities\AdminEntities.csproj">
+      <Project>{38d5f160-eda3-4bb0-a0c9-697571dcfe07}</Project>
+      <Name>AdminEntities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\..\MiddleTier\Entities\LearningEntities\LearningEntities.csproj">
+      <Project>{177115b1-d9e5-4997-afc6-ee09b4dd2706}</Project>
+      <Name>LearningEntities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MlxLearningWebSite\MlxLearningWebSite.csproj">
+      <Project>{c068697b-3001-414d-b7a3-423a8b618b4a}</Project>
+      <Name>MlxLearningWebSite</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(ExtendedTargetsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <QTestType>MsTest_Latest</QTestType>
+    <QTestDirToDeploy>$(OutDir)</QTestDirToDeploy>
+    <UseQTestTrxLogger>true</UseQTestTrxLogger>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

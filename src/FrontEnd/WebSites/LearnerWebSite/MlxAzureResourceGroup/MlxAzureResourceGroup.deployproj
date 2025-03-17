@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|AnyCPU">
+      <Configuration>Debug</Configuration>
+      <Platform>AnyCPU</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|AnyCPU">
+      <Configuration>Release</Configuration>
+      <Platform>AnyCPU</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>88fbcbab-add6-4e89-91b8-4fb6045f8aca</ProjectGuid>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetFrameworkIdentifier>Deployment</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>1.0</TargetFrameworkVersion>
+    <PrepareForBuildDependsOn>
+    </PrepareForBuildDependsOn>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <Import Condition=" Exists('Deployment.targets') " Project="Deployment.targets" />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.Common.targets" />
+  <!-- vertag<:>start tokens<:>maj.min -->
+  <Import Condition=" Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Deployment\1.1\DeploymentProject.targets') " Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Deployment\1.1\DeploymentProject.targets" />
+  <!-- vertag<:>end -->
+  <ItemGroup>
+    <Content Include="agoyasangamtest.parameters.json" />
+    <None Include="app.config" />
+    <None Include="Automation\createUiDefinitionManaged.json" />
+    <None Include="Automation\createUiDefinitionNonManaged.json" />
+    <None Include="Automation\mainTemplate.json" />
+    <None Include="UpdateSangamDeployment.ps1" />
+    <None Include="AutomationMigration.ps1" />
+    <None Include="Azuredeploy.ps1" />
+    <None Include="createUiDefinition.json" />
+    <None Include="Deployment.targets">
+      <Visible>False</Visible>
+    </None>
+    <Content Include="swachhbharat.parameters.json" />
+    <Content Include="testsangam.parameters.json" />
+    <Content Include="eci.parameters.json" />
+    <Content Include="havells.parameters.json" />
+    <Content Include="testsangam.parameters.json" />
+    <Content Include="taskts.parameters.json" />
+    <Content Include="apollomedskills.parameters.json" />
+    <Content Include="welltoldstory.parameters.json" />
+    <Content Include="sangampartners.parameters.json" />
+    <Content Include="thintimillion.parameters.json" />
+    <Content Include="staffhubsangam.parameters.json" />
+    <Content Include="fabrikamtraining.parameters.json" />
+    <Content Include="ishiksha.parameters.json" />
+    <Content Include="contosolearning.parameters.json" />
+    <Content Include="projectsangam2.parameters.json" />
+    <Content Include="projectsangam.parameters.json" />
+    <Content Include="Deploy-AzureResourceGroup.ps1" />
+    <Content Include="ProvisionResources.json" />
+    <Content Include="digitalgreen.parameters.json" />
+    <Content Include="tssc.parameters.json" />
+    <Content Include="dev.parameters.json" />
+    <Content Include="perftest.parameters.json" />
+    <Content Include="fabrikamlearning.parameters.json" />
+    <None Include="mainTemplate.json" />
+    <None Include="migrationTemplate.json" />
+    <None Include="PostDeploymentAutomation.ps1" />
+    <Content Include="sangamteams.parameters.json" />
+    <None Include="PostProductionBuild.ps1" />
+    <None Include="sangamproduction.parameters.json" />
+  </ItemGroup>
+  <Target Name="GetReferenceAssemblyPaths" />
+</Project>

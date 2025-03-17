@@ -1,0 +1,47 @@
+steps:
+  - task: UseDotNet@2
+    displayName: 'Install .NET 8'
+    inputs:
+      packageType: 'sdk'
+      version: '8.x'
+      vsVersion: '2022'
+      performMultiLevelLookup: true
+      includePreviewVersions: true
+  
+  - task: DotNetCoreCLI@2
+    displayName: 'Restore MlxLearningWebSite.sln'
+    inputs:
+      command: 'restore'
+      projects: '$(Build.SourcesDirectory)/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.sln'
+      feedsToUse: 'config'
+      nugetConfigPath: '$(Build.SourcesDirectory)/NuGet.Config'
+      arguments: '-p:BuildPlatform="linux"'
+
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Build MlxLearningWebSite.sln Linux'
+    inputs:
+      command: 'build'
+      projects: '$(Build.SourcesDirectory)/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.sln'
+      arguments: '--no-restore --configuration Release -p:Platform="Any CPU" -p:BuildPlatform="linux"'
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Test MlxLearningWebSite.Tests.csproj'
+    inputs:
+      command: 'test'
+      projects: '$(Build.SourcesDirectory)/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.Tests/MlxLearningWebSite.Tests.csproj'
+      arguments: '--no-build --configuration Release --logger trx --filter "FullyQualifiedName!~Database"'
+      publishTestResults: false
+
+  - task: PublishTestResults@2
+    displayName: 'Publish Test results'
+    inputs:
+      testResultsFormat: VSTest
+      testResultsFiles: '$(Build.SourcesDirectory)/TestResults/**/*.trx'
+      failTaskOnFailedTests: true
+
+  - task: CmdLine@2
+    inputs:
+      script: |
+        mkdir ./out 
+      workingDirectory: '$(Build.SourcesDirectory)'

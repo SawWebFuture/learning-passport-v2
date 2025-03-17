@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ViewCell xmlns="http://xamarin.com/schemas/2014/forms"
+          xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+          xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+          xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+          xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+          xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+          x:Class="MEC_Mobile.View.ContentViews.ForumCommentView"
+          BindingContext="{Binding .}">
+    <ViewCell.View>
+        <Grid Margin="15,15,15,15" RowSpacing="0" ColumnSpacing="0" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="{Binding RepliesCount , Converter={StaticResource RepliesCountToGridHeightConverterKey}}"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="50"></ColumnDefinition>
+                <ColumnDefinition Width="10"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <BoxView x:Name="SelectedCommentBg"
+                     Grid.Row="0"
+                     Grid.Column="0"
+                     Grid.RowSpan="3"
+                     Grid.ColumnSpan="3">                
+            </BoxView>
+            <ffimageloading:CachedImage
+			                      DownsampleToViewSize="true"
+                                  VerticalOptions="Start"
+                                  HorizontalOptions="Center"
+                                  Grid.Row="0"
+                                  Grid.RowSpan="3"
+                                  Grid.Column="0"
+                                  Aspect="AspectFit"
+                                  HeightRequest="50"
+                                  WidthRequest="50"
+                                  Source="{Binding AuthourProfileSource, Converter={StaticResource SvgImageSourceConverter}}">
+                <ffimageloading:CachedImage.Transformations>
+                    <fftransformations:CircleTransformation />
+                </ffimageloading:CachedImage.Transformations>
+            </ffimageloading:CachedImage>
+            <Label Grid.Row="0" Grid.Column="2" Text="{Binding AuthorName}" TextColor="{StaticResource ForumUserTextColor}" FontSize="Micro" HorizontalOptions="Start" ></Label>
+            <Label Grid.Row="1" Grid.Column="2" Text="{Binding PostMessage}" AutomationId="{x:Static common:AutomationConstants.PostedCommentAutomationID}" FontSize="Medium" HorizontalOptions="Start" VerticalTextAlignment="Center"></Label>
+            <StackLayout Margin="0,2,0,0" Grid.Row="2" Grid.Column="2" Orientation="Horizontal" VerticalOptions="StartAndExpand" HorizontalOptions="StartAndExpand">
+                <Label Text="{resources:Translate ReplyString}" x:Name="ReplyLabel" AutomationId="{x:Static common:AutomationConstants.PostedCommentReplyAutomationID}" TextColor="{StaticResource ForumUserTextColor}" FontSize="Small"></Label>
+                <Label Text="{Binding DatePosted}" VerticalOptions="CenterAndExpand" TextColor="{StaticResource ForumTimeTextColor}"  FontSize="Small"></Label>
+            </StackLayout>
+            <Grid Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="2" Margin="10,10,10,10" RowSpacing="0" ColumnSpacing="0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="40"></ColumnDefinition>
+                    <ColumnDefinition Width="5"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <ffimageloading:CachedImage VerticalOptions="Start"
+                                      HorizontalOptions="Center"
+                                      Grid.Row="0"
+                                      Grid.RowSpan="3"
+                                      Grid.Column="0"
+                                      Aspect="AspectFit"
+                                      HeightRequest="40"
+                                      WidthRequest="40"
+                                      Source="{Binding LatestReply.AuthourProfileSource, Converter={StaticResource SvgImageSourceConverter}}"
+		                         	  DownsampleToViewSize="true" >
+                    <ffimageloading:CachedImage.Transformations>
+                        <fftransformations:CircleTransformation />
+                    </ffimageloading:CachedImage.Transformations>
+                </ffimageloading:CachedImage>
+                <Label Grid.Row="0" Grid.Column="2" Text="{Binding LatestReply.AuthorName}" TextColor="{StaticResource ForumUserTextColor}" FontSize="Micro" HorizontalOptions="Start" ></Label>
+                <Label Grid.Row="1" Grid.Column="2" Text="{Binding LatestReply.PostMessage}" FontSize="Medium" HorizontalOptions="Start" ></Label>
+                <StackLayout Grid.Row="2" Grid.Column="2" Orientation="Horizontal" VerticalOptions="StartAndExpand" HorizontalOptions="StartAndExpand">                  
+                    <Label Text="{Binding LatestReply.DatePosted}" VerticalOptions="CenterAndExpand" TextColor="{StaticResource ForumTimeTextColor}" FontSize="Small"></Label>
+                </StackLayout>
+            </Grid>
+            <Button BorderWidth="1" BorderColor="{StaticResource ForumUserTextColor}" IsVisible="{Binding RepliesCount , Converter={StaticResource QuizQuestionCountToBooleanConverterKey}}"
+                             Grid.Row="4" Grid.Column="2" HorizontalOptions="Start" VerticalOptions="Start"
+                            BorderRadius="50" x:Name="MoreCommentsButton" TextColor="{StaticResource ForumUserTextColor}" BackgroundColor="White" FontSize="Small" Text="{Binding RepliesCountMessage}">
+            </Button>
+        </Grid>
+  </ViewCell.View>
+</ViewCell>

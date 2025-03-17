@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       x:Class="MEC_Mobile.View.PreLoginPage"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                       xmlns:design="clr-namespace:MEC_Mobile;assembly=MEC_Mobile">
+    <ContentPage.Content>
+        <Grid HorizontalOptions="FillAndExpand"
+              VerticalOptions="FillAndExpand"
+              BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+              RowSpacing="0"
+              ColumnSpacing="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="4.5*" />
+                <RowDefinition Height="50" />
+                <RowDefinition Height="0.1*" />
+                <RowDefinition Height="50" />
+                <RowDefinition Height="45" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="1*" />
+            </Grid.ColumnDefinitions>
+            <Label x:Name="LogoName"
+                   Grid.Row="0"
+                   Grid.Column="1"
+                   TextColor="White"
+                   FontSize="Large"
+                   HorizontalOptions="CenterAndExpand"
+                   VerticalOptions="CenterAndExpand" />
+            <Frame Grid.Row="1"
+                   Grid.RowSpan="1"
+                   Grid.Column="1"
+                   Grid.ColumnSpan="1"
+                   HorizontalOptions="FillAndExpand"
+                   VerticalOptions="FillAndExpand"
+                   BorderColor="#E3A750"
+                   CornerRadius="20"
+                   Padding="0">
+                <Button x:Name="LoginBtn"
+                        HorizontalOptions="Fill"
+                        VerticalOptions="Fill"
+                        TextColor="White"
+                        BackgroundColor="#E3A750"
+                        FontSize="Small" />
+            </Frame>
+            <Frame Grid.Row="3" Grid.RowSpan="1" Grid.Column="1" Grid.ColumnSpan="1" HorizontalOptions="FillAndExpand"
+                   VerticalOptions="FillAndExpand" BorderColor = "#E3A750" CornerRadius="20"  Padding="0" BackgroundColor="#E3A750">
+                <Button x:Name="RegisterBtn" HorizontalOptions="Fill" VerticalOptions="Fill" TextColor="#E3A750"
+                        FontSize="Small" BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"/>
+            </Frame>          
+        </Grid>
+    </ContentPage.Content>
+</pages:BaseContentView>

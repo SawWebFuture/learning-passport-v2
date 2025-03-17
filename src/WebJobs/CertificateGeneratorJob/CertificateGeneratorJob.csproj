@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk;Microsoft.NET.Sdk.Publish">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+		<IsWebJobProject>true</IsWebJobProject>
+		<WebJobName>$(MsBuildProjectName)</WebJobName>
+		<WebJobType>OnDemand</WebJobType>
+		<CodeAnalysisRuleSet>..\..\FrontEnd\WebSites\LearnerWebSite\stylecop.ruleset</CodeAnalysisRuleSet>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+
+	<ItemGroup>
+		<AdditionalFiles Include="..\..\FrontEnd\WebSites\LearnerWebSite\stylecop.json" Link="stylecop.json" />
+	</ItemGroup>
+	
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Azure.WebJobs.Extensions" Version="4.0.1" />
+		<PackageReference Include="Microsoft.Azure.WebJobs.Extensions.Storage" Version="4.0.4" />
+		<PackageReference Include="Microsoft.Azure.WebJobs.Logging.ApplicationInsights" Version="3.0.41" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Console" Version="6.0.0" />
+		<PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="16.7.56" />
+		<PackageReference Include="Microsoft.Extensions.Http.Polly" Version="6.0.0" />
+		<PackageReference Include="StyleCop.Analyzers" Version="1.1.118">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="8.1.1" />
+	</ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\FrontEnd\WebSites\LearnerWebSite\PDFGenerator\PDFHelper.csproj" />
+    <ProjectReference Include="..\..\FrontEnd\WebSites\LearnerWebSite\ServiceAbstractionLayer\ServiceAbstractionLayer.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+	<None Include="README.md" />
+    <None Include="appsettings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

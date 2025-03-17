@@ -1,0 +1,407 @@
+﻿
+
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssetTargetFallback>$(AssetTargetFallback);portable-net45+win8+wp8+wpa81;</AssetTargetFallback>
+    <ProduceReferenceAssembly>True</ProduceReferenceAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Content\Fonts\**" />
+    <Compile Remove="Obsolete\**" />
+    <EmbeddedResource Remove="Content\Fonts\**" />
+    <EmbeddedResource Remove="Obsolete\**" />
+    <None Remove="Content\Fonts\**" />
+    <None Remove="Obsolete\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="app.config" /> 
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Images\certificate.svg" />
+    <EmbeddedResource Include="Images\close_icon_white.svg" />
+    <EmbeddedResource Include="Images\collapse.svg" />
+    <EmbeddedResource Include="Images\delete.svg" />
+    <EmbeddedResource Include="Images\download.svg" />
+    <EmbeddedResource Include="Images\downloaded_course.svg" />
+    <EmbeddedResource Include="Images\downloaded_lesson.svg" />
+    <EmbeddedResource Include="Images\download_white.svg" />
+    <EmbeddedResource Include="Images\exam_start_icon.svg" />
+    <EmbeddedResource Include="Images\exam_thumbnail.svg" />
+    <EmbeddedResource Include="Images\checkbox.svg" />
+    <EmbeddedResource Include="Images\tickCheckbox.svg" />
+    <EmbeddedResource Include="Images\LessonLockedImage.svg" />
+    <EmbeddedResource Include="Images\empty_state.svg" />
+    <EmbeddedResource Include="Content\ossLicenses.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Images\forum_empty_state.svg" />
+    <EmbeddedResource Include="Images\exam_capture_pic.svg" />
+    <EmbeddedResource Include="Images\exam_quiz_banner.svg" />
+    <EmbeddedResource Include="Images\about.svg" />
+    <EmbeddedResource Include="Images\Exit.svg" />
+    <EmbeddedResource Include="Images\audio_thumb.svg" />
+    <EmbeddedResource Include="Images\certificate_icon.svg" />
+    <EmbeddedResource Include="Images\click_deep_left.svg" />
+    <EmbeddedResource Include="Images\click_deep_right.svg" />
+    <EmbeddedResource Include="Images\close_icon.svg" />
+    <EmbeddedResource Include="Images\green_tick.svg" />
+    <EmbeddedResource Include="Images\icon_comment_post.svg" />
+    <EmbeddedResource Include="Images\lesson_completed_icon.svg" />
+    <EmbeddedResource Include="Images\lesson_fallback_Img.svg" />
+    <EmbeddedResource Include="Images\lesson_no_bg.svg" />
+    <EmbeddedResource Include="Images\lesson_play_icon.svg" />
+    <EmbeddedResource Include="Images\lock.svg" />
+    <EmbeddedResource Include="Images\maximize_icon.svg" />
+    <EmbeddedResource Include="Images\message.svg" />
+    <EmbeddedResource Include="Images\no_downloads.svg" />
+    <EmbeddedResource Include="Images\no_internet.svg" />
+    <EmbeddedResource Include="Images\profile_arrow_icon.svg" />
+    <EmbeddedResource Include="Images\profile_edit.svg" />
+    <EmbeddedResource Include="Images\quizThumbnail.svg" />
+    <EmbeddedResource Include="Images\quiz_start_icon.svg" />
+    <EmbeddedResource Include="Images\search.svg">
+    </EmbeddedResource>
+    <EmbeddedResource Include="Images\search_white.svg" />
+    <EmbeddedResource Include="Images\selected_language_radio.svg" />
+    <EmbeddedResource Include="Images\swipe_up_icon.svg" />
+    <EmbeddedResource Include="Images\unlock.svg" />
+    <EmbeddedResource Include="Images\unselected_language_radio.svg" />
+    <EmbeddedResource Include="Images\user.svg" />
+    <EmbeddedResource Include="Images\user_fallback_circle.svg" />
+    <EmbeddedResource Include="app.config" />
+    <EmbeddedResource Include="Images\warning.svg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CarouselView.FormsPlugin" Version="5.2.0" />
+    <PackageReference Include="ExifLib.PCL" Version="1.0.1" />
+    <PackageReference Include="HtmlAgilityPack" Version="1.9.1" />
+    <PackageReference Include="Microsoft.AppCenter" Version="1.13.2" />
+    <PackageReference Include="Microsoft.AppCenter.Analytics" Version="1.13.2" />
+    <PackageReference Include="Microsoft.AppCenter.Crashes" Version="1.13.2" />
+    <PackageReference Include="Microsoft.Bcl" Version="1.1.10" />
+    <PackageReference Include="Microsoft.Bcl.Build" Version="1.0.21" />
+    <PackageReference Include="Microsoft.Identity.Client" Version="1.0.304142221-alpha" />
+    <PackageReference Include="Microsoft.IdentityModel.Clients.ActiveDirectory" Version="3.19.1" />
+    <PackageReference Include="Microsoft.Net.Http" Version="2.2.29" />
+    <PackageReference Include="Microsoft.NETCore.Platforms" Version="2.2.0" />
+    <PackageReference Include="Microsoft.NETCore.Targets" Version="2.1.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="12.0.1" />
+    <PackageReference Include="PCLAppConfig" Version="0.3.4" />
+    <PackageReference Include="PCLCrypto" Version="2.0.147" />
+    <PackageReference Include="PCLStorage" Version="1.0.2" />
+    <PackageReference Include="PInvoke.BCrypt" Version="0.5.111" />
+    <PackageReference Include="PInvoke.Kernel32" Version="0.5.111" />
+    <PackageReference Include="PInvoke.NCrypt" Version="0.5.111" />
+    <PackageReference Include="PInvoke.Windows.Core" Version="0.5.111" />
+    <PackageReference Include="Plugin.Permissions" Version="3.0.0.12" />
+    <PackageReference Include="Refit" Version="3.1.0" />    
+    <PackageReference Include="Rg.Plugins.Popup" Version="1.2.0.223" />
+    <PackageReference Include="runtime.native.System" Version="4.3.0" />
+    <PackageReference Include="SkiaSharp" Version="1.60.0" />
+    <PackageReference Include="SQLite.Net.Async-PCL" Version="3.1.1" />
+    <PackageReference Include="SQLite.Net.Core-PCL" Version="3.1.1" />
+    <PackageReference Include="SQLiteNetExtensions" Version="2.1.0" />
+    <PackageReference Include="SQLiteNetExtensions.Async" Version="2.1.0" />
+    <PackageReference Include="sqlite-net-pcl" Version="1.5.231" />
+    <PackageReference Include="SQLitePCLRaw.bundle_green" Version="1.1.13" />
+    <PackageReference Include="SQLitePCLRaw.core" Version="1.1.13" />
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+    <PackageReference Include="System.Reflection" Version="4.3.0" />
+    <PackageReference Include="System.Reflection.Extensions" Version="4.3.0" />
+    <PackageReference Include="System.Resources.ResourceManager" Version="4.3.0" />
+    <PackageReference Include="System.Runtime" Version="4.3.0" />
+    <PackageReference Include="System.Runtime.InteropServices" Version="4.3.0" />
+    <PackageReference Include="System.Runtime.InteropServices.RuntimeInformation" Version="4.3.0" />
+    <PackageReference Include="System.Threading" Version="4.3.0" />
+    <PackageReference Include="Validation" Version="2.4.18" />
+    <PackageReference Include="Xam.Plugin.Connectivity" Version="3.2.0" />
+    <PackageReference Include="Xam.Plugin.HtmlLabel" Version="3.0.2.1" />
+    <PackageReference Include="Xam.Plugin.Media" Version="4.0.1.5" />
+    <PackageReference Include="Xam.Plugins.Forms.ProgressRing" version="0.1.2" />
+    <PackageReference Include="Xam.Plugins.Settings" Version="3.1.1" />
+    <PackageReference Include="Xamarin.Auth" Version="1.6.0.4" />
+    <PackageReference Include="Xamarin.Essentials" Version="1.5.1" />
+    <PackageReference Include="Xamarin.FFImageLoading" Version="2.3.4" />
+    <PackageReference Include="Xamarin.FFImageLoading.Forms" Version="2.3.4" />
+    <PackageReference Include="Xamarin.FFImageLoading.Svg" Version="2.3.4" />
+    <PackageReference Include="Xamarin.FFImageLoading.Svg.Forms" Version="2.3.4" />
+    <PackageReference Include="Xamarin.FFImageLoading.Transformations" Version="2.3.4" />
+    <PackageReference Include="Xamarin.Forms" Version="4.6.0.800" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Helpers\Settings.cs">
+    </Compile>
+    <Compile Update="LocResources\AccessibilityResource.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>AccessibilityResource.resx</DependentUpon>
+    </Compile>
+    <Compile Update="LocResources\AppResource.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>AppResource.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Manager\ClientManager\IClientLessonManager.cs">
+    </Compile>
+    <Compile Update="Manager\DBManager\DBAccessLayer.cs">
+    </Compile>
+    <Compile Update="View\CourseDetailsPopupView.xaml.cs">
+      <DependentUpon>CourseDetailsPopupView.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="LocResources\AccessibilityResource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>AccessibilityResource.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="LocResources\AppResource.ar.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Update="LocResources\AppResource.hi.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="LocResources\AppResource.ms.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="LocResources\AppResource.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>AppResource.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="LocResources\AppResource.te.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="View\ContentViews\CourseItemFindMoreLandscape.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="View\ContentViews\CourseMetaViewCell.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="View\CourseDetailsPopupView.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="View\DoubleActionCustomPopUp.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="View\QuizResultContentView.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\AboutView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\BaseContentView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\CarouselContentView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\CertificateView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\BlankItemTemplate.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CategoryItemView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CategoryUnregisteredCourseTemplate.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CourseItemFindMore.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CourseItemFindMoreLandscape.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CourseItemTablet.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CoursesItemTemplate.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CourseViewCell.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\CourseViewCellLandscape.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\EditProfileOptionsViewCell.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\ExamPicInstructionsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\ExamQuizView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\ForumCommentView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\ForumReplyViewCell.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\ForumTabletPopup.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\ForumTabletReplyPopup.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ContentViews\HeaderView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\CourseContentPhone.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\CourseContentTablet.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\CourseDetailsPopupView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\CourseView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\DownloadsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ExamQuizStartView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ForumsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\JobsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\LanguageSelectionView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\LessonDetailsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\LessonsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\LicenseTermsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\MandatoryProfileFieldsPopupView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\MasterDetailsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\MasterView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\NoticeBoardView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\NotificationsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\PreLoginPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ProfileEditPopupView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ProfileView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\QuizDetailsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\QuizResultView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\ReplyViewPhone.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\TabbedView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\TabletQuizDetailsView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\UnRegisteredCoursesView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\UnRegisteredTabletCoursesView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\UserprofilePicView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\UserProfileView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="View\WelcomeView.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+  </ItemGroup>
+  <Target Name="UpdateBaseUrl" BeforeTargets="CoreCompile" Condition=" '$(Constants)' !='' ">
+    <PropertyGroup>
+      <StringConstantsFile>Helpers\StringConstants.cs</StringConstantsFile>
+    </PropertyGroup>
+    <UpdateStringConstants Constants="$(Constants)" StringConstantsFile="$(StringConstantsFile)" />
+  </Target>
+  <UsingTask TaskName="UpdateStringConstants" TaskFactory="CodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.v4.0.dll">
+    <ParameterGroup>
+      <StringConstantsFile ParameterType="System.String" Required="true" />
+      <Constants ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.Text.RegularExpressions" />
+      <Code Type="Fragment" Language="cs"><![CDATA[
+	if (!File.Exists(StringConstantsFile)) {
+ 		 Log.LogError(string.Format("The android manifest could not be located at path '{0}'", StringConstantsFile));
+ 		 return false;
+	} 
+        
+	String[] parameterValues = Constants.Split(';');
+        Dictionary<String, String> ConstantsDict = new Dictionary<String, String>();
+        foreach (String parameter in parameterValues) {
+            // split values as "key=value"
+            if (! String.IsNullOrEmpty(parameter)) {
+                String[] kv = parameter.Split('=');
+                ConstantsDict.Add(kv[0], kv[1]);
+            }
+        }
+	
+ 	string content = File.ReadAllText(StringConstantsFile);
+	foreach (var dict in ConstantsDict)
+            {		
+                if (dict.Value == "true" || dict.Value == "false")
+                {		
+                        Regex regExpr = new Regex("("+dict.Key+" = ).*(;)", RegexOptions.IgnoreCase);
+                        content = regExpr.Replace(content, dict.Key+" = " + dict.Value +";");			
+                }
+                else
+                {			
+                    Regex regExpr = new Regex("("+dict.Key+" = \").*(\")", RegexOptions.IgnoreCase);
+                    content = regExpr.Replace(content, dict.Key+ " = \"" + dict.Value + "\"");
+                }
+            }
+	File.WriteAllText(StringConstantsFile, content);
+	return true;
+	]]>
+      </Code>
+    </Task>
+  </UsingTask>
+
+</Project>

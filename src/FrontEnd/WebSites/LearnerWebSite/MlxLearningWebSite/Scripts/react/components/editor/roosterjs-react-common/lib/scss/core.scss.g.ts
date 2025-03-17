@@ -1,0 +1,5 @@
+/* tslint:disable */
+import { loadStyles } from '@microsoft/load-themed-styles';
+loadStyles([{"rawString":"@-webkit-keyframes roosterjsReactSpin_818dd695{0%{-webkit-transform:rotateZ(0deg);transform:rotateZ(0deg)}100%{-webkit-transform:rotateZ(360deg);transform:rotateZ(360deg)}}@keyframes roosterjsReactSpin_818dd695{0%{-webkit-transform:rotateZ(0deg);transform:rotateZ(0deg)}100%{-webkit-transform:rotateZ(360deg);transform:rotateZ(360deg)}}.roosterjsReactSpinner_818dd695{-webkit-animation-name:roosterjsReactSpin_818dd695;animation-name:roosterjsReactSpin_818dd695;-webkit-animation-duration:1.3s;animation-duration:1.3s;-webkit-animation-iteration-count:infinite;animation-iteration-count:infinite;-webkit-animation-timing-function:cubic-bezier(0.53, 0.21, 0.29, 0.67);animation-timing-function:cubic-bezier(0.53, 0.21, 0.29, 0.67);padding:0 4px}\n"}]);
+export const roosterjsReactSpinner = "roosterjsReactSpinner_818dd695";
+export const roosterjsReactSpin = "roosterjsReactSpin_818dd695";

@@ -1,0 +1,42 @@
+﻿@using System.Collections.Generic;
+@using Microsoft.AspNetCore.Http;
+@using Microsoft.AspNetCore.Authentication;
+@using Microsoft.Learning.Mlx.Internationalization;
+@{
+    ViewData["Title"] = "Locked out";
+}
+
+<!DOCTYPE html>
+<html lang="@LocalizedStringHandler.CultureName" dir="@(LocalizedStringHandler.RightToLeft ? "rtl" : "ltr")">
+    <head>
+        <title>@ViewData["Title"]</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Expires" content="-1">
+        <link rel="stylesheet" href="/Content/css/offline-styles.css" />
+    </head>
+    <body>
+        <div class="app-container">
+            <div class="main-wrapper">
+                <div class="main-section">
+                    <div class="bg-wrapper">
+                        <div class="bg-image"></div>
+                    </div>
+                    <div class="login-wrapper">
+                        <div class="form-container">
+                            <div class="ms-logo">
+                                <img alt="logo" src="/Content/images/ms_logo.svg" />
+                            </div>
+                            <div class="heading-wrapper">
+                                <h1>@LocResources.GenericResource.LockedOut</h1>
+                                <p>@LocResources.GenericResource.LockedTryAgain</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

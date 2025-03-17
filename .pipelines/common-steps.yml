@@ -1,0 +1,273 @@
+steps:
+  - task: UseDotNet@2
+    displayName: 'Install .NET 8'
+    env:
+      ob_restore_phase: true
+    inputs:
+      packageType: 'sdk'
+      version: '8.x'
+      vsVersion: '2022'
+      performMultiLevelLookup: true
+
+  - task: NodeTool@0
+    displayName: "Install Node.js"
+    env:
+      ob_restore_phase: true
+    inputs:
+      versionSpec: "16.19.0"
+
+  - task: PowerShell@2
+    displayName: 'Install GitVersion'
+    env:
+      ob_restore_phase: true
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+    inputs:
+      targetType: 'inline'
+      script: |
+        dotnet tool install --global GitVersion.Tool --version 5.12.0 --configfile '$(System.DefaultWorkingDirectory)/NuGet.Config'
+        dotnet-gitversion 
+
+  # Determine the semantic version
+  - task: gitversion/execute@0
+    displayName: Determine SemVer
+    env:
+      ob_restore_phase: true
+    inputs:
+      targetPath: '$(System.DefaultWorkingDirectory)'
+      useConfigFile: True
+      configFilePath: "$(System.DefaultWorkingDirectory)/docs/gitversion.yml"
+
+  # Update Assembly Info
+  - task: CmdLine@2
+    displayName: Update Assembly Info
+    env:
+      ob_restore_phase: true
+    inputs:
+      workingDirectory: '$(System.DefaultWorkingDirectory)'
+      script: 'dotnet-gitversion /updateassemblyinfo src/FrontEnd/WebSites/LearnerWebSite/ServiceAbstractionLayer/Properties/GlobalAssemblyInfo.cs /ensureassemblyinfo'
+  
+  - task: onebranch.pipeline.version@1
+    displayName: 'Setup BuildNumber'
+    env:
+      ob_restore_phase: true
+    inputs:
+      system: 'Custom'
+      customVersion: '$(GitVersion.FullSemVer)'
+
+  # Localization tasks
+  - task: CmdLine@2
+    displayName: 'Run Localization build'
+    env:
+      ob_restore_phase: true
+    inputs:
+      script: '$(Build.SourcesDirectory)\LocalizationBuild.cmd'
+
+  # Restore all projects in the repository
+
+  - task: npmAuthenticate@0
+    displayName: 'Restore Admin React app'
+    env:
+      ob_restore_phase: true
+    inputs:
+      workingFile: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\Scripts\react\.npmrc'
+  
+  - task: CmdLine@2
+    displayName: 'NPM Install For React app'
+    env:
+      ob_restore_phase: true
+    inputs:
+      workingDirectory: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\Scripts\react'
+      script: 'npm install'
+
+ # Adding retry for npm installation
+  - task: npmAuthenticate@0
+    displayName: 'Restore Learner React app'
+    env:
+      ob_restore_phase: true
+    inputs:
+      workingFile: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\Scripts\reactLearner\.npmrc'
+  
+  - task: CmdLine@2
+    displayName: 'NPM Install For React Learner app'
+    env:
+      ob_restore_phase: true
+    inputs:
+      workingDirectory: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\Scripts\reactLearner'
+      script: 'npm install || npm install || npm install'
+
+  - task: NuGetCommand@2
+    displayName: 'Restore MlxDatabase.sln'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'restore'
+      restoreSolution: '$(Build.SourcesDirectory)\src\Databases\MlxDatabase.sln'
+      feedsToUse: 'config'
+      nugetConfigPath: '$(Build.SourcesDirectory)\NuGet.Config'
+      includeNuGetOrg: false
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Restore MlxLearningWebSite.sln'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'restore'
+      projects: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.sln'
+      feedsToUse: 'config'
+      nugetConfigPath: '$(Build.SourcesDirectory)\NuGet.Config'
+      includeNuGetOrg: false
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Restore Management.sln'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'restore'
+      projects: '$(Build.SourcesDirectory)\src\DeploymentInstances\Management.sln'
+      feedsToUse: 'config'
+      nugetConfigPath: '$(Build.SourcesDirectory)\NuGet.Config'
+
+ # Build all restored projects
+  - task: Npm@1
+    displayName: 'Build Admin React app'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'custom'
+      workingDir: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\Scripts\react'
+      customCommand: 'run cloudbuild:release'
+
+  - task: Npm@1
+    displayName: 'Build Learner React app'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'custom'
+      workingDir: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\Scripts\reactLearner'
+      customCommand: 'run cloudbuild:release'
+
+  - task: MSBuild@1
+    displayName: 'Build MlxDatabase.sln FullTextEnabled'
+    env:
+      ob_restore_phase: true
+    inputs:
+      solution: '$(Build.SourcesDirectory)\src\Databases\MlxDatabase.sln'
+      msbuildArchitecture: 'x64'
+      platform: 'Any CPU'
+      configuration: 'Release'
+      msbuildArguments: '/p:OutputPath="$(Build.SourcesDirectory)\src\Databases\FullTextEnabled"'
+
+  - task: MSBuild@1
+    displayName: 'Build MlxDatabase.sln FullTextDisabled'
+    env:
+      ob_restore_phase: true
+    inputs:
+      solution: '$(Build.SourcesDirectory)\src\Databases\MlxDatabase.sln'
+      msbuildArchitecture: 'x64'
+      platform: 'Any CPU'
+      configuration: 'Release'
+      msbuildArguments: '/p:FullTextEnabled=False /p:OutputPath="$(Build.SourcesDirectory)\src\Databases\FullTextDisabled"'
+      clean: true
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Build Management.sln'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'build'
+      projects: '$(Build.SourcesDirectory)\src\DeploymentInstances\Management.sln'
+      arguments: '--no-restore --configuration Release -p:Platform="Any CPU"'
+
+  # Run and publish unit tests
+  - task: DotNetCoreCLI@2
+    displayName: 'Test MlxLearningWebSite.Tests.csproj'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'test'
+      projects: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.Tests\MlxLearningWebSite.Tests.csproj'
+      arguments: '--no-restore --configuration Release --logger trx --filter "FullyQualifiedName!~Database"'
+      publishTestResults: false
+
+  - task: PublishTestResults@2
+    displayName: 'Publish Test results'
+    env:
+      ob_restore_phase: true
+    inputs:
+      testResultsFormat: VSTest
+      testResultsFiles: '$(Build.SourcesDirectory)\TestResults\**\*.trx'
+      failTaskOnFailedTests: true
+
+  # Publish artifacts
+  - task: DotNetCoreCLI@2
+    displayName: 'Build and Publish MlxLearningWebSite.csproj Windows'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'publish'
+      publishWebProjects: false
+      projects: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj'
+      arguments: '--no-restore --configuration Release --runtime win-x64 --self-contained false'
+      zipAfterPublish: false
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Build and Publish TaskAutomationFunction.csproj'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'publish'
+      publishWebProjects: false
+      projects: '$(Build.SourcesDirectory)\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj'
+      arguments: '--no-restore --configuration Release --runtime win-x64 --self-contained false'
+      zipAfterPublish: false
+
+  - task: DotNetCoreCLI@2
+    displayName: 'Build and Publish MlxLearningWebSite.csproj Linux'
+    env:
+      ob_restore_phase: true
+    inputs:
+      command: 'publish'
+      publishWebProjects: false
+      projects: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj'
+      arguments: '--configuration Release --runtime linux-x64 --self-contained false -p:BuildPlatform="linux"'
+      zipAfterPublish: false
+
+  # Sign artifacts
+
+  - task: onebranch.pipeline.signing@1
+    displayName: 'Sign MlxLearningWebSite Binaries Windows'
+    inputs:
+      command: 'sign'
+      signing_profile: 'external_distribution'
+      files_to_sign: '**/*.exe;**/*.dll;**/*.ps1;**/*.psd1'
+      search_root: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\bin\Release\net8.0\win-x64\publish'
+
+  - task: onebranch.pipeline.signing@1
+    displayName: 'Sign MlxLearningWebSite Binaries Linux'
+    inputs:
+      command: 'sign'
+      signing_profile: 'external_distribution'
+      files_to_sign: '**/*.exe;**/*.dll;**/*.ps1;**/*.psd1'
+      search_root: '$(Build.SourcesDirectory)\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\bin\Release\net8.0\linux-x64\publish'
+
+  - task: onebranch.pipeline.signing@1
+    displayName: 'Sign TaskAutomationFunction Binaries'
+    inputs:
+      command: 'sign'
+      signing_profile: 'external_distribution'
+      files_to_sign: '**/*.exe;**/*.dll;**/*.ps1;**/*.psd1'
+      search_root: '$(Build.SourcesDirectory)\src\Functions\.NET\TaskAutomationFunction\bin\Release\net8.0\win-x64\publish'
+  
+  - task: onebranch.pipeline.signing@1
+    displayName: 'Sign DeploymentAutomationFunction Binaries'
+    inputs:
+      command: 'sign'
+      signing_profile: 'external_distribution'
+      files_to_sign: '**/*.exe;**/*.dll;**/*.ps1;**/*.psd1'
+      search_root: '$(Build.SourcesDirectory)\src\Functions\Powershell\DeploymentAutomationFunctions'
+
+  - task: PowerShell@2
+    displayName: 'Publish Build artifacts'
+    inputs:
+      filePath: '$(Build.SourcesDirectory)\PublishBuildArtifacts.ps1'
+      arguments: '-SourceDirectory "$(Build.SourcesDirectory)" -DestinationDirectory "$(Build.SourcesDirectory)\out" -IronPdfLicenseKey "$(IronPdfLicenseKey)"'

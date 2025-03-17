@@ -1,0 +1,796 @@
+﻿.close
+{
+    opacity: .8;
+    color: #fff;
+}
+
+    .close:hover
+    {
+        opacity: 1 !important;
+        color: #fff;
+    }
+
+.navbar .brand {
+    padding: 8px 20px 8px !important;
+}
+
+label
+{
+    cursor: default !important;
+}
+
+.muted-dark
+{
+    color: #777 !important;
+}
+
+.cancelTop
+{
+    margin-top: 0px !important;
+}
+
+.cancelBottom
+{
+    margin-bottom: 0px !important;
+}
+
+.cancelLeft
+{
+    margin-left: 0px !important;
+}
+
+.row-fluid .tightSpan3
+{
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    width: 25% !important;
+}
+
+.row-fluid .tightSpan9
+{
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    width: 75% !important;
+}
+
+@media (max-width: 767px)
+{
+    .row-fluid .tightSpan3
+    {
+        float: none;
+        display: block;
+        width: 100% !important;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+    }
+
+    .row-fluid .tightSpan9
+    {
+        float: none !important;
+        display: block;
+        width: 100% !important;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+    }
+
+    .modal {
+        position: absolute;
+        bottom: 20px;
+    }
+
+    .modal-body{
+        height:80%;
+    }
+}
+
+.input-append, .input-prepend {
+    margin-bottom:5px;
+}
+
+.table-hover {
+    cursor:pointer;
+}
+
+.completed
+{
+    border-left: 3px solid #45c656 !important;
+    background-color: #e8fcea !important;
+}
+
+.shadowBox
+{
+    -webkit-box-shadow: 0px 0px 10px rgba(0,0,0,.5);
+    box-shadow: 0px 0px 10px rgba(0,0,0,.5);
+}
+
+.hero-unit
+{
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.hero-unit-background
+{
+    background-image: url('../images/mec.jpg');
+    background-size: cover;
+}
+
+.boxUnderline
+{
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.boxUnderlineBold
+{
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.courseDescription img
+{
+    max-width: none;
+}
+
+.courseListItem
+{
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0 10px 0;
+    margin-left: 0px !important;
+}
+
+.courseListItem h3 a:hover{
+    text-decoration: none;    
+}
+
+.badge {
+    padding-left:7px;
+    padding-right:7px;
+}
+
+.buttonBig
+{
+    width: 45px;
+    padding: 10px;
+    background: #f7f1f1;
+    cursor: pointer;
+    margin-right: 1px;
+    color: #333;
+    text-decoration: none;
+}
+
+    .buttonBig:hover
+    {
+        width: 45px;
+        padding: 10px;
+        background: #e0dada;
+        text-decoration: none;
+        color: #333;
+    }
+
+    .buttonBig .button-icon
+    {
+        height: 45px;
+        width: 45px;
+        margin-bottom: 10px;
+    }
+
+    .buttonBig .button-label
+    {
+        font-size: .9em;
+        line-height: 1em;
+        text-align: center;
+        display: block;
+        padding-top: 5px;
+    }
+
+.courseListItem .progressBox
+{
+    margin-left: 10px;
+    width: 150px;
+    list-style-type:none;
+    cursor:pointer;
+}
+
+.progressBox li
+{
+    border-width:1px 0 0px 0;
+    border-color:#ddd;
+    border-style:solid;
+    padding: 2px 4px;
+}
+.progressBox li:first-child{
+    border-top-width:0px;
+}
+
+.progressBox:hover{
+    background:#eee;
+}
+
+
+footer
+{
+    margin-top: 30px;
+    padding-top: 10px;
+    border-top: 2px solid #ddd;
+}
+
+.navbar
+{
+    border-bottom: 2px solid #0094ff;
+    z-index: 999; /* Don't have it too high, otherwise other elements may fail. for example, ckeditor fullscreen mode uses 9995 as zindex */
+}
+
+.card
+{
+    border-top-width: 1px;
+}
+
+.carousel
+{
+    height: 70px;
+}
+
+    .carousel .container
+    {
+        position: relative;
+        z-index: 9;
+    }
+
+.carousel-control
+{
+    height: 90px;
+    margin-top: 0;
+    font-size: 120px;
+    -webkit-text-shadow: 0 1px 1px rgba(0,0,0,.4);
+    text-shadow: 0 1px 1px rgba(0,0,0,.4);
+    background-color: transparent;
+    border: 0;
+    z-index: 10;
+}
+
+#mec-name-container
+{
+    padding: 5px 0 10px 20px;
+    background: rgba(230,230,230,.8);
+}
+
+    #mec-name-container h2
+    {
+        color: black;
+        font-size: 1.8em;
+        font-weight: 400;
+    }
+
+.boastContainer
+{
+    margin-left: 20px;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    line-height: 1.1em;
+    font-size: 14px;
+    color: white;
+}
+
+#hero-signin-body
+{
+    float: right;
+    display: block;
+    padding: 10px 40px 0 20px;
+    margin-bottom: 20px;
+    background-color: rgba(230,230,230,.8);
+}
+
+    #hero-signin-body a.logo
+    {
+        text-decoration: none;
+        opacity: .8;
+        -webkit-transition: all 0.2s ease-out;
+        -moz-transition: all 0.2s ease-out;
+        -o-transition: all 0.2s ease-out;
+        transition: all 0.2s ease-out;
+    }
+
+        #hero-signin-body a.logo:hover
+        {
+            opacity: 1;
+            -moz-transform: translate(0px,-10px);
+            -ms-transform: translate(0px,-10px);
+            -o-transform: translate(0px,-10px);
+            -webkit-transform: translate(0px,-10px);
+            transform: translate(0px,-10px);
+        }
+
+#login-options
+{
+    padding: 20px 0 20px 0;
+    list-style-type: none;
+}
+
+    #login-options button
+    {
+        width: 200px;
+        vertical-align: central;
+    }
+
+.quick-link
+{
+}
+
+i.divider-vertical
+{
+    border: 1px solid rgba(255,255,255,.9);
+    border-width: 0 0 0 1px;
+    background-color: black;
+    display: inline;
+    margin: 0px 8px 0px 8px;
+}
+
+.testimonials
+{
+    border-width: 0px;
+    background-color: transparent;
+}
+
+blockquote
+{
+    border-width: 0px;
+}
+
+
+.popular-container .popular-item
+{
+    background-color: #fff;
+    border: 1px solid #d8d8d8;
+    /* This caused course icons to shift on mouseover. border-bottom-width: 2px; */
+    border-radius: 3px;
+    box-shadow: none;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    padding-top: 0px;
+    display: block;
+    cursor: pointer;
+    margin-top:5px;
+    text-decoration: none;
+}
+
+.popular-item > .header
+{
+    height: 200px;
+    overflow: hidden;
+}
+
+.popular-container .popular-item:hover
+{
+    border: 1px solid #0094ff;
+    background: rgba(230,230,230,.7);
+}
+
+.popular-container .popular-item .title
+{
+    font-size: 18px;
+    color: #555;
+    padding: 10px 20px 5px 20px;
+    border-top: 10px solid #266fa4;
+    height: 50px;
+    -ms-text-overflow: ellipsis;
+    -o-text-overflow: ellipsis;
+    text-overflow: ellipsis;
+}
+
+.quicklink-container .popular-item .title
+{
+    border-top: 10px solid #0094ff !important;
+}
+
+.popular-container .popular-item .body
+{
+    color: #777;
+    padding: 5px 20px 5px 20px;
+}
+
+.hover-card
+{
+    overflow: hidden;
+    position: relative;
+}
+
+.hover-card-item
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.90);
+    opacity: 0;
+    color: #333;
+    text-transform: uppercase;
+    -moz-transform: translate(0px,-150px);
+    -ms-transform: translate(0px,-150px);
+    -o-transform: translate(0px,-150px);
+    -webkit-transform: translate(0px,-150px);
+    transform: translate(0px,-150px);
+    -webkit-transition: all 0.5s ease-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+.hover-card .hover-card-title
+{
+    font-size: 16px;
+    position: relative;
+    display: block;
+    line-height: 1.2em;
+    margin: 40px 5px 10px 5px;
+}
+
+.hover-card:hover .hover-card-item
+{
+    opacity: 1;
+    -moz-transform: translate(0px,0px);
+    -ms-transform: translate(0px,0px);
+    -o-transform: translate(0px,0px);
+    -webkit-transform: translate(0px,0px);
+    transform: translate(0px,0px);
+}
+
+a.courseAuthor
+{
+    display: block;
+    line-height: 48px;
+    font-size: 1.1em;
+    margin-bottom: 1px;
+    color: #333;
+}
+
+    a.courseAuthor:hover
+    {
+        text-decoration: none;
+        background: #f7f1f1;
+    }
+
+    a.courseAuthor img
+    {
+        margin: 5px 10px 5px 0;
+        height: 38px;
+        width: 38px;
+    }
+
+button.registerButton
+{
+    margin: 10px 0 10px 0;
+    width: 100%;
+}
+
+.lessonList
+{
+    margin-top: 20px;
+    border-top-width: 1px;
+}
+
+#coursePlayerTitle
+{
+    padding-left: 20px;
+}
+
+#courseInfoBody
+{
+    -ms-word-wrap: normal;
+    word-wrap: normal;
+}
+
+#lessonContentContainer
+{
+}
+
+#coursePlayerMain
+{
+    margin-top: 20px;
+}
+
+#coursePlayerNav
+{
+}
+
+#lessonContentOptionButtons
+{
+    margin: 5px 10px;
+    vertical-align: middle;
+}
+
+.rating
+{
+    unicode-bidi: bidi-override;
+    direction: rtl;
+}
+
+    .rating > a
+    {
+        color: #333;
+        display: inline-block;
+        position: relative;
+        text-decoration: none;
+    }
+
+        .rating > a.hidden
+        {
+            display: none;
+        }
+
+        .rating > a:hover:before,
+        .rating > a:hover ~ a:before
+        {
+            content: "\2605";
+            position: absolute;
+        }
+
+.rinPlayer
+{
+    height: 500px !important;
+}
+
+div.pic-border
+{
+    padding: 1px;
+    background: gray;
+    height: auto;
+    width: auto;
+}
+
+.form-inline .control-group
+{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.margin-left-10
+{
+    margin-left: 10px !important;
+}
+
+.margin-left-20
+{
+    margin-left: 20px !important;
+}
+
+.noPadding
+{
+    padding: 0px !important;
+}
+
+.question-item
+{
+    cursor: pointer;
+    vertical-align: middle !important;
+}
+
+    .question-item:hover
+    {
+        background: rgba(38, 111, 164, 0.22) !important;
+        color: black !important;
+    }
+
+.button-cell
+{
+    vertical-align: middle !important;
+    width: 1px;
+}
+
+.modal-wide
+{
+    width: 900px;
+    margin-left: -490px;
+}
+
+.modal-body
+{
+    max-height: 600px !important;
+}
+
+.modal-header
+{
+    padding-bottom: 20px !important;
+}
+
+.input-prepend input[type=checkbox]
+{
+    padding: 0px !important;
+    margin: 0px !important;
+    height: 100%;
+    width: 100%;
+}
+
+.show-on-hover
+{
+    display: none !important;
+}
+
+.show-on-hover-container:hover .show-on-hover
+{
+    display: block !important;
+}
+
+.show-on-hover-container:focus .show-on-hover
+{
+    display: block !important;
+}
+
+.muted-link
+{
+    text-decoration: none;
+    color: #999;
+    cursor: pointer;
+}
+
+    .muted-link:hover
+    {
+        text-decoration: none;
+        color: #266fa4;
+    }
+
+.flag-inappropriate:hover
+{
+    color: #ff6a00;
+}
+
+.remove-inappropriate:hover
+{
+    color: red;
+    
+}
+
+.thumbs-up:hover
+{
+    color: #45c656;
+}
+
+#admin-module tr td
+{
+    cursor: pointer;
+}
+
+#social-buttons i
+{
+    padding-right: 7px;
+}
+
+#social-buttons a i
+{
+    color: #444;
+}
+
+.additionalMaterialItem 
+{
+    text-decoration: none;
+    display: block;
+    background-color: #eee;
+    margin-bottom: 2px;
+}
+
+.additionalMaterialItem:hover
+{
+    background: #c6e8fb;
+    text-decoration: none;
+}
+
+.additionalMaterialItem:active, .additionalMaterialItem:visited, .additionalMaterialItem:link
+{
+    text-decoration: none;
+}
+
+.learning-plan:hover .addCourseButton {
+    display: block !important;
+}
+
+.rin_mainContainer{ /*to override the default value as its too high and the quesiton back goes under this div*/
+    z-index:100;
+}
+
+/*  Feedback Widget Starts */
+
+#feedbackWidget #feedbackFormContainer{
+    position: fixed;
+    right: 0px;
+    top: 25%;
+}
+
+#feedbackWidget #feedbackFormContainer {
+    border: solid 1px #ddd;
+    padding: 10px;
+    background-color: #eee;  
+    display: none;  
+}
+
+#feedbackWidget #feedbackFormContainer label {
+    font-weight: bold;
+}
+
+#feedbackWidget #feedbackButton{
+    position: fixed;
+    right:0px;
+    top: 40%;
+    cursor:pointer;
+}
+
+#feedbackWidget #feedbackFormContainer input, #feedbackWidget #feedbackFormContainer textarea {
+    width: 90% !important;
+}
+
+/*  Feedback Widget Ends */
+
+.requiredField {
+    color: red;
+}
+
+#courseDetails {
+    font-size: 15px;
+}
+
+#courseDuration {
+    font-size: 24px;
+    text-align: right;
+}
+
+#courseDescription {
+    margin-top: 30px;
+    text-align: justify;
+}
+
+#courseCurriculum {
+    margin-top: 15px;
+    text-align: justify;
+}
+
+.thumbnails > li {
+    float:none;
+    display:inline-block;
+    width:167px;
+}
+
+.form-horizontal .control-group {
+    margin-bottom: 10px;
+}
+
+#standard-footer {
+    list-style:none;
+    float:right;
+}
+
+#standard-footer li {
+    display:list-item;
+    padding:10px;
+    float:left;
+}
+.form-horizontal .control-group .controls > * {
+    box-sizing:border-box;
+    width:250px;
+}
+
+.reference-content-box {
+    display: block;
+    border:1px solid #ccc;
+    margin-bottom:2px;
+    height:30px;
+    background-color:#eee;
+    padding:5px 0px 5px 15px;
+}
+
+.search-query {
+    width:200px;
+}
+
+@media (min-width: 980px)
+{
+    .search-query:focus {
+        width:520px;
+        transition:width .5s ease-in;
+        -webkit-transition: width .5s ease-in;
+    }
+}

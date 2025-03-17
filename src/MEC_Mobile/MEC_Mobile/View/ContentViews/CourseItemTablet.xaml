@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<StackLayout xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+             x:Class="MEC_Mobile.View.ContentViews.CourseItemTablet"
+             xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+             xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+             xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+             WidthRequest="{x:Static common:StringConstants.TabletTileSize}"
+             Padding="10,5"
+             Spacing="0"
+             Margin="0"
+             x:Name="CourseViewTablet">
+    <StackLayout.Resources>
+        <ResourceDictionary>
+            <ValueConverters:CoursePercentageToTextConverter x:Key="CoursePercentageToText" />
+            <ValueConverters:CoursePercentageToProgressConverter x:Key="CoursePercentageToProgress" />
+        </ResourceDictionary>
+    </StackLayout.Resources>
+    <Frame Margin="0"                
+           CornerRadius="5" 
+           Padding="0" 
+           HasShadow="True"  
+           IsClippedToBounds="True">
+        <Grid RowSpacing="0"
+              HorizontalOptions="FillAndExpand">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="113"></RowDefinition>
+                <RowDefinition Height="65"></RowDefinition>
+                <RowDefinition Height="Auto"></RowDefinition>
+            </Grid.RowDefinitions>
+            <StackLayout Grid.Row="0"
+                         IsClippedToBounds="True">
+                <ffimageloading:CachedImage  x:Name="CourseImage"
+                                             Aspect="AspectFill"
+                                             HorizontalOptions="Fill"
+                                             VerticalOptions="Start"
+                                             HeightRequest="{x:Static common:StringConstants.TabletCourseImageHeight}"
+                                             Source="{Binding Logo}"
+                                             DownsampleToViewSize="true"
+                                             AutomationProperties.IsInAccessibleTree="True"
+                                             AutomationProperties.Name="{Binding Name}"
+                                             LoadingPlaceholder="{x:Static common:IconConstantsHelper.FallbackIcon}"></ffimageloading:CachedImage>
+            </StackLayout>
+            <Grid RowSpacing="0"
+                  Grid.Row="0"
+                  Grid.RowSpan="2"                  
+                  HorizontalOptions="FillAndExpand"
+                  VerticalOptions="EndAndExpand">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <BoxView Grid.Row="0"
+                         Grid.RowSpan="3"
+                         BackgroundColor="{StaticResource WhiteColor}"
+                         HorizontalOptions="FillAndExpand"
+                         VerticalOptions="FillAndExpand"
+                         Opacity="0.9" />
+                <Label Grid.Row="0"
+                       x:Name="CourseName"
+                       HorizontalTextAlignment="Start"
+                       VerticalTextAlignment="Start"
+                       VerticalOptions="Start"
+                       FontSize="16"
+                       FontAttributes="None"
+                       TextColor="{StaticResource CourseNameTextColor}"
+                       HorizontalOptions="Fill"
+                       Text="{Binding Name}"
+                       AutomationProperties.IsInAccessibleTree="True"
+                       AutomationProperties.Name="{Binding Name}"
+                       Margin="15,5,10,0"
+                       LineBreakMode="TailTruncation">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="ExpandCourseDetails"
+                                              NumberOfTapsRequired="1" />
+                    </Label.GestureRecognizers>
+                </Label>
+                <Label x:Name="CategoryName"
+                       Grid.Row="1"
+                       Text="{Binding CategoryName}"
+                       FontSize="12"
+                       Margin="15,0,10,0"
+                       FontAttributes="None"
+                       TextColor="{StaticResource CourseCategoryTextColor}"
+                       HorizontalOptions="Fill"
+                       LineBreakMode="TailTruncation"/>
+                <!--START: Course completion % text-->
+                
+                <StackLayout Grid.Row="2"
+                             Spacing="0"
+                             Orientation="Horizontal"
+                             HorizontalOptions="EndAndExpand"
+                             Margin="0,5,10,0">
+                    <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonCompleted}"
+                                                      VerticalOptions="Center"
+                                                      HorizontalOptions="Center"
+                                                      Aspect="AspectFit"
+                                                      WidthRequest="20"
+                                                      HeightRequest="20"
+                                                      IsVisible="{Binding CompletionPercentage, Converter={StaticResource ShowLessonCompletedTick}}"></ffimageloadingsvg:SvgCachedImage>
+                    <Label  Text="{Binding CompletionPercentage, Converter={StaticResource CoursePercentageToText}}"
+                            FontSize="11"
+                            FontAttributes="None"
+                            TextColor="{StaticResource CourseCategoryTextColor}"
+                            HorizontalTextAlignment="End"
+                            VerticalOptions="Center"
+                            LineBreakMode="TailTruncation" />
+                </StackLayout>
+            </Grid>
+            <!--END: Course completion % text-->
+            <!--START: Course completion progress bar stack-->
+            <StackLayout Grid.Row="2"
+                         Margin="0,12,0,0"
+                         HeightRequest="8"
+                         Spacing="0"
+                         Padding="0"
+                         VerticalOptions="StartAndExpand"
+                         HorizontalOptions="FillAndExpand"
+                         IsClippedToBounds="True"
+                         BackgroundColor="{StaticResource CourseCompletionBarBackgroundColor}"
+                         Width="{Binding ProgressStackWidth, Mode=OneWayToSource}">
+                <BoxView BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                         HorizontalOptions="Start"
+                         VerticalOptions="FillAndExpand"
+                         WidthRequest="{Binding ProgressBoxWidthRequest, Mode=OneWay}"></BoxView>
+            </StackLayout>
+            <!--END: Course completion progress bar stack-->
+        </Grid>
+    </Frame>
+</StackLayout>

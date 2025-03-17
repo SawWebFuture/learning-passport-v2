@@ -1,0 +1,174 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "type": "string",
+      "metadata": {
+        "description": "Resource location."
+      }
+    },
+    "sqlServerName": {
+      "type": "string",
+      "defaultValue": "",
+      "metadata": {
+        "description": "Sql server name."
+      }
+    },
+    "databaseName": {
+      "type": "string",
+      "defaultValue": "",
+      "metadata": {
+        "description": "Database name."
+      }
+    },
+    "hostingPlanName": {
+      "type": "string",
+      "defaultValue": "",
+      "metadata": {
+        "description": "App service plan name."
+      }
+    },
+    "webSiteName": {
+      "type": "string",
+      "defaultValue": "",
+      "metadata": {
+        "description": "App service url."
+      }
+    },
+    "contactEmailAddresses": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "threshold": {
+      "type": "int",
+      "defaultValue": 80
+    },
+    "_artifactsLocation": {
+      "type": "string"
+    },
+    "_artifactsLocationSasToken": {
+      "type": "securestring"
+    }
+  },
+  "resources": [
+    {
+      "apiVersion": "2021-04-01",
+      "name": "sqlDatabaseAlertsTemplate",
+      "type": "Microsoft.Resources/deployments",
+      "properties": {
+        "mode": "Incremental",
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/sqlDatabaseAlertsTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "location": {
+            "value": "[parameters('location')]"
+          },
+          "sqlServerName": {
+            "value": "[parameters('sqlServerName')]"
+          },
+          "databaseName": {
+            "value": "[parameters('databaseName')]"
+          },
+          "_artifactsLocation": {
+            "value": "[parameters('_artifactsLocation')]"
+          },
+          "_artifactsLocationSasToken": {
+            "value": "[parameters('_artifactsLocationSasToken')]"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "2021-04-01",
+      "name": "appServicePlanAlertsTemplate",
+      "type": "Microsoft.Resources/deployments",
+      "properties": {
+        "mode": "Incremental",
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/appServicePlanAlertsTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "location": {
+            "value": "[parameters('location')]"
+          },
+          "hostingPlanName": {
+            "value": "[parameters('hostingPlanName')]"
+          },
+          "_artifactsLocation": {
+            "value": "[parameters('_artifactsLocation')]"
+          },
+          "_artifactsLocationSasToken": {
+            "value": "[parameters('_artifactsLocationSasToken')]"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "2021-04-01",
+      "name": "appServiceAlertsMainTemplate",
+      "type": "Microsoft.Resources/deployments",
+      "properties": {
+        "mode": "Incremental",
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/appsServiceAlertsTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "location": {
+            "value": "[parameters('location')]"
+          },
+          "webSiteName": {
+            "value": "[parameters('webSiteName')]"
+          },
+          "_artifactsLocation": {
+            "value": "[parameters('_artifactsLocation')]"
+          },
+          "_artifactsLocationSasToken": {
+            "value": "[parameters('_artifactsLocationSasToken')]"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "2022-06-01",
+      "name": "cpuUsageAlertTemplate",
+      "type": "Microsoft.Resources/deployments",
+      "properties": {
+        "mode": "Incremental",
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/cpuUsageAlertTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "location": {
+            "value": "[parameters('location')]"
+          },
+          "hostingPlanName": {
+            "value": "[parameters('hostingPlanName')]"
+          },
+          "alertName": {
+            "value": "CPU Usage Alert"
+          },
+          "contactEmailAddresses": {
+            "value": "[parameters('contactEmailAddresses')]"
+          },
+          "threshold": {
+            "value": "[parameters('threshold')]"
+          }
+        }
+      }
+    }
+  ]
+}

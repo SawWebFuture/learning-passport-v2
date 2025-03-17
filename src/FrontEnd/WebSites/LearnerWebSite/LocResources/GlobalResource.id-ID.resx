@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>Tambahkan</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>Pilih respons, lalu klik tombol Periksa Jawaban</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>PERTANYAAN</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>Lihat Hasil</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>Mulai</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>Pendahuluan</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>%%index%% dari %%total%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%attempts%%/%%total%% Percobaan</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>Anda telah menggunakan semua percobaan yang tersedia untuk ujian ini.</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>Selamat</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>Selamat, skor Anda adalah %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>Coba lagi</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>Beri Skor Ujian</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>Kembali ke ujian</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>Ringkasan Hasil</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>Skor Anda adalah %%correct%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>Skor Anda adalah %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>Navigasikan mundur ke pertanyaan pertama yang belum terjawab</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>Klik tombol beri skor ujian untuk menilai respons Anda secara otomatis</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>%%number%% pertanyaan tersisa</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>Tampilkan pertanyaan %%number%%</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>Coba lagi penilaian</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>Tampilkan</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>Laporan Saran</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>selesai</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>gagal</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>tidak selesai</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>Jawaban salah</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>lulus</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>Saran</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>Pertanyaan</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>Buka Video Pelajaran</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>Pengingat sedang dibuat di latar belakang. Kini Anda dapat menutup popup, jika menginginkannya</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>Gunakan titik koma untuk memisahkan alamat email</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>Tidak ada entri yang ditemukan</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>BATAL</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>TUTUP</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Komentar</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Petunjuk (opsional)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Topik</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>Terjadi Kesalahan Saat Mendapatkan Kalender</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>Terjadi Kesalahan Saat Mendapatkan Email</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>HAPUS</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>Alamat Email</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>Catatan berhasil disimpan di OneDrive</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>Ups! Terjadi kesalahan saat menyimpan catatan ke OneDrive!</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Tambahkan balasan Anda di sini...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>klik untuk menambahkan utas baru</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>Masukkan komentar di bawah ini sebelum menekan kirim.</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>Masukkan pertanyaan Anda sebelum mengirim.</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>Masukkan judul utas agar orang tahu tentang apa utas ini.</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>Terjadi kesalahan saat menghapus kiriman! Coba lagi.</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>tandai konten ini sebagai tidak pantas</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>Pengguna telah menandai id kiriman forum=</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>sebagai tidak pantas dengan catatan berikut:</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>Klik tautan di bawah ini untuk melihat kiriman yang ditandai:</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>Entri tidak valid!</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>Anda harus masuk untuk berpartisipasi dalam forum - masuk di atas untuk melanjutkan.</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>Tunggu sementara utas Anda dikirim</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>Masukkan alasan Anda menandai di bawah ini sebelum menekan kirim.</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>Masukkan alasan penghapusan kiriman di bawah ini</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>hapus/sembunyikan konten ini</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>Pengguna telah menghapus kiriman forum dengan id=</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>sebagai tidak pantas, dengan catatan berikut:</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>Hapus kiriman ini karena menghina</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>masuk untuk berpartisipasi dalam forum</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>klik untuk mengirimkan komentar Anda</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>klik untuk mengirimkan balasan Anda</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>Mengirim…</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>pilih konten yang bermanfaat</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>pilih konten yang bermanfaat</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>Tambahkan atau ubah logo gambar perguruan tinggi</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>Tambahkan modul pelajaran baru</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>Tambahkan opsi baru</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>Tambahkan Pertanyaan</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>Tambahkan Pertanyaan ke Bank</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>Tambahkan ke Penilaian</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>Secara opsional, Anda dapat menambahkan hingga 5 file untuk referensi tambahan.</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>Detail penulis</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>Dengan menerbitkan ${0} ini, semua perubahan yang dibuat pada ${1} ini akan tersedia untuk umum. Lanjutkan?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>Tidak dapat melihat pertanyaan ini karena tidak ada dalam bank pertanyaan.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>Klik di sini untuk mengedit informasi {0}. Informasi ini akan ditampilkan kepada siswa.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>Klik di sini untuk mengedit modul ini</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>klik tombol telusur di bawah ini untuk mengunggah file CSV</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>Detail {0}</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>Gambar {0}</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>Hapus modul ini</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>Hapus Pertanyaan</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>Mengedit {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>Masukkan kode jika diperlukan siswa untuk mendaftar</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>Opsional: Masukkan Informasi akhir {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>Opsional: Masukkan Informasi awal {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>Masukkan detail lain-lain seperti jadwal penilaian, kriteria sertifikat, dll.</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>Masukkan kelayakan {0}, dengan silabus/topik {1} yang belum sempurna</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>Opsional: Masukkan ID lync penulis untuk terhubung dengan siswa melalui IM</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>Masukkan nama di sini</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>Diperlukan: Masukkan nama penulis dengan penugasan yang dipisahkan tanda koma</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>Opsional: Masukkan ID skype penulis untuk terhubung dengan siswa melalui Panggilan/IM</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>Masukkan url</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>Masukkan url web untuk file yang ada.</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>Filter Pertanyaan</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>Halaman ini memungkinkan Anda mengedit {0}. &lt;br/&gt;Klik tombol Tambahkan di sisi kiri untuk menambahkan pelajaran dan penilaian ke {1}.&lt;br/&gt; Klik nama pelajaran atau nama penilaian untuk mengedit kontennya. &lt;br/&gt; Klik tombol informasi {2} di sudut kiri atas untuk mengedit informasi {3}. &lt;br/&gt; Setelah mengedit {4}, klik terbitkan untuk menerbitkan konten. Anda dapat meluangkan waktu untuk membuat {5} dan menerbitkan banyak hari kerja dalam satu percobaan.</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>Impor pertanyaan dari file CSV</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>Impor Pertanyaan</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>Penilaian dalam Video</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>Item ini merupakan bagian dari {0} dasar dan tidak dapat diubah di sini. Edit {1} dasar untuk mengedit item ini</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>Konten Pelajaran</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>Deskripsi Pelajaran</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>Judul Pelajaran</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>ID Lync</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>Jadikan pertanyaan ini pribadi</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>Tandai ${0} sebagai jawaban yang benar</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>Tandai sebagai dipilih</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>Tandai ini sebagai sub-pelajaran</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>Detail selengkapnya</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>opsional</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>Privasi</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>Konten yang Dilindungi</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>Lindungi konten ini agar tidak diunduh. Izinkan hanya streaming dari Azure Media Services.</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>Terbitkan {0}</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>Bank Pertanyaan</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>Editor Pertanyaan</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>Properti Penilaian</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>Bahan Referensi</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>Kode pendaftaran</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>Hapus filter</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>Hapus opsi ini</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>Hapus pertanyaan dari penilaian ini</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>Simpan Pelajaran</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>Simpan Penilaian</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>Jadwal</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>Tag Pencarian</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>Acak pilihan untuk setiap pengguna</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>Diharuskan masuk untuk mengakses halaman ini. Silakan masuk terlebih dahulu.</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>ID Skype</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>tanggal mulai penilaian - siswa dapat melihat dan mengambil penilaian setelah tanggal ini</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>Waktu</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>Untuk menambahkan pertanyaan ke video, pindahkan ke lokasi yang diinginkan di pratinjau video di atas&lt;br /&gt; dan klik tombol 'Tambah Pertanyaan' di bawah.</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>Skor total untuk penilaian ini - ditetapkan ke lebih tinggi dari 1, seperti 10 atau 100.</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>Ada perubahan yang belum diterbitkan dalam {0} ini. &lt;br /&gt;Terbitkan {1} agar perubahan diterapkan.</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>Mengunggah...</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>Pilih dan unggah video atau dokumen pelajaran dari komputer Anda.</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>Unggah baru</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>Penulis</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>Gagal menerbitkan ${0}. Silakan coba lagi nanti.</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>Penerbitan berhasil diselesaikan.</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>Anda tidak dapat mengedit {0} menggunakan ukuran layar saat ini.</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>Informasi {0}</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>Unduh Pelajaran</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>Hubungi mecfeedback [at] microsoft.com jika Anda memiliki pertanyaan.</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>Simpan Perubahan</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>Klik Ok untuk me-refresh halaman dan melihat semua pertanyaan.</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengimpor CSV: Pastikan ukuran file CSV yang diunggah tidak lebih dari 50MB</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>Harap unggah file dengan ekstensi .csv.</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>bukan masukan yang valid. Pastikan rentang adalah bilangan bulat positif dan/atau nilai awal kurang dari nilai akhir</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>Tambahkan pertanyaan ke penilaian sebelum menyimpannya.</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>Periksa skor total, tanggal mulai, dan tanggal selesai.</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>Yakin ingin menutup tanpa menyimpan perubahan?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>Buat setidaknya satu  opsi jawaban.</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>Yakin ingin menghapus pertanyaan ini?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>Masukkan teks pertanyaan.</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>Masukkan skor yang valid.</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat pertanyaan. Coba refresh halaman.</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat detail Penilaian. Coba lagi!</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>Kesalahan tidak dapat dilaporkan. Coba lagi.</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>Terjadi kesalahan selama memperbarui pertanyaan. Coba lagi.</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>Terjadi kesalahan saat menyimpan pertanyaan. Coba lagi!</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>Terjadi kesalahan saat menyimpan informasi penilaian. Coba lagi.</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>Terjadi kesalahan selama pencarian. Coba lagi.</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>Tandai salah satu opsi sebagai jawaban yang benar.</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>Berikan deskripsi kesalahan untuk menandai pertanyaan sebagai salah.</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>Pertanyaan tidak dapat ditandai sebagai tidak aktif. Coba lagi.</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>Pertanyaan tidak dapat diperbarui. Coba lagi.</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>Pertanyaan telah dilaporkan sebagai salah.</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>Laporkan Kesalahan</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>Pilih tanggal Mulai dan Selesai yang valid. Tanggal selesai harus setelah tanggal mulai.</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Terjadi kesalahan saat berkomunikasi dengan LMS. Mendapatkan: %%name%%. Kode kesalahan: %%errCode%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Terjadi kesalahan saat berkomunikasi dengan LMS - kesalahan JavaScript di GetValue (%%name%%)</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Terjadi kesalahan saat berkomunikasi dengan LMS - tidak dapat menemukan adapter API di GetValue (% %name%%)</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Terjadi kesalahan saat berkomunikasi dengan LMS. Pengaturan: %%name%% ke %%value%%</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Terjadi kesalahan saat berkomunikasi dengan LMS - kesalahan JavaScript di SetValue (%%name%%,%%value%%)</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Terjadi kesalahan saat berkomunikasi dengan LMS - tidak dapat menemukan adapter API di SetValue (% %name%%)</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>Ups Anda telah menjangkau kesalahan!</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>Anda tidak memiliki pesan email di kotak masuk.</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Layanan Outlook tidak dapat melakukan operasi. Jika ini adalah operasi pembuatan atau pengeditan, salah satu alasan paling umum untuk kesalahan ini adalah nilai yang tidak valid di satu atau beberapa bidang.</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>Coba lagi dan pastikan nilai yang Anda masukkan valid.</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>Bawa saya kembali ke daftar</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>Lihat lainnya</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>Tidak ada email yang ditemukan</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Pesan</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nama</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>Tambahkan Pengguna</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>Tambahkan Pengguna Tunggal</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>Pemberitahuan</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Opsi</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Opsi</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>atau</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Posting</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>kiriman</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Pertanyaan</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>Pertanyaan</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>terkini</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Ganti nama</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>SIMPAN</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>Tambahkan grup baru</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>Tambahkan pengguna secara manual</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>Tambahkan pengguna secara otomatis</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>Tutup dialog tambahkan pengguna</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>Skor</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>tidak dapat berkomunikasi dengan LMS</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>Anda tidak dapat menghapus diri sendiri.</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>Anda sudah terdaftar di {0} yang sama melalui perguruan tinggi lain. Hanya satu pendaftaran per {0} yang diperbolehkan saat ini.</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>Domain email Anda tidak disetujui untuk mendaftar di {0} ini. Harap hubungi administrator {0} untuk pembatasan domain email.</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>Minimal satu admin organisasi diperlukan dalam sistem. Ini adalah satu-satunya admin super dalam sistem dan karenanya tidak dapat dihapus. Tambahkan administrator lain lalu hapus admin ini.</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>Kode pendaftaran diperlukan untuk mendaftar di {0} ini. Kode pendaftaran Anda tidak cocok. Masukkan kode pendaftaran yang benar dan coba lagi.</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>Kami tidak dapat membuat acara kalender Anda: </value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>File CSV tidak memiliki konten atau tidak dapat dibaca. Buka dan periksa file CSV, lalu coba lagi.</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>Terjadi kesalahan saat menguraikan file CSV</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>Akses Ditolak.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\nPenulis tidak boleh kosong.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>\n{0} nama tidak boleh kosong.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>Kesalahan: File CSV tidak berisi satu atau beberapa header</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>Kesalahan: File CSV berisi satu atau beberapa entri yang tidak valid. Contoh - Nilai:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>Kesalahan dalam menyimpan:\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>Pelajaran</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>Penilaian</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>Operasi impor gagal. Jika file CSV terbuka di program lain, tutup program dan coba lagi. Jika tidak, silakan hubungi administrator sistem dengan pesan kesalahan ini:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>Operasi Gagal. Silakan coba lagi atau hubungi administrator sistem.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>Berhasil diimpor </value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value> pertanyaan dari </value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>Diharuskan masuk untuk mengirimkan jawaban. Pastikan Anda telah masuk dan tidak kehabisan waktu.</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>Berhasil menyelesaikan tutorial</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>Kesalahan: File CSV berisi satu atau beberapa ID email dalam format yang tidak valid. Contoh:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>pada baris nomor:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>Operasi impor gagal. Pastikan file CSV tidak terbuka di program apa pun dan coba lagi. Jika masih gagal, coba lagi atau hubungi administrator sistem.</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>Format alamat email tidak valid. Harap verifikasi alamat email:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>Format domain email tidak valid. Harap verifikasi domain email: </value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>Kursus, Alamat Email, Nama, Pelajaran Selesai, Penilaian Selesai, Skor,</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>Anda tidak dapat merujuk diri Anda sendiri. Masukkan alamat email rujukan Anda atau biarkan bidang rujukan kosong.</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>Pendaftaran gagal.</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>anak-anak</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>Format masukan tidak valid</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>Parameter untuk GetAllSelected tidak valid</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>Tidak ada sertifikat yang ditemukan untuk Nama subjek {0}</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>orang tua</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>produk</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>subjectName</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>subjectName tidak boleh null atau kosong</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>Tambahkan ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>Berhasil ditambahkan.</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>Tidak dapat mengunggah gambar{0}.n\Periksa apakah file berupa gambar yang valid.\nGagal disimpan. Coba lagi.</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>deskripsi ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>Nama ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>Default: Dasar</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>Masukkan nama Kursus lengkap</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>Masukkan deskripsi {0}</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>Kesalahan saat menambahkan.</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat item.</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>URL Ikon</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>Masukkan nama.</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>Pilih dan unggah Ikon dari komputer Anda.</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>Tanggal Selesai</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>Tambahkan komentar Anda di sini...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>Masukkan pertanyaan di sini</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>Halaman Berikutnya</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>Halaman Sebelumnya</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>Tampilkan pertanyaan saya saja</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>Tanggal Mulai</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>Skor Total</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>ketik komentar atau pertanyaan Anda di sini...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>Harap hubungi administrator atau dukungan sistem.</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>Terjadi kesalahan tidak terduga!</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>Nama Modul</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>Status/Skor</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>Masalah</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>Suka</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>Kueri</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>Saran</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Dikunci</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioritas</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>Diperlukan</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>Disarankan</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Opsional</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>Akses peserta dibatasi untuk kursus.</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Dikunci</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>Nama Pelajaran</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>Pelajaran</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>Nama Penilaian</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>Skor</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>Diharuskan masuk untuk mengakses halaman ini. Silakan masuk terlebih dahulu.</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>Akses Ditolak</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>Saat ini Anda tidak terdaftar untuk {0} ini. Harap</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>untuk memperoleh kredit dengan perguruan tinggi Anda.</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>Akses Ditolak untuk melihat item ini. Jika masalah ini tidak terduga, hubungi administrator sistem.</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>Anda tidak memiliki akses manajemen ke universitas apa pun.</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>Anda belum masuk! Masuk untuk mendapatkan poin dan terus memantau kemajuan Anda.</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>Anda tidak masuk atau waktu sesi telah habis. Silakan masuk dan coba lagi.</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>Foto kartu ID tidak dapat diperbarui! Harap berikan foto yang valid (jpg,jpeg,tiff,png,gif) untuk kartu ID Anda.</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>Gambar terlalu besar! Unggah gambar yang berukuran kurang dari 500 KB!</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>Pelajaran berhasil disimpan. Terbitkan {0} agar perubahan diterapkan.</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>Profil tidak dapat diperbarui! Berikan input yang valid untuk semua bidang.</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>Profil tidak dapat diperbarui! Berikan gambar yang valid (jpg,jpeg,tiff,png,gif) untuk foto profil Anda.</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>Profil berhasil diperbarui!</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>Anda belum masuk! Masuk untuk mendaftar {0} dan terus memantau kemajuan Anda.</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>Masuk untuk melihat konten pelajaran.</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>Universitas,Universitas,Perguruan Tinggi,Perguruan Tinggi, Sub-Perguruan Tinggi, Sub-Perguruan Tinggi,Kursus,Kursus</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Ya</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>Kesalahan: File CSV berisi satu atau beberapa nomor telepon dalam format yang tidak valid. Misalnya:</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>AssetID:</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>Proses ini mungkin berlangsung beberapa saat. Periksa lagi nanti.</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>Pengunggahan selesai. Memvalidasi file ...</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Lokasi File :</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>Satu atau beberapa pertanyaan yang ingin Anda hapus ditambahkan ke satu atau beberapa penilaian yang ada. Pastikan tidak ada pertanyaan yang ditambahkan ke penilaian apa pun sebelum mencoba menghapus pertanyaan yang sama.</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>Pertanyaan yang dipilih berhasil dihapus.</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>Hapus Pertanyaan</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>Diharapkan setidaknya satu opsi pilihan dalam pertanyaan: </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>Ekstensi file ini tidak didukung!</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Ekstensi file tidak didukung! Kami saat ini mendukung pengunggahan ekstensi file berikut sebagai gambar mini - jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>Konten terakhir yang diunggah untuk pelajaran ini mengakibatkan kesalahan. Coba unggah konten lagi.</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>content0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value> sebelum menerbitkan.</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>Satu atau beberapa penilaian(zes) tidak memiliki pertanyaan. Tambahkan pertanyaan ke penilaian(zes) : </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>Satu atau beberapa pelajaran tidak memiliki konten apa pun. Tambahkan konten ke pelajaran : </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>Anda tidak dapat menerbitkan {0} tanpa konten. Tambahkan pelajaran sebelum menerbitkan.</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>Satu atau beberapa pelajaran dan penilaian(zes) tidak memiliki konten apa pun. Tambahkan konten ke pelajaran : </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>  dan ke penilaian(zes) :  </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>Anda tidak dapat menerbitkan  ${0} tanpa konten apa pun. Tambahkan pelajaran atau penilaian sebelum menerbitkan.</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>Jumlah Percobaan</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>Skor Penilaian Rata-rata %</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>${0} Penyelesaian</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>Nama Pelajaran</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>Penyelesaian Pelajaran</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>Kesulitan Penilaian</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>Nama Penilaian</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>Jumlah Pertanyaan</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>Email Pelajar</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>Tambahkan Pelajaran</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>Pilih jenis pendaftaran pelajar.</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>Pendaftaran Pelajar</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>Nama ${0}</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>Nama ${0}</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>Jumlah Pelajar</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>Jumlah &lt;span class='text-capitalize'&gt;{0}&lt;/span&gt;</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>Jumlah pelajar</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>ID pelajar</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>Jumlah Pelajaran</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>Nama Modul</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>Jumlah Penilaian</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>Dijawab dengan Benar</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>Teks Pertanyaan</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>Bobot Pertanyaan</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>Maaf, penyewa Anda tidak ada.</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>Konfigurasi Penyewa di Database salah.</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>Konfigurasi UI untuk penyewa yang lulus tidak berhasil dimuat. Silakan periksa penyewa yang lulus.</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Postingan Anda telah dikirim. Harap perhatikan bahwa postingan dapat dihapus oleh administrator jika tidak memenuhi kriteria posting atau tidak relevan dengan konten.</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Harap masukkan komentar sebelum menekan kirim.</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Entri tidak valid!</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Ukuran gambar profil tidak boleh melebihi {0}MB.</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>Kontak</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>Nomor Telepon</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>Alamat Email</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>Kredensial</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>Harap berikan {0} yang valid.</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>Gagal menambahkan pengguna ke kursus.</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value> untuk mengunduh CSV contoh.</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>Harap berikan Nama Depan yang valid.</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>Harap berikan Nama Belakang yang valid.</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>Berhasil Menambahkan pengguna.</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>Skor Penilaian Rata-rata %</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>SKOR PENILAIAN RATA-RATA</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>Modul terdaftar</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>Terdaftar Pada</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>% Kemajuan Kursus</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>MODUL SELESAI</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>MODUL TERDAFTAR</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>Penilaian Selesai</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>Masukkan url web aman (https) yang valid.</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>Memilih url akan menyebabkan pengalaman yang kurang optimal di mana Anda tidak akan mendapatkan semua kemampuan yang tersedia dengan video atau dokumen yang diunggah. Lanjutkan?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>${0} Baru</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Buat</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat kategori.</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>${0} Baru</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>Kelola administrator</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>Edit detail ${0}</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>Hapus ${0}</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Kelola pengguna</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>Edit detail ${0}</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>Hapus ${0}</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Perbarui</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>Gambar mini ${0}</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>Gambar mini ${0}</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>Tambahkan Kursus</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>Tidak dapat mengunggah gambar kursus.\nPeriksa apakah file berupa gambar yang valid.\nGagal disimpan. Coba lagi.</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>Tidak dapat memperbarui item ini.</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>Tidak dapat menghapus item ini.</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>Masukkan nama ${0}.</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>Masukkan nama ${0}.</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>Masukkan nama pelajaran.</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>seret dan lepaskan file</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Unggah</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>Tempel tautan</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Mengunggah file...</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>Memproses...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>Hapus Pelajaran</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>Edit Pelajaran</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>Perbarui Pelajaran</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>Edit Penilaian</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>Hapus Penilaian</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Pelajaran</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>Penilaian</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>Edit Catatan</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>Ganti</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>Pelajaran Baru</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>Penilaian Baru</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>Tambah Penilaian Manual</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>% selesai</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus item ini?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>File tidak dapat diunggah. Coba lagi setelah beberapa saat.</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>Tidak ada halaman index.html atau home.html yang ditemukan dalam direktori akar File Zip.</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Terbitkan</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>Masukkan teks pertanyaan.</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>Masukkan teks ${0}.</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>Buat setidaknya satu  opsi jawaban.</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>Tandai salah satu opsi sebagai jawaban yang benar.</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>Terjadi kesalahan saat menyimpan pertanyaan. Coba lagi!</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>Tambahkan pertanyaan ke penilaian sebelum menyimpannya.</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>Terjadi kesalahan saat menyimpan informasi penilaian. Coba lagi.</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>Unggah file dengan ekstensi .csv.</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengimpor CSV: Pastikan ukuran file CSV yang diunggah tidak lebih dari 50MB</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> Klik Ok untuk me-refresh halaman dan melihat semua pertanyaan.</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>Penilaian disimpan.</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>Judul Pertanyaan</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>Tambahkan Opsi</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>Tambahkan Pertanyaan</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>Unggah pertanyaan secara massal</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>Masukkan judul penilaian.</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>Judul Penilaian tanpa Nilai</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>Impor CSV</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>Simpan Penilaian</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>Perbarui Penilaian</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>Unggah CSV dengan daftar pertanyaan yang akan ditambahkan ke penilaian ini</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>Pertanyaan</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>Opsi</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Tambahkan</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>Tambahkan Administrator</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>Tambahkan Pengguna</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>Tambahkan Pengguna Tunggal</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>Tambahkan Pengguna(CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Klik</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>Seret dan lepaskan file CSV atau unggah</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>Pengguna berhasil ditambahkan! Pembaruan grup cerdas sedang dalam proses dan akan selesai dalam beberapa saat.</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>CourseUser</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>GroupUser</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Nama Grup</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>AllUsers</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Kontak</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>Tanggal Ditambahkan</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Masukkan nama depan</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Masukkan nama belakang</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>Masukkan alamat email yang valid.</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>Masukkan alamat email atau nomor telepon yang valid</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>Masukkan nomor telepon yang valid</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Nama Depan</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>di sini</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>Pengguna pengunggahan massal</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Nama Belakang</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>Kelola Pengguna</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>Yakin ingin menghapus pendaftaran kursus pengguna ini?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengimpor CSV: Pastikan ukuran file CSV yang diunggah tidak lebih dari 50MB</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Pengguna</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>Sesuaikan merek</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>Terapkan Perubahan</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>Logo</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>Logo akan diterapkan ke web dan aplikasi seluler</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>Logo akan diterapkan ke layar splash aplikasi seluler dan ikon baki.</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>Gambar banner situs web</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>Banner akan diterapkan ke web. Hindari teks di banner.</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>Teks sambutan</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>Teks akan diterapkan ke web.</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 karakter</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>Pesan footer</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus ${0} ini?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus ${0} ini?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>Yakin ingin menghapus Administrator ini?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>Mengaktifkan sertifikat untuk pelajar pada penyelesaian kursus ini</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>Aktifkan sertifikat</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>Tinggi logo tidak boleh lebih dari ${0}px</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>Tinggi banner tidak boleh lebih dari ${0}px</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>Judul aplikasi</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>Judul footer</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus grup ini?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Grup</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>Nama ${0} tidak valid </value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>Pengaturan berhasil diperbarui.</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>Pertanyaan berhasil diimpor.</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>Terjadi kesalahan saat memperbarui perubahan pengaturan.</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat pengaturan.</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus admin untuk grup ini?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus pengguna dari grup ini?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus pengguna ini?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>Yakin ingin menambahkan kursus yang dipilih ke grup?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Pelajaran</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Penilaian</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Diterbitkan</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>Penilaian kursus berhasil. Mungkin perlu waktu beberapa menit untuk menetapkan konten kepada pengguna.</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>% ${0} Penyelesaian</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>${0} Pendaftaran</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>Pelajaran Selesai</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>Penilaian Selesai</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>TIDAK BERLAKU</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>TIDAK DICOBA</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0} di mana pengguna adalah administrator</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>Status Kursus, Nama {0}, Persentase Penyelesaian {1}, Persentase Skor Penilaian Rata-Rata, Terdaftar Pada, Selesai Pada, Jumlah Penilaian yang Diambil, Prioritas</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>Nama {0}, Nama Pelajaran, Selesai, Selesai Pada</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>Nama {0}, Nama Penilaian, Pertanyaan, Dijawab dengan Benar</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>Nama {0}, Nama Penilaian, Skor Penilaian, Selesai, Selesai pada</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Tidak diketahui</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>Jenis Tindakan, Teks Tindakan, Teks Konteks, Adalah Akses Ditolak, Teks Kesalahan, Tanggal</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>Nama Grup, Deskripsi</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>Grup dibuat oleh administrator</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>Nama Pelajaran, Deskripsi</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>Pelajaran dibuat oleh administrator</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>Pertanyaan, Jawaban, Pilihan Jawaban, Bobot</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>Pertanyaan dibuat oleh administrator</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>Nama Penilaian, Deskripsi, Total Pertanyaan, Total Skor</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>Penilaian dibuat oleh administrator</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>Nama Grup, Jumlah pengguna</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>Pengguna ditambahkan ke grup oleh administrator</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>Sepanjang Waktu</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>ANALITIK {0}</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>MENURUT PENYELESAIAN</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>MENURUT PENDAFTARAN</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>{0} TANPA PENDAFTARAN</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>Penyelesaian dalam</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>${0} Penyelesaian</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>${0} Pendaftaran</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>${0} Pendaftaran di</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} TIDAK PERNAH SELESAI</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0} DENGAN</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>Pendaftaran di</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>Pendaftaran Pelajar</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>Performa Pelajar</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>PELAJAR MEMILIKI PENYELESAIAN KURSUS 0%</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>TIDAK ADA PENYELESAIAN</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>TIDAK ADA PENDAFTARAN</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Gambaran Umum</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>PENILAIAN TIDAK PERNAH DICOBA</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>Bulan Ini</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>Minggu Ini</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>${0} TERATAS</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>Penyelesaian di seluruh ${0}</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${0} Pendaftaran di seluruh ${1}</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>Pendaftaran di seluruh ${0}</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>Jumah Pendaftaran dan Penyelesaian ${0}</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>Item tidak ada.</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Edit ${0}</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>Edit {0}</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>Jumlah total penyelesaian {0} di semua {1}</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>Jumlah total pelajar unik yang terdaftar di semua ${0}</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>Jumlah total penyelesaian ${0} dalam ${1} ini &lt;div class='tooltip-subtext'&gt;&lt;span&gt;dihitung dengan cara:&lt;/span&gt;&lt;span&gt;Pelajar yang menyelesaikan ${2} 1+&lt;/span&gt;&lt;span&gt;Pelajar yang menyelesaikan ${3} 2...&lt;/span&gt;&lt;span&gt;Pelajar yang menyelesaikan ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>Jumlah total ${0} dalam ${1} ini</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>Jumlah total pelajar di ${0} ini</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>Jumlah total pelajar unik yang terdaftar dalam ${0} ini</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>Skor rata-rata di semua penilaian yang diselesaikan oleh pelajar ini &lt;div class=tooltip-subtext&gt;&lt;span&gt;dihitung dengan cara:&lt;/span&gt;&lt;span&gt;jumlah skor dari semua penilaian yang diselesaikan/jumlah penilaian&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>Skor rata-rata semua pelajar yang telah menyelesaikan penilaian ini</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>Jumlah total penyelesaian ${0} dalam ${1} ini</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>Jumlah total penyelesaian di semua ${0} dalam ${1} ini &lt;div class='tooltip-subtext'&gt;&lt;span&gt;dihitung dengan cara:&lt;/span&gt;&lt;span&gt;Pelajar yang menyelesaikan ${2} 1+&lt;/span&gt;&lt;span&gt;Pelajar yang menyelesaikan ${3} 2...&lt;/span&gt;&lt;span&gt;Pelajar yang menyelesaikan ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>Tingkat kesulitan penilaian berdasarkan skor pelajar &lt;div class=tooltip-subtext&gt;&lt;span&gt;dihitung dengan cara:&lt;/span&gt;&lt;span&gt;Mudah: jika skor rata-rata lebih besar dari 66%&lt;/span&gt;&lt;span&gt;Sedang: Jika skor rata-rata antara 33% - 66%&lt;/span&gt;&lt;span&gt;Sulit: Jika skor rata-rata kurang dari 33%&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>Jumlah total pelajar yang terdaftar untuk ${0} ini</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>Total berapa kali pelajaran ini telah diselesaikan</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>Jumlah total pelajaran yang diselesaikan oleh pelajar ini</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>Kemajuan pelajar dalam ${0} ini &lt;div class=tooltip-subtext&gt;&lt;span&gt;dihitung sebagai: &lt;/span&gt;&lt;span&gt; (Jumlah pelajaran &amp; penilaian selesai) jumlah total pelajaran &amp; penilaian&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>Jumlah total penilaian yang diselesaikan oleh pelajar ini</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>Jumlah total peserta yang telah menyelesaikan ${0} ini</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>Jumlah total pelajaran di ${0} ini</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>Jumlah total pelajaran yang terdaftar untuk {0} ini</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>Jumlah total percobaan dalam penilaian ini</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>Jumlah total pertanyaan dalam penilaian ini</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>Jumlah total penilaian di ${0} ini</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>Jumlah total pelajar unik yang terdaftar dalam ${0} ini</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>Jumlah total {0} tempat pelajar terdaftar dalam {1} ini</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>Jumlah total {0} yang telah diselesaikan pelajar dalam {1} ini</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>Jumlah total pelajar yang telah menyelesaikan ${0} ini</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>Unduh Pengguna</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>Tidak ada Pengguna Kursus yang tersedia</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>Oke</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>Hapus Admin</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>Hapus Pengguna</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>Edit Ikon ${0}</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>Edit Informasi ${0}</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Kesalahan</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Lihat sebagai Pelajar</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>Berhasil memperbarui Gambar Kursus</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>Bidang profil tambahan</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>Pengguna akan diminta untuk memberikan nama depan, nama belakang, dan foto profil saat mendaftar. Anda dapat menambahkan hingga 15 bidang tambahan.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Nama Bidang</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>Bidang profil berhasil diperbarui!</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>Nama bidang tidak boleh berisi hal berikut: titik (.), koma (,)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Masukkan nama bidang.</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>Semua pengguna baru akan diminta untuk memberikan informasi ini saat mendaftar. Menghapus atau memperbarui bidang yang ada akan menjadi operasi yang menyita waktu dan hal yang sama akan ditampilkan pada profil pengguna yang ada.</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>Buat bidang pengguna Anda sendiri</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>Tambahkan hingga 15 bidang tambahan untuk ditanyakan kepada pengguna Anda.</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>Siap menerbitkan?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>Ketik 'Terbitkan' agar kami tahu bahwa Anda yakin.</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>Ketik 'Terbitkan' untuk menerapkan perubahan ini</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>Tidak ada Administrator yang tersedia.</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>Tidak ada administrator grup yang ditambahkan ke grup ini.</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>Tidak ada pengguna yang ditambahkan ke grup ini. Tambahkan pengguna ke grup ini untuk mengirim pengumuman, menetapkan ${0}, dan melihat analitik.</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>Pilih konten ${0}</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>Analitik</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>hari</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>bulan</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>minggu</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>tahun</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>Lihat Analitik</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>Tidak ada yang Ditemukan di Sini!</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>Performa &lt;i&gt;&lt;/i&gt; dalam &lt;i&gt;{0}&lt;/i&gt; {1}</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>AverageAssessmentScore</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CertificatesReceived</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>CourseCompletionPercentage</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesRegistered</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>Hapus grup</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>Edit detail grup</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>Nama portal</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>Ini adalah nama yang akan muncul di semua tempat.</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>Pengguna Anda akan diperlihatkan ketentuan privasi ini untuk menggunakan platform.</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>Akses Pengguna Terbatas</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>Jika diaktifkan, hanya pengguna yang telah Anda tambahkan yang akan diizinkan untuk mendaftar dan mengakses portal Anda.</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>Akses terbatas</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>Tampilkan Ketentuan Privasi</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>Merek </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Sertifikat Diterima</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>Pendaftaran kursus</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>Penyelesaian Kursus</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>Skor Penilaian</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesCompleted</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>Semua pengguna</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>Informasi kontak</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>% ${0} Kemajuan</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>Unduh daftar</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>Unduh Kartu Laporan</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>pengguna tidak terdaftar di ${0}.</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>Hapus pengguna</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>Grup saya</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>Kartu Laporan Pelajar tidak tersedia.</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>Pengumuman sebelumnya</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>Kirim pengumuman</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>Tidak ada pengguna yang Ditemukan</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>Tag yang Disarankan</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>Pengumuman berhasil dikirim.</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>Terjadi Kesalahan saat mengirim pengumuman.</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengambil pengumuman.</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>Daftar pengirim dan bidang Pesan wajib diisi.</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>Masukkan nama untuk portal.</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Pengguna</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>Pilih file</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>Tidak ada Pengumuman yang tersedia</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>Tidak dapat menerbitkan saat pengunggahan video sedang berlangsung</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Tampilkan Selengkapnya</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt;Persentase skor rata-rata penyelesaian ${0} oleh peserta pelatihan&lt;/b&gt;&lt;span&gt;Dihitung dengan cara (Jumlah total ${1} yang diselesaikan/Jumlah total ${2} yang terdaftar)*100&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;Skor rata-rata di semua penilaian yang diselesaikan oleh peserta pelatihan.&lt;/b&gt;&lt;span&gt;Dihitung dengan cara (Jumlah skor di semua penilaian yang diselesaikan/Jumlah total penilaian yang diselesaikan)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>Tanggal Penyelesaian</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>Tanggal Penyelesaian Kursus.</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;Jumlah sertifikat yang diterima oleh peserta pelatihan&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt;Jumlah total {0} di mana peserta pelatihan terdaftar&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>Konten</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>Tambahkan pesan untuk dikirim kepada peserta grup</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>Pesan Berikut akan dikirim kepada </value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Anda telah ditambahkan ke topik baru</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Anda telah ditambahkan oleh admin ke topik </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>Terdapat kesalahan saat mengodekan video. Periksa AuthClientId dan/atau courseId Anda</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>grup</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>Terjadi Kesalahan saat menyimpan informasi ${0}.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Tidak Tersedia</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>Hapus Administrator</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>Administrator Organisasi</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>Apakah Anda yakin ingin menghapus hak istimewa Admin Organisasi dari pengguna admin ini:</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>Kami memperbolehkan ukuran unggahan maksimum sebesar 100MB untuk file word dan powerpoint, serta sebesar 5MB untuk file excel. Jika Anda ingin mengunggah file dengan ukuran lebih besar, konversikan format yang sama ke pdf.</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>Tambahkan Tag</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>Unduh Daftar</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>Masukkan nilai yang lebih besar dari 0.</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>Jumlah percobaan maksimum</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat analitik.</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat pelajar.</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>Input pencarian pengguna harus memiliki panjang minimum 3 karakter.</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>Ukuran yang disarankan: 960 x 540 px</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>Ukuran yang disarankan: 320 x 180 px</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Cari</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>Ukuran yang disarankan: 150 x 60 px</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>Warna akan diterapkan ke bilah atas untuk pelajar.</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>Aktifkan pelatihan untuk grup ini guna melihat pengguna dan menetapkan konten ke grup ini</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>Mulai dengan Pelatihan</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Berhasil</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>Tidak berhasil</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>String apa pun yang tidak null</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>Administrator Organisasi</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>Masukkan nomor telepon</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Perbesar</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Perkecil</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>Validasi berhasil. Pembaruan konten mungkin berlangsung beberapa menit.</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>Aturan berhasil diperbarui untuk grup. Menambahkan pengguna.</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Telusuri</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>Coba lagi</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>Unggah file dengan ekstensi .${0}</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>Seret dan lepaskan file ${0} atau klik telusuri</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>Ups! file tidak diunggah</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>Unggah file ${0} yang berisi ${1} Anda</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>Unggah ${0} secara massal</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>untuk mengunduh ${0} contoh</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>Unggah kursus secara massal</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>Unggah pelajaran secara massal</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>tombol</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>Logo Gambar</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Informasi</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>output</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>Judul Banner</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>Warna Lainnya</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>Judul Footer</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>Teks Footer</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>Hidupkan/matikan Daftar yang diperbolehkan</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>Ketentuan Privasi</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>Hidupkan/matikan ketentuan privasi</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>Deskripsi Kursus</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modul</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>Penilaian Pelajaran</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>Tambahkan Aturan</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>Hidupkan/matikan Ciutkan</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>Header Panel</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>Tetapkan Konten Dalam Grup</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>Buka pengguna baru</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>Buka pengguna pengunggahan massal</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Lewati</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>Sinkronkan Pengguna</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>kotak centang</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>Tambahkan Penilaian yang diberi nilai</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>Tabahkan penilaian tanpa nilai</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>Penilaian Baru</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>KURSUS SELESAI</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>Kursus yang terdaftar</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>Nama Kursus</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>Kode Negara/Kawasan tidak ada atau salah.</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Terjadi kesalahan saat membaca atau mengurai data. Periksa apakah data dalam format yang benar.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Kesalahan saat memvalidasi data dalam baris</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Satu atau beberapa header salah/ tidak ada.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>tidak ada untuk satu atau beberapa pengguna. Impor Gagal.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Nilai dari</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>Header yang diperlukan tidak ditentukan untuk penyedia identitas.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>Kesalahan: Satu atau beberapa header di CSV tidak ada atau salah.</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>Kredensial pengguna</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>Ganti ikon kursus</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>Logo program pelatihan Anda</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Baru</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>Unggah file Gambar Mini Kursus</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>Daftar ini terbatas untuk 1000 pelajar. Untuk melihat semua pelajar, unduh daftarnya.</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>Mengimpor data pengguna</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>Ekspor data pengguna</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>Batasi pemesanan pelajaran</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>Pengaturan Kursus</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>Pelajar hanya dapat menggunakan ${0} secara berurutan. Melewatkan ${0} tidak akan diizinkan</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>Tambahkan Subtitel</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>Subtitel</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>Trek teks ${0} berhasil ditambahkan.</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>Trek teks ${0} berhasil dihapus.</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>Baru saja</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>Terakhir Diperbarui</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>Lebar logo tidak boleh lebih dari ${0}px</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>Tanggal</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>Nama Pelajar</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>Periksa lagi nanti.</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>Tidak cukup data untuk menampilkan laporan ini.</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>Jumlah Kursus</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>Jumlah total pelajar yang mendaftar untuk Kursus ini</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>Bagan garis yang menunjukkan jumlah pendaftaran dan penyelesaian kursus dari {0} hingga {1}</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>Bagan garis yang menunjukkan jumlah pendaftaran dari {0} hingga{1}</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} pelajar menyelesaikan kursus {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>{0} pelajar mendaftar untuk kursus {1}</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>Kami memperbolehkan ukuran unggahan maksimum sebesar 1 mb untuk gambar pertanyaan.</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>Ekstensi file tidak didukung! Kami sat ini mendukung pengunggahan ekstensi file berikut sebagai gambar pertanyaan- jpeg, jpg, png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>Pelajar dapat memilih satu atau beberapa opsi yang ditambahkan</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>Peserta hanya dapat memilih salah satu opsi yang ditambahkan</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>Bidang teks</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>Masukkan teks ${0} atau tambahkan gambar.</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>Ukuran gambar terlalu besar. Ukuran tidak boleh melebihi</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>Tambahkan Gambar</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>Sisipkan gambar untuk ${0}</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>Hapus gambar dari ${0}</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>Ganti gambar untuk ${0}</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>Jenis file ini tidak didukung. Unggah file gambar yang valid.</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>Semua bahasa</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>Pengguna Anda dapat memilih untuk melihat antarmuka platform dalam salah satu bahasa yang dipilih.</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>Bahasa yang dipilih</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(Default)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>Inggris (default)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>Hapus dari Grup</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>Anda yakin ingin menghapus pengguna yang dipilih dari grup ini?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>Templat akan berlaku untuk semua sertifikat pelajar selanjutnya</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>Templat Sertifikat</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>Unduh templat PowerPoint</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>Unduh templat PowerPoint yang akan disesuaikan. Jika sudah siap, simpan sebagai PDF, lalu unggah.</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>Seret dan lepaskan templat PDF yang disesuaikan atau klik tombol ganti untuk mengunggah templat.</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>Unggah templat PDF kustom</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>Ukuran templat melebihi 1 MB.</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>Jenis dokumen yang tidak valid.</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>Terjadi kesalahan saat membuat sertifikat pratinjau.</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>Pratinjau</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>Hapus templat yang diunggah</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>Modal pratinjau sertifikat</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>Pilih minimal satu bahasa</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>Pilih minimal satu bahasa</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>Tandai sebagai dapat diedit</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>Pengguna tidak akan melihat bidang ini</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>Sembunyikan bidang</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>Tandai sebagai wajib</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>Pengguna tidak akan dapat mengedit bidang ini</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>Tandai sebagai tidak dapat diedit</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>Tandai sebagai opsional</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>Munculkan bidang</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>Tersembunyi</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>Wajib</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>Tidak dapat diedit</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>Total Item Kursus</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>CourseItemsCompleted</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>Nilai Bidang</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>Bahasa konten tidak valid.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>ID Kursus Induk tidak valid.</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>Gambar Bidang</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>Tidak ada nilai lagi untuk bidang ini</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>Tambahkan teks</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>Pesan Kesalahan</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>Akses Tugas Kursus Terbatas</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>Jika diaktifkan, hanya kursus yang Anda tandai relevan yang akan diaktifkan untuk penugasan ke grup pengguna.</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>Hidupkan/matikan Grup Terbatas</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>Templat sertifikat tidak ada.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>Kursus yang didaftarkan otomatis tidak dapat memiliki terjemahan bahasa.</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>Pilih Bahasa</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>Masukkan Nama Sertifikat</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>Ganti Templat Sertifikat</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>Siap untuk menyimpan?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>Seret dan lepaskan file</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>Anda yakin ingin menghapus?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>Templat ini, jika sudah digunakan, akan diganti dengan templat default sistem. Templat yang dihapus TIDAK akan dapat diakses nanti dari portal manajemen.</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>Semua kursus akan memiliki opsi untuk menggunakan PDF ini sebagai templat sertifikat. Pengeditan template nanti TIDAK akan mencerminkan sertifikat yang sudah diterbitkan.</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>Masukkan nama unik untuk templat.</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>Berhasil membuat templat sertifikat</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>Berhasil menghapus templat sertifikat</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>Berhasil memperbarui templat sertifikat</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>Klik 'Templat Baru' untuk menambahkan templat sertifikat yang disesuaikan.</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>Tambahkan Kategori</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>Topik</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>Hapus Jalur Pembelajaran</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>Yakin ingin menghapus Jalur Pembelajaran ini?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>Edit Jalur Pembelajaran</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>Terjadi kesalahan saat menambahkan Jalur Pembelajaran</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>Kursus ini merupakan bagian dari Jalur Pembelajaran yang ditetapkan</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengambil Jalur Pembelajaran untuk grup</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>Terjadi kesalahan saat mencari Pengguna untuk Jalur Pembelajaran ini</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>Terjadi kesalahan saat memuat Jalur Pembelajaran</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>Masukkan nama Jalur Pembelajaran</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengambil Kursus untuk Jalur Pembelajaran ini</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengambil Administrator Jalur Pembelajaran</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengambil Kursus yang ditambahkan ke Jalur Pembelajaran ini</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>Terjadi kesalahan saat mengambil daftar Pengguna untuk Jalur Pembelajaran</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>Terjadi kesalahan saat memperbarui Jalur Pembelajaran</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>Jalur Pembelajaran</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>Pilih Kursus untuk ditambahkan ke Jalur Pembelajaran ini</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>Mulai menambahkan Kursus ke Jalur Pembelajaran</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>Jalur Pembelajaran Baru</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>Tidak ada Kursus yang ditetapkan ke Grup ini.</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>Buat Jalur Pembelajaran baru lalu mulai menambahkan Kursus ke Jalur Pembelajaran.</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>Tidak ada Kursus untuk ditampilkan</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>Tidak ada Jalur Pembelajaran yang ditetapkan ke Grup ini.</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>Tidak ada Pengguna yang terdaftar untuk Jalur Pembelajaran ini</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>Administrator Jalur Pembelajaran telah berhasil dihapus</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>Tugas Jalur Pembelajaran berhasil. Memerlukan beberapa menit untuk menetapkan konten kepada pengguna.</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>Anda memiliki perubahan yang belum disimpan, simpan perubahan sebelum berpindah ke Tab Penetapan Jalur Pembelajaran.</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>Anda memiliki perubahan yang belum disimpan, simpan perubahan sebelum berpindah ke Tab Penetapan Kursus.</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>Gunakan opsi di bawah ini untuk membuat Kategori baru</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>Gunakan opsi di bawah ini untuk membuat Jalur Pembelajaran baru</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>Jalur Pembelajaran berhasil diperbarui!</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>Tindakan untuk Organisasi</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>Tindakan untuk Administrator Organisasi</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>Tambahkan Organisasi</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>Hapus Organisasi</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>Hapus Administrator Organisasi</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Deskripsi</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>Organisasi</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>Administrator Organisasi</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>Deskripsi Organisasi</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>Pilih organisasi untuk admin.</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>Nama Organisasi</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>Tentukan organisasi yang akan ditautkan dengan administrator</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>Organisasi</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>Edit Organisasi</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>Edit Administrator Organisasi</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>Tidak ada Administrator Organisasi untuk ditampilkan</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>Klik 'Tambahkan Administrator' untuk membuat Administrator Organisasi</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>Mulai dengan membuat organisasi baru, lalu tetapkan ke administrator</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>Kelola Organisasi</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>Organisasi Baru</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>Administrator Organisasi berhasil ditambahkan.</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>Organisasi berhasil ditambahkan.</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>Administrator Organisasi berhasil dihapus.</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>Organisasi berhasil dihapus.</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>Administrator Organisasi berhasil diperbarui.</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>Organisasi berhasil diperbarui.</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>Administrator Global</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>Pilih Organisasi</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>Menghapus organisasi ini akan menandai semua entitas terkaitnya menjadi organisasi default yang dapat diakses oleh administrator global serta administrator konten dan pengguna masing-masing.</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>Administrator Global</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>Format yang didukung mencakup video, audio, PDF, dokumen, PPT, XLS, EPUB, dan HTML.</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>Pilih opsi</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Edit profil</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>Perubahan profil untuk pengguna ini akan ditampilkan di seluruh platform pada portal pelajar dan manajemen.</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>Profil pengguna berhasil disimpan</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>Bidang yang wajib diisi</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>Siap untuk menyimpan?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>Tambahkan pengguna</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Perbolehkan</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>Tetapkan Konten</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>Pendaftaran Otomatis</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>Pengguna akan ditambahkan secara otomatis ke grup ini ketika</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>Persentase Penyelesaian Kursus Rata-rata</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>Unggah Pengguna secara Massal</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>Pilih bahasa</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Dinonaktifkan</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>Edit Kursus</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>Aktifkan Kursus</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Diaktifkan</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>Penilaian yang Diberi Nilai</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>Gambar Jenis File</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>Terjadi kesalahan saat mendapatkan aturan grup</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>adalah</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>Deskripsi Jalur Pembelajaran</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>Nama Jalur Pembelajaran</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>Pengaturan Jalur Pembelajaran</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>Kursus Baru</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>Persentase kelulusan</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>Performa ${0} dalam ${1}</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>Penilaian tanpa Nilai</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Terdaftar</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>Batasi Pengurutan</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>Aturan diterapkan</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>Pilih konten untuk ditetapkan ke grup ini.</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>Pilih kursus yang relevan untuk grup ini.</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>Pilih</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>Pilih File Subtitel</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>Acak Pertanyaan</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>Tidak melihat tim yang Anda miliki?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>Tidak terdaftar</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>Rata tengah</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>Rata kiri</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>Rata kanan</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>Pratinjau Sertifikat</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Konfirmasikan</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>Dialog konfirmasikan</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Hubungi Kami</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>Ekstensi file yang diunggah tidak didukung.</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}Klik untuk mengikuti tautan\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>Bantuan</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>Sisipkan Tautan</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>Sisipkan Tautan</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>Templat Baru</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>Cari kategori atau kursus</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>Dukungan</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>Ke</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>Url</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Semua Kursus</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>kembali</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>Gambar Banner</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Tidak dapat memuat Gambar halaman</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Gambar kursus</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>Unduh konten kategori</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>Unduh konten kursus</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Luaskan</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>Jenis File</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan ganda yang tersembunyi</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan tunggal yang tersembunyi</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>Gambar bidang profil teks tersembunyi</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>Gambar untuk ${0}</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>Gambar Mini jalur pembelajaran</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan ganda wajib</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan tunggal wajib</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>Gambar bidang profil teks wajib</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>Tandai sebagai default</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan ganda</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>Pilihan ganda</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Tidak ada Konten</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>Tidak ada Kursus</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan ganda yang tidak dapat diedit</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan tunggal yang tidak dapat diedit</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>Gambar bidang profil teks yang tidak dapat diedit</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>Gambar Overlay</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>URL Putar</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>Gambar tampilan mini Penilaian tanpa Nilai</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>Gambar bidang profil pilihan tunggal</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>Warna Merek</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>Pilihan tunggal</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>URL Gambar mini</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>Gambar bidang profil teks</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>gambar yang diunggah</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>Ukuran banner tidak boleh melebihi ${0}MB.</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>Ukuran gambar logo tidak boleh melebihi ${0}MB.</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>Permintaan penghapusan berhasil dikirim. Menghapus pengguna dari Grup, tindakan ini mungkin berlangsung beberapa detik.</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>Deskripsi kursus</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>Nama kursus</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>Tidak ada Kategori yang dibuat</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>Tidak ada Jalur Pembelajaran yang dibuat</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>Masukkan URL formulir</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>Mengaktifkan tautan bagi pelajar guna memberikan saran untuk kursus ini.</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>Aktifkan formulir saran</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>Untuk pra-isi nilai dalam formulir, harap ikuti struktur URL dari </value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>artikel ini.</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Tarik untuk menyesuaikan foto dalam bingkai</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>Tambahkan kursus dalam bahasa lain</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>Bahasa Kursus</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>Tambahkan Terjemahan Kursus</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>Pilih Bahasa Kursus</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Maaf, sepertinya terjadi kesalahan.</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Coba refresh halaman atau coba setelah beberapa waktu.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>Yakin ingin menghapus terjemahan kursus ini?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>Hapus terjemahan kursus</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>Menghapus kursus ini juga akan menghapus semua terjemahan kursusnya. Lanjutkan?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>Penetapan kursus berhasil.</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>Tugas Jalur Pembelajaran berhasil.</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>Pengguna berhasil dihapus.</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>Sesuaikan Teks Sertifikat</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>Edit bidang dalam HTML untuk menyesuaikan sertifikat sesuai kebutuhan Anda.</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>Lihat petunjuk untuk menyesuaikan</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>Judul Penilaian yang Diberi Nilai</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>Masukkan judul penilaian yang diberi nilai</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>Kursus berhasil dihapus.</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>Permintaan penghapusan berhasil dikirim, tindakan ini mungkin berlangsung beberapa menit.</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>Ups! Terjadi kesalahan.</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>Selesai Pada</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Memuat...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>Kursus dengan terjemahan bahasa tidak dapat ditandai sebagai terdaftar otomatis.</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>Terjemahan kursus sudah ada untuk semua bahasa yang diaktifkan.</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>Terjemahan bahasa tidak didukung untuk kursus yang mendukung pendaftaran otomatis.</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>Minimal dua bahasa harus diaktifkan untuk menambahkan terjemahan kursus.</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>Saat ini Anda tidak memiliki akses ke kategori apa pun, harap hubungi administrator global Anda untuk mendapatkan akses.</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>Anda harus memilih setidaknya satu aturan.</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Tindakan ini akan mengubah penetapan Kursus untuk semua pengguna grup. Lanjutkan?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Hal ini akan mengubah tugas Jalur Pembelajaran untuk semua pengguna grup. Apakah Anda ingin melanjutkan?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>Tindakan ini akan mengubah penetapan pengguna grup. Lanjutkan?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>ID konferensi: {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>Gagal menyalin</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>Rapat dibuat</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>Pelajari Teams selengkapnya</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>Bergabung dalam rapat Microsoft Teams</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>Buat tautan rapat</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>Tutup pemilih tanggal</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>Pergi ke hari ini</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>Buka bulan depan</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>Pergi ke tahun depan</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>Buka bulan sebelumnya</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>Pergi ke tahun sebelumnya</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>Kesalahan grafis</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>Ups! Rapat Anda tidak berhasil dibuat.</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>Silakan coba lagi. Jika masalah berlanjut, hubungi administrator TI untuk memastikan Anda memiliki izin yang tepat.</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>Coba lagi</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>Logo peluncur</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>Buat</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{days}h</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{hours}j</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{minutes}m</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>Rapat baru</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>Subjek tidak valid</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>Tambahkan judul</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>Buat rapat Teams untuk kursus Anda.</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>Mulai Microsoft Teams dengan membuat rapat yang dapat dibagikan dengan orang di kursus Anda.</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>Selamat datang di rapat Microsoft Teams</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>Logo masuk</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>Ajak pendidik dan siswa bersama rapat online di Microsoft Teams.</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>Masuk ke Microsoft Teams menggunakan akun sekolah Anda untuk memulai.</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>Tambahkan peserta wajib</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>Perbarui</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>Edit rapat</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>Tidak ada pengguna yang dipilih</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>Pilih pengguna untuk ditambahkan ke rapat</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>Tautan berhasil disalin</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>Pop up mungkin muncul untuk tujuan autentikasi</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>Tambahkan ke daftar rapat</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>Salin tautan</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>Perintah untuk menunjukkan kerberhasilan penyalinan</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>Salin tautan untuk membagikannya dengan pengguna dan peserta</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>Gambar untuk mengindikasikan rapat berhasil dibuat</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>Judul</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>Buat rapat</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>Kelompok</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>Tidak dapat membuat rapat untuk ${0} lebih dari ${1} pengguna</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>Semua pengguna</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>Ketik detail untuk rapat ini</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>Masukkan nama grup yang valid.</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>Masukkan nama organisasi yang valid.</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>Jalur Pembelajaran berhasil dibuat!</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>Kursus yang terdaftar</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>Grup yang terdaftar</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>GRUP TERDAFTAR</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>JALUR PEMBELAJARAN TERDAFTAR</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>Grup pengguna tidak tersedia.</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>Jalur pembelajaran tidak tersedia.</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>Lihat profil</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>Detail profil</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Lihat sebagai pelajar</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>Mengelola pengguna tidak didukung untuk kursus pendaftaran otomatis.</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>Pengguna ini tidak terdaftar di grup apa pun.</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>Pengguna ini tidak terdaftar di jalur pembelajaran apa pun.</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>Kursus ini tidak ditetapkan ke grup apa pun.</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>Jalur pembelajaran ini tidak ditetapkan ke grup apa pun.</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>Tambahkan Administrator Global</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>Tambahkan Administrator Grup</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>Tambahkan Administrator Organisasi</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>Masukkan kontak yang valid.</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Kursus</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>Kategori berhasil dibuat!</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>Kategori berhasil diperbarui!</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>Kursus berhasil dibuat!</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>Kursus berhasil diperbarui!</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>Aplikasi Seluler</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>Warna akan diterapkan ke layar splash aplikasi seluler.</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>Warna Latar Belakang Aplikasi</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>Nama Aplikasi Seluler</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>Teks akan diterapkan ke seluler.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>Teks akan muncul di layar splash aplikasi seluler.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>Teks akan muncul dengan ikon baki aplikasi seluler.</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>Nama Singkat Aplikasi Seluler</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>Logo Aplikasi (512 px kali 512 px)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>Ukuran yang diperlukan: 512px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 karakter</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 karakter</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>Lihat dokumen ini untuk membuat file AAB untuk aplikasi seluler</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>Panduan Pembuatan Aplikasi Seluler</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>Tambahkan kursus baru</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>Tambahkan atau impor kursus baru</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>Kembali ke marketplace konten</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>Telusuri dan unggah file Zip</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>Unggah Massal</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>Marketplace konten</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>Penyedia Konten</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>Impor kursus</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>Apa yang ingin Anda lakukan?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>Unggah konten dari komputer / drive Anda atau impor konten dari marketplace</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>Marketplace</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>Jelajahi dan impor konten dari Marketplace</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>Impor</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>Unggah konten dari komputer atau disk Anda secara offline</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>Topik baru</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>Lihat detail selengkapnya</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>Tidak dapat mengimpor kursus, silakan coba lagi nanti.</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>Kursus berhasil diimpor ke ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>Jumlah Pengguna</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>Total Pengguna</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>Total pengguna pada platform</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Kembali ke kursus</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Pilih kategori</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>Pilih kategori untuk mengimpor kursus:</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>jam</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>jam</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>mnt</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>mnt</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>Baca lebih sedikit</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Baca selengkapnya</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>Lihat detail kursus seperti yang akan ditampilkan kepada pelajar</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>Tampilkan jawaban kepada pelajar</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>Tambahkan penjelasan jawaban</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>Tambahkan penjelasan</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>Ini adalah pertanyaan dengan beberapa jawaban yang benar</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>Cari jalur pembelajaran</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>Cari grup</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>Ketik nama kategori</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>Mengubah opsi antara Jawaban tunggal/Jawaban ganda akan menghapus pilihan jawaban saat ini. Yakin ingin melanjutkan?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>Tambahkan dalam bahasa lain</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>Edit bidang untuk menambahkan bidang ${0} dalam beberapa bahasa</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>Buat ekspresi reguler</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Tanggal</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>Bahasa Default</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>Edit bidang</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>Masukkan pesan kesalahan</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>Pesan ini akan ditampilkan kepada pengguna jika mereka menyimpang dari kriteria validasi.</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>Isi semua bidang</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>Judul</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>Saat ini dilokalkan ke satu bahasa saja.</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>Angka</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>Angka (0-9) Saja</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>Ekspresi Reguler</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>Masukkan ekspresi reguler yang menjelaskan pola input</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>Atur kriteria validasi</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>Atur validasi untuk</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>Kriteria validasi dan pesan kesalahan yang ditetapkan di sini akan ditampilkan kepada pengguna saat memperbarui nilai untuk bidang profil.</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>Ini akan ditampilkan kepada pengguna dalam kotak input bidang teks di panel profil</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>Pesan kesalahan</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>Tambahkan dalam lebih banyak bahasa</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Tidak</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>Terjemahan</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>Perubahan aturan validasi akan menghapus semua nilai pelajar yang ada untuk bidang profil.</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>Simpan perubahan ke validasi</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>Tandai setidaknya salah satu opsi sebagai jawaban yang benar.</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>Jika</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>Cari nilai bidang profil yang valid</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>TenantId tidak valid</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>Validasi TenantId</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>TenantId valid</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>Buka ${0} untuk mengetahui detailnya</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>Nama pengguna/kata sandi tidak valid. Nama pengguna harus memiliki setidaknya 2 karakter. Kata sandi harus memiliki setidaknya 6 karakter, satu huruf besar, huruf kecil, alfanumerik, dan karakter khusus.</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>Memilih organisasi sebagai "Umum" akan membuat konten tersedia di semua organisasi</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>Perbarui kata sandi</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>Anda tidak akan dapat membaca kata sandi sebelumnya/saat ini. Ketik kata sandi baru untuk memperbarui.</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>Buat secara manual</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Masukkan kata sandi</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>Kata sandi pelajar</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>Atur kata sandi</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>Dibuat oleh sistem</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>Kata sandi yang dibuat sistem</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Nama pengguna</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>Masukkan setidaknya tiga karakter</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>Masukkan nama pengguna</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Kata sandi harus memiliki minimal empat karakter</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>Acak opsi jawaban</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>Judul</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>Tipe Pertanyaan:</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>Pilih tipe pertanyaan</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- Satu jawaban yang benar</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- Beberapa jawaban yang benar</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>Isi bagian yang kosong</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>Benar dan Salah</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>Bidang kosong No. ${0}</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>Benar</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>Salah</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>Benar-benar cocok</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>Berisi</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>Jawaban yang benar untuk pertanyaan tersebut tidak ada. Silakan lengkapi dan coba lagi.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>Lengkapi setidaknya satu bagian kosong dan coba lagi.</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>Gunakan ikon keranjang sampah untuk menghapus bidang kosong.</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>Konten umum</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>Tambahkan Konten</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>File yang dilampirkan</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>Salin dan tempel tautan untuk file.</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>Ganti file</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>Ini adalah file SCORM.zip</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>Unggah dari komputer</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>Pengunggahan file SCORM memerlukan format .zip.</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>Unggah file dari format yang didukung.</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>Jawaban dari pelajar ditandai benar jika cocok dengan salah satu nilai yang diberikan oleh Admin. Beberapa nilai dapat diberikan dalam teks jawaban seperti "Kucing;Seekor kucing;kucing-kucing" dll.</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>Untuk menambahkan bagian kosong baru, tambahkan melalui tombol 'Tambahkan Bidang kosong'</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>Gunakan unggahan massal untuk menambahkan opsi lainnya</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>Unduh CSV yang ada dan unggah setelah memperbarui opsi. Mengunggah CSV lain akan mengakibatkan hilangnya opsi yang ada untuk bidang profil</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>Ketik nama kursus</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>Tidak ada kategori yang tersedia</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>Tidak ada kursus yang tersedia</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>Input pencarian harus memiliki panjang minimum 3 karakter</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>Ditemukan ${0} pengguna yang cocok dengan istilah pencarian</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>Jawaban dari pelajar ditandai benar jika cocok dengan salah satu nilai yang diberikan oleh Admin. Beberapa nilai dalam teks jawaban dapat diberikan sebagai 'Kucing;Seekor kucing;kucing-kucing', etc.</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>Tindakan ini hanya menerima 1 nilai dan evaluasi jawabannya peka huruf besar/kecil.</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>Pilih kriteria kecocokan</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>Tambahkan ke organisasi</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>Mengubah organisasi akan mengakibatkan perubahan bidang dan mungkin mengakibatkan hilangnya data</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>Pengguna sudah ada di organisasi yang berbeda. Ingin memperbarui organisasi?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>Pengguna bukan bagian dari Organisasi</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>Daftarkan Pengguna</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>Daftarkan Pengguna</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>Perubahan organisasi</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>Organisasi Berhasil Diperbarui</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>Lanjutkan</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>Pengguna sudah ada di organisasi yang sama. Ingin melanjutkan?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>Semua Organisasi</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>Daftarkan secara Massal</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>Tambahkan dependensi</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>Operasi ini tidak dapat dilakukan karena terkait dengan bidang lain</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Bidang ini terkait dengan bidang ${0}</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>Pilih dependensi</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>Mengubah asosiasi ke bidang yang ada akan mengakibatkan hilangnya data. Ingin melanjutkan?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>Tambahkan dalam bahasa lain</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>Saat ini dilokalkan ke bahasa:</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>Hapus bahasa ini</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>Edit Bahasa</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>Pilih bahasa baru</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>Tambahkan/Edit dalam bahasa lainnya</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>Edit bidang untuk menambahkan/mengetik judul bidang dalam lebih dari satu bahasa</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>Edit Bidang</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>Pengaturan Global</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>Unggah file opsi (.csv) menggunakan pengunggahan massal.</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>Bidang ini terkait dengan bidang lain</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>Penambahan pengguna yang sudah ada dan merupakan bagian dari organisasi lain akan mengakibatkan perubahan organisasi bagi pengguna. Ingin melanjutkan?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>Pengaturan Organisasi</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>Anda tidak dapat menghapus diri Anda sebagai Admin</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>Pengaturan kursus. Pelajar dapat mengakses pelajaran ini secara offline</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>Edit aturan</value>
+  </data>
+</root>

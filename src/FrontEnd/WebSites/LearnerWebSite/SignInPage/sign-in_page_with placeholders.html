@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <title>Sign In</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <script data-script="jQuery" async=""
+        src="https://login.microsoftonline.com/static/bundles/jquery-bundle-1.10.2.min.js?slice=001-000&dc=PNQ"
+        nonce="XcncO2LvDyTRwpbnmKAg4g=="></script>
+
+        <style>.no_display{display:none}.error_container h1{color:#333;font-size:1.2em;font-family:'Segoe UI Light',Segoe,'Segoe UI',SegoeUI-Light-final,Tahoma,Helvetica,Arial,sans-serif;font-weight:lighter}.error_container p{color:#333;font-size:.8em;font-family:'Segoe UI',Segoe,SegoeUI-Regular-final,Tahoma,Helvetica,Arial,sans-serif;margin:14px 0}</style>
+        <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+        <link href="b2c.css" rel="stylesheet" type="text/css">
+		<link href="https://fonts.googleapis.com/css?family=Roboto:500" rel="stylesheet">
+</head>
+
+
+<body style="">
+    <!-- <noscript>
+        <div id="no_js">
+            <div class="error_container">
+                <div>
+                    <h1>We can't sign you in</h1>
+                    <p>Your browser is currently set to block JavaScript. You need to allow JavaScript to use this
+                        service.</p>
+                    <p>To learn how to allow JavaScript or to find out whether your browser supports JavaScript, check
+                        the online help in your web browser.</p>
+                </div>
+            </div>
+        </div>
+    </noscript> -->
+    <div id="no_cookie" class="no_display">
+        <div class="error_container">
+            <div>
+                <h1>We can't sign you in</h1>
+                <p>Your browser is currently set to block cookies. You need to allow cookies to use this service.</p>
+                <p>Cookies are small text files stored on your computer that tell us when you're signed in. To learn how
+                    to allow cookies, check the online help in your web browser.</p>
+            </div>
+        </div>
+    </div>
+    <div class="container unified_container" id="sign-in-container">
+        <div class="row" id="sign-in-row">
+            <div class="col-md-6 col-md-offset-3 col-sm-8 col-sm-offset-2">
+                <div class="panel panel-default">
+                    <div class="panel-body">
+                        <!-- <div class="image-center">
+                            <img alt="Wingtip Toys" class="login-logo"
+                                src="https://thintimillionb2c.blob.core.windows.net/b2c/thintimillion/thinti_banner.png">
+                                <h2>Welcome to Dev Sangam</h2>
+                        </div> -->
+
+                        <div id="api" data-name="Unified">
+
+                                <div class="social" aria-label="Sign in to get started" role="form">
+                                    <h4 class="text-center" id="sign-in-text" >Sign in to get started</h4>
+                                <div class="options">
+                                    <div>
+                                        <button class="accountButton firstButton" id="FacebookExchange"
+                                            tabindex="1">Facebook</button>
+                                    </div>
+                                    <div>
+                                        <button class="accountButton" id="MicrosoftAccountExchange"
+                                            tabindex="1">Microsoft</button>
+                                    </div>
+                                    <div>
+                                        <button class="accountButton" id="GoogleExchange" tabindex="1">Google</button>
+                                    </div>
+
+                                </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

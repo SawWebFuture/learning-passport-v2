@@ -1,0 +1,356 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4F55022C-93A7-4B2C-A15C-358E3A8CF253}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ProjectSangam.Website</RootNamespace>
+    <AssemblyName>ProjectSangam.Website</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <!--<Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\..\..\..\..\CxCache\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>-->
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="contact\index.html" />
+    <Content Include="css\mwf-main.min.css" />
+    <Content Include="css\style.css" />
+    <Content Include="demo\index.html" />
+    <Content Include="headerShort.html" />
+    <Content Include="teams\demo\index.html" />
+    <Content Include="deploy\index.html" />
+    <Content Include="DigitalGreen.html" />
+    <Content Include="favicon.ico" />
+    <Content Include="footer.html" />
+    <Content Include="header.html" />
+    <Content Include="images\agri.png" />
+    <Content Include="images\assessandmeasure.svg" />
+    <Content Include="images\banner-images\agriculture\agriculture-l.png" />
+    <Content Include="images\banner-images\agriculture\agriculture-m.png" />
+    <Content Include="images\banner-images\agriculture\agriculture-sm.png" />
+    <Content Include="images\banner-images\agriculture\agriculture-xl.png" />
+    <Content Include="images\banner-images\agriculture\agriculture-xxl.png" />
+    <Content Include="images\banner-images\community-training\com-tra-l.png" />
+    <Content Include="images\banner-images\community-training\com-tra-m.png" />
+    <Content Include="images\banner-images\community-training\com-tra-sm.png" />
+    <Content Include="images\banner-images\community-training\com-tra-xl.png" />
+    <Content Include="images\banner-images\community-training\com-tra-xxl.png" />
+    <Content Include="images\banner-images\customer-training\ct-l.png" />
+    <Content Include="images\banner-images\customer-training\ct-m.png" />
+    <Content Include="images\banner-images\customer-training\ct-sm.png" />
+    <Content Include="images\banner-images\customer-training\ct-xl.png" />
+    <Content Include="images\banner-images\customer-training\ct-xxl.png" />
+    <Content Include="images\banner-images\education\education-l.png" />
+    <Content Include="images\banner-images\education\education-m.png" />
+    <Content Include="images\banner-images\education\education-sm.png" />
+    <Content Include="images\banner-images\education\education-xl.png" />
+    <Content Include="images\banner-images\education\education-xxl.png" />
+    <Content Include="images\banner-images\employee-onboarding\employee_onboarding-l.png" />
+    <Content Include="images\banner-images\employee-onboarding\employee_onboarding-m.png" />
+    <Content Include="images\banner-images\employee-onboarding\employee_onboarding-sm.png" />
+    <Content Include="images\banner-images\employee-onboarding\employee_onboarding-xl.png" />
+    <Content Include="images\banner-images\employee-onboarding\employee_onboarding-xxl.png" />
+    <Content Include="images\banner-images\employee-upskilling\employee-upskilling-l.png" />
+    <Content Include="images\banner-images\employee-upskilling\employee-upskilling-m.png" />
+    <Content Include="images\banner-images\employee-upskilling\employee-upskilling-sm.png" />
+    <Content Include="images\banner-images\employee-upskilling\employee-upskilling-xl.png" />
+    <Content Include="images\banner-images\employee-upskilling\employee-upskilling-xxl.png" />
+    <Content Include="images\banner-images\financial-services\financial-services-l.png" />
+    <Content Include="images\banner-images\financial-services\financial-services-m.png" />
+    <Content Include="images\banner-images\financial-services\financial-services-sm.png" />
+    <Content Include="images\banner-images\financial-services\financial-services-xl.png" />
+    <Content Include="images\banner-images\financial-services\financial-services-xxl.png" />
+    <Content Include="images\banner-images\for-business\for-business-l.png" />
+    <Content Include="images\banner-images\for-business\for-business-m.png" />
+    <Content Include="images\banner-images\for-business\for-business-sm.png" />
+    <Content Include="images\banner-images\for-business\for-business-xl.png" />
+    <Content Include="images\banner-images\for-business\for-business-xxl.png" />
+    <Content Include="images\banner-images\for-partners\for-partner-l.png" />
+    <Content Include="images\banner-images\for-partners\for-partner-m.png" />
+    <Content Include="images\banner-images\for-partners\for-partner-sm.png" />
+    <Content Include="images\banner-images\for-partners\for-partner-xl.png" />
+    <Content Include="images\banner-images\for-partners\for-partner-xxl.png" />
+    <Content Include="images\banner-images\healthcare\healthcare-l.png" />
+    <Content Include="images\banner-images\healthcare\healthcare-m.png" />
+    <Content Include="images\banner-images\healthcare\healthcare-sm.png" />
+    <Content Include="images\banner-images\healthcare\healthcare-xl.png" />
+    <Content Include="images\banner-images\healthcare\healthcare-xxl.png" />
+    <Content Include="images\banner-images\manufacturing\manufacturing-l.png" />
+    <Content Include="images\banner-images\manufacturing\manufacturing-m.png" />
+    <Content Include="images\banner-images\manufacturing\manufacturing-sm.png" />
+    <Content Include="images\banner-images\manufacturing\manufacturing-xl.png" />
+    <Content Include="images\banner-images\manufacturing\manufacturing-xxl.png" />
+    <Content Include="images\banner-images\mining\mining-l.png" />
+    <Content Include="images\banner-images\mining\mining-m.png" />
+    <Content Include="images\banner-images\mining\mining-sm.png" />
+    <Content Include="images\banner-images\mining\mining-xl.png" />
+    <Content Include="images\banner-images\mining\mining-xxl.png" />
+    <Content Include="images\banner-images\mobile-workforce-training\mwt-l.png" />
+    <Content Include="images\banner-images\mobile-workforce-training\mwt-m.png" />
+    <Content Include="images\banner-images\mobile-workforce-training\mwt-sm.png" />
+    <Content Include="images\banner-images\mobile-workforce-training\mwt-xl.png" />
+    <Content Include="images\banner-images\mobile-workforce-training\mwt-xxl.png" />
+    <Content Include="images\banner-images\non-profit\non-profit-l.png" />
+    <Content Include="images\banner-images\non-profit\non-profit-m.png" />
+    <Content Include="images\banner-images\non-profit\non-profit-sm.png" />
+    <Content Include="images\banner-images\non-profit\non-profit-xl.png" />
+    <Content Include="images\banner-images\non-profit\non-profit-xxl.png" />
+    <Content Include="images\banner-images\online-learning-academy\online-learning-academy-l.png" />
+    <Content Include="images\banner-images\online-learning-academy\online-learning-academy-m.png" />
+    <Content Include="images\banner-images\online-learning-academy\online-learning-academy-sm.png" />
+    <Content Include="images\banner-images\online-learning-academy\online-learning-academy-xl.png" />
+    <Content Include="images\banner-images\online-learning-academy\online-learning-academy-xxl.png" />
+    <Content Include="images\banner-images\partner-training\pt-l.png" />
+    <Content Include="images\banner-images\partner-training\pt-m.png" />
+    <Content Include="images\banner-images\partner-training\pt-sm.png" />
+    <Content Include="images\banner-images\partner-training\pt-xl.png" />
+    <Content Include="images\banner-images\partner-training\pt-xxl.png" />
+    <Content Include="images\banner-images\retail\retail-l.png" />
+    <Content Include="images\banner-images\retail\retail-m.png" />
+    <Content Include="images\banner-images\retail\retail-sm.png" />
+    <Content Include="images\banner-images\retail\retail-xl.png" />
+    <Content Include="images\banner-images\retail\retail-xxl.png" />
+    <Content Include="images\banner-images\train-the-trainer\train-the-trainer-l.png" />
+    <Content Include="images\banner-images\train-the-trainer\train-the-trainer-m.png" />
+    <Content Include="images\banner-images\train-the-trainer\train-the-trainer-sm.png" />
+    <Content Include="images\banner-images\train-the-trainer\train-the-trainer-xl.png" />
+    <Content Include="images\banner-images\train-the-trainer\train-the-trainer-xxl.png" />
+    <Content Include="images\banner-images\volunteer-training\volunteer-training-l.png" />
+    <Content Include="images\banner-images\volunteer-training\volunteer-training-m.png" />
+    <Content Include="images\banner-images\volunteer-training\volunteer-training-sm.png" />
+    <Content Include="images\banner-images\volunteer-training\volunteer-training-xl.png" />
+    <Content Include="images\banner-images\volunteer-training\volunteer-training-xxl.png" />
+    <Content Include="images\Banner.png" />
+    <Content Include="images\pdf-logo.png" />
+    <Content Include="images\customer-training.png" />
+    <Content Include="images\dg_poster.jpg" />
+    <Content Include="images\DigitalGreen.svg" />
+    <Content Include="images\employee-onboarding.png" />
+    <Content Include="images\employee-upskilling.png" />
+    <Content Include="images\expand.svg" />
+    <Content Include="images\financial-services.png" />
+    <Content Include="images\for-teams.png" />
+    <Content Include="images\info.svg" />
+    <Content Include="images\Gauteng.svg" />
+    <Content Include="images\grassroot.svg" />
+    <Content Include="images\Group.svg" />
+    <Content Include="images\healthcare.png" />
+    <Content Include="images\icons\analytics.svg" />
+    <Content Include="images\icons\best-practices.svg" />
+    <Content Include="images\icons\blended-learning.svg" />
+    <Content Include="images\icons\branding.svg" />
+    <Content Include="images\icons\build-in-reporting.svg" />
+    <Content Include="images\icons\clock.svg" />
+    <Content Include="images\icons\completion.svg" />
+    <Content Include="images\icons\configuration.svg" />
+    <Content Include="images\icons\content-managment.svg" />
+    <Content Include="images\icons\content.svg" />
+    <Content Include="images\icons\course-builder.svg" />
+    <Content Include="images\icons\delegate-admin.svg" />
+    <Content Include="images\icons\easy-setup.svg" />
+    <Content Include="images\icons\educate.svg" />
+    <Content Include="images\icons\enable-grassroot.svg" />
+    <Content Include="images\icons\engagement.svg" />
+    <Content Include="images\icons\health.svg" />
+    <Content Include="images\icons\incentive-rewards.svg" />
+    <Content Include="images\icons\incentives.svg" />
+    <Content Include="images\icons\infra.svg" />
+    <Content Include="images\icons\integrate.svg" />
+    <Content Include="images\icons\keeping-track.svg" />
+    <Content Include="images\icons\large-scale.svg" />
+    <Content Include="images\icons\learning-anywhere.svg" />
+    <Content Include="images\icons\minimal-infra.svg" />
+    <Content Include="images\icons\mobile.svg" />
+    <Content Include="images\icons\onboarding.svg" />
+    <Content Include="images\icons\product-knowledge.svg" />
+    <Content Include="images\icons\raise-awarness.svg" />
+    <Content Include="images\icons\safety.svg" />
+    <Content Include="images\icons\scaling.svg" />
+    <Content Include="images\icons\signin.svg" />
+    <Content Include="images\icons\teams.svg" />
+    <Content Include="images\icons\time.svg" />
+    <Content Include="images\icons\uninterupted-learning.svg" />
+    <Content Include="images\icons\upskilling.svg" />
+    <Content Include="images\icons\uptodate.svg" />
+    <Content Include="images\icons\user-freindly.svg" />
+    <Content Include="images\icons\user-managment.svg" />
+    <Content Include="images\icons\users-signin.svg" />
+    <Content Include="images\icons\users.svg" />
+    <Content Include="images\icons\white\blended-learnning.svg" />
+    <Content Include="images\icons\white\Completion.svg" />
+    <Content Include="images\icons\white\keeping-track.svg" />
+    <Content Include="images\icons\white\learning-anywhere.svg" />
+    <Content Include="images\industry.svg" />
+    <Content Include="images\last-mile-screenshot.svg" />
+    <Content Include="images\last-mile.svg" />
+    <Content Include="images\leaders.svg" />
+    <Content Include="images\learning-easy.svg" />
+    <Content Include="images\logo-old.svg" />
+    <Content Include="images\logo.png" />
+    <Content Include="images\logo.svg" />
+    <Content Include="images\makeityourown.svg" />
+    <Content Include="images\manufacturing.png" />
+    <Content Include="images\measure-screenshot.svg" />
+    <Content Include="images\measure.svg" />
+    <Content Include="images\mining.png" />
+    <Content Include="images\mobile-connect.svg" />
+    <Content Include="images\mobile-view.svg" />
+    <Content Include="images\mobile-workforce-training.png" />
+    <Content Include="images\no-internet.svg" />
+    <Content Include="images\non-wifi.svg" />
+    <Content Include="images\online-academy-training.png" />
+    <Content Include="images\palette.svg" />
+    <Content Include="images\partner-training.png" />
+    <Content Include="images\poster.png" />
+    <Content Include="images\Pricing-illustration.svg" />
+    <Content Include="images\retail.png" />
+    <Content Include="images\SwachhBharat.svg" />
+    <Content Include="images\Unicef.svg" />
+    <Content Include="images\Vector.svg" />
+    <Content Include="images\volunteer-training.png" />
+    <Content Include="images\UnicefLearning.svg" />
+    <Content Include="images\NigeriaPortal.svg" />
+    <Content Include="index.html" />
+    <Content Include="js\constants.js" />
+    <Content Include="js\jquery-3.4.1.min.js" />
+    <Content Include="js\mobile-nav.js" />
+    <Content Include="js\modernizr.min.js" />
+    <Content Include="js\mwf-main.var.min.js" />
+    <Content Include="js\mwf-auto-init-main.var.min.js" />
+    <Content Include="js\picturefill.min.js" />
+    <Content Include="js\pricingCalculator.js" />
+    <Content Include="pricing\index.html" />
+    <Content Include="products\business\index.html" />
+    <Content Include="products\education\index.html" />
+    <Content Include="products\partners\index.html" />
+    <Content Include="teams\index.html" />
+    <Content Include="solutions\by-industry\non-profit\index.html" />
+    <Content Include="solutions\by-industry\agriculture\index.html" />
+    <Content Include="solutions\by-industry\financial-services\index.html" />
+    <Content Include="solutions\by-industry\health\index.html" />
+    <Content Include="solutions\by-industry\manufacturing\index.html" />
+    <Content Include="solutions\by-industry\mining\index.html" />
+    <Content Include="solutions\by-industry\retail\index.html" />
+    <Content Include="solutions\by-use-case\community-training\index.html" />
+    <Content Include="solutions\by-use-case\customer-training\index.html" />
+    <Content Include="solutions\by-use-case\employee-onboarding\index.html" />
+    <Content Include="solutions\by-use-case\employee-upskilling\index.html" />
+    <Content Include="solutions\by-use-case\mobile-workforce-training\index.html" />
+    <Content Include="solutions\by-use-case\online-learning-academy\index.html" />
+    <Content Include="solutions\by-use-case\partner-training\index.html" />
+    <Content Include="solutions\by-use-case\train-the-trainer\index.html" />
+    <Content Include="solutions\by-use-case\volunteer-training\index.html" />
+    <Content Include="update\index.html" />
+    <Content Include="video\Palakkad.mp4" />
+    <Content Include="Web.config" />
+    <Content Include=".well-known\microsoft-identity-association.json" />
+    <Content Include=".well-known\Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App_Data\PublishProfiles\sangam - Web Deploy.pubxml" />
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\projectsangamwebsitedemo - Web Deploy.pubxml" />
+    <None Include="Properties\PublishProfiles\sangam - Web Deploy.pubxml" />
+    <None Include="Properties\PublishProfiles\sangam-staging - Web Deploy.pubxml" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>4708</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:4708/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

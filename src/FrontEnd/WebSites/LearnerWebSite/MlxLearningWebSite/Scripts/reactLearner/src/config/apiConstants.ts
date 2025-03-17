@@ -1,0 +1,40 @@
+const BASE_URL = '/api/v1/';
+const BASE_URL_V2 = '/api/v2/';
+const BASE_URL_V4 = '/api/v4/';
+
+export const apiConstants = {
+  getMyCourses: `${BASE_URL_V2}Courses?RegistrationStatus=Registered`,
+  getAllCourses: `${BASE_URL_V2}Courses`,
+  getCourseContent: (courseId: number) => `${BASE_URL_V4}Courses/${courseId}/Content/`,
+  getCourseModal: (courseId: number) => `${BASE_URL}Courses/${courseId}/Metadata`,
+  postRegisterCourse: (courseId: number) => `${BASE_URL}Courses/${courseId}/Register`,
+  postCourseModuleStatus: `${BASE_URL}Courses/Status`,
+  postQuizAnswers: (quizId: number) => `${BASE_URL}quizzes/${quizId}/answer`,
+  getProfile: (orgId: number, userId: number) => `${BASE_URL_V2}Organizations/${orgId}/UserProfiles/${userId}`,
+  getProfileOptions: (orgId: number, mappingId: number, nextPage: string) => `${BASE_URL_V2}Organizations/${orgId}/CustomProfileFields/${mappingId}/Options${nextPage}`,
+  getProfileSearchOptions: (orgId: number, mappingId: number, searchTerm: string, resultCount: number, associationValue: string) => `${BASE_URL_V2}Organizations/${orgId}/CustomProfileFields/${mappingId}/Search?searchTerm=${searchTerm}&resultCount=${resultCount}${associationValue ? `&associationValue=${associationValue}` : ``}`,
+  getUserRole: `${BASE_URL}Profile/Role`,
+  postProfilePicture: `${BASE_URL}Profile/Picture`,
+  getSearchResult: (searchTerm: string) => `${BASE_URL}content?search=${searchTerm}`,
+  getNotification: `${BASE_URL}notifications`,
+  putNotificationUpdate: `${BASE_URL}notifications`,
+  getAllCertificates: `${BASE_URL}Certificates`,
+  getLessonForums: (lessonId: number) => `${BASE_URL}lessons/${lessonId}/forums`,
+  postLessonForums: (lessonId: number) => `${BASE_URL}lessons/${lessonId}/forums`,
+  getQuizData: (quizId: string) => `${BASE_URL}quizzes/${quizId}/`,
+  getLearningPathCourses: (learningPathId: number) => `${BASE_URL}learner/learningpath/${learningPathId}/courses`,
+  courseCompleteProgress: (courseId: number) => `${BASE_URL}courses/${courseId}/completeprogress`,
+  getCourseCertificate: (courseId: number) => `${BASE_URL}Courses/${courseId}/Certificate`,
+  updateOfflineUserPassword: `${BASE_URL}offline/manage/resetPassword`,
+  getLearningPathCertificate: (learningPathId: number) => `${BASE_URL}learner/learningpath/${learningPathId}/Certificate`,
+  saveLessonProgressCheckpoint: (courseId: number, lessonId: number) => `${BASE_URL}courses/${courseId}/lessons/${lessonId}/progress`,
+  getAnswerForStudyBuddyBot: (courseId: number) => `${BASE_URL}courses/${courseId}/studyBuddyLearnerBot`,
+  resetChatBotQuestion:()=>`${BASE_URL}qna/reset`,
+  putEmittedLogs: `${BASE_URL}logEvent`,
+  getUserDetails: `${BASE_URL}users/VerifyByContact`,
+  getOTP : `${BASE_URL}otp`,
+  validateOTP : `${BASE_URL}validate`,
+  sendAuthMigrationRequest: `${BASE_URL}users/migrate`,
+  getLessonSASToken: (lessonId: number) => `${BASE_URL_V2}lessons/${lessonId}/sasurl`,
+  proxyManifest: (manifestUrl: string) => `${BASE_URL}proxy/${manifestUrl}`
+};

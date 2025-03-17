@@ -1,0 +1,6 @@
+﻿exec sp_addmessage 60000, 16, 'Access Denied'
+exec sp_addmessage 60001, 16, 'You cannot remove yourself.' 
+exec sp_addmessage 60002, 16, 'You are already registered to same course through another college. Only one register per course is allowed at this time.'
+exec sp_addmessage 60003, 16, 'Your email domain is not approved for registering in this course. Please contact course administrator for email domain restrictions.'
+exec sp_addmessage 60004, 16, 'At least one super admin is required in the system. This is the only super admin in the system and hence can not be deleted. Add another admin and then delete this admin.'
+exec sp_addmessage 60005, 16, 'A registration code is required to register in this course. Your registration code did not match. Please enter correct registration code and try again.'

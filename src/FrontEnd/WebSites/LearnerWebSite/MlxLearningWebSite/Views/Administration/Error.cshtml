@@ -1,0 +1,18 @@
+﻿@using Microsoft.Extensions.Configuration;
+@inject IConfiguration Configuration;
+@{
+    ViewBag.Title = "Email :: Administration";
+    Layout = "~/Views/Shared/" + @Configuration["Features:CustomLayoutPage"] + ".cshtml";
+}
+
+@if (!User.Identity.IsAuthenticated)
+{
+    <h3 class="pull-left">Sign-in required for accessing this page. Please sign-in first.</h3>
+    return;
+}
+
+@if (ViewBag.Error != null)
+{
+    <h3 class="pull-left">@ViewBag.Error</h3>
+    return;
+}

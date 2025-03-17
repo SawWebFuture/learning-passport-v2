@@ -1,0 +1,95 @@
+﻿@using System.Web;
+@using Microsoft.Extensions.Configuration;
+@inject IConfiguration Configuration;
+@inject IJsonHelper Json;
+@{
+    ViewBag.Title = "Profile";
+    Layout = "~/Views/Shared/" + @Configuration["Features:CustomLayoutPage"] + ".cshtml";
+    ViewBag.Home = "Profile";
+    int maxSize = Microsoft.Learning.Mlx.Commons.Constants.MaxProfileImageSizeInMBs;
+
+    var currentContext = Context;
+    var redirectUrl = "/";
+    if (string.IsNullOrEmpty(ViewBag.RedirectUrl))
+    {
+        redirectUrl = "";
+    }
+}
+<script>
+    var FillAllRequiredFields = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.Pleasefillallrequired))";
+    var RedirectUrl = '@redirectUrl';
+    var MaxSize = '@maxSize';
+    var extArray = @Html.Raw(Json.Serialize(Microsoft.Learning.Mlx.Commons.Constants.SupportedThumbnailFileExtensions));
+    var errorMsg = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.ErrorUnsupportedThumbnailFileExtension))";
+    var SelectOption = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.SelectOption))";
+</script>
+<style type="text/css">
+    .required {
+        color: red;
+    }
+
+    .bottommargin30px {
+        margin-bottom: 30px;
+    }
+
+    .clear {
+        clear: both;
+    }
+
+    #TandC {
+        margin: 0 15px;
+    }
+</style>
+@*Code to enable top bar of supported languages*@
+@*@Html.Action("GetSupportedLanguages", "Home", new { isPopup = false })*@
+<div class="container containerminheight">
+    <div class="form-main-top">
+        <div class="form-caption-heading">
+            @if (ViewBag.IsOnSignIn != true)
+            {
+                <legend>@LocResources.GenericResource.Home_Profile_YourProf</legend>
+            }
+            else
+            {
+                <legend>@LocResources.GenericResource.Home_Profile_Register</legend>
+            }
+        </div>
+        <div class="clearfix white-bordered-box">
+            <div id="SuccessMessage" class="alert alert-success hide-alert">
+                <button class="close" type="button">&times;</button>
+                <span>@LocResources.GenericResource.Profile_updated_successfully</span>
+            </div>
+            <div id="ErrorMessage" class="alert alert-error hide-alert">
+                <button class="close" type="button">&times;</button>
+                <span>@LocResources.GenericResource.Profile_could_not_be_updated</span>
+            </div>
+
+            <div id="InvalideImgSize" class="alert alert-error hide-alert">
+                <button class="close" type="button">&times;</button>
+                <span>@(string.Format(LocResources.GenericResource.ProfileImageSizeMessageAdmin, maxSize))</span>
+            </div>
+
+            <h3>@LocResources.GenericResource.Tell_us_about_yourself</h3>
+            <form>
+                <div class="bottommargin30px col-profpic">
+                    @if (ViewBag.IsOnSignIn != true)
+                    {
+                        <label class="label-control">@LocResources.GenericResource.Home_Profile_ProfPic</label>
+                        <img id="profileImage" alt="" onerror="this.src='/Content/images/blank_profile.png';" />
+                        <input id="profilePic" accept="@string.Join(",", Microsoft.Learning.Mlx.Commons.Constants.SupportedThumbnailFileExtensions)" name="profilePic" type="file" />
+                    }
+                </div>
+                <div id="customprofileform"></div>
+                <input type="hidden" name="redirectUrl" id="redirectUrl" value="@(ViewBag.RedirectUrl ?? "")" />
+                <div id="TandC" class="hide clear">
+                    @LocResources.GenericResource.PrivacyTermsSaveChangesProfile <a target="_blank" id="PrivacyUrl">@LocResources.GenericResource.TermsAndConditionsProfile</a>
+                </div>
+
+                <div class="text-right col-md-12 form-footer">
+                    <button id="btnSubmit" class="btn btn-yellow">@LocResources.GenericResource.SaveChanges</button>
+                    <button id="cancelUpdateProfile" class="btn btn-yellow">@LocResources.GenericResource.Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

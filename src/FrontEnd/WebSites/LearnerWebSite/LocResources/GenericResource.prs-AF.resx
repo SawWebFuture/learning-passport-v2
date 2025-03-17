@@ -1,0 +1,1779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>دکمه </value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>لغو یا حذف </value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>بستن</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 مایکرو سافت</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>ایجاد پروفایل </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>انجام شده </value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>مثال : تایپ کردن ، حساب داری و غیره </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ایمیل </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>موفق به ثبت نام نشدن .لطفآ مطمین شوید که وارد سیستم شده اید و زمان ورود شما تمام نشده است </value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>نام </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>جنسیت </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>خانه </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>سکونت اصلی </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>شهر زادگاه</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>موسسه یا نهاد </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>متوسط /&lt;br &gt;/ بر علاوه 2 </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>در سال </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>تخلص </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>بعد </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>نخیر </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>دیگر </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>جزئیات موقف گذ شته </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>شماره تیلیفون </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>لطفا تمام فیلد یا بخش ها ی لازمی را که با ستاره مشخص شده اند را پر کنید </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>پروفایل اپدیت نشد! لطفا تصویر معتبر (bmp,jpe,jpg,jpeg,png) برای عکس نمایه خود ارائه دهید.</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>شما وارد سیستم نشده اید و یا زمان ورود شما تما م شده است. لطفا دوباره کوشش نماید و وارد سیستم شوید </value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>پست یا نوشته </value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>پستها یا نوشته ها </value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>پروفایل</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>پروفایل تان اپدیت نشد! لطفاً ورودی های معتبر برای همه فیلدها ارائه دهید.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>پروفایل مو ففانه آپدیت شده است </value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>صلاحیت </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>سوال </value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>اخیر</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>ثبت نام </value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>لطفا برا ی مشاهده محتوای درس ثبت نام کنید </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>پاسخ</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>معاش</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>تغیرات را ذخیره نماید</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>لطفآ برای مشاهده محتوای درس وارد سیستم شوید و ثبت نام کنید </value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>مهارت ها </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>ارسال یا فرستادن </value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>مهارت های فنی </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>در مورد خود برای ما بگویید </value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>درمورد تجربه خود برای ما بگویید </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>عنوان </value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>مجموعه تجربه کاری </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>رآی </value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>بلی </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>چه چیز را میخواهی بیآموزی؟</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>فارمت نا معتبر برای مجوز سر صفحه </value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>ارتباط دادن </value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>کار برد وجود ندارد </value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>از مایکروسافت نیرو گرفته است </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>در اثنای گرفتن جزئیات در مورد کورس اشتباهی صورت گرفته </value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>چه چیزی پوشش داده خواهد شد؟</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>نام دانشکده</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>مهندسی /غیر مهندسی </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>ایمیل آدرس اصلی </value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>لطفا تمام فیلد یا بخش ها ی لازمی را که با ستاره مشخص شده اند را پر کنید. در صورت ضرورت رد یا قابل اجرا نیست را وارد کنید </value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>درخواست نا معتبر است </value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>قادر به ارائه پاسخ به ارزیابی نیست </value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>پاسخ ارزیابی موفقانه ارسال شد </value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>نظر تانرا اضافه کنید </value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>نظر تانرا بفرستید </value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>درس </value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>درس (ها) پیدا شد </value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>جستجوی شما"{0}" با هیچ کورس یا درسی مطابقت نداشت .</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>پیل شوی</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>بدون محتوا </value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>بدون محتوای ویدیویی </value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>کورس ها پیدا شد </value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>جستجو کردن </value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>کورس های من </value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>هویت ثبت وظیفه </value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>سال گذشته </value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>اطلاعات بیشتر </value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>جهت ادامه دادن حد اقل یک دسته را انتخاب نمایید </value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>انتخاب </value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>کتابخانه کورس </value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value>تکمیل </value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>آغاز کورس </value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>©مایکرو سافت 2017</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>این سایت فقط برای اهداف آموزشی توسعه یافته است. </value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>شروع نماید </value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>پروفایل من </value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>ورود به سیستم </value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>خارج شدن از سیستم </value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>متن زیر </value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;شما هیچ کورسی ندارید &lt;/h4&gt;،  &lt;span&gt; بخاطر اضافه کردن کورس بروید به خانه /کتابخانه ، کتابخانه کورس &lt;/span&gt; &lt;a href="/Home/Library"&gt;course Library&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>کاربر </value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>ارزیابی غیر درجه بندی شده </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>سلام </value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>خلاصه </value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>خوش آمدید </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>پروفایل شما </value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>پروفایل خود را ثبت نمایید </value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>اندازه تصویر پروفایل نباید بیشتر از {{0}} MB. باشد </value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>اندازه تصویر پروفایل نباید بیشتر از ${0}MB. باشد </value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>عکس پروفایل </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>ایمیل آدرس </value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>در حال بار گزاری انجمن </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>معلومات کورس </value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>آزمون </value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>بعد</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>قبلی </value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>بی پاسخ </value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>نادرست </value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>نوشته شما فرستاده شد. لطفآ بیاد داشته باشید که اگر یک نوشته یا پست با معیار های ارسال مطابقت نداشته باشد یا به محتوا مربوط نباشد میتواند توسط مدیر حذف شود </value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>پاسخ خود را اینجا اضافه کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>لطفا قبل از زدن یا انتخاب ارسال یک نظر وارد کنید </value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>ورودی نادرست</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>برای ارسال پاسخ خود کلیک کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>برای ارسال نظر خود کلیک کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>به نظر میرسد که شما به همه سوالات پاسخ نداده اید. آیا مظمئن هستید که می خواهید ارزیابی را ارسال کنید؟</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>of</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>به نظر میرسد محتوای یا مفاهیم شما واضح نیست. </value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>شما میتوانید بهتر از این انجام بدهی</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>آفرین ! </value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>پاسخ شما </value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>درست </value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>فرار کرد</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>لطفآ منتظر بمانید </value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>لطفا برای مشاهده ارزیابی درجه بندی ناشده برای یک کورس داخل شوید </value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>ارزیابی بار گزاری </value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>ثبت نام برای مشاهده این ارزیابی غیر درجه بندی شده ضروری است .</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>بخاطر ثبت نام برو به </value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>صفحه نخست </value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>کورس تانرا پیدا کنید و ثبت نام نماید </value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value> برای نظر دادن در مورد نوشته یا پست وارد شوید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>به منظور پاسخ دادن به پست وارد شوید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>هنوز پستی برای این تاپیک ارسال نشده است بحث را با وارد کردن نظرات خو در زیر شروع کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>به این تاپیک پاسخ دهید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>محتوای زیر را به اشتراک بگذارید</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>دلیل خود را برای برملا ساختن این محتوا در زیر وارد کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>دلیل خود را برای برملا ساختن محتوا در اینجا بنویسید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>حذف پست زیر </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>دلیل تانر ا به منظور حذف نمودن پست داخل نمایید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>دلیل تانر ا به منظور حذف نمودن پست بنویسید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>این عمل غیر قابل برگشت است اگر پستی که در حال گسترش آن هستید پاسخی داشته باشد، آهنا هیز با تاخیر مواچه خواهند شد یاازبین خواهند رفت </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>انجمن سراسر کورس </value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>تاپیک جدید را آغاز نما یید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>هیچ تاپیکی برای این موضوع وجود ندارد ! برای افزودن یک موضوع در بالا کلیک کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>مرتب سازی پاسخ ها بر اساس</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>پاسخ به موضوع </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>هیچ تاپیکی برای این موضوع وجود ندارد! در سمت چپ کلیک کنید تایک موضوع اضافه شود</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>عنوان سوال خویش را اینجا تایپ کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>سوال خود را اینجا تایپ کنید </value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>مخاطب </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>برنامه </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>اطلاعات اضافی </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>پسندیدن </value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>پاسخ میدهد </value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>اهدا شده است </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>برای اتمام موفقیت آمیز کورس {0} پیشنهاد شده توسط 2{1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value> گواهینامه تکمیل نمودن کار </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>برای گواهینامه واجد شرایط نیست </value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>کورس نا تمام </value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>لطفا کورس را تکمیل نماید تا گواهینامه باز شود </value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>آین پسوند فایل پیشتیبانی نمیشود ! ما در حال حاضر از آپلود فایل زیر پشتیبانی میکنیم </value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>انتخاب </value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>ایمیل آدرس </value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>شماره تیلیفون </value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>مخاطب </value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>کورس های بیشتری را پیدا  &lt;br/&gt; کنید </value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>کورس ها را پیدا کنید </value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>بیایید امروز مهارت های را ایجاد کنیم </value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>به دنبال کورس های بیشتر </value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>تمام کورس ها</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>حریم خصوصی</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>با کلیک نمودن بر روی ثبت لغات با موارد ذیل موافقت میکنید </value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>شرایط و ضوابظ </value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>درست است فهمیدم </value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>پیام </value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>نظر</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>یک ثانیه قبل </value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value>ثانیه قبل </value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>یک دقیقه قبل </value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value>دقیقه قبل </value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value>ساعت قبل</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>دیروز</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value>روز قبل </value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>یک ماه قبل </value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value>ماه قبل </value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>یک سال قبل </value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value>سال های قبل</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>تخته یاداشت ها </value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>کورس جدید</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>یک یا چند سر صفحه نادرست / گم شده است </value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value> ارزش ارائه دهنده هویت در CSV وجود ندارد </value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>مقدار یک یا چند فیلد نمایه سفارشی برای یک یا چند کاربر نا معتبر است </value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>برای یک یا چند کار بر(ها) گم شده است. واردات انجام نشد </value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>ارزش </value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>کورس پیدا شد </value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>کورس ها تکمیل شد </value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>کورس</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>کورس ها </value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>برای انجام موفقانه یک کورس {0} پیشنهاد شده توسط{1} با امتیاز{2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>شما به دور جدید کورس اضافه شده اید </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value> شما توسط مدیر به کورس اضافه شده اید </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>لطفا برای کورس معتبر جستجو نمایید </value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>گواهینامه</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>تمام درس های قبلی و ارزیابی های غیر درجه بندی شده یا بدون نمره را تکمیل کنید تا قفل ارزیابی درجه بندی شده یا نمره دار باز شود</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>ارزیابی درجه بندی شده یا نمره دار قفل شد</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>با کلیک نمودن روی شروع ، موافقت میکنید که در جریان ارزیابی درجه بندی شده  از هیچ کمک خارجی استفاده نکنید </value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>گواهینامه تکمیل کورس در مورد امتیاز دهی یا نمره دادن </value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value> فیصدی % و بالاتر </value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>این ارزیابی در جه بندی شده یاد گیری کلی شما را از این کورس ازمایش میکند </value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>ارزیابی درجه بندی شده یا نمره دار را شروع نمایید </value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>مشاهده گواهینمامه </value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>شما دریافت میکنید </value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>فقط شما اجازه دارید </value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>تلاش برای وظیفه درج بندی شده (نمره دار) </value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>ارزیابی درجه بندی نا شده موجود نیست </value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>پیشنهاد شده توسط {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>در{0} با نمره {1}% </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>در {0} </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>به حیث یک مدیر مشاهد نمایید </value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>به حیث یک آموزنده مشاهده نمایید </value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>هیچ اعلانی برای شما وجود ندارد</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>باز گشت به کورس </value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>کورس های تکمیل شده </value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>عدم اطلاع رسانی </value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>اطلاع </value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(اختیاری) </value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>در بارگیری درس موفق نشد </value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value> محاسبه نمرات </value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>آماده اشتراک در ارزیابی درجه بندی شده</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>یادگیری عمومی خود را آزمایش کیند و بعد از تکمیل موافقت آمیز گواهینامه خود را بدست بیآورید</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>نتیجه </value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>شما امتیاز دارید </value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>برای کورس ها و دروس جستجو نمایید </value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>نتایچ جستجو </value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>آغاز تست</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>آماده اشتراک در ارزیابی درجه بندی ناشده </value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>دانش خود را در مورد آنچه آموخته اید تجدید نمایید </value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>خوش آمدید به </value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>ارزیابی نمره دار </value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>تمرین </value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>آپدیت نمودن پروفایل  ا موفق بود</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>تجدید پروفایل </value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>موفقانه تجدید شد </value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>پیام بگذارید </value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>اولین کسی باشید که پیام میگذارید </value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>کورس پیدا نشد </value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>ثبت نام برای کورس های از </value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>جستجو بدون نتیجه </value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>ما نتوانستیم شما آنچه دنبال آن بودید را پیدا کنیم. سعی کنید کلمه کلیدی دیگری را انتخاب کنید.</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>کتابخانه کورس خالی است. جهت معلومات مزید با مدیر کورس ارتباط بیگیرید</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>پروفایل یا مشخصات خود را تکمیل نمایید</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>هیچ اطلاعیه برای شما وجود ندارد </value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>بدون اطلاعیه </value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>با کلیک نمودن انجام شما با موارد ذیل موافق استید </value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>شروع نمایید </value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>{{0}} سوالات</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt; این ارزیابی به سرتفکیت تکمیل کورس کمک خواهد کرد {{0}}% فیصد یا بالاتر &lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>شما به حد اکثر تلاش مجاز برای ارزیابی درجه بندی شده رسیده اید </value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>نظریات </value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>یک اشتباه غیر منتظره رخ داده است </value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>صفحه تانرا تازه کنید یا لطفا بعدا دوباره امتحان کنید </value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>فیلد مورد نیاز </value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>ما کورس مورد نظر شما را پیدا نکردیم دوباره کوشش نماید آنرا پیدا کنید </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>برای شروع، تنظیم ثبت دادهای خود را روی بالا تنظیم کنید </value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>جستجو ناکام شد</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>با کلیک نمودن به روی شروعف با موارد زیر موافقه میکنید </value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>بزرگنمایی </value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>برگردید و صفحه را ریفریش نماید </value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>روی نماد آیکن خورد کلیک نمایید </value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>صفحه برگه </value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>حالت ذخیره احصایه داده ها</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>اصلی</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>کوچک نمایی </value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>درس ها</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>نتیجه </value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>به منظور قفل کردن ارزیابی بدون نمره تمام درس های قبلی را تکمیل نماید </value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>آیا مطمئن استید </value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>اشتباه در خواندن/تجزیه داده ها. لطفا چک نماید که داده ها در قالب رشته درست استند</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>اشتباه در اعتبار سنجی داده ها در ردیف ها </value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>شما اجازه دسترسی به این داده ها را ندارید. لطفا برای دسترسی با ادمین یا مدیر خود تماس بیگیرید </value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>بالا ترین امتیاز شما است :{{0}}%</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>بالا ترین امتیاز شما است :{{0}}%. معیار های قبولی برای ارزیابی درجه بندی شده است {{1}}%.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>شما در یک کورس نو اضافه شده اید {{0}}.</value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>شما توسط مدیر اداری در کورس اضافه شده اید {{0}}.</value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value> &lt;b&gt; شما می توانید این ارزیابی درجه بندی شده را با نمره دادن به تصویب بر {{0}}% یا بالاتر &lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>آموزش کلی خود را امتحان نمایید </value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>کود مملکت </value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>تمام درس های قبلی را تکمیل نماید تا این درس باز شود</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>این درس قفل شد </value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>این ارزیابی غیر درجه بندی شده قفل شده است </value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>متآسفم به نظر میرسد مشکلی پیش آمده است </value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>کوشش کنید صفحه ریفریش کنید یا بعد از مدتی امتحان کنید </value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>بازخوانی یا تازه کردن </value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>درس را مشاهده کنید و پس از اتمام به اینجا بر گردید </value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>درس در یک صفحه جدید باز خواهد شد </value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>درس را مشاهده کنید </value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>این درس را نمیتوان نادیده گرفت </value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>چرخاندن</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>تصدیق میگردد که{0} کورس {1} ارائه شده توسط{2} در {3} را موفقانه به پایان رسانیده است </value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>تصدیق میگردد که{0} کورس {1} ارائه شده توسط{2} در {3} را با امتیاز {4}% موفقانه به پایان رسانیده است </value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>همه بروز رسانی ها به موفقیت ثبت یا ذخیره شد </value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>قابل اجرا نیست </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>گواهینامه های دریافت شده </value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>کورس های تکمیل شده </value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>کورس امروز تکمیل گردید</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>بیایید امروز چند مهارت ایجاد کنیم </value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>پیشرفت من </value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>کورس </value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value> مسیر یادگیری </value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>میسر های یادگیری </value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>اختیاری </value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>توصیه میشود </value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>لازمی</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>بازدید کنید {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>تغیر زبان </value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>گزینه های زبان کشویی </value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>فیدبک درباره کورس ارایه کنید</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value> توسط کش کردن عکس را در قاب تنظیم نماید </value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>بستن و خروج</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>متاسفم، شما ارزیابی درجه بندی شده را سپری ننمودید </value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>حد اقل معیار های قبولی {{0}}%.</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>آفرین ! شما ارزیابی درجه بندی شده را سپری نمودید</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>گواهینامه را دانلود نمایید </value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>برگردید به کورس </value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>کورس را دوباره بیگیرید </value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>انجام شد </value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>ایمیل : {{0} }</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>شماره تماس: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>تصدیق  {0}میگردد اینکه مسیر یادگیری ارائه شده تکمیل گریده {1} توسط {2} بر {3}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>دانلود </value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>سرتفکیت مسیر یادگیری </value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>مشاهده نماید و یا سرتفکیت تانرا دانلود نماید </value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>شما میتوانید مشاهده نماید/یا سرتفکیت تانرا دانلود نماید وقتی تمام کورس را به اتمام رسانیدید </value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>انتر نت وصل نیست </value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>شما وصل نیستید به نظر میرسد اتصال انترنتی وجود ندارد، بیایید شما را دوباره آنلاین نماییم </value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>کیبل شبکه ، مودم یا روتر خود را چک نمایید </value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>اتصال مجدد به شبکه بی سیم شما </value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>کوشش کردن:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>اپدیت </value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>مخاطب </value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>پاسخ توضیح </value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>سوال چند گزینه ای </value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>جواب (های) درست را انتخاب نمایید </value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>جواب درست را انتخاب نمایید </value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>سواب تک گزینه ای </value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>یک ساعت قبل </value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>بازخوانی یا تازه کردن صفحه انجام نشد </value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>لطفا بعد از مدتی صفحه را بازخوانی یا تازه نماید </value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>نسخه تجدید  شده برنامه موجود است </value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>تآیید </value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>جستجو </value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>سرتفکیت کورس </value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>سرتفکیت های کورس ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>سرتفکیت های من ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>سرتفکیت های مسیر یادگیری </value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>مشاهده سرتفکیت ها </value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>لطفا تا زمانی که تولید سرتفکیت در حال انجمام است صبر کنید . اگر بیشتر طول کشید آن را از بخش گواهینمامه یا سرتفکیت دانلود نماید </value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>گواهینامه یا سرتفکیت شما تولید شد </value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>گواهینامه قابل دسترس نیست </value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>ادامه مطلب </value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>دانلود نشد </value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>اندازه فایل درس بیشتر از حداکثر قابل دانلود میباشد </value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>قادر به دانلود نمودن فایل درخواست شده نیست </value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>موفقانه دانلود شد </value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>درس به منظور مشاهده آفلاین موفقانه دانلود شد</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>کورس موفقانه به منظور مشاهده آفلاین دانلود شد </value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>دانلود PDF</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>آفلاین منحصر به فرد </value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>رمز</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>وارد حالت تمام صفحه شوید </value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>خارج از حالت تمام صفحه شوید</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>ثبت برای آفلاین </value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>تعداد کمی از مطالب دانلود شده حذف شده است </value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>محتوای دانلود شده حذف شده است </value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>تعداد کمی از محتوای دانلود شده شما توسط کاربر دیگری برای استفاده از فضا حذف شده است. موارد حذف شده را در بخش «اخیراً حذف شده» در دانلودها مرور کنید.</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>رد </value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>محتوای یا مطالب دانلود حذف شد </value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>دانلود </value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>دیگر محتوای دانلود شده ای وجود ندارد</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>این پایان بخش دانلود شده است. هیچ دوره دیگری برای مشاهده بیشتر وجود ندارد.</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>به قسمت دانلودها بروید</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>{{0}} از {{1}} درس هنوز دانلود نشده است</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>اخیراً حذف شده است</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>بعدا به من یادآوری کن</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>مرور</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>یکی بساز</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>اعتبار حساب محلی</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>بعد </value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>بدون حساب </value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>ورود به </value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>برای ورود به Microsoft Community Training از اعتبارنامه های ورود به حساب محلی خود استفاده کنید</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>حساب کار بری ایجاد نمایید </value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>نام کار بری </value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>رمز عبور را وارد کنید </value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>رمز عبور را فراموش کرده اید </value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>رمز عبوری را ایجاد نمایید </value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>رمز عبوری را که می خواهید با حساب خود استفاده کنید وارد کنید</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>این را دیگر نشان نده</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>رمز عبور را نشان دهید </value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>در سیستم بمانید </value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>وارد سیستم بمانید تا دفعه بعد مجبور نباشید دوباره وارد سیستم شوید.</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>رمز عبور را تایید کنید</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>قفل شده است </value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>این حساب قفل شده است، لطفاً بعداً دوباره امتحان کنید</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>لطفا اعتبارنامه معتبر وارد کنید</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>پسوردهای وارد شده مطابقت نداشتند</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>درس {{0}} از کورس {{1}} توسط کاربر دیگری برای استفاده از فضا حذف شده است.</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>جا های خالی را پر نمایید </value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>درست و نادرست </value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>پاسخ را در فیلد(های) متن مربوطه تایپ کنید.</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>جواب تانرا اینجا تایپ نمایید </value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>رمز یا پسورد تانرا تغیر دهید </value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>رمز عبور ارائه شده توسط ادمین خود را به اولویت و نیاز خود تغییر دهید</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>لطفا فیلدهای الزامی را پر کنید</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>پسورد یا رمز جدید </value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>پسورد یا رمز قبلی </value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>دوباره پسورد یا رمز دادن </value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>رمز عبور باید حداقل چهار کاراکترداشته باشد</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>بعد </value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>شما هیچ کورسی ندارید </value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>برای افزودن دوره ها بروید به </value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>تمام صفحه </value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>بازگشت </value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>فرو ریخت </value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>تصویر کورس </value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>توسعه دادن </value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>فیدبگ</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>قفل </value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>{{0}} از {{1}} دوره تکمیل شده است</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>امتحان قفل شده است </value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>نواقص لست اتصالات شبکه</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>{{0}} تصویر پروفایل </value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>گزینه امتحان </value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>بزرگنمایی </value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>ارزیابی </value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>تصویر شکسته </value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>لوگو گواهینامه یا سرتفکیت </value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>تکمیل شد</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>مورد {{0}} از {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>لیست قوانین شروع آزمون </value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>این فیلد با فیلد نمایه {{0}} مرتبط است</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>برای ورود به سیستم از اطلاعات کاربری حساب کاربری محلی خود استفاده کنید</value>
+  </data>
+  <data name="PreviousAnnouncements" xml:space="preserve">
+    <value>اطلاعیه های قبلی</value>
+  </data>
+  <data name="PreviousNotifications" xml:space="preserve">
+    <value>اطلاعیه های قبلی</value>
+  </data>
+  <data name="SearchInfo" xml:space="preserve">
+    <value>لطفا یک متن وارد کنید</value>
+  </data>
+  <data name="UnreadAnnouncements" xml:space="preserve">
+    <value>اطلاعیه های خوانده نشده</value>
+  </data>
+  <data name="UnreadNotifications" xml:space="preserve">
+    <value>اعلان های خوانده نشده</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>در حال حاضر تنظیم شده است</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>زبان</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>برنامه در حال حاضر تنظیم شده است </value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>برای تغییر آن به زبان دلخواه خود یکی از موارد زیر را انتخاب کنید</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>خوب </value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>به پشتیبانی مشتری ما وصل شوید</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>اشتباه وضعیت ارائه دهنده هویت</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>به نظر می رسد مشکلی در وضعیت ارائه دهنده هویت وجود دارد. لطفا با مدیر سیستم خود تماس بگیرید.</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>بازگشت به صفحه اصلی</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="CompletedLearningPaths" xml:space="preserve">
+    <value>مسیرهای آموزشی تکمیل شده</value>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>لطفاً حداقل یک مقدار  وابسته برای همه فیلدهای جدید ارائه دهید</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>این ویژگی فقط در سطح {{0}} قابل تغییر است.</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+  <data name="CheckNetworkConnection" xml:space="preserve">
+    <value>برای شروع این ارزیابی، باید به اینترنت وصل باشید. لطفاً پس از یک اتصال موفق، دوباره سعی کنید</value>
+  </data>
+  <data name="NoNetwork" xml:space="preserve">
+    <value>بدون شبکه </value>
+  </data>
+  <data name="Study Buddy" xml:space="preserve">
+    <value>همکار مطالعه</value>
+  </data>
+  <data name="StudyBuddyBotWelcomeText" xml:space="preserve">
+    <value>سلام ! من همکار مطالعه شما هستم. من اینجا هستم تا به شما همکاری کنم. میشه بگوید برایتان چی کارکنم </value>
+  </data>
+  <data name="StudyBuddyDefaultOption" xml:space="preserve">
+    <value>اووه ! فکر میکنم شما هیچ گزینه انتخاب نکردین. لطف نمون یک گزینه انتخاب کنید تا به قدم بعدی بروید.</value>
+  </data>
+  <data name="StudyBuddyGreeting" xml:space="preserve">
+    <value>سلام میشه بگوید چی کمک کنم</value>
+  </data>
+  <data name="StudyBuddyInternalError" xml:space="preserve">
+    <value>اوووه! درست انجام نشد. میشه پسانتر تکرارکنید.</value>
+  </data>
+  <data name="LessonDownloadedTitle" xml:space="preserve">
+    <value>درس ذخیره شد تا پسان بیدون انترنیت دیده شود</value>
+  </data>
+  <data name="SaveCourseForOffline" xml:space="preserve">
+    <value>کورس را ذخیره کنید تا بیدون انترنت دسترس باشد</value>
+  </data>
+  <data name="AssessYourself" xml:space="preserve">
+    <value>خودتان ارزیابی کنید</value>
+  </data>
+  <data name="AssessYourselfError" xml:space="preserve">
+    <value>ببخشد من نتانستم سوالهای برای این درس بسازم</value>
+  </data>
+  <data name="HowManyQuestionsRight" xml:space="preserve">
+    <value>چند سوال درست جواب دادید؟</value>
+  </data>
+  <data name="AskAQuestion" xml:space="preserve">
+    <value>سوال کنید</value>
+  </data>
+  <data name="TheAnswersAre" xml:space="preserve">
+    <value>جوابها  :</value>
+  </data>
+</root>

@@ -1,0 +1,59 @@
+﻿@using System.Web;
+<script>
+    var resource_OneSecondAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.OneSecondAgo))";
+    var resource_SecondsAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.SecondsAgo))";
+    var resource_MinuteAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.MinuteAgo))";
+    var resource_MinutesAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.MinutesAgo))";
+    var resource_AnHourAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.AnHourAgo))";
+    var resource_HoursAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.HoursAgo))";
+    var resource_Yesterday = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.Yesterday))";
+    var resource_DaysAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.DaysAgo))";
+    var resource_OneMonthAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.OneMonthAgo))";
+    var resource_MonthsAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.MonthsAgo))";
+    var resource_OneYearAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.OneYearAgo))";
+    var resource_YearsAgo = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.YearsAgo))";
+    var notification_Message1 = "@LocResources.GlobalResource.NotificationMessage1";
+    var notification_Message2 = "@LocResources.GlobalResource.NotificationMessage2";
+    var loc_notification_Message1 = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.NotificationMessage1))";
+    var loc_notification_Message2 = "@Html.Raw(HttpUtility.JavaScriptStringEncode(LocResources.GenericResource.NotificationMessage2))";
+
+    function formatElapsedTime(fromDate) {
+
+        fromDate = new Date(fromDate.replace("AM", " AM").replace("PM", " PM") + " UTC");
+        var second = 1;
+        var minute = 60 * second;
+        var hour = 60 * minute;
+        var day = 24 * hour;
+        var month = 30 * day;
+
+        var delta = (new Date() - fromDate) / 1000;
+
+        if (delta < 1 * minute) {
+            return delta == 1 ? resource_OneSecondAgo : Math.floor(delta) + resource_SecondsAgo;
+        }
+        if (delta < 2 * minute) {
+            return resource_MinuteAgo;
+        }
+        if (delta < 45 * minute) {
+            return Math.floor(delta / minute) + resource_MinutesAgo;
+        }
+        if (delta < 90 * minute) {
+            return resource_AnHourAgo;
+        }
+        if (delta < 24 * hour) {
+            return Math.floor(delta / hour) + resource_HoursAgo;
+        }
+        if (delta < 48 * hour) {
+            return resource_Yesterday;
+        }
+        if (delta < 30 * day) {
+            return Math.floor(delta / day) + resource_DaysAgo;
+        }
+        if (delta < 12 * month) {
+            var months = Math.floor((delta / day) / 30);
+            return months <= 1 ? resource_OneMonthAgo : months + resource_MonthsAgo;
+        }
+        var years = Math.floor((delta / day) / 365);
+        return years <= 1 ? resource_OneYearAgo : years + resource_YearsAgo;
+    }
+</script>

@@ -1,0 +1,7 @@
+exceptions
+| where timestamp >= ago(2d) 
+| where customDimensions["ApplicationName"] == "devsangam" or customDimensions["ApplicationName"] == "projectsangam2" or customDimensions["ApplicationName"] == "testsangam" or customDimensions["ApplicationName"] == "sangamstaging" or customDimensions["ApplicationName"] == "sangamproduction" or customDimensions["ApplicationName"] == "agoyasangamtest" or customDimensions["ApplicationName"] contains "demoenv"
+| summarize count(problemId) by Deployment=tostring(customDimensions["ApplicationName"]), Exception=tostring(split(problemId,":")[0]), Tags=tostring(customDimensions["Tags"]), Severity=toint(customDimensions["Severity"])
+| order by count_problemId desc nulls last 
+| summarize Counts=sum(count_problemId), Deployments=makelist(Deployment) by Exception, Tags, Severity
+| order by Severity asc nulls last, Counts desc nulls last

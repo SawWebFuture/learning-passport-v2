@@ -1,0 +1,194 @@
+.minimizable-web-chat {
+    z-index: 100;
+  }
+  
+  .minimizable-web-chat > button.maximize {
+    background-color: #39C;
+    border-radius: 50%;
+    border: 2px solid #39C;
+    bottom: 100px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+    color: White;
+    font-size: 30px;
+    height: 64px;
+    outline: 0;
+    padding: 15px;
+    position: fixed;
+    right: 20px;
+    width: 64px;
+  }
+
+  @media screen and (min-device-width: 1024px) and (max-width: 340px) {
+    .minimizable-web-chat > button.maximize {
+      width : 16px;
+      height : 16px;
+      display : flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .minimizable-web-chat > button.maximize > .ms-Icon{
+      font-size: 16px;
+    }
+  }
+  
+  .minimizable-web-chat > button.maximize > .red-dot {
+    color: #EF0000;
+    font-size: 14px;
+    position: absolute;
+    right: 12px;
+    top: 12px;
+  }
+  
+  .minimizable-web-chat > button.maximize:focus:not(:active),
+  .minimizable-web-chat > button.maximize:hover:not(:active) {
+    background-color: #069;
+    border-color: #069;
+  }
+  
+  .minimizable-web-chat > button.maximize:active {
+    background-color: White;
+    color: #39C;
+  }
+  
+  .minimizable-web-chat > .chat-box {
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border: 4px solid #39C;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    min-width: 320px;
+    position: fixed;
+    top: 20px;
+    width: 30%;
+  }
+
+  @media screen and (min-device-width: 1024px) and (max-width: 340px) {
+    .minimizable-web-chat > .chat-box {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+    }
+  }
+  
+  .minimizable-web-chat > .chat-box.hide {
+    display: none;
+  }
+  
+  .minimizable-web-chat > .chat-box.left {
+    left: 20px;
+  }
+  
+  .minimizable-web-chat > .chat-box.right {
+    right: 20px;
+  }
+  
+  .minimizable-web-chat > .chat-box > header {
+    background-color: #39C;
+    height: 40px;
+    display: flex;
+  }
+  
+  .minimizable-web-chat > .chat-box > header > .filler {
+    flex: 0 10000 100%;
+    color: white;
+    align-items: center;
+    display: flex;
+    padding-left: 25px;
+    margin: auto;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+  }
+  
+  .minimizable-web-chat > .chat-box > header > button {
+    width: 40px;
+    height: 40px;
+    background-color: Transparent;
+    border: 0;
+    color: White;
+    outline: 0;
+  }
+  
+  .minimizable-web-chat > .chat-box > header > button:focus:not(:active),
+  .minimizable-web-chat > .chat-box > header > button:hover:not(:active) {
+    color: rgba(255, 255, 255, .6);
+  }
+  
+  .minimizable-web-chat > .chat-box > header > button:focus:active {
+    color: rgba(255, 255, 255, .4);
+  }
+  
+  .minimizable-web-chat > .chat-box > .react-web-chat {
+    flex: 1;
+  }
+  
+  .web-chat {
+    overflow: hidden;
+  }
+  
+  .connect-spinner {
+    display: flex;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .connect-spinner > .content {
+    margin: auto;
+  }
+  
+  .connect-spinner > .content > .icon {
+    font-size: 64px;
+  }
+
+  .react-chatbot-kit-chat-container {
+
+    position: static !important;
+    width: 100% !important;
+    height: 100% !important;
+    bottom: 20px !important;
+    border-radius: 0.2em;
+    box-shadow: 1px 1px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+
+  .react-chatbot-kit-chat-bot-message{
+    margin-left: 10px !important;
+    color: black !important;
+    background: rgb(161 195 240 / 25%) !important;
+  }
+  
+.react-chatbot-kit-chat-bot-message-container {
+    margin-left: -5px !important;
+    padding: 1em 0;
+    height: auto;
+    width: 65%;
+    border-radius: 5px;
+    margin: 2em 1em;
+    overflow: auto;
+}
+  
+.react-chatbot-kit-chat-inner-container {
+    height: 100% !important;
+}
+
+.react-chatbot-kit-chat-message-container {
+    height: 100% !important;
+    white-space: pre-line;
+}
+
+.react-chatbot-kit-chat-header {
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+    display: none !important;
+}
+
+.react-chatbot-kit-chat-bot-avatar-container {
+    display: none !important;
+}
+
+

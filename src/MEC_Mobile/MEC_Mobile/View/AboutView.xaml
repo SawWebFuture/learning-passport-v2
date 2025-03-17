@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+             xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+             x:Class="MEC_Mobile.View.AboutView"
+             Title="{resources:Translate AboutTitle}">
+    <ContentPage.Content>
+        <Grid RowSpacing="0" VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <ListView  Grid.Row="0"
+                    x:Name="listView"
+                    CachingStrategy="RecycleElement"
+                    SeparatorVisibility="Default" 
+                    SeparatorColor="{x:Static common:ColorConstants.MenuSeparatorColor}"
+                    HasUnevenRows="True">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout Padding="15" Orientation="Horizontal"
+                                         AutomationProperties.Name="{Binding Title}"
+                                         AutomationProperties.HelpText="{resources:AccessibilityTranslate ButtonRole}">
+                                <Label Text="{Binding Title}"
+                                    TextColor="{StaticResource MenuTextColor}"
+                                    VerticalTextAlignment="Center"   
+                                    FontSize="Medium"
+                                    VerticalOptions="FillAndExpand" 
+                                    HorizontalOptions="StartAndExpand"/>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <Label x:Name="VersionLabel" 
+                   Grid.Row="1" 
+                   Margin="10" 
+                   TextColor="{StaticResource CourseCategoryTextColor}" 
+                   HorizontalOptions="CenterAndExpand"
+                   FontSize="Small">
+            </Label>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

@@ -1,0 +1,305 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "location": {
+            "type": "string",
+            "metadata": {
+                "description": "Resource location."
+            }
+        },
+        "webSiteName": {
+            "type": "string"
+        },
+        "webAppDomainName": {
+            "type": "string"
+        },
+        "storageDomainName": {
+            "type": "string"
+        },
+        "frontDoorDomainName": {
+            "type": "string",
+            "defaultValue": "[concat(parameters('webSiteName'), '.azurefd.net')]"
+        },
+        "frontDoorWAFName": {
+            "type": "string",
+            "defaultValue": "[take(concat('waf', take(toLower(replace(parameters('webSiteName'), '-', '')), 16), uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid())), 24)]"
+        },
+        "frontDoorEndpointName": {
+            "type": "string",
+            "defaultValue": "[concat(parameters('webSiteName'), '-frontDoorEndpoint')]"
+        },
+        "healthProbeSettingsName": {
+            "type": "string",
+            "defaultValue": "[concat(parameters('webSiteName'), '-healthProbeSettings')]"
+        },
+        "loadBalancingSettingsName": {
+            "type": "string",
+            "defaultValue": "[concat(parameters('webSiteName'), '-loadBalancingSettings')]"
+        },
+        "rulesEngineName": {
+            "type": "string",
+            "defaultValue": "[concat(parameters('webSiteName'), '-rulesEngine')]"
+        },
+        "webAppBackendPoolName": {
+            "type": "string",
+            "defaultValue": "WebAppPool"
+        },
+        "storageBackendPoolName": {
+            "type": "string",
+            "defaultValue": "StoragePool"
+        },
+        "httpsRedirectRuleName": {
+            "type": "string",
+            "defaultValue": "HttpsRedirect"
+        },
+        "storageRedirectRuleName": {
+            "type": "string",
+            "defaultValue": "StorageRedirect"
+        },
+        "disableApiCacheRedirectRuleName": {
+            "type": "string",
+            "defaultValue": "DisableApiCacheRedirect"
+        }
+    },
+    "resources": [
+        {
+            "apiVersion": "2020-11-01",
+            "name": "[parameters('frontDoorWAFName')]",
+            "type": "Microsoft.Network/FrontDoorWebApplicationFirewallPolicies",
+            "location": "[parameters('location')]",
+            "properties": {
+                "policySettings": {
+                    "mode": "Detection",
+                    "customBlockResponseStatusCode": 403
+                },
+                "managedRules": {
+                    "managedRuleSets": [
+                        {
+                            "ruleSetType": "DefaultRuleSet",
+                            "ruleSetVersion": "1.0"
+                        },
+                        {
+                            "ruleSetType": "Microsoft_BotManagerRuleSet",
+                            "ruleSetVersion": "1.0"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "apiVersion": "2020-05-01",
+            "name": "[parameters('webSiteName')]",
+            "type": "Microsoft.Network/frontDoors",
+            "location": "[parameters('location')]",
+            "dependsOn": [
+                "[resourceId('Microsoft.Network/FrontDoorWebApplicationFirewallPolicies', parameters('frontDoorWAFName'))]"
+            ],
+            "properties": {
+                "friendlyName": "[parameters('webSiteName')]",
+                "routingRules": [
+                    {
+                        "name": "[parameters('webSiteName')]",
+                        "properties": {
+                            "frontendEndpoints": [
+                                {
+                                    "id": "[resourceId('Microsoft.Network/frontDoors/frontendEndpoints', parameters('webSiteName'), parameters('frontDoorEndpointName'))]"
+                                }
+                            ],
+                            "acceptedProtocols": [
+                                "Http",
+                                "Https"
+                            ],
+                            "patternsToMatch": [
+                                "/*",
+                                "/storage/*"
+                            ],
+                            "routeConfiguration": {
+                                "@odata.type": "#Microsoft.Azure.FrontDoor.Models.FrontdoorForwardingConfiguration",
+                                "forwardingProtocol": "HttpsOnly",
+                                "cacheConfiguration": {
+                                    "queryParameterStripDirective": "StripNone",
+                                    "dynamicCompression": "Enabled"
+                                },
+                                "backendPool": {
+                                    "id": "[resourceId('Microsoft.Network/frontDoors/backendPools', parameters('webSiteName'), parameters('webAppBackendPoolName'))]"
+                                }
+                            }
+                        }
+                    }
+                ],
+                "loadBalancingSettings": [
+                    {
+                        "name": "[parameters('loadBalancingSettingsName')]",
+                        "properties": {
+                            "sampleSize": 4,
+                            "successfulSamplesRequired": 2
+                        }
+                    }
+                ],
+                "healthProbeSettings": [
+                    {
+                        "name": "[parameters('healthProbeSettingsName')]",
+                        "properties": {
+                            "intervalInSeconds": 30,
+                            "path": "/",
+                            "enabledState": "Disabled"
+                        }
+                    }
+                ],
+                "backendPools": [
+                    {
+                        "name": "[parameters('webAppBackendPoolName')]",
+                        "properties": {
+                            "backends": [
+                                {
+                                    "address": "[parameters('webAppDomainName')]",
+                                    "httpPort": 80,
+                                    "httpsPort": 443,
+                                    "priority": 1,
+                                    "weight": 50,
+                                    "backendHostHeader": "[parameters('webAppDomainName')]"
+                                }
+                            ],
+                            "healthProbeSettings": {
+                                "id": "[resourceId('Microsoft.Network/frontDoors/healthProbeSettings', parameters('webSiteName'), parameters('healthProbeSettingsName'))]"
+                            },
+                            "loadBalancingSettings": {
+                                "id": "[resourceId('Microsoft.Network/frontDoors/loadBalancingSettings', parameters('webSiteName'), parameters('loadBalancingSettingsName'))]"
+                            }
+                        }
+                    },
+                    {
+                        "name": "[parameters('storageBackendPoolName')]",
+                        "properties": {
+                            "backends": [
+                                {
+                                    "address": "[parameters('storageDomainName')]",
+                                    "httpPort": 80,
+                                    "httpsPort": 443,
+                                    "priority": 1,
+                                    "weight": 50,
+                                    "backendHostHeader": "[parameters('storageDomainName')]"
+                                }
+                            ],
+                            "healthProbeSettings": {
+                                "id": "[resourceId('Microsoft.Network/frontDoors/healthProbeSettings', parameters('webSiteName'), parameters('healthProbeSettingsName'))]"
+                            },
+                            "loadBalancingSettings": {
+                                "id": "[resourceId('Microsoft.Network/frontDoors/loadBalancingSettings', parameters('webSiteName'), parameters('loadBalancingSettingsName'))]"
+                            }
+                        }
+                    }
+                ],
+                "frontendEndpoints": [
+                    {
+                        "name": "[parameters('frontDoorEndpointName')]",
+                        "properties": {
+                            "hostName": "[parameters('frontDoorDomainName')]",
+                            "sessionAffinityEnabledState": "Disabled",
+                            "webApplicationFirewallPolicyLink": {
+                                "id": "[resourceId('Microsoft.Network/FrontDoorWebApplicationFirewallPolicies', parameters('frontDoorWAFName'))]"
+                            }
+                        }
+                    }
+                ],
+                "backendPoolsSettings": {
+                    "sendRecvTimeoutSeconds": 240
+                }
+            },
+            "resources": [
+                {
+                    "apiVersion": "2020-05-01",
+                    "name": "[parameters('rulesEngineName')]",
+                    "type": "rulesEngines",
+                    "dependsOn": [
+                        "[resourceId('Microsoft.Network/frontDoors', parameters('webSiteName'))]"
+                    ],
+                    "properties": {
+                        "rules": [
+                            {
+                                "name": "[parameters('httpsRedirectRuleName')]",
+                                "priority": 0,
+                                "action": {
+                                    "routeConfigurationOverride": {
+                                        "@odata.type": "#Microsoft.Azure.FrontDoor.Models.FrontdoorRedirectConfiguration",
+                                        "redirectProtocol": "HttpsOnly",
+                                        "redirectType": "Moved"
+                                    }
+                                },
+                                "matchConditions": [
+                                    {
+                                        "rulesEngineMatchVariable": "RequestScheme",
+                                        "rulesEngineOperator": "Equal",
+                                        "negateCondition": true,
+                                        "rulesEngineMatchValue": [
+                                            "HTTPS"
+                                        ]
+                                    }
+                                ],
+                                "matchProcessingBehavior": "Stop"
+                            },
+                            {
+                                "name": "[parameters('disableApiCacheRedirectRuleName')]",
+                                "priority": 1,
+                                "action": {
+                                    "routeConfigurationOverride": {
+                                        "@odata.type": "#Microsoft.Azure.FrontDoor.Models.FrontdoorForwardingConfiguration",
+                                        "forwardingProtocol": "HttpsOnly",
+                                        "backendPool": {
+                                            "id": "[resourceId('Microsoft.Network/frontDoors/backendPools', parameters('webSiteName'), parameters('webAppBackendPoolName'))]"
+                                        }
+                                    }
+                                },
+                                "matchConditions": [
+                                    {
+                                        "rulesEngineMatchVariable": "RequestPath",
+                                        "rulesEngineOperator": "BeginsWith",
+                                        "rulesEngineMatchValue": [
+                                            "api/"
+                                        ],
+                                        "transforms": [
+                                            "Lowercase"
+                                        ]
+                                    }
+                                ],
+                                "matchProcessingBehavior": "Stop"
+                            },
+                            {
+                                "name": "[parameters('storageRedirectRuleName')]",
+                                "priority": 2,
+                                "action": {
+                                    "routeConfigurationOverride": {
+                                        "@odata.type": "#Microsoft.Azure.FrontDoor.Models.FrontdoorForwardingConfiguration",
+                                        "forwardingProtocol": "HttpsOnly",
+                                        "customForwardingPath": "/",
+                                        "backendPool": {
+                                            "id": "[resourceId('Microsoft.Network/frontDoors/backendPools', parameters('webSiteName'), parameters('storageBackendPoolName'))]"
+                                        },
+                                        "cacheConfiguration": {
+                                            "dynamicCompression": "Enabled",
+                                            "queryParameterStripDirective": "StripNone"
+                                        }
+                                    }
+                                },
+                                "matchConditions": [
+                                    {
+                                        "rulesEngineMatchVariable": "RequestPath",
+                                        "rulesEngineOperator": "BeginsWith",
+                                        "rulesEngineMatchValue": [
+                                            "storage/"
+                                        ],
+                                        "transforms": [
+                                            "Lowercase"
+                                        ]
+                                    }
+                                ],
+                                "matchProcessingBehavior": "Stop"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

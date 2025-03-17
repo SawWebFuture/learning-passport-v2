@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>knoppie</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Kanselleer</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Maak toe</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>GEDOEN</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-pos</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>Kon nie registreer nie. Maak asseblief seker jy is aangemeld en jou aanmelding in nie verstreke nie. As hierdie fout steeds voortduur, kontak asseblief werfadmins.</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Voornaam</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Geslag</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Huis</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Van</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Foon</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>Profiel kon nie bygewerk word nie! Verskaf asseblief geldige beelde (bmp,jpe,jpg,jpeg,png) vir jou profielprent.</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>Jy is nie aangemeld nie of die sessie het uitgetel. Meld asseblief aan en probeer weer.</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Plasing</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>plasings</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profiel</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>Profiel kon nie bygewerk word nie! Verskaf asseblief geldige toevoere vir alle velde.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>Profiel is suksesvol bygewerk!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Vraag</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>onlangs</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Registreer</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>Meld asseblief aan om lesinhoud te bekyk.</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>antwoord</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Stoor Veranderinge</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>Meld asseblief aan om lesinhoud te bekyk.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Dien in</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>Vertel ons van jouself</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Titel</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>stemme</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>Wat wil jy leer?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>Ongeldige formaat vir magtigingsopskrif</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>skakel</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>Gebruiker bestaan nie</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>Fout het voorgekom terwyl die kursusbesonderhede verkry is.</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>Wat sal gedek wees?</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>Kollegenaam</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>Ingenieurswese/Nie-Ingenieurswese</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>Primêre e-posadres</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>Vul asseblief alle vereiste velde in wat met 'n ster gemerk is. Voer 'Weier' in of 'Nie van toepassing nie' indien nodig.</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>Versoek is ongeldig.</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>Kan nie antwoorde op assessering indien nie</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>Assesseringsantwoorde is suksesvol ingedien</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>Voeg ’n opmerking by</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>Stuur opmerking</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Les</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>Les(se) gevind</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Jou soektog – "{0}" – het nie by enige kursusse of lesse gepas nie.</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>Geïnisieer</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Geen inhoud nie</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>Geen Video-Inhoud nie</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>kursusse gevind</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>Soek</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>My kursusse</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>TAAK-registrasie ID</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>Jaar geslaag</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Wys meer</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>Kies ten minste een kategorie om voort te gaan.</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Kies</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>Kursus-Biblioteek</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> Voltooi</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>BEGIN kursus</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>Hierdie werf word slegs vir demodoeleindes ontwikkel</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>BEGIN</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>My profiel</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>MELD AAN</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>Teken uit</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>Subteks</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;Jy het geen kursusse nie&lt;/h4&gt; &lt;span&gt;Om kursusse by te voeg, gaan na die&lt;/span&gt; &lt;a nref="/Home/Library"&gt;loop-biblioteek&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Gebruikers</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Niegegradeerde assessering</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>Hi!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Opsomming</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>Jou Profiel</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>Registreer Jou Profiel</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Profielbeeld moenie groter as {{0}}MB wees nie.</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>Profielbeeldgrootte moenie ${0}MB oorskry nie.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>Profielfoto</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>E-posadres</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>Laai tans forum</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>kursusinligting</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>Toets</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>Volgende</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Vorige</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>Onbeantwoord!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>Verkeerd</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Jou plasing is ingedien. Let asseblief daarop dat ’n plasing deur ’n administrateur verwyder kan word as dit nie aan plasingskriteria voldoen of nie op inhoud betrekking het nie.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Voeg jou antwoord hier by...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Voer asseblief ’n opmerking in voor jy indien.</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Ongeldige inskrywing!</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>klik om jou antwoord in te dien</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>klik om jou opmerking in te dien</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>Dit lyk asof jy nie al die vrae beantwoord het nie. Is jy seker jy wil die assessering indien?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>van</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>Dit lyk asof jou konsepte nie duidelik is nie</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>Jy kan beter doen</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>Mooi so!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>Jou antwoord</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Korrek</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>Oorgeslaan</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>Wag asseblief</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>Meld asseblief aan om niegegradeerde assessering vir ’n kursus te bekyk!</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>Laai tans assessering</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>Registrasie word vereis om hierdie niegegradeerde assessering te bekyk.</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>Om te registreer, gaan na</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>tuisblad</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>vind jou kursus en registreer.</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>Meld aan om op die plasing kommentaar te lewer...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>Meld aan om op die plasing te antwoord...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>Nog geen plasings vir hierdie gesprek nie! Begin die bespreking deur jou kommentaar hieronder in te voer</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>Antwoord op hierdie gesprekslyn</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>Vlag tans die volgende inhoud</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>Voer jou rede in om hierdie inhoud hieronder te vlag - 'n e-pos sal aan jou administrateur gestuur word en ons sal die kwessie ondersoek</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>tik jou rede om inhoud hier te vlag...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>Verwyder tans die volgende plasing</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>Voer jou rede hieronder in vir die verwydering van die plasing</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>tik jou rede hieronder in vir die verwydering van die plasing</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>Hierdie aksie is onomkeerbaar. As die plasing wat jy skrap enige antwoorde het, sal dit ook geskrap word!</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>kursuswye Forum</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>Begin nuwe gesprekslyn</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>Nog geen gesprekke vir hierdie onderwerp nie! Klik bokant om 'n gesprekslyn by te voeg</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>SORTEER ANTWOORDE VOLGENS</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>antwoord op gesprekslyn</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>Nog geen gesprekke vir hierdie onderwerp nie! Klik aan die linkerkant om 'n gesprekslyn by te voeg</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>tik jou vraagtitel hier in...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>tik jou vraag hier in...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>Kontak</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>Skedule</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>Bykomende inligting</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>Hou vanne</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>antwoorde</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>Nie gekwalifiseer vir sertifikaat nie</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>Onvolledige kursus!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>Voltooi asseblief die kursus om die sertifikaat te ontsluit</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Die lêernaamuitbreiding word nie ondersteun nie! Ons ondersteun tans die oplaai van die volgende lêernaamuitbreidings as miniprentbeelde – jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--kies--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>E-Posadres</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>Telefoonnommer</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>Kontak</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>ONTDEk&lt;br/&gt; MEER kursusse</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>Vind kursusse</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>Kom ons bou vandag 'n bietjie vaardighede!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>Op soek na nog kursusse?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Alle kursusse</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Privaatheid</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>Deur Stoor Veranderinge te klik, stem jy in tot die volgende</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>Terme en Voorwaardes</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>Ok, Het dit</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Boodskap</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Kommentaar</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>een sekonde gelede</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> sekondes gelede</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>1 minuut gelede</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> minute gelede</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> ure gelede</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>gister</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> dae gelede</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>een maand gelede</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> maande gelede</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>een jaar gelede</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> jare gelede</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>Kennisgewingbord</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Nuwe kursus</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Een of meer koptekste is verkeerd/ontbreek.</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>Waarde van Identiteitverskaffer ontbreek in CSV</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>Die waardes van een of meer pasmaakprofielvelde is ongeldig vir een of meer gebruikers.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> ontbreek vir een of meer gebruiker(s). Invoer het misluk.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Die waarde van </value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>kursus Gevind</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>kursusse Voltooi</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Kursus</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Kursusse</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Jy is by ’n nuwe kursus bygevoeg </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Jy is deur administrateur by kursus gevoeg </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>Soek asseblief vir 'n geldige kursusnaam</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>Sertifikaat</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>Voltooi alle vorige lesse en niegegradeerde assesserings om die gegradeerde assessering te ontsluit. Sertifikate sal toegeken word wanneer die gegradeerde assesserings geslaag is.</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>Die gegradeerde assessering is gesluit</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>Deur begin te klik, stem jy in om geen eksterne hulp gedurende die gegradeerde assessering te aanvaar nie. Jy kan tydens die gegradeerde assessering geoudit word.</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>kursusvoltooiingsertifikaat by beveiliging</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% en hoër.</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>Hierdie gegradeerde assessering sal jou totale kennis van die kursus toets.</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>Begin gegradeerde assessering</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>Bekyk sertifikaat</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>Jy sal ontvang 'n</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>Jy word slegs toegelaat </value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>poging(s) vir hierdie gegradeerde assessering.</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>Niegegradeerde assessering bestaan nie</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>Bekyk as 'n administrateur</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Bekyk as 'n leerder</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>Daar is geen kennisgewings vir jou nie</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>Terug na My Kursusse</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>Voltooide Kursusse</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>Geen kennisgewings nie</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Kennisgewings</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(Opsioneel)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>Kon nie die Les laai nie</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>Bereken tans telling ...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>Gereed om die gegradeerde assessering te doen?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>Toets jou algehele leer en ontvang ’n sertifikaat by suksesvolle voltooiing.</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Resultate</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>Jy het 'n telling gekry</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Soek vir kursusse of lesse</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Soekresultate</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>Begin Toets</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>Gereed vir ’n niegegradeerde assessering?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>Verfris jou kennis oor wat jy so pas geleer het.</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>Welkom by</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>Gegradeerde assessering</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>Oefen</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>Profielbywerking het misluk!</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>Bywerking het Misluk</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>Suksesvol bygewerk</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>Voeg ’n opmerking by</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>Wees die eerste een om 'n opmerking te maak.</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>Kursus nie gevind nie</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>Registreer vir kursusse vanaf die</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>Geen soekresultate nie</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>Ons kon nie vind waarna jy soek nie. Probeer 'n ander sleutelwoord tik?</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>Kursus-biblioteek is leeg. Kontak jou admin vir meer inligting.</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>Voltooi jou Profiel</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>Daar is geen aankondigings vir jou nie</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>Geen aankondigings is beskikbaar nie</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>Deur Gedoen te klik, stem jy tot die volgende in</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>BEGIN</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>{{0}} Vrae</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;Hierdie assessering sal bydra tot die kursusvoltooiingsertifikaat nadat {{0}}% of meer behaal is.&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>Jy het die maksimum toegelate pogings vir die gegradeerde assessering bereik</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Kommentaar</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>’n Onverwagse fout het voorgekom</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>Verfris jou bladsy of probeer asseblief later weer.</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>Vereiste Veld</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>Ons kon nie die kursus vind waarna jy soek nie, probeer dit vind in </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>Om te begin, stel jou blaaier se Databesendingsinstelling na Hoog</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Soektog het Misluk</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>Deur Klaar te klik, stem jy tot die volgende in</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Zoem in</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>Gaan terug en verfris die bladsy</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>Klik op opera-mini-ikoon</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>tabpaneel</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>Datastoormodus</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>hoof</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Zoem uit</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Lesse</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>Resultaat</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>Voltooi alle vorige lesse en niegegradeerde assesserings om die gegradeerde assessering te ontsluit.</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>Is jy seker?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Kon nie data lees of ontleed nie. Gaan asseblief jou verbinding na om te verseker dat data in die korrekte formaat is.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Kon nie data in rye valideer nie</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>Jy is nie gemagtig vir toegang tot hierdie webwerf nie. Kontak asseblief jou administrateur vir toegang.</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>Jou hoogste telling is: {{0}}%.</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>Jou hoogste telling is: {{0}}%. Die slaagkriteria vir die gegradeerde assessering is {{1}}%.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>Jy is by ’n nuwe kursus {{0}} gevoeg. </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>Jy is deur ’n administrateur by ’n kursus {{0}} gevoeg. </value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;Jy kan hierdie gegradeerde assessering slaag deur {0}% of hoër te behaal.&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>Toets jou algehele leer.</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>Landkode</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>Voltooi alle vorige lesse om hierdie les te ontsluit</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>Hierdie les is gesluit</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>Hierdie niegegradeerde assessering is gesluit</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Jammer, dit lyk asof iets skeefgeloop het.</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Probeer om die bladsy te verfris of probeer na ’n rukkie.</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Verfris</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>Bekyk die les en kom terug hierheen wanneer jy klaar is</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>Hierdie les sal op 'n nuwe bladsy oopmaak</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>Bekyk Les</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>Hierdie les kan nie oorgeslaan word nie</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>Roteer</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>Hiermee word gesertifiseer dat {0} die leerroete {1} suksesvol voltooi het wat deur {2} op {3} aangebied is</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>Hiermee word gesertifiseer dat {0} die leerroete {1} suksesvol voltooi het wat deur {2} op {3} aangebied is met ’n telling van {4}%.</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>Bywerkings suksesvol</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>nvt</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Sertifikate ontvang</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>Kursusse voltooi</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>Kursusse vandag voltooi</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>Kom ons bou vandag ’n bietjie vaardighede</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>My Vordering</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>Kursus</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>Leerpad</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>Leerpaaie</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>Opsioneel</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>Aanbeveel</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>Vereis</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>Besoek {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Verander taal</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>Aftrektaalopsies</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>Verskaf kursusterugvoer</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Sleep om foto in raam te wysig</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>Sluit en gaan uit</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>Jammer, jy het nie die gegradeerde assessering geslaag nie.</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>Die minimum slaagkriteria is {{0}}%</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>Welgedaan, jy het die gegradeerde assessering geslaag</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>Laai sertifikaat af</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Terug na die kursus</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>Doen die kursus weer</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>Gedoen</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>E-pos: {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>Foonnommer: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>Hiermee word gesertifiseer dat {0} die leerroete {1} suksesvol voltooi het wat deur {2} op {3} aangebied is</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Laai af</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>Leerroete-sertifikaat</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>Bekyk en/of laai jou sertifikaat af.</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>Jy kan jou sertifikaat bekyk/aflaai sodra jy al jou kursusse voltooi het.</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>Geen internetverbinding nie</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>Jy is nie gekoppel nie. Dit lyk asof daar geen internetverbinding is nie. Kom ons kry jou weer aanlyn!</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>Kontroleer tans jou netwerkkabels, modem en roeteerders</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>Herkoppel tans jou koordlose netwerk</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>Probeer:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Werk by</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>Kontak</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>Antwoordverduideliking</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>Veelvuldigekeusevraag</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>Kies die korrekte antwoord(e)</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>Kies die korrekte antwoord</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>Enkelekeusevraag</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>1 uur gelede</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>Bladsyverfris het misluk</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>Probeer asseblief om die bladsy oor ’n rukkie weer te verfris.</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>’n Bygewerkte weergawe van die toepassing is beskikbaar.</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Bevestig</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Soek</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>Kursussertifikaat</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>Kursussertifikate ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>Leerroete-sertifikate ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>My sertifikate</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>Bekyk sertifikate</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>Wag asseblief terwyl sertifikaatgenerering aan die gang is. As dit langer neem, kan jy dit later vanaf die sertifikate-afdeling aflaai.</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>Jou sertifikaat word tans gegenereer</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>Geen sertifikate is beskikbaar nie</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Lees meer</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Aflaai het misluk</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>Die leslêergrootte oorskry die maksimum aflaaibare limiet</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>Kan nie die aangevraagde lêer aflaai nie</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>Aflaai was suksesvol</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>Die les is suksesvol afgelaai om vanlyn te bekyk</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>Die kursus is suksesvol afgelaai om vanlyn te bekyk</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>Laai PDF af</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>VanlynUniekeID</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Wagwoord</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>Gaan na volskermmodus</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>Verlaat volskermmodus</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>Stoor vir vanlyn</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>Min afgelaaide inhoud is geskrap.</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>Afgelaaide inhoud is geskrap</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>Min van jou afgelaaide inhoud is deur ’n ander gebruiker vir spasiebenutting geskrap. Hersien dié wat geskrap is in die “Onlangs geskap”-afdeling in Aflaaie.</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>Ontslaan</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>Afgelaaide inhoud is geskrap</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>Aflaaie</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>Nie nog afgelaaide inhoud nie</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>Dit is die einde van die afgelaaide gedeelte. Geen ander kursusse om verder te sien nie.</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>Gaan na aflaaie</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>{{0}} uit {{1}} lesse is nog nie afgelaai nie</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>Onlangs geskrap</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>Herinner my later</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>Hersien</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>Skep een</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>Lokale rekening se magtigingsbewyse</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>Volgende</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>Geen rekening nie</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>Meld aan</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>Gebruik jou lokale rekening se aanmeldmagtigingsbewyse om by Microsoft-gemeenskapsopleiding aan te meld</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>Skep rekening</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Gebruikersnaam</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Voer wagwoord in</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Het wagwoord vergeet</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>Skep ’n wagwoord</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>Voer die wagwoord in wat jy graag saam met jou rekening wil gebruik.</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Moenie dit weer wys nie</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>Wys wagwoord</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>Bly aangemeld?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>Bly aangemeld sodat jy nie volgende keer weer hoef aan te meld nie.</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Bevestig wagwoord</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>Weggesluit</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>Hierdie rekening is weggesluit; probeer asseblief later weer</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>Voer asseblief geldige magtigingsbewyse in</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>Ingevoerde wagwoorde stem nie ooreen nie</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>Les {{0}} van kursus {{1}} is deur ’n ander gebruiker vir spasiegebruik geskrap.</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>Vul die leë spasies in</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>Waar en vals</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>Tik die antwoord in die ooreenstemmende teksveld(e).</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>Tik jou antwoord hier</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Verander wagwoord</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>Verander die wagwoord wat deur jou administrateur verskaf is na jou voorkeur en vereiste</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>Vul asseblief vereiste velde in</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Nuwe wagwoord</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>Ou wagwoord</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>Stel wagwoord terug</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Wagwoord moet ’n minimum van vier karakters hê</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>Jy het geen kursusse nie</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>Om kursusse by te voeg, gaan na die</value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>Volskerm</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>Ingevou</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Kursusbeeld</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>Uitgevou</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>Terugvoer</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>Sluit</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>{{0}} uit {{1}} kursusse is voltooi</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>Eksamen is gesluit</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>Foutspeur netwerkkonnektiwiteitslys</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>{{0}} profielbeeld</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>Vasvra-opsie</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Zoem</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>Assessering</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Stukkende beeld</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>Sertifikaatlogo</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Voltooi</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>Item {{0}} van {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>Eksamen-beginkaartlys van reëls</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Hierdie veld word met profielveld {{0}} geassosieer</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>Gebruik jou lokale rekening se aantekeninligting om aan te meld</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>Tans gestel op</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>taal</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>Die toepassing is tans gestel op</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>Om dit na jou voorkeurtaal te verander, kies een van die items hieronder</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>Kontak ons steundiens</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>Identiteitsverskaffer se konfigurasiefout</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>Dit lyk asof daar ’n probleem is met die identiteitsverskafferkonfigurasie. Kontak asseblief jou stelseladministrateur.</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>Keer terug na tuisblad</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>Verskaf asseblief ten minste een afhanklike waarde vir alle nuwe velde</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>Hierdie eienskap kan slegs op die {{0}}-vlak verander word.</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

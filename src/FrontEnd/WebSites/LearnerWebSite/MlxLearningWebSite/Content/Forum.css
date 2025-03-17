@@ -1,0 +1,210 @@
+﻿/*overriding bootplus natives*/
+.media > .pull-left {
+    margin-right: 15px;
+}
+#course-player-forum .boxUnderline .comments .input-box-textfield {
+    padding: 15px 0 5px;
+}
+
+.boxUnderline .text-info{
+    color: #474242;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 14px;
+    width: 94%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.input-box-textfield {
+    padding: 15px 15px 0;
+    position: relative;
+
+}
+.input-box-textfield textarea {
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;    
+}
+.btn-arrow {
+    position: absolute;
+    right: 27px;
+    top: 23px;
+    cursor: pointer;
+}
+
+.boxUnderline .media-object.img-rounded {
+    border-radius: 50%;
+    width: 25px !important;
+    height: 25px !important;
+}
+.input-box-textfield .media-object.img-rounded {
+    position: absolute;
+    left: 25px;
+    top: 25px;
+    cursor: pointer;
+    width: 20px !important;
+    height: 20px !important;
+    border-radius: 50%;
+}
+
+.hero-unit {
+    padding-left: 60px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    border-bottom: 1px #aaa solid;
+    border-left: 1px #aaa solid;
+    border-right: 1px #aaa solid;
+    margin-bottom: 20px;
+}
+.card-heading{
+    padding-right: 0px !important;
+}
+
+#modelValues {
+    display: none;
+}
+#coursewide-forum {
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+#forum-nav-list .more-threads {
+    cursor: pointer;
+    border-top: 1px solid #ddd;
+}
+#new-thread {
+    display: none;
+}
+#new-thread input {
+    padding: 5px;
+}
+#alert-div {
+    display: none;
+}
+#flag-post {
+    border: 1px #ddd dotted;
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+.float-right {
+    float: right;
+}
+.nav-header {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+}
+.nav-header small {
+    width: 50px;
+}
+.sort-threads-posts {
+    margin-left: 15px;
+}
+.sort-replies-label {
+    margin-top: 20px;
+}
+.thread-selected {
+    background-color: #f5f5f5 !important;
+    color: #262626 !important;
+    border-left: 2px solid #427fed !important;
+}
+.thread-time {
+    display: none;
+}
+.post-label {
+    font-size: 0.7em !important;
+}
+.post-time {
+    font-size: 11px;
+    color: #A8A8A5;
+    margin-left: 5px
+}
+.post-content{
+    white-space: pre-line;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #474242;
+    margin-bottom: 5px;
+    /*padding-bottom: 20px;*/
+}
+.comments{
+    /*margin-top: -15px;*/
+    margin-left: 0px !important;
+}
+.comments .card{
+    border-top: 1px solid #d8d8d8 !important;
+}
+.comments.expanded {
+    display: block !important;
+}
+.comments .post-content {
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+.flag-inappropriate {
+    margin-right: 10px;
+}
+.back-to-top {
+    margin-top: 10px;
+    color: #999;
+    cursor: pointer;
+}
+.back-to-top:hover {
+    text-decoration: none;
+    color: #66f;
+}
+.post-textarea {
+    margin-bottom: 0;
+    width: 100%;
+    resize: none;
+    height: 40px;
+    padding: 8px 40px;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.13) !important;
+    -webkit-box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.13) !important;
+    border-radius: 24px;
+    line-height: 22px;
+    overflow: hidden;
+}
+    /*
+    .post-textarea:focus
+    {
+        height: 80px;
+    }*/
+.post-container label{
+    margin-top: 15px;
+}
+.submit-comment{
+}
+.post-container{
+    display:block;
+}
+
+.forum-element{
+    margin-bottom:20px
+}
+#course-player-forum .boxUnderline .comments .input-box-textfield .media-object.img-rounded {
+    top: 25px; 
+    left: 10px;   
+}
+#course-player-forum .boxUnderline .comments .input-box-textfield .btn-arrow {
+    top: 23px;
+    right: 13px;
+}
+.aReplyToPost {
+    text-transform: uppercase;
+    color: #806DA1;
+    font-size: 11px;
+    text-decoration: none;
+}
+.aReplyToPost:hover, .aReplyToPost:focus {
+    color: #806DA1;
+    text-decoration: none;
+}
+.input-box-textfield .forumalert {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+}
+.remove-inappropriate {
+    float: right;
+    margin-top: -18px;
+}

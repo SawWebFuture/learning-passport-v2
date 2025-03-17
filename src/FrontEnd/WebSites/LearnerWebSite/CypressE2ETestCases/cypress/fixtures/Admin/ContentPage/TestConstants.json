@@ -1,0 +1,210 @@
+{
+  "ProfileOption": {
+    "selector": "div[id='Profile']",
+    "aria-label": "Profile"
+  },
+  "CategoryCourseSearchTextBox": {
+    "selector": "input[data-automation-id='search-courses-or-categories-input']",
+    "placeholder": "Search for categories or courses",
+    "aria-label": "Search for categories or courses"
+  },
+  "ViewAsLearnerIcon": {
+    "selector": "button[data-automation-id='preview-btn']"
+  },
+  "ViewAnalyticsIcon": {
+    "selector": "button[data-automation-id='analytics-btn']"
+  },
+  "ManageUsersIcon": {
+    "selector": "button[data-automation-id='user-list-btn']",
+    "aria-label": "Manage Users"
+  },
+  "MoreIcon": {
+    "selector": "button[id='show-less-moreButton']"
+  },
+  "NewLessonButton": {
+    "selector": "button[id = 'newLessonButton']",
+    "spanText": "New Lesson"
+  },
+  "NewAssesmentButton": {
+    "selector": "button[name='New Assessment']",
+    "aria-label": "New Assessment"
+  },
+  "NewCategoryButton": { 
+    "selector": "button[data-automation-id='new-parent-content-btn']",
+    "aria-label": "New Category"
+  },
+  "NewCategoryPopUp": {
+    "selector": "div[role='heading']",
+    "divText": "New Category"
+  },
+  "CategoryNameTextBox": {
+    "selector": "input[data-automation-id='category-name']"
+  },
+  "CreateCategoryButton": {
+    "selector": "button[data-automation-id='category-done-btn']"
+  },
+  "CreatedCategory": "span[title='TestCategoryAutoName']",
+  "CreatedCategoryMoreButton": "button[aria-label='TestCategoryAutoName Add Course'] + button",
+  "BulkUploadBrowseInput": "input[type='file']",
+  "SearchCategoryCourseTextbox": "input[data-automation-id='search-courses-or-categories-input']",
+  "CategoryMoreOption": {
+    "NewCourseOption": "button[data-automation-id='new-course-menu-item']",
+    "BulkUploadOption": "button[data-automation-id='bulk-upload-menu-item']",
+    "ManageAdminOption": "button[data-automation-id='manage-administrators-menu-item']",
+    "ViewAnalystOption": "button[data-automation-id='view-analytics-menu-item']",
+    "EditCategoryOption": "button[data-automation-id='edit-category-menu-item']",
+    "DownloadContentOption": "button[data-automation-id='download-category-menu-item']",
+    "DeleteCategoryOption": "button[data-automation-id='delete-category-menu-item']"
+  },
+  "CategoryMoreMenu": "div[class*='ms-ContextualMenu-container']>div>ul[role='presentation']",
+  "NewCoursePanelHeader": "div[data-automation-id='course-dialog-heading']",
+  "EditCategoryUpdateButton": "button[data-automation-id='category-done-btn']",
+  "LessonNameTextBox": "input[id='txtLessonName']",
+  "PasteLinkTextBox": "input[id='txtExternalLink']",
+  "SaveLessonButton": "button[data-automation-id='save-lesson-btn']",
+  "PublishButton": "button[data-automation-id='publish-course-btn']",
+  "OkButton": "button[data-automation-id='confirm-btn']",
+  "ClosePanelButton": "button[title='Close panel']",
+  "UploadLessonInput": "input[accept*='.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.epub,.csv,.mp4,.3gp,.3g2,.3gp2,.avi,.mpeg,.mpg,.wmv,.vob,.mkv,.flv,.dv,.ts,.asf,.m4v,.mov,.mp3,.ogg,.html,.htm,.zip']",
+  "NewCourseNameTextBox": {
+    "selector":"input[data-automation-id='course-name']"
+  },
+  "NewCourseDescriptionTextBox": {
+    "selector":"textarea[data-automation-id='course-description']"
+  },
+  "NewCourseSetting": {
+    "EnableCertificate": "Enable certificate",
+    "EnableFeedbackForm": "Enable feedback form",
+    "RestrictLessonOrdering": "Restrict lesson ordering"
+  },
+  "NewCourseLearnerRegistration": {
+    "AutomaticEnrollRadioButton": "div[class='ms-ChoiceFieldGroup-flexContainer'] > div > div > input[id$='-1']",
+    "SelfEnrollRadioButton": "div[class='ms-ChoiceFieldGroup-flexContainer'] > div > div > input[id$='-2']",
+    "OnlyAdminEnrollRadioButton": "div[class='ms-ChoiceFieldGroup-flexContainer'] > div > div > input[id$='-3']"
+  },
+  "UploadCategoryThumbnailInput": "button[aria-label='Upload Category thumbnail. Recommended size: 320 x 180 px']",
+  "LearnerSearchBox": "input[role='searchbox']",
+  "AdminProfileDropdown": "button[data-automation-id='profile-img-btn']",
+  "UploadCourseThumbnailInput": "button[aria-label='Upload Course thumbnail. Recommended size: 320 x 180 px']",
+  "CreateCourseButton": "button[data-automation-id='course-dialog-save-btn']",
+  "CancelCreateCourseButton": "button[data-automation-id='course-dialog-cancel-btn']",
+  "NewLearningPathButton": "button[data-automation-id='new-parent-content-btn']",
+  "NewLearningPathNameTextbox": "input[data-automation-id='lp-name']", 
+  "NewLearningPathDescriptionTextbox": "textarea[data-automation-id='lp-description']",
+  "UploadLearningPathThumbnailInput": "input[data-automation-id='lp-thumbnail-upload']", 
+  "LPRestrictOderingCheckBox": "input[aria-label='Learning Path Settings - Restrict Ordering CheckBox']",
+  "NewLearningPathCreateButton": "button[data-automation-id='lp-done-button']",
+  "NewLearningPathHeading": {
+    "selector": "div[role='heading']",
+    "divText": "New Learning Path"
+  },
+  "NewLearningPathSettingsLabel": "Learning Path Settings",
+  "CancelNewLearningPathButton": "span[class*='ms-Dialog-action action'] > button[class*='ms-Button--default']",
+  "LPCreatedMessage": "Learning Path created successfully!",
+  "UploadCompleteMessage": "Upload complete. Validating file ...",
+  "ValidationSuccessfulMessage": "Validation successful. Content update may take a few minutes.",
+  "LearningPathsTabButton": "button[data-automation-id='learning-paths-tab']",
+  "LPAddCategoriesButton": "button[id='newLessonButton']",
+  "LPSelectCoursePanel": "Select Courses to add to this Learning Path",
+  "LPSelfEnrollCourseCheckbox": "input[aria-label='TestSelfEnrollCourse']",
+  "LPSelectCourseDoneButton": "button[aria-label='Done']", 
+  "LPUsingEmailCourseCheckbox": "input[aria-label='Using Email']",
+  "LPTeamLeadershipCourseCheckbox": "input[aria-label='Team Leadership']",
+  "LPCustomerInteractionCourseCheckbox": "input[aria-label='Customer Interaction']",
+  "LPContentV2Checkbox": "input[aria-label='Content V2']",
+  "LPPublishButton": "button[data-automation-id='publish-lp-btn']", 
+  "LPManageUserPanel": "Manage User",
+  "LPAddUserButton": "div[class='calloutbar-parentWrapper']",
+  "LPAddButton": "button[data-automation-id='user-save-btn']",
+  "LPPhoneNumberTextbox": "input[aria-label='Enter phone number']",
+  "UserAddedSuccessfully": "Successfully Added the user.",
+  "AnalyticsTab": "a[data-automation-id='admin-analytics-link']",
+  "LPwithOrderRestrictionMoreButton": "a[aria-label='WithOrdRestLPAutoName'] + button",
+  "LPwithoutOrderRestrictionMoreButton": "a[aria-label='NoOrdRestLPAutoName'] + button",
+  "LPMoreOption": {
+    "ManageUserOption": "button[data-automation-id='manage-users-menu-item']",
+    "ManageAdminOption": "button[data-automation-id='manage-administrators-menu-item']",
+    "EditLPOption": "button[data-automation-id='edit-category-menu-item']",
+    "DeleteLPOption": "button[data-automation-id='delete-category-menu-item']"
+  },
+  "EditLearningPathHeading": {
+    "selector": "div[role='heading']",
+    "divText": "Edit Learning Path"
+  },
+  "ManageAdministratorPanel": "Manage administrators",
+  "AddAdministratorButton": "div[id='Add Administrator']",
+  "AdminAddButton": "button[name='Add']",
+  "EditedCategoryMoreButton": "button[aria-label='EditedCategoryAutoName Add Course'] + button",
+  "LPDeleteUserButton": "button[title='Remove User']",
+  "ConfirmDialogPopup": "Confirm dialog",
+  "LPLessonDeleteButton": "li[data-displayorder='0'][data-prefix='LPCourse']>div>div>button[data-automation-id='delete-sub-category-btn']",
+  "LPCategoryDeleteButton": "button[data-automation-id='delete-category-btn']",
+  "LPEditedMoreButton": "a[aria-label='EditedLPAutoName'] + button",
+  "DeleteLessonButton": "button[aria-label='Delete lesson']",
+  "CourseMoreOption": {
+    "BulkUploadOption": "button[data-automation-id='bulk-upload-menu']",
+    "ManageAdminOption": "button[data-automation-id='manage-admin-menu']",
+    "EditCourseOption": "button[name='Edit Course details']",
+    "DownloadContentOption": "button[data-automation-id='download-course-menu]",
+    "DeleteCourseOption": "button[data-automation-id='delete-course-link']"
+  },
+  "CourseLaguageSelect": "div[id='language-select-course-id']",
+  "SelectCourseLangauge":{
+    "English": "button[title='English']",
+    "Hindi": "button[title='Hindi']",
+    "Arabic": "button[title='Arabic']",
+    "Telugu": "button[title='Telugu']"
+  },
+  "NoSearchResultHeading": {
+    "selector": "h6[id='empty-state-error-heading']", 
+    "text": "No search results"
+  },
+  "NoSearchResultMessage": {
+    "selector": "p[id='empty-state-error-sub-heading']", 
+    "text": "We couldn't find what you were looking for. Try typing a different keyword? "
+  },
+  "LPAutoNameMoreButton":"a[aria-label*='LPAutoName'] + button",
+  "CategoryAutoNameMoreButton":"button[aria-label*='CategoryAutoName Add Course'] + button",
+  "SelectCountryCode": "select[aria-label='Phone number country']", 
+  "USCountryCode": "option[value='US']",
+  "AddCourseInDifferentLanguageButton": "button[id='add-new-child-course']",
+  "HindiCourseButton": "button[name='Hindi'][role='menuitem']",
+  "EnglishCourseButton": "button[name='English'][role='menuitem']",
+  "TeluguCourseButton": "button[name='Telugu'][role='menuitem']",
+  "ArabicCourseButton": "button[name='Arabic'][role='menuitem']",
+  "CourseLessonListItem": "ul[id='sortable-basic']>li",
+  "UpdateLessonButton": "button[data-automation-id='update-lesson-btn']", 
+  "DeleteCourseTranslationButton": "button[name='Delete course translation']",
+  "LPUpdatededMessage": "Learning Path updated successfully!",
+  "NavigationSubMenu": "ul[class='nav-sub-menu']", 
+  "NewCourseText": "New Course", 
+  "ManageAdministratorsText": "Manage administrators",
+  "EditCategoryText": "Edit Category", 
+  "ConfirmDialogText": "Confirm dialog", 
+  "ViewAsLearnerButton": "View as learner", 
+  "ViewAsAdministratorButton": "View as an administrator",
+  "UploadingFileText": "Uploading file...",
+  "PublishCompletedMessage": "Publish completed successfully.",
+  "CategoryAutoNameMore": "button[aria-label='TestCategoryAutoName Add Course']",
+  "AddSubtitleButtonText":"Add Subtitle",
+  "ChooseLanguageButton": "input[placeholder='Choose language']",
+  "FrenchSubtitleSelect": "button[title='French']", 
+  "SelectSubtitleFileButton": "Select Subtitle File",
+  "SubtitleAddInput": "input[accept='.vtt']",
+  "FrenchSubtitleAddedMessage": "French text track successfully added.",
+  "VideoPlayButton": "button[class='vjs-big-play-button ']",
+  "SubtitleMenuDiv": "div[aria-label='Subtitles Menu']", 
+  "FrenchSubs": "li[aria-label='French']",
+  "LPCourseWithSubtitlesCheckbox": "input[aria-label='CourseWithSubtitles']",
+  "UIAutomationCategoryAddCourseButton": "button[aria-label='UIAutomationCategory Add Course']", 
+  "MoreButton": "button[id='show-less-moreButton']",
+  "SettingsTab": "a[data-automation-id='admin-settings-link']",
+  "UsersTab": "a[data-automation-id='admin-users-link']", 
+  "CategoriesTabButton": "button[data-automation-id='categories-tab']",
+  "AutoCourseMoreButton": "a[aria-label*='EnrollCourse'] + button",
+  "AdminEnrollCourseHeader": "h4[title='TestAdminEnrollCourse']",
+  "UIAutomationCategoryMoreButton": "span[title='UIAutomationCategory']+button[title='More']",
+  "NewCourseOption": "button[name='New Course']",
+  "CourseOptionMoreButton": "button[data-automation-id='course-options-btn']",
+  "DeleteCourseMenuButton": "button[data-automation-id='delete-course-menu']"
+}

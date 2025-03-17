@@ -1,0 +1,20 @@
+﻿CREATE TABLE [MSLCatalog].[Subscription] (
+    [SubscriptionID]               INT            IDENTITY (1, 1) NOT NULL,
+    [SubscriptionName]             NVARCHAR (220) NOT NULL,
+    [SubscriptionDesc]             NVARCHAR (200) NULL,
+    [CreateDatetime]               DATETIME       NOT NULL,
+    [ChangeDatetime]               DATETIME       NOT NULL,
+    [CreatedBy]                    NVARCHAR (40)  NOT NULL,
+    [UpdatedBy]                    NVARCHAR (40)  NOT NULL,
+    [OrganizationID]               INT            NOT NULL,
+    [OfferID]                      INT            NOT NULL,
+    [TotalLicenseNumbersPurchased] INT            NULL,
+    [EffectiveStartDatetime]       DATETIME       NULL,
+    [EffectiveEndDatetime]         DATETIME       NULL,
+    [RemainingLicenseNumbers]      INT            NULL,
+    [SubscriptionStatusID]         SMALLINT       NULL,
+    [SubscriptionNumber]		   NVARCHAR(50)   NULL,
+    SubscriptionContactEmail	   NVARCHAR(255)  NULL,
+
+    CONSTRAINT [XPKSubscription] PRIMARY KEY CLUSTERED ([SubscriptionID] ASC),
+);

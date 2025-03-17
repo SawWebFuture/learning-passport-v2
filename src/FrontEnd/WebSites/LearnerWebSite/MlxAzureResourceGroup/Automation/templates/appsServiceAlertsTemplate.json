@@ -1,0 +1,452 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"location": {
+			"type": "string",
+			"metadata": {
+				"description": "Resource location."
+			}
+		},
+		"webSiteName": {
+			"type": "string",
+			"metadata": {
+				"description": "App service url."
+			}
+		},
+		"_artifactsLocation": {
+			"type": "string"
+		},
+		"_artifactsLocationSasToken": {
+			"type": "securestring"
+		}
+	},
+	"variables": {
+		"targetResourceType": "Microsoft.Web/sites",
+		"stagingTargetResourceType": "Microsoft.Web/sites/slots",
+		"appServiceResourceId": "[resourceId(variables('targetResourceType'), parameters('webSiteName'))]",
+		"stagingAppServiceResourceId": "[resourceId(variables('stagingTargetResourceType'), parameters('webSiteName'), 'staging')]"
+	},
+	"resources": [
+		{
+			"apiVersion": "2021-04-01",
+			"name": "appServiceHttp4xxErrors",
+			"type": "Microsoft.Resources/deployments",
+			"properties": {
+				"mode": "Incremental",
+				"expressionEvaluationOptions": {
+					"scope": "outer"
+				},
+				"templateLink": {
+					"uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+				},
+				"parameters": {
+					"alertName": {
+						"value": "app_service_http_4xx_errors"
+					},
+					"location": {
+						"value": "[parameters('location')]"
+					},
+					"alertDescription": {
+						"value": "Average number of http 4xx errors were greater than 5% for the last 30 mins. Calculated every 15 mins."
+					},
+					"alertSeverity": {
+						"value": 1
+					},
+					"alertEnabled": {
+						"value": true
+					},
+					"alertScopes": {
+						"value": "[variables('appServiceResourceId')]"
+					},
+					"alertEvaluationFrequency": {
+						"value": "PT15M"
+					},
+					"alertWindowSize": {
+						"value": "PT30M"
+					},
+					"criteriaOdataType": {
+						"value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+					},
+					"criterionType": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName": {
+						"value": "Http4xx"
+					},
+					"criteriaMetricNamespace": {
+						"value": "[variables('targetResourceType')]"
+					},
+					"criteriaOperator": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold": {
+						"value": "5"
+					},
+					"criteriaTimeAggregation": {
+						"value": "Average"
+					},
+					"alertAutoMitigate": {
+						"value": true
+					}
+				}
+			}
+		},
+		{
+			"apiVersion": "2021-04-01",
+			"name": "appServiceHttp5xxErrors",
+			"type": "Microsoft.Resources/deployments",
+			"properties": {
+				"mode": "Incremental",
+				"expressionEvaluationOptions": {
+					"scope": "outer"
+				},
+				"templateLink": {
+					"uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertDoubleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+				},
+				"parameters": {
+					"alertName": {
+						"value": "app_service_http_5xx_errors"
+					},
+					"location": {
+						"value": "[parameters('location')]"
+					},
+					"alertDescription": {
+						"value": "Total number of http 5xx errors were greater than 10 and average error rate was greater than 5% for the last 15 mins. Calculated every 5 mins."
+					},
+					"alertSeverity": {
+						"value": 1
+					},
+					"alertEnabled": {
+						"value": true
+					},
+					"alertScopes": {
+						"value": "[variables('appServiceResourceId')]"
+					},
+					"alertEvaluationFrequency": {
+						"value": "PT5M"
+					},
+					"alertWindowSize": {
+						"value": "PT15M"
+					},
+					"criteriaOdataType": {
+						"value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+					},
+					"criterionType1": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName1": {
+						"value": "Http5xx"
+					},
+					"criteriaMetricNamespace1": {
+						"value": "[variables('targetResourceType')]"
+					},
+					"criteriaOperator1": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold1": {
+						"value": "10"
+					},
+					"criteriaTimeAggregation1": {
+						"value": "Total"
+					},
+					"criterionType2": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName2": {
+						"value": "Http5xx"
+					},
+					"criteriaMetricNamespace2": {
+						"value": "[variables('targetResourceType')]"
+					},
+					"criteriaOperator2": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold2": {
+						"value": "5"
+					},
+					"criteriaTimeAggregation2": {
+						"value": "Average"
+					},
+					"alertAutoMitigate": {
+						"value": true
+					}
+				}
+			}
+		},
+		{
+			"apiVersion": "2021-04-01",
+			"name": "appServiceResponseTime",
+			"type": "Microsoft.Resources/deployments",
+			"properties": {
+				"mode": "Incremental",
+				"expressionEvaluationOptions": {
+					"scope": "outer"
+				},
+				"templateLink": {
+					"uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+				},
+				"parameters": {
+					"alertName": {
+						"value": "app_service_response_time"
+					},
+					"location": {
+						"value": "[parameters('location')]"
+					},
+					"alertDescription": {
+						"value": "Average response time was greater than 5 seconds for the last 30 mins. Calculated every 15 mins."
+					},
+					"alertSeverity": {
+						"value": 1
+					},
+					"alertEnabled": {
+						"value": true
+					},
+					"alertScopes": {
+						"value": "[variables('appServiceResourceId')]"
+					},
+					"alertEvaluationFrequency": {
+						"value": "PT15M"
+					},
+					"alertWindowSize": {
+						"value": "PT30M"
+					},
+					"criteriaOdataType": {
+						"value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+					},
+					"criterionType": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName": {
+						"value": "HttpResponseTime"
+					},
+					"criteriaMetricNamespace": {
+						"value": "[variables('targetResourceType')]"
+					},
+					"criteriaOperator": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold": {
+						"value": "5"
+					},
+					"criteriaTimeAggregation": {
+						"value": "Average"
+					},
+					"alertAutoMitigate": {
+						"value": true
+					}
+				}
+			}
+		},
+		{
+			"apiVersion": "2021-04-01",
+			"name": "appServiceStagingHttp4xxErrors",
+			"type": "Microsoft.Resources/deployments",
+			"properties": {
+				"mode": "Incremental",
+				"expressionEvaluationOptions": {
+					"scope": "outer"
+				},
+				"templateLink": {
+					"uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+				},
+				"parameters": {
+					"alertName": {
+						"value": "app_service_staging_http_4xx_errors"
+					},
+					"location": {
+						"value": "[parameters('location')]"
+					},
+					"alertDescription": {
+						"value": "Average number of http 4xx errors were greater than 5% for the last 30 mins. Calculated every 15 mins."
+					},
+					"alertSeverity": {
+						"value": 1
+					},
+					"alertEnabled": {
+						"value": true
+					},
+					"alertScopes": {
+						"value": "[variables('stagingAppServiceResourceId')]"
+					},
+					"alertEvaluationFrequency": {
+						"value": "PT15M"
+					},
+					"alertWindowSize": {
+						"value": "PT30M"
+					},
+					"criteriaOdataType": {
+						"value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+					},
+					"criterionType": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName": {
+						"value": "Http4xx"
+					},
+					"criteriaMetricNamespace": {
+						"value": "[variables('stagingTargetResourceType')]"
+					},
+					"criteriaOperator": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold": {
+						"value": "5"
+					},
+					"criteriaTimeAggregation": {
+						"value": "Average"
+					},
+					"alertAutoMitigate": {
+						"value": true
+					}
+				}
+			}
+		},
+		{
+			"apiVersion": "2021-04-01",
+			"name": "appServiceStagingHttp5xxErrors",
+			"type": "Microsoft.Resources/deployments",
+			"properties": {
+				"mode": "Incremental",
+				"expressionEvaluationOptions": {
+					"scope": "outer"
+				},
+				"templateLink": {
+					"uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertDoubleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+				},
+				"parameters": {
+					"alertName": {
+						"value": "app_service_staging_http_5xx_errors"
+					},
+					"location": {
+						"value": "[parameters('location')]"
+					},
+					"alertDescription": {
+						"value": "Total number of http 5xx errors were greater than 10 and average was greater than 5% for the last 15 mins. Calculated every 5 mins."
+					},
+					"alertSeverity": {
+						"value": 1
+					},
+					"alertEnabled": {
+						"value": true
+					},
+					"alertScopes": {
+						"value": "[variables('stagingAppServiceResourceId')]"
+					},
+					"alertEvaluationFrequency": {
+						"value": "PT5M"
+					},
+					"alertWindowSize": {
+						"value": "PT15M"
+					},
+					"criteriaOdataType": {
+						"value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+					},
+					"criterionType1": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName1": {
+						"value": "Http5xx"
+					},
+					"criteriaMetricNamespace1": {
+						"value": "[variables('stagingTargetResourceType')]"
+					},
+					"criteriaOperator1": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold1": {
+						"value": "10"
+					},
+					"criteriaTimeAggregation1": {
+						"value": "Total"
+					},
+					"criterionType2": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName2": {
+						"value": "Http5xx"
+					},
+					"criteriaMetricNamespace2": {
+						"value": "[variables('stagingTargetResourceType')]"
+					},
+					"criteriaOperator2": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold2": {
+						"value": "5"
+					},
+					"criteriaTimeAggregation2": {
+						"value": "Average"
+					},
+					"alertAutoMitigate": {
+						"value": true
+					}
+				}
+			}
+		},
+		{
+			"apiVersion": "2021-04-01",
+			"name": "appServiceStagingResponseTime",
+			"type": "Microsoft.Resources/deployments",
+			"properties": {
+				"mode": "Incremental",
+				"expressionEvaluationOptions": {
+					"scope": "outer"
+				},
+				"templateLink": {
+					"uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+				},
+				"parameters": {
+					"alertName": {
+						"value": "app_service_staging_response_time"
+					},
+					"location": {
+						"value": "[parameters('location')]"
+					},
+					"alertDescription": {
+						"value": "Average response time was greater than 5 seconds for the last 30 mins. Calculated every 15 mins."
+					},
+					"alertSeverity": {
+						"value": 1
+					},
+					"alertEnabled": {
+						"value": true
+					},
+					"alertScopes": {
+						"value": "[variables('stagingAppServiceResourceId')]"
+					},
+					"alertEvaluationFrequency": {
+						"value": "PT15M"
+					},
+					"alertWindowSize": {
+						"value": "PT30M"
+					},
+					"criteriaOdataType": {
+						"value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+					},
+					"criterionType": {
+						"value": "StaticThresholdCriterion"
+					},
+					"criteriaMetricName": {
+						"value": "HttpResponseTime"
+					},
+					"criteriaMetricNamespace": {
+						"value": "[variables('stagingTargetResourceType')]"
+					},
+					"criteriaOperator": {
+						"value": "GreaterThan"
+					},
+					"criteriaThreshold": {
+						"value": "5"
+					},
+					"criteriaTimeAggregation": {
+						"value": "Average"
+					},
+					"alertAutoMitigate": {
+						"value": true
+					}
+				}
+			}
+		}
+	]
+}

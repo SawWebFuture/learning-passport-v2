@@ -1,0 +1,55 @@
+CREATE PROCEDURE [MSLCatalog].[spUpdateOrganization]
+	@organizationId INT,
+	@byUserId int,
+	@newName nvarchar(max)
+AS 
+BEGIN
+-- Roles: 1 AuthenticatedAnon, 2 Learner, 4 Instructor, 8 ContentAuthor, 16 ReportsAdministrator, 32 Admin, 64 Super Admin
+-- Error Codes: 60000 access denied
+
+  SET NOCOUNT ON
+    
+  BEGIN TRY
+	declare @oldName nvarchar(max)
+	select @oldName = OrganizationName from MSLCatalog.Organization where OrganizationID = @organizationId
+  	-- Audit the attempt
+	declare @auditLogId int
+	exec MSLCatalog.spAddAuditLog @byUserId, 'Update [University] name', 'Old Name', @oldName, 'New Name', @newName, @organizationId, null, null, @auditLogId out
+
+	-- Check access
+	declare @canAdmin bit
+	exec MSLCatalog.spCanAdminOrganization @byUserId, @organizationId, @canAdmin out 
+	if @canAdmin != 1
+	begin
+		update MSLCatalog.AuditLog set IsAccessDenied = 1 where Id = @auditLogId
+
+		RAISERROR (60000, 16, 1) -- access denied
+		return
+	end
+
+	update MSLCatalog.Organization set OrganizationName=@newName where OrganizationID=@organizationId;
+END TRY
+
+BEGIN CATCH
+  		-- Audit failure
+		declare @error nvarchar(max)
+		select @error = FORMATMESSAGE('%d: %s', error_number(), error_message())
+		update MSLCatalog.AuditLog set ErrorText = @error where id = @auditLogId
+		
+        -- log the error into ErrorLog table
+		DECLARE @ErrorLogIDOut int
+		EXECUTE [MSLCatalog].[spLogError] @ErrorLogID = @ErrorLogIDOut OUTPUT;
+		
+		-- Call the procedure to raise the original error.
+		EXEC MSLCatalog.spRethrowError;
+
+		RETURN -1		
+END CATCH
+
+END
+GO
+GRANT EXECUTE
+    ON OBJECT::[MSLCatalog].[spUpdateOrganization] TO [MLXSQLService]
+    AS [MLXOwner];
+
+

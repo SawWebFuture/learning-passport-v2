@@ -1,0 +1,308 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DeploymentInformationMissing" xml:space="preserve">
+    <value>Deployment information is not present. Please try again later.</value>
+    <comment>Deployment information is currently not present</comment>
+  </data>
+  <data name="InvalidFunctionParameters" xml:space="preserve">
+    <value>InvalidFunctionParameters</value>
+    <comment>The function parameters are invalid</comment>
+  </data>
+  <data name="NotAbleToFetchDeploymentsInformation" xml:space="preserve">
+    <value>NotAbleToFetchDeploymentsInformation</value>
+    <comment>Error occurred while fetching All Deployment information.</comment>
+  </data>
+  <data name="NotAbleToDeleteDeploymentInformation" xml:space="preserve">
+    <value>NotAbleToDeleteDeploymentInformation</value>
+    <comment>Error occurred while Deleting Deployment information.</comment>
+  </data>
+  <data name="ErrorWhileDeploymentKeyCreation" xml:space="preserve">
+    <value>ErrorWhileDeploymentKeyCreation</value>
+    <comment>Error occurred while Deployment Key Creation.</comment>
+  </data>
+  <data name="InvalidManagedApplicationId" xml:space="preserve">
+    <value>InvalidManagedApplicationId</value>
+    <comment>Managed Application Id is invalid</comment>
+  </data>
+  <data name="InvalidManagedApplicationParameters" xml:space="preserve">
+    <value>InvalidManagedApplicationParameters</value>
+    <comment>Managed application template parameters are invalid</comment>
+  </data>
+  <data name="InvalidMSIToken" xml:space="preserve">
+    <value>InvalidMSIToken</value>
+    <comment>MSI token invalid</comment>
+  </data>
+  <data name="InvalidNotification" xml:space="preserve">
+    <value>InvalidNotificationMessage</value>
+    <comment>Notification does not have the correct format</comment>
+  </data>
+  <data name="InvalidNotificationPlan" xml:space="preserve">
+    <value>Notification plan is invalid</value>
+    <comment>Notification plan in the request is invalid</comment>
+  </data>
+  <data name="InvalidNotificationType" xml:space="preserve">
+    <value>InvalidNotificationType</value>
+    <comment>Notification type in the url is incorrect</comment>
+  </data>
+  <data name="InvalidQueueMessage" xml:space="preserve">
+    <value>InvalidQueueMessage</value>
+    <comment>Queue message does not have the correct format</comment>
+  </data>
+  <data name="InvalidRequestBody" xml:space="preserve">
+    <value>Request body is invalid</value>
+    <comment>Request body is invalid</comment>
+  </data>
+  <data name="StorageEntityAlreadyExists" xml:space="preserve">
+    <value>EntityAlreadyExists</value>
+    <comment>Entity already exists error</comment>
+  </data>
+  <data name="UnauthorizedRequest" xml:space="preserve">
+    <value>Authentication failed for the request</value>
+    <comment>Request is unauthorized</comment>
+  </data>
+  <data name="WebsiteNameMissing" xml:space="preserve">
+    <value>Website name missing from the request</value>
+    <comment>Website name missing in the input HTTP request</comment>
+  </data>
+  <data name="InvalidFunctionResponse" xml:space="preserve">
+    <value>InvalidFunctionResponse</value>
+    <comment>Invalid response while accessing function information</comment>
+  </data>
+  <data name="InvalidManagedApplicationResponse" xml:space="preserve">
+    <value>InvalidManagedApplicationResponse</value>
+    <comment>Invalid response while getting managed application information</comment>
+  </data>
+  <data name="InvalidMail" xml:space="preserve">
+    <value>InvalidMail</value>
+    <comment>An error occurred while sending a mail</comment>
+  </data>
+  <data name="InvalidMailParameters" xml:space="preserve">
+    <value>InvalidMailParameters</value>
+    <comment>Parameters required for sending mail are invalid</comment>
+  </data>
+  <data name="InvalidStorageConnectionString" xml:space="preserve">
+    <value>InvalidStorageConnectionString</value>
+    <comment>Invalid storage connection string. Cannot connect to storage account.</comment>
+  </data>
+  <data name="InvalidTableData" xml:space="preserve">
+    <value>InvalidTableData</value>
+    <comment>An error occurred while adding data to table</comment>
+  </data>
+  <data name="DeleteTableEntry" xml:space="preserve">
+    <value>DeleteTableEntry</value>
+    <comment>An error occurred while deleting entry from table</comment>
+  </data>
+  <data name="InvalidTableEntryParamaters" xml:space="preserve">
+    <value>InvalidTableEntryParamaters</value>
+    <comment>Invalid parameters provided for inserting an entry in table</comment>
+  </data>
+  <data name="InvalidDeploymentDataForUpdate" xml:space="preserve">
+    <value>InvalidDeploymentDataForUpdate</value>
+    <comment>Data required for updating the deployment is invalid</comment>
+  </data>
+  <data name="InvalidDeploymentForUpdate" xml:space="preserve">
+    <value>InvalidDeploymentForUpdate</value>
+    <comment>An error occurred while updating the deployment</comment>
+  </data>
+  <data name="InvalidFunctionKeysParameters" xml:space="preserve">
+    <value>InvalidFunctionKeysParameters</value>
+    <comment>An error occurred while fetching master key using the given parameters</comment>
+  </data>
+  <data name="InvalidFunctionKeysResponse" xml:space="preserve">
+    <value>InvalidFunctionKeysResponse</value>
+    <comment>Invalid response for function keys request</comment>
+  </data>
+  <data name="DeploymentUpdateException" xml:space="preserve">
+    <value>DeploymentUpdateException</value>
+    <comment>Exception occurred while updating deployment</comment>
+  </data>
+  <data name="InvalidFunctionTriggerResponse" xml:space="preserve">
+    <value>InvalidFunctionTriggerResponse</value>
+    <comment>Invalid response obtained while triggering the function</comment>
+  </data>
+  <data name="InvalidBulkUpdateDeploymentData" xml:space="preserve">
+    <value>InvalidBulkUpdateDeploymentData</value>
+    <comment>Data required for bulk update is invalid</comment>
+  </data>
+  <data name="BulkUpdateDeploymentsException" xml:space="preserve">
+    <value>BulkUpdateDeploymentsException</value>
+    <comment>An exception occurred while triggering bulk update for deployments</comment>
+  </data>
+  <data name="InvalidDeploymentResourceGroupLocation" xml:space="preserve">
+    <value>InvalidDeploymentResourceGroupLocation</value>
+    <comment>Invalid value for the deployment's resource group location</comment>
+  </data>
+  <data name="InvalidPackageURL" xml:space="preserve">
+    <value>InvalidPackageURL</value>
+    <comment>Package URL is invalid</comment>
+  </data>
+  <data name="DeploymentDataSyncFailure" xml:space="preserve">
+    <value>DeploymentDataSyncFailure</value>
+    <comment>Failure occurred while trying to sync deployment data</comment>
+  </data>
+  <data name="InvalidSyncDeploymentSubscriptions" xml:space="preserve">
+    <value>InvalidSyncDeploymentSubscriptions</value>
+    <comment>Subscriptions could not be retrieved while syncing deployment data</comment>
+  </data>
+  <data name="InvalidSyncDeploymentApplication" xml:space="preserve">
+    <value>InvalidSyncDeploymentApplication</value>
+    <comment>Error occurred while syncing deployment data</comment>
+  </data>
+  <data name="DeploymentPriorityFetchException" xml:space="preserve">
+    <value>DeploymentPriorityFetchException</value>
+    <comment>Exception occurred while fetching the priority</comment>
+  </data>
+  <data name="InvalidTableFetchParameters" xml:space="preserve">
+    <value>InvalidTableFetchParameters</value>
+    <comment>Table data could not be fetched</comment>
+  </data>
+  <data name="InvalidSyncDeploymentSubscription" xml:space="preserve">
+    <value>InvalidSyncDeploymentSubscription</value>
+    <comment>Could not fetch managed applications in a subscription</comment>
+  </data>
+  <data name="ErrorInDeploymentInfoRetrieval" xml:space="preserve">
+    <value>Error in retrieving website's deployment information</value>
+  </data>
+  <data name="ErrorInHealthRecordInsertion" xml:space="preserve">
+    <value>Error in inserting health status information into the storage</value>
+  </data>
+  <data name="ErrorInHealthStatusRetrieval" xml:space="preserve">
+    <value>Error in retrieving website's health status</value>
+  </data>
+  <data name="InvalidResourceGroupDataResponse" xml:space="preserve">
+    <value>InvalidResourceGroupDataResponse</value>
+    <comment>An error occurred while fetching resources in a resource group</comment>
+  </data>
+  <data name="InvalidDeploymentInfoTableConnector" xml:space="preserve">
+    <value>Deployment Info table connector wasn't initialized properly </value>
+    <comment>Deployment Info table connector wasn't initialized properly</comment>
+  </data>
+  <data name="ErrorUpdatingStorageEntity" xml:space="preserve">
+    <value>Error in updating Storage Entity</value>
+    <comment>Update operation returned a failed status code.</comment>
+  </data>
+  <data name="InvalidFrontDoorResponse" xml:space="preserve">
+    <value>InvalidFrontDoorResponse</value>
+  </data>
+  <data name="InvalidApplicationSettingsResponse" xml:space="preserve">
+    <value>InvalidApplicationSettingsResponse</value>
+    <comment>Invalid application settings response</comment>
+  </data>
+</root>

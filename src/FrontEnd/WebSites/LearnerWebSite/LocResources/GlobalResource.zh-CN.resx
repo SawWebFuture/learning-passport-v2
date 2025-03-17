@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>请选择响应，然后单击“检查应答”按钮</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>查看结果</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>简介</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>%%index%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%attempts%%/%%total%% 次尝试</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>你已用完此测试的所有可用尝试。</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>恭喜!</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>恭喜，你的分数为 %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>评分测试</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>返回测试</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>结果摘要</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>你的分数为 %%correct%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>你的分数为 %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>导航回第一个未回答的问题</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>单击“分数测试”按钮自动对响应进行评分</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>剩余 %%number%% 个问题</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>显示问题 %%number%%</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>重试评估</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>反馈报告</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>不完整</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>答案不正确</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>通过</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>反馈</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>转到课程视频</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>正在后台创建提醒。如果需要，现在可以关闭弹出窗口</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>使用分号分隔电子邮件地址</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>未找到条目。</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>提示(可选)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>课程</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>获取日历时出错</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>获取电子邮件时出错</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>DELETE</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>电子邮件</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>电子邮件地址</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>笔记已成功保存在 OneDrive 中</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>糟糕! 将笔记保存到 OneDrive 时出错!</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>筛选器</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>在此处添加回复...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>单击以添加新线程</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>请在下方输入评论，然后点击“提交”。</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>请在提交之前输入你的问题。</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>请输入线程标题，以便人们知道此线程的相关内容。</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>删除帖子时出错! 请重试。</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>将此内容标记为“不恰当”</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>一位用户已标记论坛帖子 ID=</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>不恰当，并附以下备注:</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>单击下面的链接以查看已标记的帖子:</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>无效项!</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>必须登录才能参与论坛 - 请在上方登录以继续。</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>正在提交线程，请稍候</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>在点击“提交”之前，请在下方输入标记的原因。</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>请输入删除以下帖子的原因</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>删除/隐藏此内容</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>用户已删除一个论坛帖子，ID 为</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>不恰当，并附以下备注:</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>将此帖子删除，原因为滥用</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>登录以参与论坛</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>单击以提交评论</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>单击以提交回复</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>正在提交...</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>对有用的内容投票</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>对有用的内容投票</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>添加或更改大学图像徽标</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>添加新的课程模块</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>添加新选项</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>添加问题</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>向库添加问题</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>添加到评估</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>可以选择添加最多 5 个文件以供其他引用。</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>作者详细信息</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>发布此 ${0} 后，对此 ${1} 所做的所有更改都将公开。继续?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>无法查看此问题，因为问题库中缺失此问题。</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>单击此处编辑 {0} 信息。此信息将显示给学生。</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>单击此处编辑此模块</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>单击下面的浏览按钮上传 CSV 文件</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>{0} 详细信息</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>{0} 映像</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>删除此模块</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>删除问题</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>编辑 {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>如果学生需要注册，请输入代码</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>可选: 输入 {0} 结束信息</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>可选: 输入 {0} 开始信息</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>输入其他详细信息，如评估计划、证书条件等</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>输入 {0} 资格，包含粗略 {1} 的教学大纲/主题</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>可选: 输入作者 lync ID 以通过 IM 与学生联系</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>在此处输入名称</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>必需: 输入创作者名称，用逗号分隔</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>可选: 输入作者 skype ID 以通过呼叫/即时消息与学生联系</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>输入 URL</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>输入现有文件的 Web URL。</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>筛选器问题</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>此页允许你编辑 {0}。&lt;br/&gt;单击左侧的“添加”按钮，将课程和评估添加到 {1}。&lt;br/&gt;单击课程名称或评估名称以编辑其内容。&lt;br/&gt;单击左上角的 {2} 信息按钮可编辑 {3} 信息。&lt;br/&gt;编辑 {4}后，单击“发布”以发布内容。你可以慢慢地生成 {5}，并一次性发布几天的工作。</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>从 CSV 文件导入问题</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>导入问题</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>视频内评估</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>此项是基 {0} 的一部分，不能在此处修改。编辑基 {1} 以编辑此项</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>课程内容</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>课程说明</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>课程标题</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>Lync Id</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>将此问题设为私密</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>将 ${0} 标记为正确答案</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>标记为已选中</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>将此标记为子课程</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>更多详细信息</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>偏移</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>可选</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>隐私</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>受保护的内容</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>防止下载此内容。仅允许从 Azure 媒体服务流式传输。</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>发布 {0}</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>问题库</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>问题编辑器</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>评估属性</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>参考资料</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>注册代码</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>删除筛选器</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>删除此选项</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>从此评估中删除问题</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>保存课程</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>保存评估</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>计划</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>搜索标记</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>随机每个用户的选择</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>访问此页面需要登录。请先登录。</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>Skype ID</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>评估开始日期 - 学生可在此日期之后查看并接受评估</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>若要向视频添加问题，请转到上述视频预览中的所需位置&lt;br /&gt;，然后单击下面的“添加问题”按钮。</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>此评估的总分数 - 设置为高于 1，例如 10 或 100。</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>此 {0} 中存在未发布的更改。&lt;br /&gt;发布 {1} 以使更改生效。</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>正在上载...</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>从计算机中选择并上传课程视频或文档。</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>上传新资产</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>作者</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>未能发布 ${0}。请稍后重试。</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>已成功发布。</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>不能使用当前屏幕大小编辑 {0}。</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>{0} 条信息</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>下载课程</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>如有任何疑问，请联系 mecfeedback [at] microsoft.com。</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>保存更改</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>请单击“确定”刷新页面并查看所有问题。</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>导入 CSV 时出错: 请确保上传的 CSV 文件大小不超过 50MB</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>请上传扩展名为 .csv 的文件。</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>不是有效的输入。请确保范围是正整数，且/或起始值小于结束值</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>请在保存评估之前向评估添加问题。</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>请检查总分、开始日期和结束日期。</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>是否确定要关闭但不保存?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>请创建至少一个答案选项。</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>是否确定要删除此问题?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>请输入问题文本。</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>请输入有效的分数。</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>加载问题时出错，请尝试刷新页面。</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>加载作业详细信息时出错，请重试!</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>无法报告错误，请重试。</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>更新问题期间遇到错误，请重试。</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>保存问题时出错。请重试!</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>保存评估信息时出错。请重试。</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>搜索过程中遇到错误，请重试。</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>请将一个选项标记为正确答案。</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>请提供错误说明，将问题标记为错误。</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>无法将问题标记为非活动，请重试。</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>无法更新问题，请稍后重试。</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>已将问题报告为错误。</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>报告错误</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>请选择有效的开始和结束日期。结束日期应在开始日期之后。</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>与 LMS 通信时出错。正在获取: %%name%%。错误代码: %%errCode%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>与 LMS 通信时出错 - GetValue (%%name%%)中的 JavaScript 错误</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>与 LMS 通信时出错 - 在 GetValue (%%name%%)中找不到 API 适配器</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>与 LMS 通信时出错。正在设置: %%name%% 到 %%value%%</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>与 LMS 通信时出错 - SetValue (%%name%%%，%%value%%)中的 JavaScript 错误</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>与 LMS 通信时出错 - 在 SetValue (%%name%%)中找不到 API 适配器</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>抱歉，你遇到了错误!</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>收件箱中没有电子邮件。</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Outlook Services 无法执行该操作。如果是创建或编辑操作，则最常见原因是一个或多个字段中的值无效。</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>请重试并确保输入的值有效。</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>带我回到列表</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>查看更多</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>未找到任何电子邮件</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>添加用户</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>添加单个用户</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>或</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>帖子</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>最近</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>添加新组</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>手动添加用户</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>自动添加用户</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>关闭“添加用户”对话框</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>分数</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>无法与 LMS 通信</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>不能删除自己。</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>你已通过其他大学注册到相同的 {0}。目前，每个 {0} 只允许注册一次。</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>未批准你的电子邮件域在此 {0} 中注册。有关电子邮件域限制，请联系 {0} 管理员。</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>系统中至少需要一个组织管理员。这是系统中唯一的超级管理员，因此无法删除。请先添加另一个管理员，然后删除此管理员。</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>需要注册代码才能在此 {0}中注册。注册代码不匹配。请输入正确的注册代码然后重试。</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>我们无法创建你的日历事件:</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>CSV 文件没有内容或不可读。请打开并检查 CSV 文件，然后重试。</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>分析 CSV 文件时出错。</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>访问被拒绝。</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\n作者不能为空。\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>\n{0} 名称不能为空。\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>错误: CSV 文件不包含一个或多个标头</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>错误: CSV 文件包含一个或多个无效条目。示例 - 值:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>保存错误: \n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>课</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>评估</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>导入操作失败。如果 CSV 文件在另一个程序中打开，请关闭程序并重试。否则，请使用以下错误消息与系统管理员联系:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>操作失败。请重试或与系统管理员联系。</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>导入成功</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value> 个问题，共 </value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>需要登录才能提交答案。确保已登录且未超时。</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>已成功完成教程</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>错误: CSV 文件包含一个或多个格式无效的电子邮件 ID。示例:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>在行号:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>导入操作失败。请确保 CSV 文件未在任何程序中打开，然后重试。如果仍然失败，请稍后尝试或与系统管理员联系。</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>电子邮件地址格式无效。请验证电子邮件地址:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>电子邮件域格式无效。请验证电子邮件域:</value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>课程、电子邮件地址、姓名、已完成的课程、已完成的评估、评分、</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>不能引用自己。请输入引荐电子邮件地址或留空引荐字段。</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>注册失败。</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>儿童</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>输入格式无效</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>GetAllSelected 的参数无效</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>找不到使用者名称 {0} 的证书</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>父项</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>产品</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>subjectName</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>subjectName 不能为 null 或为空。</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>添加 ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>已成功添加。</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>无法上传 {0} 图像。\n请检查文件是否为有效映像。\n保存失败。请重试。</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>${0} 描述</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>${0} 名称</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>默认: 基础</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>输入完整的课程名称</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>输入 {0} 说明</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>添加时出错。</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>加载项时出错。</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>图标 URL</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>请输入名称。</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>从计算机中选择并上传图标。</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>结束日期</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>在此处输入评论...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>在此处输入问题</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>下一页</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>上一页</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>仅显示我的问题</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>开始日期</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>总分</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>在此处键入评论或问题...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>请联系系统管理员或支持人员。</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>发生意外错误!</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>模块名称</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>状态/分数</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>赞</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>查询</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>建议</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>已锁定</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>优先级</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>必填</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>推荐</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>可选</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>默认值</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>学习者访问权限限制为课程。</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>已锁定</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>未锁定</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>课程名称</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>课</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>评估名称</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>分数</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>访问此页面需要登录。请先登录。</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>标记</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>拒绝访问</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>你当前未注册此 {0}。请</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>以获取学校的学分。</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>访问被拒绝，无法查看此项目。如果为意外情况，请与系统管理员联系。</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>你对任何大学都不拥有管理访问权限。</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>你尚未登录!请登录以赢取分数并跟踪你的进度。</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>你还没有登录，或会话已超时。请登录，然后重试。</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>无法更新身份证图像! 请提供身份证的有效图像(jpg、jpeg、tiff、png、gif)。</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>图像太大!请上传小于 500KB 的图像!</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>已成功保存课程。请发布 {0} 以使更改生效。</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>无法更新个人资料! 请为所有字段提供有效输入。</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>无法更新个人资料图像!请提供个人资料的有效图像(jpg、jpeg、tiff、png、gif)。</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>已成功更新个人资料!</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>你尚未登录!请登录以注册 {0} 并跟踪你的进度。</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>请登录以查看课程内容。</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>大学、大学、学院、学院、子学院、大学、课程、课程</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>错误: CSV 文件包含一个或多个格式无效的电话号码。示例:</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>AssetID:</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>这可能需要一段时间。请稍后再回来查看。</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>上传完成。正在验证文件...</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>文件位置:</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>要删除的一个或多个问题将添加到一个或多个现有评估中。请确保在尝试删除相同的问题之前，不会将任何问题添加到任何评估中。</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>已成功删除所选问题。</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>删除问题</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>问题至少需要提供一个选项: </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>不支持此文件扩展名!</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>不支持此文件扩展名!当前支持上传以下文件扩展名的缩略图 - jpeg、jpg、jpe、png、ico 和 bmp。</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>本课上次上传的内容导致了错误。请再次尝试上传内容。</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>content0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value>发布之前。</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>一个或多个评估(zes)没有任何问题。请将问题添加到评估(zes): </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>一个或多个课程没有任何内容。请将内容添加到课程: </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>无法发布没有任何内容的 {0}。请在发布前添加课程。</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>一个或多个评估没有任何内容。请将内容添加到评估: </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>以及评估(zes): </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>无法发布没有任何内容的 ${0}。请在发布前添加课程或评估。</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>尝试次数</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>平均评估分数百分比</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>${0} 完成</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>课程名称</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>课程完成</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>评估难度</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>评估名称</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>问题数</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>学习者电子邮件</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>添加课程</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>选择学习者注册类型。</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>学习者注册</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>${0} 名称</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>${0} 名称</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>学习者数量</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>&lt;span class='text-capitalize'&gt;{0}&lt;/span&gt;数</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>学习者数量</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>学习者 ID</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>课程数量</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>模块名称</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>评估数量</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>已正确应答</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>问题文本</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>问题权重</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>很抱歉，你的租户不存在。</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>数据库中的租户配置不正确。</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>无法成功加载传递的租户的 UI 配置。请检查已传递的租户。</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>你的帖子已提交。请注意，如果帖子不符合发布条件或与内容无关，管理员可将其删除。</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>请输入评论，然后点击“提交”。</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>无效项!</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>个人资料图像大小不得超过 ${0}MB。</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>联系人</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>电话号码</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>电子邮件地址</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>凭据</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>请提供有效 {0}。</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>将用户添加到课程失败。</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value>以下载示例 CSV。</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>请提供有效的名字。</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>请提供有效的姓氏。</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>已成功添加用户。</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>平均评估分数百分比</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>平均评估分数</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>已注册模块</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>报名时间</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>课程进度百分比</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>已完成模块</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>已注册模块</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>评估已完成</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>请输入有效的安全(https) Web URL。</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>选择 URL 将导致体验优化欠佳，在此情况下，你将无法获取已上传视频或文档的所有功能。是否确实要继续?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>新建 ${0}</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>加载类别时出错。</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>新建 ${0}</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>管理管理员</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>编辑 ${0} 详细信息</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>删除 ${0}</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>管理用户</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>编辑 ${0} 详细信息</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>删除 ${0}</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>${0} 缩略图</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>${0} 缩略图</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>添加课程</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>更多</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>无法上传课程图像。\n请检查文件是否为有效图像。\n保存失败，请重试。</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>无法更新此项。</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>无法删除此项。</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>请输入一个 ${0} 名称。</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>请输入一个 ${0} 名称。</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>请输入课程名称。</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>拖放文件</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>上传</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>粘贴链接</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>正在上传文件...</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>正在处理...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>删除课程</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>编辑课程</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>更新课程</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>编辑评估</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>删除评估</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>课</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>评估</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>编辑备注</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>替换</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>新建课程</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>新建评估</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>手动添加评估</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>已完成百分比</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>是否确定要删除此项?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>无法上传文件。请稍后重试。</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>在 Zip 文件的根目录中找不到 index.html 或 home.html 页。</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>请输入问题文本。</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>请输入 ${0} 文本。</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>请创建至少一个答案选项。</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>请将一个选项标记为正确答案。</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>保存问题时出错。请重试!</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>请在保存评估之前向评估添加问题。</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>保存评估信息时出错。请重试。</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>请上传扩展名为 .csv 的文件。</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>导入 CSV 时出错: 请确保上传的 CSV 文件大小不超过 50MB</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> 请单击“确定”刷新页面并查看所有问题。</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>已保存评估。</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>问题标题</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>添加选项</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>添加问题</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>批量上传问题</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>请输入评估标题。</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>非分级评估标题</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>导入 CSV</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>保存评估</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>更新评估</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>上传包含问题列表的 CSV 以添加到此评估</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>添加管理员</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>添加用户</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>添加单个用户</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>添加用户(CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>管理员</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>单击</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>拖放 CSV 文件或上传</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>已成功添加用户! 智能组更新正在进行中，将在一段时间后完成。</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>CourseUser</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>GroupUser</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>组名称</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>AllUsers</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>联系人</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>添加日期</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>请输入名字</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>请输入姓氏</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>请输入有效的电子邮件地址。</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>请输入有效的电子邮件地址或电话号码</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>请输入有效的电话号码</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>名字</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>此处</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>批量上传用户</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>姓氏</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>管理用户</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>是否确实要删除此用户的课程注册?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>导入 CSV 时出错: 请确保上传的 CSV 文件大小不超过 50MB</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>自定义品牌打造</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>应用更改</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>徽标</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>徽标将应用于 Web 和移动应用</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>徽标将应用于移动应用程序初始屏幕和托盘图标。</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>网站横幅图像</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>横幅将应用于 Web。避免在横幅中显示文本。</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>欢迎文本</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>文本将应用于 Web。</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 个字符</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>页脚消息</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>确定要删除此 ${0}?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>确定要删除此 ${0}?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>确定要删除这个管理员?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>在完成本课程时为学习者启用证书</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>启用证书</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>徽标高度不应超过 ${0}px</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>横幅高度不应超过 ${0}px</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>应用程序标题</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>页脚标题</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>确定要删除此组吗?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>${0} 名称无效 </value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>已成功更新设置。</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>已成功导入问题。</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>更新设置更改时出错。</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>加载设置时出错。</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>是否确定要删除此组的管理员?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>是否确定要从此组中删除用户?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>是否确定要删除此用户?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>是否确定要将所选课程添加到组中?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>课</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>评估</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>已发布</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>课程分配成功。向用户分配内容可能需要几分钟时间。</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>% ${0} 完成</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>${0} 注册</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>已完成课程</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>评估已完成</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>不适用</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>未尝试</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0}，其中用户是管理员</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>课程状态、 {0} 名称、 {1} 完成百分比、平均评估分数百分比、注册时间、完成时间、评估次数、优先级</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>{0} 名称、课程名称、已完成、完成时间</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>{0} 名称、评估名称、问题、正确解答</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>{0} 名称、评估名称、评估分数、已完成、完成时间</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>操作类型、操作文本、上下文文本、拒绝访问、错误文本、日期</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>组名称、说明</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>管理员创建的组</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>课程名称、说明</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>管理员创建的课程</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>问题、答案、答案选项、权重</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>管理员创建的问题</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>评估名称、说明、问题总数、总分数</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>管理员创建的评估</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>组名称、用户数</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>管理员添加到组的用户</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>始终</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>{0} 分析</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>按完成数</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>按注册数</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>{0} 没有注册</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>完成时间</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>${0} 完成数</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>${0} 个注册</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>${0} 注册于</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} 从未完成</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0} 具有</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>注册</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>学习者注册</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>学习者表现</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>学习者已完成 0% 的课程</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>无完成项</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>无注册</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>概述</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>从未尝试过评估</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>本月</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>本周</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>热门 ${0}</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>{0}$ 的完成数</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${1} 上的 ${0} 注册</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>通过 ${0} 注册</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>${0} 注册数和完成数</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>项不存在。</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>编辑 ${0}</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>编辑 {0}</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>所有 {1} 中 {0} 的完成总数</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>在所有 ${0} 注册的唯一学习者总数</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>此 ${1} 中 ${0} 的完成总数&lt;div class='tooltip-subtext'&gt;&lt;span&gt;计算方式为:&lt;/span&gt;&lt;span&gt;学习者已完成的 ${2} 1+&lt;/span&gt;&lt;span&gt;学习者已完成的 ${3} 2...&lt;/span&gt;&lt;span&gt;学习者已完成的 ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>此 ${1} 中的 ${0} 总数</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>此 ${0} 中的学习者总数</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>在此 ${0} 中注册的唯一学习者总数</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>此学习者完成的所有评估的平均分数&lt;div class=tooltip-subtext&gt;&lt;span&gt;计算方式:&lt;/span&gt;&lt;span&gt;所有已完成的评估总分数 / 评估数&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>已完成此评估的所有学习者的平均分数</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>此 ${1} 中的 ${0} 完成总数</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>此 ${1} 中所有 ${0} 的完成总数&lt;div class='tooltip-subtext'&gt;&lt;span&gt;计算方式为:&lt;/span&gt;&lt;span&gt;学习者已完成的 ${2} 1+&lt;/span&gt;&lt;span&gt;学习者已完成的 ${3} 2...&lt;/span&gt;&lt;span&gt;学习者已完成的 ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>基于学习者&amp;#39;分数的评估难度级别&lt;div class=tooltip-subtext&gt;&lt;span&gt;计算方式为:&lt;/span&gt;&lt;span&gt;简单: 如果平均分数高于 66%&lt;/span&gt;&lt;span&gt;中等: 如果平均分数介于 33% 到 66% 之间&lt;/span&gt;&lt;span&gt;困难: 如果平均分数低于 33%&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>注册此 ${0} 的学习者总数</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>本课程已完成的总次数</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>此学习者完成的课程总数</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>此 ${0} 中学习者的进度&lt;div class=tooltip-subtext&gt;&lt;span&gt;计算方式:&lt;/span&gt;&lt;span&gt;(完成的课程和评估数目)课程和评估的总数目&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>此学习者完成的评估总数</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>已完成此 ${0} 的学习者总数</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>此 ${0} 中的课程总数</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>为此 {0} 注册的课程总数</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>此评估中的尝试总数</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>此评估中的问题总数</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>此 ${0} 中的评估总数</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>在此 ${0} 中注册的唯一学习者总数</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>在此 {0} 中注册学习者的 {1} 总数</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>在此 {0} 中已完成的 {1} 的学习者总数</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>已完成此 ${0} 的学习者总数</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>管理员</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>下载用户</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>没有可用的课程用户</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>删除管理员</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>删除用户</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>编辑 ${0} 图标</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>编辑 ${0} 信息</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>以学习者身份查看</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>已成功更新课程图像</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>其他配置文件字段</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>注册时，系统会要求用户提供其名字、姓氏、个人资料照片。最多可添加 15 个其他字段。</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>字段名称</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>配置文件字段已成功更新!</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>字段名称不能包含以下内容: 点(.)、逗号(，)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>请输入字段名称。</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>注册时将要求所有新用户提供此信息。删除或更新现有字段是一项耗时的操作，也会反映在现有用户的配置文件中。</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>创建自己的用户字段</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>添加最多 15 个其他字段以询问用户。</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>发布准备就绪?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>键入“发布”让我们知道你已确定。</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>键入“发布”以应用这些更改</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>没有可用的管理员。</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>此组没有添加组管理员。</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>此组没有添加用户。将用户添加到此组以发送公告、分配 ${0}、查看分析。</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>请选择 ${0} 内容</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>分析</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>天</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>个月</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>周</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>查看分析</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>此处未找到任何内容!</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>&lt;i&gt;{0}&lt;/i&gt; 中 &lt;i&gt;&lt;/i&gt; 的表现 {1}</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>AverageAssessmentScore</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CertificatesReceived</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>CourseCompletionPercentage</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesRegistered</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>删除组</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>编辑组详细信息</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>门户名称</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>此名称将在所有位置显示。</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>用户将看到这些关于使用平台的隐私条款。</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>受限用户访问权限</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>如果启用，则仅允许添加的用户注册和访问门户。</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>受限访问</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>显示隐私条款</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>品牌打造 </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>已收到证书</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>课程注册</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>课程完成</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>评估分数</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesCompleted</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>所有用户</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>联系信息</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>% ${0} 进度</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>下载列表</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>下载报告卡片</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>用户未在任何 ${0} 中注册。</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>删除用户</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>我的组</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>学习者报表卡不可用。</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>过去的公告</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>发送公告</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>未找到任何用户</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>建议的标记</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>已成功发送公告。</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>发送公告时出错。</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>检索公告时出错。</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>发件人列表和邮件字段不应为空。</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>请输入门户的名称。</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>请选择文件</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>没有可用的公告</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>仍在进行视频上传，无法发布</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>展开</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt;${0} 的学员平均完成百分比分数&lt;/b&gt;&lt;span&gt;计算方式为 (${1} 完成总数/${2}注册总数)*100&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;学员完成的所有评估的平均分数。&lt;/b&gt;&lt;span&gt;计算方式为 (所有已完成评估的分数总和 / 已完成评估总数)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>完成日期</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>课程完成日期。</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;学员收到的证书数&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt;注册到 {0} 学员的总数&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>添加要发送给组参与者的消息</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>以下消息将发送到 </value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>已将你添加到新课程</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>管理员已将你添加到课程</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>编码视频时出错。请检查 AuthClientId 和/或 courseId</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>保存 ${0} 信息时出错。</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>删除管理员</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>组织管理员</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>是否确定删除此管理员用户的组织管理员权限:</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>对于 Word 和 Powerpoint，我们允许最大上传 100MB 的文件，对于 Excel，允许最多上传 5MB。若要上传更大的文件，请将格式转换为 PDF。</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>添加标记</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>下载列表</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>请输入大于 0 的值。</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>允许的最大尝试次数</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>加载分析时出错。</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>加载学习者时出错。</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>用户搜索输入应具有 3 个字符的最小长度。</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>建议大小: 960 x 540 px</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>建议大小: 320 x 180 px</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>建议大小: 150 x 60 px</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>颜色将应用于学习者的顶栏。</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>为此组启用培训以查看用户并将内容分配到此组</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>培训入门</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>任何非 null 字符串</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>组织管理员</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>输入电话号码</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>验证成功。内容更新可能需要几分钟时间。</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>已成功更新组的规则。正在添加用户。</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>浏览</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>请上传扩展名为 .${0} 的文件</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>拖放 ${0} 文件或单击浏览</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>糟糕! 未上传文件</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>上传包含 ${1} 的 ${0} 文件</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>批量上传 ${0}</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>下载示例 ${0}</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>批量上传课程</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>批量上传课程</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>按钮</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>图像徽标</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>输出</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>横幅标题</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>更多色彩</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>页脚标题</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>页脚文本</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>切换允许列表</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>隐私条款</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>切换隐私条款</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>课程描述</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>模块</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>课程评估</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>添加规则</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>切换折叠</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>面板标题</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>在组中分配内容</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>打开新用户</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>打开批量上传用户</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>同步用户</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>复选框</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>添加分级评估</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>添加非分级评估</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>新建评估</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>已完成课程</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>已注册课程</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>课程名称</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>国家/地区代码缺失或不正确。</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>读取或分析数据时出错。请检查数据格式是否正确。</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>验证行数据时出错</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>一个或多个标头不正确/缺失。</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>在一个或多个用户中缺失。导入失败。</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>未为标识提供者指定所需的标头。</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>错误: CSV 中的一个或多个标头缺失或不正确。</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>用户凭据</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>替换课程图标</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>培训计划的徽标</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>上传课程缩略图文件</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>此列表限制为 1000 名学习者。若要查看所有学习者，请下载列表。</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>导入用户数据</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>导出用户数据</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>限制课程顺序</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>课程设置</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>学习者只能按顺序使用 ${0}。不允许跳过 ${0}</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>添加字幕</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>成功添加 ${0} 文本跟踪。</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>$成功删除 ${0} 文本跟踪。</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>刚才</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>上次更新時間</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>徽标宽度不应超过 ${0}px</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>学习者名称</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>请稍后返回查看。</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>数据不足，无法显示此报表。</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>课程数量</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>注册本课程的学员总数</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>显示从 {0} 到 {1} 课程注册和完成次数的折线图</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>显示从 {0} 到 {1} 的注册数量的折线图</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} 已完成课程的学习者 {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>{0} 注册此课程的学习者 {1}</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>问题图像允许的最大上传图像大小为 1MB。</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>不支持此文件扩展名!当前支持上传以下文件扩展名作为问题图像 - jpeg、jpg、png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>学习者可以选择一个或多个添加的选项</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>学习者只能选择其中一个添加的选项</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>文本字段</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>请输入 ${0} 文本或添加图像。</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>图像太大。大小不应超过</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>添加图像</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>插入 ${0} 的图像</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>从 ${0} 中删除图像</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>替换 {0}$ 的图像</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>不支持此文件类型。请上传有效的图像文件。</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>所有语言</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>用户可以选择使用所选语言之一查看平台的界面。</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>所选语言</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(默认值)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>英语(默认)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>从组中删除</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>是否确定要从此组中删除所选用户?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>模板将应用于所有将来的学习者证书</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>证书模板</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>下载 PowerPoint 模板</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>下载 PowerPoint 模板以进行自定义。准备就绪后，另存为 PDF 并上传。</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>拖放自定义的 PDF 模板或单击替换按钮上传模板。</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>上传自定义 PDF 模板</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>模板大小超过 1 MB。</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>文档类型无效。</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>生成预览证书时出错。</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>删除上传的模板</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>证书预览模式</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>选择至少一种语言</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>请至少选择一种语言</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>标记为可编辑</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>用户将看不到此字段</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>隐藏字段</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>标记为必需</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>用户将无法编辑此字段</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>标记为不可编辑</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>标记为可选</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>取消隐藏字段</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>强制</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>不可编辑</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>TotalCourseItems</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>CourseItemsCompleted</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>字段值</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>内容语言无效。</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>父课程 ID 无效。</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>字段图像</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>此字段没有更多值</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>添加文本</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>错误消息</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>受限课程分配访问权限</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>如果启用，将仅启用标记为相关的课程以分配给用户组。</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>切换 RestrictedGroup</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>证书模板不存在。</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>自动注册的课程无语言翻译。</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>选择语言</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>输入证书名称</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>替换证书模板</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>准备好保存了吗?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>拖放文件</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>你确定要删除吗?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>此模板(如果已在使用中)将替换为系统默认模板。稍后无法从管理门户访问已删除的模板。</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>所有课程都可以选择使用此 PDF 作为证书模板。之后对模板的编辑不会影响已颁发的证书。</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>请为模板输入唯一的名称。</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>已成功创建证书模板</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>已成功删除证书模板</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>已成功更新证书模板</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>单击“新建模板”以添加自定义证书模板。</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>添加类别</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>课程</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>删除学习路径</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>是否确定要删除此学习路径?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>编辑学习路径</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>添加学习路径时出错</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>此课程是分配的学习路径的一部分</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>检索组的学习路径时出错</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>搜索此学习路径的用户时出错</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>加载学习路径时出错</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>输入学习路径名称</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>检索此学习路径的课程时出错</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>检索学习路径管理员时出错</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>检索添加到此学习路径的课程时出错</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>检索学习路径的用户列表时出错</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>更新学习路径时出错</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>学习路径</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>选择要添加到此学习路径的课程</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>开始将课程添加到学习路径</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>新建学习路径</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>没有向此组分配课程。</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>创建新的学习路径，然后开始将课程添加到学习路径。</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>没有要显示的课程</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>没有向此组分配学习路径。</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>此学习路径没有用户注册</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>已成功删除学习路径管理员</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>学习路径分配成功。向用户分配内容可能需要几分钟时间。</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>你有未保存的更改，请在移动到“学习路径”选项卡之前保存更改。</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>你有未保存的更改，请在移动到“课程作业”选项卡之前保存更改。</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>请使用以下选项创建新的类别</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>请使用以下选项创建新的学习路径</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>已成功更新学习路径!</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>组织操作</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>组织管理员的操作</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>添加组织</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>删除组织</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>删除组织管理员</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>组织</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>组织管理员</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>组织描述</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>选择管理员组织。</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>组织名称</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>定义要与管理员链接的组织</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>组织</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>编辑组织</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>编辑组织管理员</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>没有可显示的组织管理员</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>单击“添加管理员”，创建组织管理员</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>首先新建一个组织，然后将其分配给管理员</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>管理组织</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>新建组织</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>已成功添加组织管理员。</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>已成功添加组织。</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>已成功删除组织管理员。</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>已成功删除组织。</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>已成功更新组织管理员。</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>已成功更新组织。</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>全局管理员</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>选择组织</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>删除此组织会将其所有相关实体标记为默认组织，可由全局管理员以及相应内容和用户管理员访问。</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>全局管理员</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>支持的格式包括视频、音频、pdf、文档、ppt、xls、epub、html。</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>选择选项</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>编辑配置文件</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>此用户的配置文件更改将反映在不同平台的学习者和管理门户中。</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>已成功保存用户配置文件</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>必填字段</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>准备好保存了吗?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>添加用户</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>允许</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>分配内容</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>自动注册</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>以下情况时用户自动添加到此组</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>平均课程完成百分比</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>批量上传用户</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>选择语言</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>编辑课程</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>启用课程</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>分级评估</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>文件类型图像</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>获取组规则时出错</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>等于</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>学习路径说明</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>学习路径名称</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>学习路径设置</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>新课程</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>通过百分比</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>${1} 中 ${0} 的表现</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>非分级评估</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>已注册</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>限制排序</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>应用的规则</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>选择要分配给此组的内容。</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>选择与此组相关的课程。</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>选择字幕文件</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>随机问题</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>看不到你拥有的团队?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>已取消注册</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>居中对齐</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>左对齐</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>右对齐</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>证书(预览)</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>确认对话框</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>不支持上传的文件扩展名。</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}单击以关注链接\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>插入链接</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>插入链接</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>新建模板</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>搜索类别或课程</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>支持</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>到</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>所有课程</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>后退</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>横幅图像</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>无法加载页面图像</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>课程图像</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>下载类别内容</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>下载课程内容</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>展开</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>文件类型</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>隐藏多选配置文件字段图像</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>隐藏的单选配置文件字段图像</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>隐藏的文本配置文件字段图像</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>${0} 的图像</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>学习路径缩略图</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>必需的多选配置文件字段图像</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>必需的单选配置文件字段图像</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>必需的文本配置文件字段图像</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>标记为默认值</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>多选配置文件字段图像</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>多项选择</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>没有内容</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>没有课程</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>不可编辑的多选配置文件字段图像</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>不可编辑的单选配置文件字段图像</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>不可编辑的文本配置文件字段图像</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>覆盖图像</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>播放 URL</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>非分级评估缩略图</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>单选配置文件字段图像</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>品牌颜色</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>单项选择</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>缩略图 URL</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>文本配置文件字段图像</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>已上传图像</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>横幅图像大小不得超过 ${0}MB。</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>徽标图像大小不得超过 ${0}MB。</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>已成功提交删除请求。正在从组中删除用户，这可能需要几秒钟时间。</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>课程说明</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>课程名称</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>未创建类别</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>未创建学习路径</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>输入表单 URL</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>为学习者提供有关本课程反馈的链接。</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>启用反馈表单</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>若要在窗体中预填充值，请遵循以下 URL 结构:</value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>本文。</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>拖动以调整框中的照片</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>使用其他语言添加课程</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>课程语言</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>添加课程翻译</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>选择课程语言</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>抱歉，似乎出现了问题。</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>请尝试刷新页面或稍后重试。</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>是否确定要删除此课程翻译?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>删除课程翻译</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>删除本课程还将删除其所有课程翻译。是否确定要继续?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>课程分配成功。</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>学习路径分配成功。</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>已成功删除用户。</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>自定义证书文本</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>编辑 HTML 中的字段，根据要求自定义证书。</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>查看有关自定义的说明</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>分级评估标题</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>请输入分级评估标题</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>已成功删除课程。</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>已成功提交删除请求，可能需要几分钟时间处理。</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>糟糕! 出错了。</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>完成于</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>加载中...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>语言翻译课程不能标记为自动注册。</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>已存在所有已启用语言的课程翻译。</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>自动注册课程不支持语言翻译。</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>必须至少启用两种语言才能添加课程翻译。</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>你当前无权访问任何类别，请与全局管理员联系以获取访问权限。</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>必须至少选择一个规则。</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>这将更改组中所有用户的课程分配。是否要继续?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>这将更改组的所有用户的学习路径分配。是否要继续?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>这将更改组的用户分配。是否要继续?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>会议 ID: {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>无法复制</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>已创建会议</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>了解有关 Teams 的详细信息</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>加入 Microsoft Teams 会议</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>创建会议链接</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>关闭日期选取器</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>转到今日</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>转到下一月</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>转到下一年</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>转到上一月</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>转到上一年</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>错误图形</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>糟糕! 未成功创建会议。</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>请重试。如果问题仍然存在，请与你的 IT 管理员联系，以确保你具有适当的权限。</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>注销</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>启动器徽标</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{days}天</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{hours}小时</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{minutes}分钟</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>新建会议</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>无效主题</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>添加标题</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>为课程创建 Teams 会议。</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>通过创建可与学员共享的会议来开始使用 Teams。</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>欢迎参加 Microsoft Teams 会议</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>登录徽标</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>让教师和学生一起在 Teams 中参加联机会议。</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>使用你的学校帐户登录 Microsoft Teams 以开始使用。</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>添加必需与会者</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>编辑会议</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>未选择任何用户</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>选择要添加到会议的用户</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>已成功复制链接</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>出于身份验证目的，可能会弹出一个窗口</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>添加到会议列表</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>复制链接</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>用于指示复制成功的提示</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>复制链接以与用户和学员共享</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>用于指示已成功创建会议的图像</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>创建会议</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>无法为超过 ${1} 名用户的 ${0} 创建会议</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>所有用户</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>键入此会议的详细信息</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>请输入有效的组名。</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>请输入有效的组织名称。</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>已成功创建学习路径!</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>已注册的课程</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>已注册的组</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>已注册的组</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>已报名的学习路径</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>用户组不可用。</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>学习路径不可用。</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>查看配置文件</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>配置文件详细信息</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>以学习者身份查看</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>自动报名课程不支持管理用户。</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>此用户未报名参加任何组。</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>此用户未报名参加任何学习路径。</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>此课程未分配给任何组。</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>此学习路径未分配给任何组。</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>添加全局管理员</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>添加组管理员</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>添加组织管理员</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>请输入一个有效的联系人名称。</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>课程</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>已成功创建类别!</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>已成功更新类别!</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>已成功创建课程!</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>已成功更新课程!</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>移动应用程序</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>颜色将应用于移动应用程序初始屏幕。</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>应用程序背景色</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>移动应用程序名称</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>文本将应用于移动端。</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>文本将显示在移动应用程序初始屏幕上。</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>文本将随移动应用程序托盘图标一起显示。</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>移动应用程序短名称</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>应用程序徽标(512 px 乘 512 px)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>所需大小: 512px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 个字符</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 个字符</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>请参阅本文档以生成移动应用的 AAB 文件</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>移动应用创建指南</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>添加新课程</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>添加或导入新课程</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>返回到内容市场</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>浏览并上传 Zip 文件</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>批量上传</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>内容市场</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>内容提供程序</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>导入课程</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>希望执行什么操作?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>从计算机/驱动器上传内容或从市场导入内容</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>市场</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>浏览并从市场导入内容</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>脱机上传计算机或磁盘中的内容</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>新课程</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>查看更多详细信息</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>无法导入课程，请稍后重试。</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>课程已成功导入 ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>用户数</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>用户总计</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>平台上的用户总计</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>返回课程</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>选择类别</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>选择用于导入课程的类别:</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>小时</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>小时</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>读取更少</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>阅读更多</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>查看将向学习者显示的课程详细信息</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>向学习者显示答案</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>添加答案说明</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>添加说明</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>这是一个具有多个正确答案的问题</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>搜索学习路径</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>搜索组</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>键入类别名称</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>在单个/多个答案之间更改选项将清除当前答案选择。是否确实要继续?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>添加其他语言</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>编辑字段以使用多种语言添加字段 ${0}</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>创建正则表达式</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>默认语言</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>编辑字段</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>请输入错误消息</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>如果偏离验证条件，则向用户显示此消息。</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>请填写所有字段</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>当前仅本地化为一种语言。</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>数字</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>仅数值 (0-9)</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>正则表达式</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>请输入描述输入模式的正则表达式</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>设置验证条件</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>为以下项设置验证</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>在此处设置的验证条件和错误消息将显示给用户，同时更新配置文件字段的值。</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>将在配置文件面板的文本字段输入框中向用户显示此项</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>错误消息</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>添加更多语言</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>翻译</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>验证规则中的更改将删除配置文件字段的所有现有学习器值。</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>将更改保存到验证</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>请将至少一个选项标记为正确答案。</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>If</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>搜索有效的配置文件字段值</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>TenantId 无效</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>验证 TenantId</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>TenantId 有效</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>有关详细信息，请访问 ${0}</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>用户名/密码无效。用户名应至少包含 2 个字符。密码应至少包含 6 个字符，包括一个大写、小写、字母数字和特殊字符。</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>将组织选择为“通用”将使内容可供所有组织使用</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>更新密码</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>你将无法读取之前/当前的密码。键入新密码以更新。</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>手动创建</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>输入密码</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>学习者密码</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>设置密码</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>系统生成</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>系统生成的密码</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>请输入至少三个字符</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>请输入用户名</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>密码应至少包含四个字符</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>随机选择答案选项</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>问题类型:</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>选择问题类型</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ - 单一正确答案</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ - 多个正确答案</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>填充空白</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>True 和 False</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>空白字段编号 ${0}</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>True</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>False</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>完全匹配</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>包含</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>问题缺少正确答案。请提供并重试。</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>请至少提供一个空白，然后重试。</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>使用箱图标删除空白。</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>常见内容</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>添加内容</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>附加的文件</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>复制并粘贴文件的链接。</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>替换文件</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>这是 SCORM.zip 文件</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>从计算机上传</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>上传 SCORM 文件需要采用 .zip 格式。</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>从支持的格式上传文件。</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>如果学习器的答案与管理员提供的任何值相匹配，则将该答案标记为正确。答案文本中的多个值可作为 “Cat;The cat;cats” 等提供。</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>要添加新的空白，请通过“添加空白字段”按钮进行添加</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>请使用批量上传添加更多选项</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>请下载现有 CSV 并在更新选项后上传。上传任何其他 CSV 将导致丢失配置文件字段的现有选项</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>键入课程名称</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>没有可用的类别</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>没有可用的课程</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>搜索输入的长度应至少为 3 个字符</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>找到了与搜索词匹配的 ${0} 用户</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>如果学习器的答案与管理员提供的任何值相匹配，则将该答案标记为正确。答案文本中的多个值可作为 “Cat;The cat;cats” 等提供。</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>仅接受 1 个值，并且答案评估区分大小写。</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>选择匹配条件</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>添加到组织</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>更改组织将导致字段更改，并可能导致数据丢失</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>用户已存在于其他组织中。是否要更新组织?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>用户不属于组织</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>注册用户</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>注册用户</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>组织更改</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>已成功更新组织。</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>用户已存在于同一组织中。是否要继续?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>所有组织</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>批量注册</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>添加依赖项</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>无法执行此操作，因为它与另一个字段相关联</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>此字段与 ${0} 字段关联</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>选择依赖项</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>将关联更改为现有字段将导致数据丢失。是否要继续?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>添加其他语言</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>当前已本地化为语言:</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>删除此语言</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>编辑语言</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>选择新语言</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>以更多语言添加/编辑</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>编辑文件以添加/键入多种语言的字段标题</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>编辑字段</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>全局设置</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>请使用批量上传上传 options(.csv)文件。</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>此字段与另一个字段相关联</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>添加属于另一个组织的现有用户将导致用户所属组织发生更改。是否希望继续?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>组织设置</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>不能移除自己的管理员身份</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>课程设置。学习者可以脱机访问本课程</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>编辑规则</value>
+  </data>
+</root>

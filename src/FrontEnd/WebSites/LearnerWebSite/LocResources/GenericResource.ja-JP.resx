@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>ボタン</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>完了</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>メール アドレス</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>登録に失敗しました。サインインしていることと、サインインがタイムアウトになっていないことを確認してください。このエラーが解決しない場合は、サイト管理者にお問い合わせください。</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>名</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>性別</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>ホーム</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>姓</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>電話</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>プロファイルを更新できませんでした。プロファイル写真に有効な画像 (bmp、jpe、jpg、jpeg、png) を指定してください。</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>サインインしていないか、セッションがタイムアウトになりました。サインインしてから、もう一度お試しください。</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>投稿</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>投稿</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>プロファイル</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>プロファイルを更新できませんでした。すべてのフィールドに対して有効な入力を指定してください。</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>プロファイルが正常に更新されました。</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>問題</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>最近</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>登録</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>レッスンの内容を表示するには、登録してください。</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>返信</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>変更内容を保存</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>レッスンの内容を表示するには、サインインして登録してください。</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>送信</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>アンケートのお願い</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>タイトル</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>投票</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>学ぶ内容を選択してください。</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>Authorization ヘッダーの形式が無効です</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>ユーザーが存在しません</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>コースの詳細を取得中にエラーが発生しました。</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>取り上げられる内容</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>大学名</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>工学系/非工学系</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>通常のメール アドレス</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>アスタリスクでマークされているすべての必須フィールドに入力してください。必要であれば、「辞退」または「該当なし」と入力してください。</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>要求が無効です</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>評価に解答を送信できません</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>評価の解答が正常に送信されました</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>コメントの追加</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>コメントの送信</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>レッスン</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>レッスンが見つかりました</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>ご指定の検索条件 "{0}" に一致するコースまたはレッスンはありませんでした。</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>開始済み</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>コンテンツがありません</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>ビデオ コンテンツがありません</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>コースが見つかりました</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>自分のコース</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>タスク登録 ID</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>合格した年</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>表示数を多くする</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>続行するには、少なくとも 1 つのカテゴリを選択してください。</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>選択</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>コース ライブラリ</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> 完了</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>コースの開始</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>このサイトはデモ専用に開発されています</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>作業の開始</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>マイ プロファイル</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>サインイン</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>サインアウト</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>サブテキスト</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;コースがありません&lt;/h4&gt;&lt;span&gt;コースを追加するには&lt;/span&gt;&lt;a href="/Home/Library"&gt;コース ライブラリ&lt;/a&gt;に移動してください</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>ユーザー</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>採点対象外の評価</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>こんにちは!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>概要</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>自分のプロファイル</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>プロファイルの登録</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>プロファイルの画像サイズは {{0}} MB 以下でなければなりません。</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>プロファイルの画像サイズは ${0}MB 以下でなければなりません。</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>プロファイルの写真</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>メール アドレス</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>フォーラムを読み込んでいます</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>コース情報</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>テスト</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>次へ</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>前へ</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>まだ解答していません!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>正しくありません</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>投稿が送信されました。投稿条件を満たしていない場合やコンテンツに無関係な場合は、管理者によって投稿が削除される可能性があることに注意してください。</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>返信をこちらに追加してください...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>送信する前にコメントを入力してください。</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>無効なエントリです</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>クリックして返信を送信します</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>クリックしてコメントを送信します</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>すべての質問に回答していないようです。評価を送信しますか?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>/</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>概念が明確ではないようです</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>もう少し頑張りましょう</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>よくできました!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>回答</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>正解</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>スキップされました</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>お待ちください</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>サインインして、コースの採点対象外の評価を表示してください。</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>評価を読み込んでいます</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>この採点対象外の評価を表示するには、登録が必要です。</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>登録するには、</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>ホーム ページ</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>に移動し、コースを検索して登録します。</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>サインインして投稿にコメントを付けます...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>サインインして投稿に返信します...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>このスレッドへの投稿はまだありません。ディスカッションを開始するには、下にコメントを入力します</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>このスレッドに返信します</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>次のコンテンツにフラグを設定しています</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>このコンテンツにフラグを設定する理由を以下に入力してください。管理者にメールが送信され、問題が調査されます</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>コンテンツにフラグを設定する理由をこちらに入力してください...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>次の投稿を削除しています</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>この投稿を削除する理由を入力してください</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>この投稿を削除する理由を入力してください</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>この操作は元に戻すことができません。削除しようとしている投稿に返信がある場合、それらも削除されます。</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>coursewide フォーラム</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>新しいスレッドを開始します</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>このトピックに関するスレッドがまだありません。上部をクリックするとスレッドが追加されます</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>返信の並べ替え</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>スレッドに返信します</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>このトピックに関するスレッドがまだありません。左側をクリックするとスレッドが追加されます</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>こちらに質問のタイトルを入力してください...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>こちらに質問を入力してください...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>連絡先</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>スケジュール</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>追加情報</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>いいね!</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>返信</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>証明書の対象外です</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>コースが完了していません。</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>証明書のロックを解除するには、コースを完了してください</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>このファイル拡張子はサポートされていません。現在サムネイルのアップロードに使用できるファイル拡張子は次のとおりです: jpeg、jpg、jpe、png、ico、bmp。</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--選択--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>メール アドレス</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>電話番号</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>連絡先</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>その他のコース&lt;br/&gt;を探す</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>コースの検索</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>今日もスキルアップに励みましょう!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>さらにコースを検索しますか?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>すべてのコース</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>プライバシー</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>[変更内容を保存] をクリックすると、以下に同意したものと見なされます:</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>ご契約条件</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>了解しました</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>メッセージ</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>1 秒前</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> 秒前</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>1 分前</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> 分前</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> 時間前</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>昨日</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> 日前</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>1 か月前</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> か月前</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>1 年前</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> 年前</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>掲示板</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>新しいコース</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>1 つまたは複数のヘッダーが間違っているか、不足しています。</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>CSV に ID プロバイダーの値がありません</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>1 つ以上のカスタム プロファイル フィールドの値が 1 人以上のユーザーに対して無効です。</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> が 1 人以上のユーザーにありません。インポートできませんでした。</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>次の項目の値 </value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>コースが見つかりました</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>コースの完了</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>コース</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>コース</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>新しいコースに追加されました</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>管理者によってコースに追加されました</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>有効なコース名を検索してください</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>証明書</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>採点対象の評価のロックを解除するには、これより前のすべてのレッスンと採点対象外の評価を完了します。採点対象の評価に合格すると、証明書が付与されます。</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>採点対象の評価がロックされています</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>[開始] をクリックすると、採点対象の評価時に外部ヘルプを受けないことに同意したものと見なされます。採点対象の評価時に監査される場合があります。</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>セキュリティ保護に関するコース完了の証明書</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% 以上。</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>この採点対象の評価では、コース全体の学習内容からテストが出題されます。</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>採点対象の評価を開始</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>証明書の表示</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>以下を受け取ります</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>この試験の受験可能回数は、</value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>この採点対象の課題に対する試行回数。</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>採点対象外の評価が存在しません</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>管理者として表示する</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>学習者として表示する</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>通知はありません</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>自分のコースに戻る</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>完了したコース</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>通知がありません</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(省略可能)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>レッスンを読み込めませんでした</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>スコアを計算しています...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>採点対象の評価を受ける準備はできましたか?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>学習内容全体からテストが出題され、合格すると証明書を受け取ることができます。</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>あなたのスコア:</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>コースまたはレッスンの検索</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>検索結果</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>テスト開始</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>採点対象外の評価の準備はできましたか?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>学習した内容を思い出してみましょう。</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>ようこそ</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>採点対象の評価</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>練習</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>プロファイルの更新に失敗しました。</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>更新に失敗しました</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>正常に更新されました</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>コメントを入力してください</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>どうぞご遠慮なくコメントを入力してください。</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>コースが見つからない</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>コースに次から登録してください:</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>検索結果がありません</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>お探しのものが見つかりませんでした。別のキーワードを入力してみてください。</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>コース ライブラリが空です。詳細については、管理者にお問い合わせください。</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>プロファイルの完了</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>お知らせはありません</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>アナウンスがありません</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>[完了] をクリックすると、以下に同意したものと見なされます:</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>作業の開始</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>問題数 {{0}}</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;この評価は、コース完了証明書で {{0}}% 以上を獲得するのに役立ちます。&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>採点対象の評価の最大許容試行回数に達しました</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>コメント</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>予期しないエラーが発生しました</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>ページを最新の情報に更新するか、しばらくしてからもう一度お試しください。</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>必須フィールドです</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>お探しのコースが見つかりません。次の場所で検索してみてください </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>作業を開始するには、ブラウザーのデータ節約の設定を [高] に設定します</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>検索が失敗しました</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>[作業を開始] をクリックすると、以下に同意したものと見なされます:</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>拡大</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>前に戻ってページを最新の情報に更新してください</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>Opera Mini アイコンをクリックしてください</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>タブ パネル</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>データ保存モード</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>メイン</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>レッスン</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>結果</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>採点対象の評価のロックを解除するには、これより前のすべてのレッスンと採点対象外の評価を完了します。</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>よろしいですか?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>データの読み取りまたは解析でエラーが発生しました。そのデータが文字列の正しい形式であることを確認してください。</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>行のデータの検証でエラーが発生しました</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>この Web サイトへのアクセスが承認されていません。アクセスするには、管理者にお問い合わせください。</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>お客様の最高スコア: {{0}}%。</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>お客様の最高スコアは {{0}}% です。採点対象の評価の合格条件は {{1}}% です。</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>お客様は、新しいコース {{0}} に追加されました。 </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>お客様は、管理者によってコース {{0}} に追加されました。 </value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;お客様は、{{0}}% 以上を獲得すると、この採点対象の評価に合格できます。&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>学習内容全体からテストが出題されます。</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>国番号</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>このレッスンのロックを解除するには、これより前のすべてのレッスンを完了してください</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>このレッスンはロックされています</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>この採点対象外の評価はロックされています</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>申し訳ございません。問題が発生している可能性があります。</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>ページを更新するか、しばらくしてからもう一度お試しください。</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>最新の情報に更新</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>レッスンを表示し、完了したらここに戻ってください</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>このレッスンは新しいページに表示されます</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>レッスンの表示</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>このレッスンはスキップできません</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>回転</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>これは {0} が、{3} に {2} によって提供されたコース {1} を正常に完了したことを証明するものです </value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>これは {0} が、{3} に {2} によって提供されたコース {1} をスコア {4}% で正常に完了したことを証明するものです </value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>すべての更新プログラムが正常に保存されました。</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>該当なし</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>受信した証明書</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>完了したコース</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>今日完了したコース</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>今日もスキルアップに励みましょう</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>進捗状況</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>コース</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>ラーニング パス</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>ラーニング パス</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>オプション</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>推奨</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>必須</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>{{0}} を参照</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>言語の変更</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>ドロップダウン言語のオプション</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>コース フィードバックを提供する</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>ドラッグしてフレーム内の写真を調整します</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>閉じて終了</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>採点対象の評価に合格していません。</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>最低限の合格条件は {{0}}% です</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>お疲れ様です。採点対象の評価に合格しました</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>証明書のダウンロード</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>コースに戻る</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>もう一度コースを受講する</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>完了</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>電子メール: {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>電話番号: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>これは {0} が、{3} で {2} によって提供されたラーニング パス {1} を正常に完了したことを証明するものです</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>ラーニング パス証明書</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>証明書を表示またはダウンロードします。</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>すべてのコースを完了すると、証明書を表示するか、ダウンロードすることができます。</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>インターネットに接続されていません</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>接続されていません。インターネットに接続されていないようです。再接続しましょう。</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>ネットワーク ケーブル、モデム、ルーターを確認しています</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>ワイヤレス ネットワークに再接続しています</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>試用:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>連絡先</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>回答の説明</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>複数選択の質問</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>正しい回答を選択する</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>正しい回答を選択してください</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>単一選択の質問</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>1 時間前</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>ページの更新が失敗しました</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>しばらくしてから、ページの更新を再度お試しください。</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>アプリの更新されたバージョンが利用可能です。</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>コース証明書</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>コース証明書 ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>ラーニング パス証明書 ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>自分の証明書</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>証明書の表示</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>証明書の生成が進行中です。しばらくお待ちください。時間がかかる場合は、後で証明書セクションからダウンロードできます。</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>証明書を生成しています</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>使用可能な証明書がありません</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>詳細を表示</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>ダウンロード失敗</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>レッスン ファイルのサイズが、ダウンロード可能な最大制限を超えています</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>要求されたファイルをダウンロードできません</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>ダウンロードに成功しました</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>レッスンが正常にダウンロードされ、オフラインで表示されます</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>コースが正常にダウンロードされ、オフラインで表示されます</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>PDF のダウンロード</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>OfflineUniqueId</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>パスワード</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>全画面表示モードにする</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>全画面表示モードを終了する</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>オフライン用に保存する</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>ダウンロードしたコンテンツの一部が削除されました。</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>削除したコンテンツをダウンロードする</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>ダウンロードしたコンテンツに一部は、スペース使用率のために別のユーザーによって削除されました。[ダウンロード] の [最近削除されたもの] セクションで、削除されたコンテンツを確認します。</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>無視する</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>削除したコンテンツをダウンロードする</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>ダウンロードしたコンテンツはこれ以上ありません</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>ダウンロードしたセクションはこれで終わりです。これ以上表示されるコースはありません。</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>ダウンロードに移動</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>{{1}} 件のレッスンのうち {{0}} 件がまだダウンロードされていません</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>最近削除されたもの</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>後で通知する</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>レビュー</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>1 つ作成</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>ローカル アカウントの資格情報</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>次へ</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>アカウントなし</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>サインイン</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>ローカル アカウントのログイン資格情報を使用して Microsoft コミュニティ トレーニングにログインします</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>アカウントの作成</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>ユーザー名</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>パスワードの入力</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>パスワードを忘れた場合</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>パスワードの作成</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>お客様のアカウントで使用するパスワードを入力します。</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>今後、表示しない</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>パスワードの表示</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>サインインの状態を維持しますか?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>サインインの状態を維持すると、次回もう一度サインインする必要がなくなります。</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>パスワードの確認入力</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>ロックアウト</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>このアカウントはロックアウトされています。後でもう一度お試しください。</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>有効な資格情報を入力してください</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>入力されたパスワードが一致しませんでした</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>コース {{1}} のレッスン {{0}} は、スペース活用のために別のユーザーによって削除されました。</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>空白を入力する</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>正誤問題</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>対応するテキスト フィールドに回答を入力してください。</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>こちらに回答を入力してください</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>パスワードの変更</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>管理者から提供されたパスワードを、自分の好みと要件に合わせて変更します</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>必須のフィールドに入力してください</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>新しいパスワード</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>古いパスワード</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>パスワードのリセット</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>パスワードは 4 文字以上にする必要があります</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>コースがありません</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>コースを追加するには、以下に移動してください: </value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>全画面</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>折りたたみ済み</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>コース画像</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>展開済み</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>フィードバック</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>{{1}} 件中 {{0}} 件のコースが完了</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>試験はロックされています</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>ネットワーク接続の一覧のトラブルシューティング</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>{{0}} プロファイル画像</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>クイズ オプション</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>ズーム</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>評価</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>破損した画像</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>証明書のロゴ</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>項目 {{0}} / {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>試験の開始カードのルールの一覧</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>このフィールドはプロファイル フィールド {{0}} に関連付けられます</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>ローカル アカウントのログイン資格情報を使用してログインします</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>現在の設定:</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>アプリの現在の設定:</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>優先する言語に変更するには、以下のいずれかの項目を選択してください</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>カスタマー サポートに接続する</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>ID プロバイダーの構成エラー</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>ID プロバイダーの構成に問題があるようです。システム管理者にお問い合わせください。</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>ホーム ページに戻る</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>すべての新しいフィールドに少なくとも 1 つの依存する値を指定してください</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>この属性は{{0}} レベルでのみ変更できます。</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

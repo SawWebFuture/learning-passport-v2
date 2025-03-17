@@ -1,0 +1,548 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "location": {
+            "type": "string",
+            "metadata": {
+                "description": "Resource location."
+            }
+        },
+        "sqlServerName": {
+            "type": "string",
+            "metadata": {
+                "description": "Sql server name."
+            }
+        },
+        "databaseName": {
+            "type": "string",
+            "metadata": {
+                "description": "Database name."
+            }
+        },
+        "_artifactsLocation": {
+            "type": "string"
+        },
+        "_artifactsLocationSasToken": {
+            "type": "securestring"
+        }
+    },
+    "variables": {
+        "targetResourceType": "Microsoft.Sql/servers/databases",
+        "sqldbResourceId": "[resourceId(variables('targetResourceType'), parameters('sqlServerName'), parameters('databaseName'))]"
+    },
+    "resources": [
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbCpuUsage",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_cpu_usage"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Average CPU usage was greater than 80% for last 15 mins. Aggregated every 5 mins. PLease look at SQL server core usage metric also while addressing this alert, there are scenarios where some other process can hog the CPU."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "cpu_percent"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "80"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Average"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbDtuUsage",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_dtu_usage"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Average DTU usage was greater than 90% for last 15 mins. Aggregated every 5 mins. DTU can also shoot up because of excess log io and data io."
+                    },
+                    "alertSeverity": {
+                        "value": 3
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "dtu_consumption_percent"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "90"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Average"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbSessionsUsage",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_sessions_usage"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Average sessions usage was greater than 90% for last 15 mins. Aggregated every 5 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "sessions_percent"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "90"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Average"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbDataspaceUsed",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_dataspace_used"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Maximum data space usage was greater than 90% for last 24 hrs. Aggregated every hr."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT1H"
+                    },
+                    "alertWindowSize": {
+                        "value": "P1D"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "storage_percent"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "90"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Maximum"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbConnectionsBlockedByFirewall",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_connections_blocked_by_firewall"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Total number of connections blocked by firewall were greater than 1000 last hr. Calculated every 30 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT30M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT1H"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "blocked_by_firewall"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "1000"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Total"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbDeadlocks",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_deadlocks"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Total number of deadlocks was greater than 1 during the last 15 mins. Calculated every 5 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "deadlock"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "1"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Total"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbFailedConnections",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_failed_connections"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Total number of failed connections were greater than 100 last hr. Calculated every 30 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT30M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT1H"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "connection_failed"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "100"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Total"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "sqldbTempdbLogUsage",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "sqldb_tempdb_log_usage"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Average log usage was greater than 90% for last 15 mins. Aggregated every 5 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('sqldbResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "tempdb_log_used_percent"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "90"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Average"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+$status-bar-height: 50px;
+
+.statusBar {
+    background-color: #f4f4f4;
+    border-top: solid 1px #dadada;
+    height: $status-bar-height;
+    overflow: hidden;
+    position: relative;
+}
+
+.statusBarIcon {
+    padding: 4px;
+    font-size: 25px;
+    display: inline-block;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 40px;
+}
+
+.statusBarDetailsContainer,
+.statusBarNoResultDetailsContainer {
+    padding: 0 4px;
+    line-height: $status-bar-height;
+    position: absolute;
+    display: inline-block;
+    left: 40px;
+    right: 0;
+    top: 0;
+}
+
+.statusBarDetails {
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.statusBarNoResultDetailsContainer {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    left: 0;
+    padding: 0 8px;
+}

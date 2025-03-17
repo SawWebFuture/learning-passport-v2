@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>ប៊ូតុង</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>បោះបង់</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>បិទ</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>រួចរាល់</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>អ៊ីមែល</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>បានបរាជ័យក្នុងការចុះឈ្មោះ។ សូមប្រាកដថាអ្នកបានចុះឈ្មោះចូល ហើយការចុះឈ្មោះចូលរបស់អ្នកមិនទាន់អស់ពេលទេ។ បើកំហុសនេះនៅតែកើតមាន សូមទាក់ទងអ្នកគ្រប់គ្រងគេហទំព័រ។</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>នាមខ្លួន</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>ភេទ</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>ទំព័រដើម</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>នាមត្រកូល</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>ទូរសព្ទ</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>ប្រវត្តិរូបមិនអាចអាប់ដេតបានទេ! សូមផ្តល់រូបភាពដែលត្រឹមត្រូវ (bmp, jpe, jpg, jpeg, png) សម្រាប់រូបថតប្រវត្តិរូបរបស់អ្នក។</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>អ្នកមិនបានចុះឈ្មោះចូល ឬវគ្គនេះបានអស់ពេល។ សូមចុះឈ្មោះចូល ហើយព្យាយាមម្តងទៀត។</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>ដាក់ផ្សាយ</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>ការដាក់ផ្សាយ</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>ប្រវត្តិរូប</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>ប្រវត្តិរូបមិនអាចអាប់ដេតបានទេ! សូមបញ្ចូលធាតុចូលដែលត្រឹមត្រូវសម្រាប់កន្លែងបញ្ចូលទាំងអស់។</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>ប្រវត្តិរូបត្រូវបានអាប់ដេតដោយជោគជ័យ!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>សំណួរ</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>ថ្មីៗ</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>ចុះឈ្មោះ</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>សូមចុះឈ្មោះដើម្បីមើលមាតិកាមេរៀន។</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>ឆ្លើយតប</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>រក្សាទុក​ការផ្លាស់ប្ដូរ</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>សូមចុះឈ្មោះចូល ហើយចុះឈ្មោះដើម្បីមើលមាតិកាមេរៀន។</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>បញ្ជូន</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>សូមប្រាប់យើង​អំពី​ខ្លួនអ្នក</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>ចំណងជើង</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>ការបោះឆ្នោត</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>តើអ្នកចង់សិក្សាអ្វី?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>ទម្រង់មិនត្រឹមត្រូវសម្រាប់បឋមកថាការអនុញ្ញាត</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>តភ្ជាប់</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>អ្នកប្រើប្រាស់មិនមានទេ</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>កំហុសបានកើតឡើងខណៈពេលកំពុងទទួលបានព័ត៌មានលម្អិតនៃវគ្គសិក្សា។</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>តើនឹងគ្របដណ្ដប់អ្វីខ្លះ?</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>ឈ្មោះមហាវិទ្យាល័យ</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>វិស្វកម្ម/មិនមែនវិស្វកម្ម</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>អាសយដ្ឋានអ៊ីមែលចម្បង</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>សូមបំពេញកន្លែងបញ្ចូលចាំបាច់ទាំងអស់ដែលមានដាក់សញ្ញាផ្កាយ។បញ្ចូល 'បដិសេធ' ឬ 'មិនអាចអនុវត្ត' ប្រសិនបើចាំបាច់។</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>ការស្នើសុំមិនត្រឹមត្រូវ</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>មិនអាចដាក់បញ្ជូនចម្លើយចំពោះរង្វាយ​តម្លៃបានទេ</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>ចម្លើយនៃរង្វាយ​តម្លៃបានដាក់បញ្ជូនដោយជោគជ័យ</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>បន្ថែមមតិយោបល់</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>ផ្ញើមតិយោបល់</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>មេរៀន</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>រកឃើញមេរៀន</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>ការស្វែងរករបស់អ្នក - "{0}" - មិនត្រូវគ្នានឹងវគ្គសិក្សា ឬមេរៀនណាមួយទេ។</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>បានផ្តួចផ្តើម</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>គ្មានមាតិកា</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>គ្មានមាតិកាវីដេអូ</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>បានរកឃើញវគ្គសិក្សា</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>ស្វែងរក</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>វគ្គសិក្សារបស់ខ្ញុំ</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>លេខសម្គាល់ការចុះឈ្មោះកិច្ចការ</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>ឆ្នាំប្រលងជាប់</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>បង្ហាញច្រើនជាងនេះ</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>ជ្រើសរើសយ៉ាងហោចណាស់មួយប្រភេទដើម្បីបន្ត។</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>ជ្រើសរើស</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>បណ្ណាល័យវគ្គសិក្សា</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> បញ្ចប់</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>ចាប់ផ្តើមវគ្គសិក្សា</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>គេហទំព័រនេះត្រូវបានបង្កើតឡើងសម្រាប់គោលបំណងបង្ហាញសាកល្បងតែប៉ុណ្ណោះ</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>ចាប់ផ្ដើម</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>កម្រងព័ត៌មានផ្ទាល់ខ្លួនរបស់ខ្ញុំ</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>ចុះឈ្មោះចូល</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>ចុះឈ្មោះចេញ</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>អត្ថបទបន្ទាប់បន្សំ</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;អ្នកគ្មានវគ្គសិក្សាទេ&lt;/h4&gt; &lt;span&gt;ដើម្បី​បន្ថែម​វគ្គសិក្សា សូមទៅកាន់&lt;/span&gt; &lt;a href="/Home/Library"&gt;បណ្ណាល័យ​វគ្គសិក្សា&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>អ្នកប្រើប្រាស់</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>ការវាយតម្លៃ​ដែលមិនគិតពិន្ទុ</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>សួស្តី!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>ការសង្ខេប</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>ប្រវត្តិរូបរបស់អ្នក</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>ចុះឈ្មោះប្រវត្តិរូបរបស់អ្នក</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>ទំហំរូបភាពកម្រងព័ត៌មានផ្ទាល់ខ្លួនមិនគួរលើសពី {{0}} ម.ប. ទេ។</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>ទំហំរូបភាពប្រវត្តិរូបមិនគួរលើសពី ${0}MB ទេ។</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>រូបថតប្រវត្តិរូប</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>អាសយដ្ឋានអ៊ីមែល</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>កំពុងទាញវេទិកា</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>ព័ត៌មានវគ្គសិក្សា</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>តេស្ដ</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>បន្ទាប់</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>មុន</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>មិនបានឆ្លើយ!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>មិនត្រឹមត្រូវ</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>ការដាក់ផ្សាយរបស់អ្នកត្រូវបានបញ្ជូន។ សូមកត់សម្គាល់ថា ការដាក់ផ្សាយអាចត្រូវបានយកចេញដោយអ្នកគ្រប់គ្រងប្រសិនបើវាមិនបំពេញតាមលក្ខខណ្ឌនៃការដាក់ផ្សាយ ឬមិនទាក់ទងនឹងមាតិកា។</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>បន្ថែមការឆ្លើយតបរបស់អ្នកនៅទីនេះ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>សូមបញ្ចូលមតិយោបល់មុនពេលចុះប៉ូតុងបញ្ជូន។</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>ការបញ្ចូលមិនត្រឹមត្រូវ!</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>ចុចដើម្បីបញ្ជូនការឆ្លើយតបរបស់អ្នក</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>ចុចដើម្បីបញ្ជូនមតិយោបល់របស់អ្នក</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>វាហាក់ដូចជាអ្នកមិនបានឆ្លើយគ្រប់សំណួរទេ។ តើអ្នកពិតជាចង់ដាក់បញ្ជូនរង្វាយ​តម្លៃនេះមែនឬ?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>នៃ</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>ហាក់ដូចជាគោលគំនិតរបស់អ្នកមិនច្បាស់</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>អ្នកអាចធ្វើបានប្រសើរជាងនេះ!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>ធ្វើបានល្អណាស់!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>ចម្លើយរបស់អ្នក</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>ត្រឹមត្រូវ</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>បានរំលង</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>សូមរង់ចាំ</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>សូមចុះឈ្មោះចូល ដើម្បីមើលការវាយតម្លៃដែលមិនគិតពិន្ទុសម្រាប់វគ្គសិក្សា!</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>កំពុងទាញរង្វាយ​តម្លៃ</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>តម្រូវឱ្យ​ចុះឈ្មោះ ដើម្បីមើលការវាយតម្លៃដែលមិនគិតពិន្ទុ។</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>ដើម្បីចុះឈ្មោះ សូមចូលទៅ</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>គេហទំព័រ</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>ស្វែងរកវគ្គសិក្សារបស់អ្នក ហើយចុះឈ្មោះ។</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>ចុះឈ្មោះចូលដើម្បីបញ្ចេញមតិយោបល់នៅលើការដាក់ផ្សាយ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>ចុះឈ្មោះចូលដើម្បីឆ្លើយតបទៅនឹងការដាក់ផ្សាយ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>មិនទាន់មានការដាក់ផ្សាយណាមួយសម្រាប់កម្រងសារនេះទេ! ចាប់ផ្តើមការពិភាក្សាដោយបញ្ចូលមតិយោបល់របស់អ្នកនៅខាងក្រោម</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>ឆ្លើយតបទៅនឹងកម្រងសារនេះ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>កំពុងដាក់ទង់មាតិកាដូចខាងក្រោម</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>បញ្ចូលហេតុផលរបស់អ្នកក្នុងការដាក់ទង់មាតិកានេះនៅខាងក្រោម - អ៊ីមែលនឹងត្រូវបានផ្ញើទៅអ្នកគ្រប់គ្រងរបស់អ្នក ហើយយើងនឹងស៊ើបអង្កេតលើបញ្ហានេះ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>វាយបញ្ចូលហេតុផលរបស់អ្នកសម្រាប់ដាក់ទង់មាតិកានៅទីនេះ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>កំពុងយកការដាក់ផ្សាយដូចខាងក្រោមចេញ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>បញ្ចូលហេតុផលរបស់អ្នកក្នុងការយកការដាក់ផ្សាយនេះចេញ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>វាយបញ្ចូលហេតុផលរបស់អ្នកសម្រាប់ការយកការដាក់ផ្សាយនេះចេញ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។ បើការដាក់ផ្សាយដែលអ្នកកំពុងលុបមានការឆ្លើយតបណាមួយ វានឹងត្រូវលុបចោលផងដែរ!</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>វេទិកាទូទាំងវគ្គសិក្សា</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>ចាប់ផ្តើមកម្រងសារថ្មី</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>មិនទាន់មានកម្រងសារសម្រាប់ប្រធានបទនេះទេ! ចុចខាងលើដើម្បីបន្ថែមកម្រងសារ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>តម្រៀបការឆ្លើយតបតាម</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>ឆ្លើយតបទៅនឹងកម្រងសារ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>មិនទាន់មានកម្រងសារសម្រាប់ប្រធានបទនេះទេ! ចុចខាងឆ្វេងដើម្បីបន្ថែមកម្រងសារ</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>វាយចំណងជើងសំណួររបស់អ្នកនៅទីនេះ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>វាយសំណួររបស់អ្នកនៅទីនេះ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>ទំនាក់ទំនង</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>កាលវិភាគ</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>ព័ត៌មានបន្ថែម</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>ចូលចិត្ត</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>ការឆ្លើយតប</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>មិនមានសិទ្ធិទទួលវិញ្ញាបនបត្រ</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>វគ្គសិក្សាមិនពេញលេញ!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>សូមបញ្ចប់វគ្គសិក្សាដើម្បីបើកសោវិញ្ញាបនបត្រ</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>កន្ទុយឯកសារនេះមិនត្រូវបានគាំទ្រទេ! បច្ចុប្បន្នយើងគាំទ្រការផ្ទុកឡើងនូវកន្ទុយឯកសារដូចខាងក្រោមជារូបភាពតូចៗ - jpeg, jpg, jpe, png, ico, bmp។</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--ជ្រើសរើស--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>អាសយដ្ឋានអ៊ីមែល</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>លេខទូរសព្ទ</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>ទំនាក់ទំនង</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>ស្វែងយល់បន្ថែម &lt;br/&gt; វគ្គសិក្សាច្រើនទៀត</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>ស្វែងរកវគ្គសិក្សា</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>តោះយើងកសាងជំនាញខ្លះថ្ងៃនេះ!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>កំពុងស្វែងរកវគ្គសិក្សាបន្ថែមមែនទេ?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>វគ្គសិក្សាទាំងអស់</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>ឯកជនភាព</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>ដោយចុចលើរក្សាទុកការផ្លាស់ប្តូរ អ្នកយល់ព្រមដូចខាងក្រោម</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>លក្ខខណ្ឌនិងប្រការនានា</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>អូខេ យល់ហើយ</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>សារ</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>មតិយោបល់</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>មួយវិនាទីមុន</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> វិនាទីមុន</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>មួយនាទីមុន</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> នាទីមុន</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> ម៉ោងមុន</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>ម្សិលមិញ</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> ថ្ងៃមុន</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>មួយខែមុន</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> ខែមុន</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>មួយឆ្នាំមុន</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> ឆ្នាំមុន</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>ផ្ទាំងជូនដំណឹង</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>វគ្គសិក្សាថ្មី</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>បឋមកថាមួយឬច្រើនមិនត្រឹមត្រូវ/បាត់។</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>តម្លៃរបស់អ្នកផ្តល់អត្តសញ្ញាណប័ណ្ណបានបាត់នៅក្នុង CSV</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>តម្លៃនៃកន្លែងបញ្ចូលប្រវត្តិរូបផ្ទាល់ខ្លួនមួយ ឬច្រើនមិនមានសុពលភាពសម្រាប់អ្នកប្រើប្រាស់ម្នាក់ ឬច្រើននាក់ទេ។</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> បាត់សម្រាប់អ្នកប្រើម្នាក់ ឬច្រើននាក់។ ការនាំចូលបានបរាជ័យ។</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>តម្លៃនៃ </value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>រកឃើញវគ្គសិក្សា</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>វគ្គសិក្សាបញ្ចប់</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>វគ្គសិក្សា</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>វគ្គសិក្សា</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>អ្នកត្រូវបានបន្ថែមទៅក្នុងវគ្គសិក្សាថ្មី </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>អ្នកត្រូវបានបន្ថែមដោយអ្នកគ្រប់គ្រងទៅក្នុងវគ្គសិក្សា </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>សូមស្វែងរកឈ្មោះវគ្គសិក្សាត្រឹមត្រូវ</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>វិញ្ញាបនប័ត្រ</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>បញ្ចប់មេរៀនមុនៗទាំងអស់ និងការវាយតម្លៃដែលមិនគិតពិន្ទុ ដើម្បីបើកសោការវាយតម្លៃដែលគិតពិន្ទុ។ វិញ្ញាបនបត្រនឹងត្រូវបានផ្ដល់ជូន នៅពេលជាប់ការវាយតម្លៃដែលគិតពិន្ទុ។</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>ការវាយតម្លៃ​ដែលគិតពិន្ទុត្រូវបានចាក់សោ</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>ប្រសិនបើចុចចាប់ផ្តើម មានន័យថាអ្នកយល់ព្រមមិនទទួលជំនួយពីខាងក្រៅ អំឡុងពេលវាយតម្លៃដែលគិតពិន្ទុ។ អ្នកអាចត្រូវបានគេត្រួតពិនិត្យ អំឡុងពេលវាយតម្លៃដែលគិតពិន្ទុ។</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>វិញ្ញាបនបត្របញ្ចប់វគ្គសិក្សាដោយការធានា</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% និងលើសពីនេះ។</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>ការវាយតម្លៃដែលគិតពិន្ទុនេះនឹងធ្វើតេស្តការសិក្សាទាំងអស់របស់អ្នកពីវគ្គសិក្សា។</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>ចាប់ផ្ដើមការវាយតម្លៃ​ដែលគិតពិន្ទុ</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>មើលវិញ្ញាបនបត្រ</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>អ្នកនឹងទទួលបាន</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>គេអនុញ្ញាតឲ្យអ្នកតែ </value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>ការព្យាយាមសម្រាប់កិច្ចការដែលគិតពិន្ទុនេះ។</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>មិនមានការវាយតម្លៃដែលមិនគិតពិន្ទុទេ</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>មើលក្នុងនាមជាអ្នកគ្រប់គ្រង</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>មើលក្នុងនាមជាអ្នកសិក្សា</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>មិនមានការជូនដំណឹងសម្រាប់អ្នកទេ</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>ត្រលប់ទៅវគ្គសិក្សារបស់ខ្ញុំវិញ</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>វគ្គសិក្សាដែលបានបញ្ចប់</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>គ្មានការជូនដំណឹង</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>ការជូនដំណឹង</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(ជាជម្រើស)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>បានបរាជ័យក្នុងការទាញមេរៀន</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>ការគណនាពិន្ទុ...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>ត្រៀមខ្លួនចូលរួម​ការវាយតម្លៃដែលគិតពិន្ទុហើយឬនៅ?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>ធ្វើតេស្តការសិក្សាជារួមរបស់អ្នក ហើយទទួលបានវិញ្ញាបនប័ត្រនៅពេលបញ្ចប់ដោយជោគជ័យ។</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>លទ្ធផល</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>អ្នកបានពិន្ទុ</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>ស្វែងរកវគ្គសិក្សា ឬមេរៀន</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>លទ្ធផលស្វែងរក</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>ចាប់ផ្តើមធ្វើតេស្ត</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>ត្រៀមខ្លួនសម្រាប់ការវាយតម្លៃដែលមិនគិតពិន្ទុហើយឬនៅ?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>រំលឹកចំណេះដឹងរបស់អ្នកពីអ្វីដែលអ្នកទើបតែបានរៀន។</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>សូមស្វាគមន៍មកកាន់</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>ការវាយតម្លៃ​ដែលគិតពិន្ទុ</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>ការអនុវត្ត</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>ការអាប់ដេតប្រវត្តិរូបបានបរាជ័យ!</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>ការអាប់ដេតបានបរាជ័យ</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>បានអាប់ដេតដោយជោគជ័យ</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>ផ្តល់មតិយោបល់</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>ជាអ្នកទីមួយដែលផ្តល់មតិយោបល់។</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>រកមិនឃើញវគ្គសិក្សាទេ</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>ចុះឈ្មោះសម្រាប់វគ្គសិក្សាពី</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>គ្មានលទ្ធផលស្វែងរកទេ</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>យើងមិនអាចរកឃើញអ្វីដែលអ្នកកំពុងស្វែងរកទេ។ សាកល្បងវាយពាក្យគន្លឹះផ្សេងឬ?</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>បណ្ណាល័យវគ្គសិក្សាគឺទទេ។ ទាក់ទងអ្នកគ្រប់គ្រងរបស់អ្នកសម្រាប់ព័ត៌មានបន្ថែម។</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>បំពេញប្រវត្តិរូបរបស់អ្នក</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>មិនមានការប្រកាសសម្រាប់អ្នកទេ</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>គ្មានការប្រកាស</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>ដោយចុចលើរួចរាល់ អ្នកយល់ព្រមដូចខាងក្រោម</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>ចាប់ផ្ដើម</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>{{0}} សំណួរ</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;ការវាយតម្លៃនេះនឹងរួមចំណែកក្នុងវិញ្ញាបនបត្របញ្ចប់វគ្គសិក្សា ដោយមានពិន្ទុ {{0}}% ឡើងទៅ។&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>អ្នកបានឈានដល់ការព្យាយាមដែលបានអនុញ្ញាតអតិបរមាសម្រាប់ការវាយតម្លៃដែលគិតពិន្ទុនេះហើយ</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>មតិយោបល់</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>កំហុសមិនបានរំពឹងទុកបានកើតឡើង</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>ផ្ទុកទំព័ររបស់អ្នកឡើងវិញ ឬសូមព្យាយាមម្តងទៀតបន្ទាប់មួយស្របក់។</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>កន្លែងបញ្ចូលចាំបាច់</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>យើងរកមិនឃើញវគ្គសិក្សាដែលអ្នកកំពុងស្វែងរកទេ សូមសាកល្បងស្វែងរកវគ្គសិក្សានោះនៅក្នុង </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>ដើម្បីចាប់ផ្តើម សូមកំណត់ការកំណត់សន្សំទិន្នន័យរបស់កម្មវិធីរុករករបស់អ្នកទៅជាខ្ពស់</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>ការស្វែងរកបានបរាជ័យ</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>ដោយចុចលើចាប់ផ្តើម អ្នកយល់ព្រមដូចខាងក្រោម</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>ពង្រីក</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>ត្រលប់ក្រោយ ហើយផ្ទុកទំព័រឡើងវិញ</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>ចុចលើរូបតំណាងខ្នាតតូចរបស់ opera</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>ផ្ទាំងថេប</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>ម៉ូដសន្សំទិន្នន័យ</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>ចម្បង</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>បង្រួម</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>មេរៀន</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>លទ្ធផល</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>បញ្ចប់មេរៀនមុនៗទាំងអស់ និងការវាយតម្លៃដែលមិនគិតពិន្ទុ ដើម្បីបើកសោការវាយតម្លៃដែលគិតពិន្ទុ។</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>តើអ្នកប្រាកដហើយ?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>មានកំហុសក្នុងការអាន/ញែកទិន្នន័យ។ សូមពិនិត្យមើលថាទិន្នន័យមានទម្រង់ជាសំណុំអក្សរ/ទម្រង់ត្រឹមត្រូវដែរឬទេ។</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>កំហុចក្នុងការធ្វើឱ្យទិន្នន័យមានសុពលភាពក្នុងជួរដេក</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យចូលមើលគេហទំព័រនេះទេ។ សូមទាក់ទងអ្នកគ្រប់គ្រងរបស់អ្នកដើម្បីសុំសិទ្ធិចូលមើល។</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>ពិន្ទុខ្ពស់បំផុតរបស់អ្នកគឺ៖ {{0}}%។</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>ពិន្ទុខ្ពស់បំផុតរបស់អ្នកគឺ៖ {{0}}%។ លក្ខខណ្ឌក្នុងការជាប់សម្រាប់ការវាយតម្លៃដែលដាក់ពិន្ទុគឺ {{1}}%។</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>អ្នកត្រូវបានបញ្ចូលទៅក្នុងវគ្គសិក្សាថ្មី {{0}}។ </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>អ្នកគ្រប់គ្រងបានបញ្ចូលអ្នកទៅក្នុងវគ្គសិក្សា {{0}}។ </value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;អ្នកអាចជាប់ការវាយតម្លៃដែលដាក់ពិន្ទុនេះ ដោយមានពិន្ទុ {{0}}% ឡើងទៅ។&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>ធ្វើតេស្តការសិក្សាជារួមរបស់អ្នក។</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>លេខកូដប្រទេស</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>បញ្ចប់មេរៀនមុនទាំងអស់ដើម្បីបើកសោមេរៀននេះ</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>មេរៀននេះត្រូវបានចាក់សោ</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>ការវាយតម្លៃ​ដែលមិនគិតពិន្ទុត្រូវបានចាក់សោ</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>សូមអភ័យទោស មើលទៅដូចជាមានបញ្ហាអីហើយ។</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>ព្យាយាមផ្ទុកទំព័រឡើងវិញ ឬព្យាយាមនៅពេលក្រោយ។</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>ផ្ទុកឡើងវិញ</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>មើលមេរៀន ហើយត្រលប់មកវិញនៅទីនេះពេលអ្នករួចរាល់</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>មេរៀននេះនឹងបើកនៅទំព័រថ្មី</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>មើលមេរៀន</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>មេរៀននេះមិនអាចរំលងបានទេ</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>បង្វិល</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>សូមបញ្ជាក់ថា {0} បានបញ្ចប់ដោយជោគជ័យនូវវគ្គសិក្សា {1} ដែលផ្តល់ដោយ {2} នៅថ្ងៃទី {3}</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>សូមបញ្ជាក់ថា {0} បានបញ្ចប់ដោយជោគជ័យនូវវគ្គសិក្សា {1} ដែលផ្តល់ដោយ {2} នៅថ្ងៃទី {3} ដោយទទួលបានពិន្ទុ {4}%។</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>ការអាប់ដេតទាំងអស់ត្រូវបានរក្សាទុកដោយជោគជ័យ។</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>គ្មាន</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>វិញ្ញាបនប័ត្រទទួលបាន</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>វគ្គសិក្សាបានបញ្ចប់</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>វគ្គសិក្សាបានបញ្ចប់នៅថ្ងៃនេះ</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>តោះយើងកសាងជំនាញខ្លះថ្ងៃនេះ</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>វឌ្ឍនភាពរបស់ខ្ញុំ</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>វគ្គសិក្សា</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>វិថីសិក្សា</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>វិថីសិក្សាច្រើន</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>ជាជម្រើស</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>បានណែនាំ</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>ទាមទារ</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>ចូលទៅកាន់ {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>ផ្លាស់ប្តូរភាសា</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>ជម្រើសភាសាទម្លាក់ចុះ</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>ផ្ដល់មតិប្រតិកម្មចំពោះវគ្គសិក្សា</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>អូសដើម្បីកែសម្រួលរូបថតក្នុងស៊ុម</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>បិទ រួចចេញ</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>សូមទៅស អ្នកមិនបានជាប់ការវាយតម្លៃដែលគិតពិន្ទុទេ។</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>លក្ខខណ្ឌជាប់អប្បបរមាគឺ {{0}}%</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>ធ្វើបានល្អ អ្នកបានជាប់ការវាយតម្លៃដែលគិតពិន្ទុហើយ</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>ទាញយកវិញ្ញាបនបត្រ</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>ត្រឡប់ទៅវគ្គសិក្សាវិញ</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>សិក្សាម្ដងទៀត</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>រួចរាល់</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>អ៊ីមែល៖ {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>លេខទូរសព្ទ៖ {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>សូមបញ្ជាក់ថា {0} បានបញ្ចប់ {1} នៅក្នុង Learning Path ដោយជោគជ័យ​ដែលបានផ្ដល់ដោយ {2} នៅ {3}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>ទាញយក</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>វិញ្ញាបនបត្រវិថីសិក្សា</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>មើល និង/ឬទាញយកវិញ្ញាបនបត្ររបស់អ្នក។</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>អ្នកអាចមើល/ទាញយកវិញ្ញាបនបត្រនៅពេលអ្នកបញ្ចប់វគ្គសិក្សាទាំងអស់។</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>មិនមានការភ្ជាប់អ៊ីនធឺណិតទេ</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>អ្នកមិនបានភ្ជាប់ទេ។ ហាក់ដូចជាមិនមានការភ្ជាប់អ៊ីនធឺណិត។ សូមភ្ជាប់អ៊ីនធឺណិតវិញ!</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>កំពុងពិនិត្យមើលខ្សែបណ្ដាញ ម៉ូដឹម និងរូតទ័ររបស់អ្នក</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>កំពុងភ្ជាប់ទៅបណ្ដាញឥតខ្សែរបស់អ្នកឡើងវិញ</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>សាកល្បង៖</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>ធ្វើបច្ចុប្បន្នភាព</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>ទំនាក់ទំនង</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>សេចក្តីពន្យល់អំពីចម្លើយ</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>សំណួរពហុជម្រើស</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>ជ្រើសរើសចម្លើយត្រឹមត្រូវ</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>ជ្រើសរើសចម្លើយត្រឹមត្រូវ</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>សំណួរជម្រើសតែមួយ</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>មួយម៉ោងមុន</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>មិនអាចផ្ទុកទំព័រឡើងវិញបានទេ</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>សូមព្យាយាមផ្ទុកទំព័រឡើងវិញម្ដងទៀតក្នុងពេលបន្តិចទៀត។</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>មានកំណែកម្មវិធីដែលបានធ្វើបច្ចុប្បន្នភាពហើយ។</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>បញ្ជាក់</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>ស្វែងរក</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>វិញ្ញាបនបត្រវគ្គសិក្សា</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>វិញ្ញាបនបត្រវគ្គសិក្សា ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>វិញ្ញាបនបត្រវិថីសិក្សា ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>វិញ្ញាបនបត្ររបស់ខ្ញុំ</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>មើលវិញ្ញាបនបត្រ</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>សូមរង់ចាំ ខណៈពេលកំពុងបង្កើតវិញ្ញាបនបត្រ។ ប្រសិនបើវាចំណាយពេលយូរជាង អ្នកអាចទាញយកវាពីផ្នែកវិញ្ញាបនបត្រនៅពេលក្រោយ។</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>កំពុងបង្កើតវិញ្ញាបនបត្ររបស់អ្នក</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>មិនមានវិញ្ញាបនបត្រទេ</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>អានច្រើនទៀត</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>មិនអាចទាញយកបានទេ</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>ទំហំឯកសារមេរៀនលើសពីកម្រិតកំណត់អតិបរមាដែលអាចទាញយកបាន</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>មិនអាចទាញយកឯកសារដែលបានស្នើសុំទេ</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>ទាញយកដោយជោគជ័យ</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>បានទាញយកមេរៀន ដើម្បីមើលនៅក្រៅបណ្ដាញដោយជោគជ័យ</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>បានទាញយកវគ្គសិក្សា ដើម្បីមើលនៅក្រៅបណ្ដាញដោយជោគជ័យ</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>ទាញយក PDF</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>OfflineUniqueId</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>ពាក្យសម្ងាត់</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>ចូលម៉ូដអេក្រង់ពេញលេញ</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>ចេញពីម៉ូដអេក្រង់ពេញលេញ</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>រក្សាទុកសម្រាប់ពេលនៅក្រៅបណ្ដាញ</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>បានលុបខ្លឹមសារដែលបានទាញយកមួយចំនួន។</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>បានលុបខ្លឹមសារដែលទាញយក</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>ខ្លឹមសារដែលបានទាញយកមួយចំនួនរបស់អ្នកត្រូវបានលុបដោយអ្នកប្រើមួយផ្សេងទៀត ដើម្បីប្រើប្រាស់ទំហំផ្ទុក។ សូមពិនិត្យមើលខ្លឹមសារដែលបានលុបនៅក្នុងផ្នែក \"បានលុបថ្មីៗនេះ\" នៅក្នុងការទាញយក។</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>បោះបង់</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>បានលុបខ្លឹមសារដែលទាញយក</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>ទាញយក</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>មិនមានខ្លឹមសារដែលបានទាញយកទៀតទេ</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>នេះគឺជាចុងបញ្ចប់នៃផ្នែកដែលបានទាញយក។ មិនមានវគ្គសិក្សាសម្រាប់មើលទៀតទេ។</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>ចូលទៅកាន់ការទាញយក</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>មិនទាន់បានទាញយកមេរៀន {{0}} ក្នុងចំណោមមេរៀន {{1}} ទេ</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>បានលុបថ្មីៗនេះ</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>រំលឹកខ្ញុំនៅពេលក្រោយ</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>មើលឡើងវិញ</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>បង្កើតមួយ</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>ព័ត៌មានបញ្ជាក់អត្តសញ្ញាណគណនីមូលដ្ឋាន</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>បន្ទាប់</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>មិនមានគណនីទេ</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>ចុះឈ្មោះចូល</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>ប្រើព័ត៌មានបញ្ជាក់អត្តសញ្ញាណចុះឈ្មោះចូលគណនីមូលដ្ឋានរបស់អ្នក ដើម្បីចូលក្នុងវគ្គបណ្ដុះបណ្ដាលរបស់ Microsoft Community</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>បង្កើតគណនី</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>ឈ្មោះអ្នកប្រើ</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>បញ្ចូលពាក្យសម្ងាត់</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>បានភ្លេចពាក្យសម្ងាត់</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>បង្កើតពាក្យសម្ងាត់</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>បញ្ចូលពាក្យសម្ងាត់​ដែលអ្នកចង់ប្រើ​ជាមួយគណនីរបស់អ្នក។</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>កុំបង្ហាញវាម្ដងទៀត</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>បង្ហាញពាក្យសម្ងាត់</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>បន្តចុះឈ្មោះចូលឬ?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>រក្សាការចុះឈ្មោះចូល​ ដូច្នេះ​អ្នកមិនចាំបាច់ចុះឈ្មោះចូលម្ដងទៀតទេនៅពេលក្រោយទេ។</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>បញ្ជាក់ពាក្យសម្ងាត់</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>បានចុះឈ្មោះចេញ</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>គណនីនេះត្រូវបានចុះឈ្មោះចេញ សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>សូមបញ្ចូលព័ត៌មានបញ្ជាក់អត្តសញ្ញាណដែលត្រឹមត្រូវ។</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>បានបញ្ចូលពាក្យសម្ងាត់ដែលមិនត្រូវគ្នា</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>មេរៀន {{0}} ពីវគ្គសិក្សា {{1}} ត្រូវបានលុបដោយអ្នកប្រើមួយផ្សេងទៀត ដើម្បីប្រើប្រាស់ទំហំផ្ទុក។</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>បំពេញនៅក្នុងកន្លែងបញ្ចូលទទេ</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>ពិត និងមិនពិត</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>វាយបញ្ចូលចម្លើយនៅក្នុងកន្លែងបញ្ចូលអត្ថបទឆ្លើយតប។</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>វាយបញ្ចូលចម្លើយរបស់អ្នកនៅទីនេះ</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>ផ្លាស់ប្តូរពាក្យសម្ងាត់</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>ផ្លាស់ប្ដូរពាក្យសម្ងាត់ដែលបានផ្ដល់ដោយអ្នកគ្រប់គ្រងរបស់អ្នកទៅតាមលក្ខខណ្ឌតម្រូវ និងចំណូលចិត្តរបស់អ្នក</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>សូមបំពេញកន្លែងបញ្ចូលដែលចាំបាច់</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>ពាក្យសម្ងាត់ថ្មី</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>ពាក្យសម្ងាត់ចាស់</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>កំណត់ពាក្យសម្ងាត់ឡើងវិញ</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>ពាក្យសម្ងាត់ត្រូវមានតួអក្សរតិចបំផុតបួន</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>បន្ទាប់</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>អ្នកមិនមានវគ្គសិក្សាទេ</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>ដើម្បីបញ្ចូលវគ្គសិក្សា សូមចូលទៅកាន់</value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>ពេញអេក្រង់</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>ថយក្រោយ</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>បានបង្រួម</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>រូបភាពវគ្គសិក្សា</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>បានពង្រីក</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>មតិប្រតិកម្ម</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>ចាក់សោ</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>បានបញ្ចប់វគ្គសិក្សា {{0}} ក្នុងចំណោមវគ្គសិក្សា {{1}}</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>ការប្រឡងត្រូវបានចាក់សោ</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>បញ្ជីនៃការដោះស្រាយបញ្ហាការតភ្ជាប់បណ្ដាញ</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>រូបភាពកម្រងព័ត៌មានផ្ទាល់ខ្លួន {{0}}</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>ជម្រើសសំណួរ</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>ពង្រីកបង្រួម</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>ការវាយតម្លៃ</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>រូបភាពខូច</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>និមិត្តសញ្ញា​វិញ្ញាបនបត្រ</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>បានបញ្ចប់</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>ធាតុ {{0}} នៃ {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>បញ្ជីវិធាននៃកាតចាប់ផ្ដើមការប្រឡង</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>កន្លែងបញ្ចូលនេះត្រូវបានភ្ជាប់ជាមួយកន្លែងបញ្ចូលកម្រងព័ត៌មានផ្ទាល់ខ្លួន {{0}}</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>ប្រើព័ត៌មានបញ្ជាក់អត្តសញ្ញាណសម្រាប់ចុះឈ្មោះចូលគណនីមូលដ្ឋានរបស់អ្នក ដើម្បីចូល</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>បច្ចុប្បន្ន ត្រូវបានកំណត់ទៅ</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>ភាសា</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>បច្ចុប្បន្ន កម្មវិធីត្រូវបានកំណត់ទៅ</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>ដើម្បីផ្លាស់ប្ដូរវាទៅជាភាសាដែលអ្នកពេញចិត្ត សូមជ្រើសរើសធាតុមួយនៃធាតុខាងក្រោម</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>យល់ព្រម</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>ភ្ជាប់ទៅកាន់ផ្នែកសេវាជំនួយអតិថិជនរបស់យើង</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>បញ្ហាកំណត់រចនាសម្ព័ន្ធក្រុមហ៊ុនផ្គត់ផ្គង់អត្តសញ្ញាណ</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>ហាក់ដូចជាមានបញ្ហាមួយចំនួនពាក់ព័ន្ធនឹងការកំណត់រចនាសម្ព័ន្ធក្រុមហ៊ុនផ្គត់ផ្គង់អត្តសញ្ញាណ។ សូមទាក់ទងទៅអ្នកគ្រប់គ្រងប្រព័ន្ធរបស់អ្នក។</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>ត្រឡប់ទៅទំព័រដើម</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>សូមផ្ដល់តម្លៃអាស្រ័យយ៉ាងហោចណាស់មួយសម្រាប់កន្លែងបញ្ចូលថ្មីទាំងអស់</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>អាចផ្លាស់ប្ដូរលក្ខណៈនេះនៅកម្រិត {{0}} តែប៉ុណ្ណោះ។</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

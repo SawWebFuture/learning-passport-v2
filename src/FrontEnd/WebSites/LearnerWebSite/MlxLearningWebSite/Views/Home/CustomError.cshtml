@@ -1,0 +1,57 @@
+﻿<html>
+    <head>
+        <style>
+            .error-boundary-div {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                flex: 1;
+                justify-content: center;
+                min-height: 40vw;
+            }
+            .error-boundary-img {
+                max-width: 40%;
+                justify-content: center;
+                align-items: center;
+            }
+            @@media(max-width: 425px) {
+                .error-boundary-img {
+                    max-width: 70%
+                }
+            }
+            .error-boundary-heading {
+                font-size: 20px;
+                font-weight: 400;
+                line-height: 24px;
+                text-align: center;
+                margin: 10px;
+            }
+            .error-boundary-sub-heading {
+                font-size: 16px;
+                text-align: center;
+                margin-bottom: 16px;
+                line-height: 20px;
+            }
+            .home-page-button {
+                display: block;
+                width: 115px;
+                height: 25px;
+                background: rgb(0, 120, 212);
+                padding: 10px;
+                text-align: center;
+                border-radius: 2px;
+                color: white;
+                font-weight: bold;
+                line-height: 25px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="error-boundary-div">
+            <img class="error-boundary-img" src="/Content/images/errorBoundary.png" alt="Broken Image" />
+            <h1 class="error-boundary-heading">Sorry, looks like something went wrong.</h1>
+            <p class="error-boundary-sub-heading">Check the Home page.</p>
+            <a href="/" class="home-page-button" >Home</a>
+        </div>
+    </body>
+</html>

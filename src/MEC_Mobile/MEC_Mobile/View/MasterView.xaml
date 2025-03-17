@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+             xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+             xmlns:app="clr-namespace:MEC_Mobile;assembly=MEC_Mobile"
+             xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+             xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+             xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"             
+             xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+             x:Class="MEC_Mobile.View.MasterView"
+              x:Name="currentPage"
+             FlowDirection="{x:Static common:StringConstants.FlexDirection}">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ValueConverters:ListItemIndexToHelptextConverter x:Key="IndexToHelpTextConverter" />
+            <ffimageloadingsvg:SvgImageSourceConverter x:Key="SvgImageSourceConverter"></ffimageloadingsvg:SvgImageSourceConverter>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Grid BackgroundColor="{StaticResource AppBackgroundColor}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="1.5*" />
+            </Grid.RowDefinitions>
+            <StackLayout  Grid.Row="0"                          
+                          BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}">
+                <Grid HorizontalOptions="FillAndExpand"
+                      VerticalOptions="CenterAndExpand">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Image x:Name="UserBgImage"
+                           Grid.Row="0"
+                           Grid.Column="0"
+                           Aspect="AspectFit"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"
+                           WidthRequest="95"
+                           HeightRequest="95"
+                           AutomationProperties.IsInAccessibleTree="{Binding IsBgPicVisible}"
+                           AutomationProperties.Name="{x:Static common:AutomationConstants.ProfilePic}"
+                           AutomationProperties.HelpText="{x:Static common:StringConstants.DoubleTapToActivateText}"
+                           Source="{x:Static common:IconConstantsHelper.UserBgIcon}"
+                           IsVisible="{Binding IsBgPicVisible}"
+                           TabIndex="0" />
+                    <ffimageloadingsvg:SvgCachedImage x:Name="UserImage"
+                                                Grid.Row="0"
+                                                Grid.Column="0"
+                                                Source="{Binding ProfilePicUrl}"
+                                                DownsampleToViewSize="True"
+                                                WidthRequest="60"
+                                                HeightRequest="60"
+                                                HorizontalOptions="Center"
+                                                VerticalOptions="Center"
+                                                Aspect="AspectFit"                                                                                                
+                                                IsVisible="{Binding IsBgPicVisible}"
+                                                />
+                    <ffimageloadingsvg:SvgCachedImage DownsampleToViewSize="true"
+                                                x:Name="UserCircularImage"
+                                                Grid.Row="0"
+                                                Grid.Column="0"
+                                                WidthRequest="95"
+                                                HeightRequest="95"
+                                                HorizontalOptions="Center"
+                                                VerticalOptions="Center"
+                                                Aspect="AspectFit"                                                
+                                                AutomationProperties.IsInAccessibleTree="True"
+                                                AutomationProperties.Name="{x:Static common:AutomationConstants.ProfilePic}"
+                                                AutomationProperties.HelpText="{x:Static common:StringConstants.DoubleTapToActivateText}"       
+                                                IsVisible="{Binding IsBgPicVisible , Converter={StaticResource inverse}}"
+                                                Source="{Binding ProfilePicUrl}"
+                                                TabIndex="0"      
+                                                >
+                        <ffimageloadingsvg:SvgCachedImage.Transformations>
+                            <fftransformations:CircleTransformation />
+                        </ffimageloadingsvg:SvgCachedImage.Transformations>
+                    </ffimageloadingsvg:SvgCachedImage>
+                    <Label x:Name="UserName"
+                           Margin="5"
+                           Grid.Row="1"
+                           Grid.Column="0"
+                           FontSize="Medium"
+                           HorizontalOptions="CenterAndExpand"
+                           VerticalOptions="Center"
+                           HorizontalTextAlignment="Center"
+                           AutomationProperties.IsInAccessibleTree="True"                          
+                           TextColor="White"
+                           Text="{Binding UserName, Mode=TwoWay}"
+                           TabIndex="1" />
+                </Grid>
+            </StackLayout>
+            <StackLayout Grid.Row="1"
+                         HorizontalOptions="StartAndExpand"
+                         VerticalOptions="FillAndExpand"
+                         Spacing="0"
+                         BackgroundColor="{StaticResource AppBackgroundColor}">
+                <ListView  x:Name="listView"
+                           ItemSelected="listViewItemSelected"
+                           SeparatorVisibility="Default"
+                           CachingStrategy="RecycleElement"                           
+                           SeparatorColor="{x:Static common:ColorConstants.MenuSeparatorColor}"
+                           HasUnevenRows="True"
+                           TabIndex="2" >
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <ViewCell>
+                                <StackLayout Padding="25"
+                                             Spacing="20"
+                                             Orientation="Horizontal"
+                                             HorizontalOptions="FillAndExpand" AutomationProperties.IsInAccessibleTree="True" 
+                                             AutomationProperties.Name="{Binding Title}" 
+                                             AutomationProperties.HelpText="{Binding Title, Converter={StaticResource IndexToHelpTextConverter}, ConverterParameter={x:Reference listView}}">
+                                    <ffimageloading:CachedImage Source="{Binding IconSource, Converter={StaticResource SvgImageSourceConverter}}"
+                                                                WidthRequest="17"
+                                                                HeightRequest="17"
+                                                                VerticalOptions="Center"
+                                                                Aspect="AspectFit"></ffimageloading:CachedImage>
+                                    <Label Text="{Binding Title}"                                          
+                                           TextColor="{StaticResource MenuTextColor}"
+                                           VerticalTextAlignment="Start"
+                                           FontSize="Medium"
+                                           VerticalOptions="FillAndExpand"
+                                           HorizontalOptions="StartAndExpand"></Label>
+                                </StackLayout>
+                            </ViewCell>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <Frame HasShadow="True"
+                       BorderColor="{StaticResource AppBackgroundColor}"
+                       BackgroundColor="{StaticResource AppBackgroundColor}"
+                       HorizontalOptions="FillAndExpand"
+                       VerticalOptions="EndAndExpand"
+                       AutomationProperties.IsInAccessibleTree="True"
+                       AutomationProperties.Name="{resources:AccessibilityTranslate SignOutButtonName}"
+                       AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToActivateHelpText}"
+                       Padding="0,1,0,0"
+                       Margin="0"
+                       TabIndex="3" >
+                    <Label x:Name="LogoutMenu" Text="{resources:Translate LogoutMenuTitle}"                               
+                               TextColor="{StaticResource MenuTextColor}"
+                               VerticalTextAlignment="Start"
+                               FontSize="Medium"
+                               Margin="20"
+                               TabIndex="4"
+                               FlowDirection="{x:Static common:StringConstants.FlexDirection}"
+                               HorizontalTextAlignment="Center"
+                               VerticalOptions="FillAndExpand"
+                               HorizontalOptions="CenterAndExpand">
+                    </Label>
+                    <Frame.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="Signout_Tapped"
+                                              NumberOfTapsRequired="1" />
+                    </Frame.GestureRecognizers>
+                </Frame>
+            </StackLayout>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

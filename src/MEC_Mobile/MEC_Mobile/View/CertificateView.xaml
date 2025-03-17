@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                 xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+                 xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                 xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                 xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                 xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                 x:Class="MEC_Mobile.View.CertificateView">
+  <ContentPage.Resources>
+    <ResourceDictionary>
+      <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+      <ffimageloadingsvg:SvgImageSourceConverter x:Key="SvgImageSourceConverter"></ffimageloadingsvg:SvgImageSourceConverter>
+    </ResourceDictionary>
+  </ContentPage.Resources>
+  <ContentPage.Content>
+    <Frame HasShadow="True"
+           BorderColor="{StaticResource AppBackgroundColor}"
+           BackgroundColor="{StaticResource WhiteColor}"
+           HorizontalOptions="CenterAndExpand"
+           VerticalOptions="CenterAndExpand"
+           Padding="5,0,5,10"
+           Margin="5"
+           CornerRadius="10">
+      <Grid HorizontalOptions="FillAndExpand"
+            VerticalOptions="CenterAndExpand"
+            BackgroundColor="{StaticResource WhiteColor}">
+        <Grid.RowDefinitions>
+          <RowDefinition Height="Auto"></RowDefinition>
+          <RowDefinition Height="Auto"></RowDefinition>
+          <RowDefinition Height="Auto"></RowDefinition>
+          <RowDefinition Height="Auto"></RowDefinition>
+          <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <ffimageloadingsvg:SvgCachedImage Grid.Row="2"
+                 Grid.Column="0"
+                 Grid.RowSpan="3"
+                 Source="{x:Static common:IconConstantsHelper.CertificateImage}"></ffimageloadingsvg:SvgCachedImage>
+
+        <ffimageloadingsvg:SvgCachedImage Grid.Row="0"
+                                          Grid.Column="0"
+                                          x:Name="CloseImage"
+                                          Margin="0,5,10,0"
+                                          Source="{x:Static common:IconConstantsHelper.CloseIcon}"
+                                          HorizontalOptions="EndAndExpand"
+                                          HeightRequest="20"
+                                          WidthRequest="20"
+                                          AutomationProperties.IsInAccessibleTree="True"
+                                          AutomationProperties.Name="{resources:AccessibilityTranslate CertificatePopUpName}"
+                                          AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToActivateHelpText}">
+            
+        </ffimageloadingsvg:SvgCachedImage>
+        <Label x:Name="CertificateHeader"
+               Grid.Row="1"
+               Grid.Column="0"
+               HorizontalTextAlignment="Center"
+               Font="Large"
+               FontFamily="Bold"
+               Text="{Binding CertificateHeading}"
+               TextColor="{StaticResource BlackColor}" 
+               AutomationProperties.IsInAccessibleTree="True"></Label>
+        <Label Grid.Row="2"
+               Grid.Column="0"
+               HorizontalTextAlignment="Center"
+               Text="{Binding CertificateMessage}"
+               Font="Small"
+               TextColor="{StaticResource CertificateMessageTextColor}" 
+               AutomationProperties.IsInAccessibleTree="True"></Label>
+        <Button Grid.Row="4"
+                Grid.Column="0"
+                x:Name="OkBtn"
+                WidthRequest="90"
+                HorizontalOptions="Center"
+                Text="{resources:Translate OKTitle}"
+                Clicked="Ok_Clicked"
+                BorderRadius="20"
+                BorderWidth="1"
+                BackgroundColor="{StaticResource WhiteColor}"
+                BorderColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                IsVisible="{Binding CertificateIsAvailable, Converter={StaticResource inverse}}" />
+        <Button Grid.Row="4"
+                Grid.Column="0"
+                x:Name="ViewCertificateBtn"
+                HorizontalOptions="Center"
+                WidthRequest="130"
+                Clicked="Download_Clicked"
+                BorderRadius="20"
+                BorderWidth="1"
+                BackgroundColor="{StaticResource WhiteColor}"
+                BorderColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                AutomationProperties.IsInAccessibleTree="{Binding CertificateIsAvailable}"
+                IsVisible="{Binding CertificateIsAvailable}" />
+
+        <ffimageloading:CachedImage Grid.Row="2"
+                                    Grid.RowSpan="3"
+                                    Grid.Column="0"
+                                    HorizontalOptions="Center"
+                                    VerticalOptions="Center"
+                                    DownsampleToViewSize="true"
+                                    IsVisible="{Binding CertificateIsAvailable, Converter={StaticResource inverse}}"
+                                    Source="{Binding CertificateLockIconSource, Converter={StaticResource SvgImageSourceConverter}}"
+                                    WidthRequest="30"
+                                    HeightRequest="30"/>
+
+      </Grid>
+    </Frame>
+  </ContentPage.Content>
+</pages:PopupPage>

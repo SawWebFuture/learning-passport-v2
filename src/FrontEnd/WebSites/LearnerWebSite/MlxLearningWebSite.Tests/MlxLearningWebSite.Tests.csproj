@@ -1,0 +1,144 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<IsPackable>false</IsPackable>
+    <RootNamespace>MlxLearningWebSite.Tests</RootNamespace>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>..\MlxSigningKey.snk</AssemblyOriginatorKeyFile>
+		<CodeAnalysisRuleSet>stylecop.ruleset</CodeAnalysisRuleSet>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="FluentAssertions" Version="6.2.0" />
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="16.7.1" />
+		<PackageReference Include="xunit" Version="2.4.1" />
+		<PackageReference Include="xunit.runner.visualstudio" Version="2.4.3">
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+			<PrivateAssets>all</PrivateAssets>
+		</PackageReference>
+		<PackageReference Include="StyleCop.Analyzers" Version="1.1.118">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Moq" Version="4.13.1" />
+		<PackageReference Include="coverlet.collector" Version="1.3.0">
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+			<PrivateAssets>all</PrivateAssets>
+		</PackageReference>
+	</ItemGroup>
+
+	<ItemGroup>
+    <ProjectReference Include="..\Commons\Commons.csproj" />
+		<ProjectReference Include="..\DataAbstractionLayer\DataAbstractionLayer.csproj" />
+		<ProjectReference Include="..\MlxLearningWebSite\MlxLearningWebSite.csproj" />
+		<AdditionalFiles Include="..\stylecop.json" Link="stylecop.json" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="TestContent\**\*">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="TestData\Certificate\CustomProfileFieldsNames.json">
+		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\Certificate\CustomProfileFields.json">
+		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateCustomProfileFieldUnitsAsync\CustomProfileFields.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateCustomProfileFieldUnitsAsync\UserWithMissingValues.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateCustomProfileFieldUnitsAsync\UserWithNullValues.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateCustomProfileFieldUnitsAsync\UserWithEmptyValues.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateCustomProfileFieldUnitsAsync\UserWithValues.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateStandardProfileFieldUnits\User.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\CreateAndPopulateStandardProfileFieldUnits\StandardProfileFieldUnits.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitUpdatedEmailAddress.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\RemoveHiddenProfileFields\ProfileFieldUnits.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\TextfieldValueValidation\TextfieldTypeCustomProfileFieldWithoutValidationLogic.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\TextfieldValueValidation\TextfieldTypeCustomProfileFieldWithoutValidationRegex.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\TextfieldValueValidation\TextfieldTypeCustomProfileField.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\CustomProfileFieldsWithHiddenProfileFields.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\TextFieldTypeCustomProfileField.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\TextfieldTypeCustomProfileFieldTypeUpdate.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\CustomProfileFields.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\CustomProfileFieldUnitsWithHiddenProfileFields.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\CustomProfileFieldUnitsWithInvalidMappingId.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\CustomProfileFieldUnits.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserCustomProfileFieldsAsync\ExistingUser.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitEmptyLastName.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitEmptyFirstName.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitMissingEmailAddress.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitEmptyEmailAddress.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitMissingLastName.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnitMissingFirstName.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ProfileFieldUnits.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\UpdatedUser.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\ProfileFields\PopulateUserStandardProfileFieldValues\ExistingUser.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="TestData\CourseData\QuizContentKCDTO.json">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>

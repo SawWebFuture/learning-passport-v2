@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="15.0">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>Mlx</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{13297b93-1fef-4b29-81d4-5e8d650b6624}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.SqlAzureV12DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>Mlx</RootNamespace>
+    <AssemblyName>Mlx</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>True</SqlServerVerification>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <DefaultSchema>MSLCatalog</DefaultSchema>
+    <ValidateCasingOnIdentifiers>False</ValidateCasingOnIdentifiers>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(VisualStudioVersion)' == '15.0'">
+    <VsIdePath>$(VsInstallRoot)</VsIdePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="$(VsIdePath) == '[NONE]'">
+    <ReferencePath Condition="$(SSDTPath) != ''">$(ReferencePath);$(SSDTPath)</ReferencePath>
+    <DacPacRootPath>$(VsIdePath)</DacPacRootPath>
+    <SqlServerRedistPath Condition="'$(SSDTPath)' != ''">$(SSDTPath)</SqlServerRedistPath>
+    <SqlServerRedistPath Condition="'$(SqlServerRedistPath)' == ''">$(PkgSqlServerDataTools_Corext_14_0_60525_1)</SqlServerRedistPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <SuppressTSqlWarnings>71005,71502</SuppressTSqlWarnings>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <SuppressTSqlWarnings>71005,71502</SuppressTSqlWarnings>
+  </PropertyGroup>
+  <PropertyGroup>
+    <FullTextEnabled>True</FullTextEnabled>
+  </PropertyGroup>
+  <Import Project="$(ExtendedTargetsPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" Condition="$(VsIdePath) == '[NONE]'" />
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" Condition="'$(VsIdePath)' !='[NONE]'" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="MSLCatalog\" />
+    <Folder Include="MSLCatalog\Tables\" />
+    <Folder Include="Security\" />
+    <Folder Include="MSLCatalog\Stored Procedures\" />
+    <Folder Include="Security\Logins" />
+    <Folder Include="MSLCatalog\Scripts" />
+    <Folder Include="MSLCatalog\Scripts\PostDeploymentScripts" />
+    <Folder Include="MSLCatalog\Functions" />
+    <Folder Include="MSLCatalog\Stored Procedures\Analytics" />
+    <Folder Include="MSLCatalog\Triggers" />
+    <Folder Include="MSLCatalog\Views" />
+    <Folder Include="dbo\" />
+    <Folder Include="dbo\Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="MSLCatalog\Tables\LearnerCourseActivity.sql" />
+    <Build Include="MSLCatalog\Tables\ErrorLog.sql" />
+    <Build Include="MSLCatalog\Tables\MLXUser.sql" />
+    <Build Include="MSLCatalog\Tables\MLXRole.sql" />
+    <Build Include="MSLCatalog\Tables\Organization.sql" />
+    <Build Include="MSLCatalog\Tables\Course_FullTextEnabled.sql" Condition="'$(FullTextEnabled)' == 'True'" />
+    <Build Include="MSLCatalog\Tables\Course_FullTextDisabled.sql" Condition="'$(FullTextEnabled)' == 'False'" />
+    <Build Include="MSLCatalog\Tables\CourseStatus.sql" />
+    <Build Include="Security\MLXOwner.sql" />
+    <Build Include="Security\RoleMemberships.sql" />
+    <Build Include="Security\MSLCatalog.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRethrowError.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spLogError.sql" />
+    <Build Include="MSLCatalog\Tables\Subscription.sql" />
+    <Build Include="MSLCatalog\Tables\Product_FullTextEnabled.sql" Condition="'$(FullTextEnabled)' == 'True'" />
+    <Build Include="MSLCatalog\Tables\Product_FullTextDisabled.sql" Condition="'$(FullTextEnabled)' == 'False'" />
+    <Build Include="MSLCatalog\Tables\OfferProduct.sql" />
+    <Build Include="MSLCatalog\Tables\Offer.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLearnerCourseActivityProgress.sql" />
+    <Build Include="Security\MLXSQLService.sql" />
+    <Build Include="Security\Logins\MLXSqlService.sql" />
+    <Build Include="MSLCatalog\Tables\Question.sql" />
+    <Build Include="MSLCatalog\Tables\KCQuestions.sql" />
+    <Build Include="MSLCatalog\Tables\KC.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetQuestions.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spInsertQuestion.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddKCQuestions.sql" />
+    <Build Include="MSLCatalog\Tables\CourseItems.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteCourseItem.sql" />
+    <Build Include="MSLCatalog\Tables\Lesson_FullTextEnabled.sql" Condition="'$(FullTextEnabled)' == 'True'" />
+    <Build Include="MSLCatalog\Tables\Lesson_FullTextDisabled.sql" Condition="'$(FullTextEnabled)' == 'False'" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetCoursesForDefaultOrg.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCreateMasterCourse.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Build>
+    <Build Include="MSLCatalog\Stored Procedures\spPublishCourseItems.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetCourseKCs.sql" />
+    <Build Include="MSLCatalog\Tables\Tags.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddQuestionTags.sql" />
+    <Build Include="MSLCatalog\Tables\QuestionTags.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLearnerModuleActivityProgress.sql" />
+    <Build Include="MSLCatalog\Tables\LearnerModuleProgress.sql" />
+    <Build Include="MSLCatalog\Tables\LearnerKCAnswers.sql" />
+    <Build Include="MSLCatalog\Tables\CourseInstructor.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveCourseInstructor.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddCollegeToOrganization.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Build>
+    <Build Include="MSLCatalog\Tables\EventLog.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spLogEvent.sql" />
+    <Build Include="MSLCatalog\Tables\LearnerToExamMap.sql" />
+    <Build Include="MSLCatalog\Tables\RootCourse.sql" />
+    <Build Include="MSLCatalog\Tables\RootCourseProduct.sql" />
+    <Build Include="MSLCatalog\Tables\Referral.sql" />
+    <Build Include="MSLCatalog\Tables\ReferralPoints.sql" />
+    <Build Include="MSLCatalog\Tables\AsyncJobProgress.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteOrganization.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Build>
+    <Build Include="MSLCatalog\Tables\OrganizationAdmins.sql" />
+    <Build Include="MSLCatalog\Tables\OrganizationDomains.sql" />
+    <Build Include="MSLCatalog\Tables\AuditLog.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddSuperAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveSuperAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddOrganizationAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveOrganizationAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddOfferAdmin.sql" />
+    <Build Include="MSLCatalog\Tables\OfferAdmins.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveOfferAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetOrganizationsForAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanAdminOrganization.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanAdminOffer.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetOffersForAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveOrganizationDomain.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanAdminCourse.sql" />
+    <Build Include="MSLCatalog\Tables\CourseUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetCoursesForInstructor.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddCourseInstructor.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetAdminActivity.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveUserCourseAssignment.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetAdministrableItemsForUser.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetOrganizationsForAdminReports.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateCourseCompletionStatus.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetReferralLeaderboard.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteCourse.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteOffer.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateOffer.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateOrganization.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spImportStudentsIntoCourse.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\FnSplit.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateItemsOrder.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddCollegesToOrganization.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddAuditLog.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddUpdateLesson.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddUpdateKC.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddOrganization.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanEditCourse.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanDeleteOrganizationAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanDeleteOfferAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCanDeleteCourseAdmin.sql" />
+    <Build Include="MSLCatalog\Tables\KCRetake.sql" />
+    <Build Include="MSLCatalog\Tables\KCRetakeAnswer.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spInsertKCRetakeAnswer.sql" />
+    <None Include="MSLCatalog\Scripts\FullTextSetup.sql" />
+    <Build Include="MSLCatalog\Tables\SearchLog.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddAdminsToExistingLevel1Offers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddAdminsToExistingLevel2Course.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLessonCompletionStatus.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spSearchLessons_FullTextEnabled.sql" Condition="'$(FullTextEnabled)' == 'True'" />
+    <Build Include="MSLCatalog\Stored Procedures\spSearchLessons_FullTextDisabled.sql" Condition="'$(FullTextEnabled)' == 'False'" />
+    <Build Include="MSLCatalog\Stored Procedures\spSearchCourses_FullTextEnabled.sql" Condition="'$(FullTextEnabled)' == 'True'" />
+    <Build Include="MSLCatalog\Stored Procedures\spSearchCourses_FullTextDisabled.sql" Condition="'$(FullTextEnabled)' == 'False'" />
+    <Build Include="MSLCatalog\Tables\ActiveMediaJobs.sql" />
+    <Build Include="MSLCatalog\Tables\OrganizationConfig.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteUsersFromDB.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLearnerCourseProgress.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetLearnerReportCardModuleDetails.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetRegisteredLearningPathCourses.sql" />
+    <None Include="MSLCatalog\Scripts\PostDeploymentScripts\SangamPartnersCourseUpload.sql" />
+    <Build Include="MSLCatalog\Tables\Group.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spSearchGroups.sql" />
+    <Build Include="MSLCatalog\Tables\GroupUser.sql" />
+    <Build Include="MSLCatalog\Tables\CourseGroup.sql" />
+    <Build Include="MSLCatalog\Tables\RestrictedCourseGroup.sql" />
+    <Build Include="MSLCatalog\Tables\GroupAdmin.sql" />
+    <Build Include="MSLCatalog\Functions\GetAllDatesBetweenTwoDates.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddUsersToGroup.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCopyCourseGroupToRestrictedCourseGroup.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddCoursesToRestrictedCourseGroup.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddCourseGroupMapping.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddGroupAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spImportUsersIntoGroup.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetCategoriesDetailsReport.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetLearnerPerformanceGridForGroupWithSearch.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetLearnersInCourseAnalytics.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetLessonAnalytics.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetModuleAnalytics.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetQuizAnalytics.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetCourseProgressDetailReportForUser.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetCourseUsersProgressForAdmin.sql" />
+    <Build Include="MSLCatalog\Tables\Notification.sql" />
+    <Build Include="MSLCatalog\Tables\NotificationRecipient.sql" />
+    <Build Include="MSLCatalog\Triggers\trUpdateCertificateStatusForCourse.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateUsersCustomProfileFields.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetLearnerEnrollmentsOverTimeForSuperAdmin.sql" />
+    <Build Include="MSLCatalog\Tables\Taxonomy.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetRegisteredCourses.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCheckValidCourseAndUserAccess.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCheckValidCourseItemAndUserAccess.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLearnerCoursesProgress.sql" />
+    <Build Include="MSLCatalog\Tables\CourseEnrollmentsCompletionsOverTime.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetAllUserInfoForCourse.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetAllQuestionDetailsKCId.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spInsertMultipleLearnerKCAnswers.sql" />
+    <Build Include="MSLCatalog\Tables\UserStatus.sql" />
+    <Build Include="MSLCatalog\Tables\GroupMapping.sql" />
+    <Build Include="MSLCatalog\Tables\Tenant.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCreateGroupWithMappingGroup.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddUserToGroups.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLearnerModuleProgress.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetUsersByContact.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddOrUpdateUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetAverageGroupCompletionPercentageForCourse.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetLearnerPerformanceGridForGroupInCourseWithSearch.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spImportNotificationRecipients.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spMarkLearnerCertificateDirty.sql" />
+    <Build Include="MSLCatalog\Views\CKBSearchIndex.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddUpdateUser.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRelativeContentUrlMigration.sql" />
+    <Build Include="MSLCatalog\Tables\CertificateTemplates.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddUpdateCertificateTemplate.sql" />
+    <Build Include="MSLCatalog\Tables\LearningPath.sql" />
+    <Build Include="MSLCatalog\Tables\LearningPathCourseMap.sql" />
+    <Build Include="MSLCatalog\Tables\LearningPathGroupAssignment.sql" />
+    <Build Include="MSLCatalog\Tables\LearningPathUserActivity.sql" />
+    <Build Include="MSLCatalog\Tables\LearningPathAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddDivisionAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteDivisionAdmin.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddLearningPathAdministrator.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAssignLearningPathsToGroupUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAddCourseUserForLearningPath.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateUserContact.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateLearningPathCompletionStatus.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRemoveLearningPathAdministrator.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetLearningPathUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetCourseUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAssignCoursesToGroupUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetGroupUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetGroupUsersInBatch.sql" />
+    <Build Include="MSLCatalog\Triggers\trUpdateCertificateStatusForLearningPath.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spUpdateCourseTableAnalytics.sql" />
+    <Build Include="MSLCatalog\Tables\OrganizationConfigNew.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteProgress.sql" />
+    <Build Include="MSLCatalog\Tables\LearnerAssessmentResponses.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spCustomProfileFieldMappingIDSequence.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetCustomProfileFieldMappingID.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spMigrateLearnerAssessmentResponses.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spOrgSanitizationGroupUser.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spOrgSanitizationCourseUserActivity.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spOrgSanitizationLearningPathUserActivity.sql" />
+    <Build Include="dbo\Tables\AspNetUserTokens.sql" />
+    <Build Include="dbo\Tables\AspNetUsers.sql" />
+    <Build Include="dbo\Tables\AspNetUserRoles.sql" />
+    <Build Include="dbo\Tables\AspNetUserLogins.sql" />
+    <Build Include="dbo\Tables\AspNetUserClaims.sql" />
+    <Build Include="dbo\Tables\AspNetRoles.sql" />
+    <Build Include="dbo\Tables\AspNetRoleClaims.sql" />
+    <Build Include="MSLCatalog\Tables\EdgeDevice.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateUsersOrganization.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spAssignCourseToUsers.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetOrganizationUserInfo.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetSelectedUserInfo.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\Analytics\spGetOrganizationSelectedUserInfo.sql" />
+    <Build Include="MSLCatalog\Tables\GlobalConfig.sql" />
+    <Build Include="MSLCatalog\Tables\OfflineContent.sql" />
+    <Build Include="MSLCatalog\Tables\EdgeDeviceContentSyncState.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spDeleteUsersSoft.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spGetRegisteredCoursesV2.sql" />
+    <Build Include="MSLCatalog\Tables\UserCourseEnrollments.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spListRegisteredLearningPathCourses.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spMigrateCourseUserEntries.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spRectifyCourseCompletionDate.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spConvertContactToLowerCase.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spUpdateOrgAdminsForCategory.sql" />
+    <Build Include="MSLCatalog\Tables\PendingMigrations.sql" />
+    <Build Include="MSLCatalog\Tables\OfflineSyncTrack.sql" />
+    <Build Include="MSLCatalog\Stored Procedures\spMigrateUserContact.sql" />
+    <Build Include="MSLCatalog\Tables\ContactMigrationMapping.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Default.publish.xml" />
+    <None Include="MlxDatabase.publish.xml" />
+    <None Include="MLXDB.bak">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="MSLCatalog\Scripts\PostDeploymentScripts\CreateMecExamCourse.sql" />
+    <None Include="Security\ErrorCodes.sql" />
+    <None Include="MSLCatalog\Scripts\PreDBPublishScript.sql" />
+    <None Include="README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <RefactorLog Include="MlxDatabase.refactorlog" />
+  </ItemGroup>
+  <ItemGroup>
+    <SqlCmdVariable Include="AdminEmailAddress">
+      <DefaultValue>
+      </DefaultValue>
+      <Value>$(SqlCmdVar__5)</Value>
+    </SqlCmdVariable>
+    <SqlCmdVariable Include="MLXSqlServicePassword">
+      <DefaultValue>P@ssw0rd!</DefaultValue>
+      <Value>$(SqlCmdVar__4)</Value>
+    </SqlCmdVariable>
+  </ItemGroup>
+  <ItemGroup>
+    <PostDeploy Include="MSLCatalog\Scripts\PostDeploymentScripts\Script.PostDeployment1.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <PreDeploy Include="MSLCatalog\Scripts\Script.PreDeployment1_FullTextEnabled.sql" Condition="'$(FullTextEnabled)' == 'True'" />
+    <PreDeploy Include="MSLCatalog\Scripts\Script.PreDeployment1_FullTextDisabled.sql" Condition="'$(FullTextEnabled)' == 'False'" />
+  </ItemGroup>
+  <ItemGroup>
+    <QCustomInput Include="MlxDatabase.refactorlog" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+                 xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                 xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                 xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+                 xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                 xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                 xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                 x:Class="MEC_Mobile.View.ProfileEditPopupView"
+                 FlowDirection="{x:Static common:StringConstants.FlexDirection}">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ValueConverters:TranslateText x:Key="translateText" />
+            <ValueConverters:CheckBoxIcon x:Key="checkBoxIcon" />
+            <ValueConverters:AppColorToButtonConverter x:Key="appColorToButtonConverter" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Frame HasShadow="True"
+               BorderColor="{StaticResource AppBackgroundColor}"
+               BackgroundColor="{StaticResource WhiteColor}"
+               HorizontalOptions="CenterAndExpand"
+               VerticalOptions="CenterAndExpand"
+               Padding="15"
+               Margin="20"
+               CornerRadius="5">
+            <StackLayout Orientation="Vertical">
+                <StackLayout Orientation="Horizontal"
+                             HorizontalOptions="FillAndExpand">
+                    <StackLayout  HorizontalOptions="StartAndExpand"
+                                  VerticalOptions="CenterAndExpand"
+                                  Orientation="Horizontal">
+                        <Label x:Name="ProfileFieldTitle"
+                               TextColor="Black"
+                               Text="{Binding UserField, Converter={StaticResource translateText}}"
+                               HorizontalOptions="StartAndExpand"
+                               VerticalOptions="CenterAndExpand"
+                               FontSize="Medium"
+                               LineBreakMode="CharacterWrap" />
+                        <Label Text="{Binding OptionalLabel}"
+                               FontAttributes="Italic"
+                               TextColor="Gray"
+                               MinimumWidthRequest="100"
+                               FontSize="Small"
+                               IsVisible="{Binding Mandatory , Converter={StaticResource inverse}}"
+                               HorizontalOptions="StartAndExpand"
+                               VerticalOptions="StartAndExpand"
+                               VerticalTextAlignment="Center" />
+                    </StackLayout>
+                    <ffimageloadingsvg:SvgCachedImage x:Name="CloseBtn" 
+                                                      AutomationProperties.IsInAccessibleTree="True"
+                                                      AutomationProperties.HelpText="{x:Static common:StringConstants.CloseButtonHelpText}"
+                                                      Source="{x:Static common:IconConstantsHelper.CloseIcon}"
+                                                      HorizontalOptions="EndAndExpand"
+                                                      VerticalOptions="StartAndExpand"
+                                                      Grid.Row="0"
+                                                      HeightRequest="23"
+                                                      WidthRequest="23" />
+                </StackLayout>
+                <StackLayout  HorizontalOptions="FillAndExpand"
+                              VerticalOptions="CenterAndExpand"
+                              IsVisible="{Binding DropDown}"
+                              Spacing="0"
+                              Margin="0,0,0,5">
+                    <Entry x:Name="DropdownEntry"
+                           Margin="5,0,0,0"
+                           Text="{Binding UserData}"
+                           Placeholder="{resources:Translate ProfileDropDownPlaceholder}"
+                           HorizontalOptions="FillAndExpand"
+                           VerticalOptions="CenterAndExpand"
+                           FontSize="Small"
+                           AutomationId="{x:Static common:AutomationConstants.MyProfileUpdateNameField}"
+                           TextColor="{StaticResource ProfileEntryColor}"
+                           TextChanged="OnDropDownTextChanged" />
+                    <BoxView HeightRequest="1"
+                             Margin="5,0,0,0"
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="StartAndExpand"
+                             Color="{x:Static common:ColorConstants.AppHeaderColor}" />
+                    <ListView x:Name="SuggestionList"
+                              Margin="15,5,15,0"
+                              HeightRequest="150"
+                              ItemsSource="{Binding ProfilePossibleValues}"
+                              HorizontalOptions="FillAndExpand"
+                              VerticalOptions="Start"
+                              AutomationId="{x:Static common:AutomationConstants.MyProfileUpdateDropDownField}"
+                              ItemTapped="SuggestedItemSelected"
+                              SeparatorVisibility="None"
+                              HasUnevenRows="True"
+                              CachingStrategy="RecycleElement">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <ViewCell>
+                                    <StackLayout Padding="8">
+                                        <Grid Margin="0,0,0,0"
+                                            ColumnSpacing="10"
+                                            RowSpacing="0">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="*"/>
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition/>
+                                            </Grid.RowDefinitions>
+
+                                            <ffimageloadingsvg:SvgCachedImage 
+                                                      x:Name="CheckBoxIcon"
+                                                      AutomationProperties.IsInAccessibleTree="True"
+                                                      AutomationProperties.HelpText="{x:Static common:StringConstants.CloseButtonHelpText}"
+                                                      Source="{Binding IsSelected, Converter={StaticResource checkBoxIcon}}"
+                                                      ReplaceStringMap="{Binding  Source={x:Reference CheckBoxIcon}, Path=IsVisible, Converter={StaticResource appColorToButtonConverter}}"
+                                                      HorizontalOptions="EndAndExpand"
+                                                      VerticalOptions="StartAndExpand"
+                                                      Grid.Row="0"
+                                                      Grid.Column="0"
+                                                      HeightRequest="23"
+                                                      WidthRequest="23" 
+                                                      IsVisible="{Binding IsMultiSelect}"/>
+                                        <Label Text="{Binding ProfileValue}"
+                                               TextColor="Black"
+                                               FontSize="Small"
+                                               Grid.Row="0"
+                                               Grid.Column="1"/>
+
+                                        </Grid>
+                                    </StackLayout>
+                                </ViewCell>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </StackLayout>
+                <StackLayout HorizontalOptions="FillAndExpand"
+                             VerticalOptions="CenterAndExpand"
+                             Spacing="0"
+                             Margin="0,10,0,5"
+                             IsVisible="{Binding DropDown, Converter={StaticResource inverse}}">
+                    <Entry x:Name="NameEntry"
+                           Text="{Binding UserData}"
+                           HorizontalOptions="FillAndExpand"
+                           VerticalOptions="CenterAndExpand"
+                           FontSize="Small"
+                           AutomationId="{x:Static common:AutomationConstants.MyProfileUpdateNameField}"
+                           TextColor="{StaticResource ProfileEntryColor}"
+                           WidthRequest="200" />
+                    <BoxView HeightRequest="1"
+                             WidthRequest="250"
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="StartAndExpand"
+                             Color="{x:Static common:ColorConstants.AppHeaderColor}" />
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Button x:Name="DonePickerBtn"
+                        HorizontalOptions="EndAndExpand"
+                        IsVisible="{Binding DropDown}"
+                        AutomationId="{x:Static common:AutomationConstants.MyProfileUpdatePickerDone}"
+                        Grid.Row="2"
+                        Margin="0,0,5,5"
+                        TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                        Text="{resources:Translate DoneButtonTitle}"
+                        BorderColor="White"
+                        BackgroundColor="White"
+                        FontSize="Small"
+                        FontAttributes="Bold"
+                        Command="{Binding PickerDoneCommand}"
+                        CommandParameter="{Binding Source={x:Reference DropdownEntry}, Path=Text}"
+                        IsEnabled="{Binding EnableDoneAction}" />
+                    <Button x:Name="DoneBtn"
+                        HorizontalOptions="EndAndExpand"
+                        IsVisible="{Binding DropDown, Converter={StaticResource inverse}}"
+                        AutomationId="{x:Static common:AutomationConstants.MyProfileUpdateDone}"
+                        Grid.Row="2"
+                        Margin="0,0,5,5"
+                        TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                        Text="{resources:Translate DoneButtonTitle}"
+                        BorderColor="White"
+                        BackgroundColor="White"
+                        FontSize="Small"
+                        FontAttributes="Bold"
+                        IsEnabled="{Binding EnableDoneAction}"
+                        Command="{Binding DoneCommand}"
+                        CommandParameter="{Binding Source={x:Reference NameEntry}, Path=Text}" />
+                </StackLayout>
+            </StackLayout>
+        </Frame>
+    </ContentPage.Content>
+</pages:PopupPage>

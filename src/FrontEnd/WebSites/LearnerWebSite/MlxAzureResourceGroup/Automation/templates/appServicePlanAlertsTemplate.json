@@ -1,0 +1,158 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "location": {
+            "type": "string",
+            "metadata": {
+                "description": "Resource location."
+            }
+        },
+        "hostingPlanName": {
+            "type": "string",
+            "metadata": {
+                "description": "App service plan name."
+            }
+        },
+        "_artifactsLocation": {
+            "type": "string"
+        },
+        "_artifactsLocationSasToken": {
+            "type": "securestring"
+        }
+    },
+    "variables": {
+        "targetResourceType": "Microsoft.Web/serverFarms",
+        "appServicePlanResourceId": "[resourceId(variables('targetResourceType'), parameters('hostingPlanName'))]"
+    },
+    "resources": [
+        {
+            "apiVersion": "2021-04-01",
+            "name": "appServicePlanMemoryUsage",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "app_service_plan_memory_usage"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Average memory usage was greater than 80% for the last 15 mins. Aggregated every 5 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('appServicePlanResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "MemoryPercentage"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "80"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Average"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "2021-04-01",
+            "name": "appServicePlanCpuUsage",
+            "type": "Microsoft.Resources/deployments",
+            "properties": {
+                "mode": "Incremental",
+                "expressionEvaluationOptions": {
+                    "scope": "outer"
+                },
+                "templateLink": {
+                    "uri": "[uri(parameters('_artifactsLocation'), concat('templates/metricAlertSingleCriteriaBaseTemplate.json', parameters('_artifactsLocationSasToken')))]",
+                },
+                "parameters": {
+                    "alertName": {
+                        "value": "app_service_plan_cpu_usage"
+                    },
+                    "location": {
+                        "value": "[parameters('location')]"
+                    },
+                    "alertDescription": {
+                        "value": "Average CPU usage was greater than 80% for the last 15 mins. Aggregated every 5 mins."
+                    },
+                    "alertSeverity": {
+                        "value": 1
+                    },
+                    "alertEnabled": {
+                        "value": true
+                    },
+                    "alertScopes": {
+                        "value": "[variables('appServicePlanResourceId')]"
+                    },
+                    "alertEvaluationFrequency": {
+                        "value": "PT5M"
+                    },
+                    "alertWindowSize": {
+                        "value": "PT15M"
+                    },
+                    "criteriaOdataType": {
+                        "value": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria"
+                    },
+                    "criterionType": {
+                        "value": "StaticThresholdCriterion"
+                    },
+                    "criteriaMetricName": {
+                        "value": "CpuPercentage"
+                    },
+                    "criteriaMetricNamespace": {
+                        "value": "[variables('targetResourceType')]"
+                    },
+                    "criteriaOperator": {
+                        "value": "GreaterThan"
+                    },
+                    "criteriaThreshold": {
+                        "value": "80"
+                    },
+                    "criteriaTimeAggregation": {
+                        "value": "Average"
+                    },
+                    "alertAutoMitigate": {
+                        "value": true
+                    }
+                }
+            }
+        }
+    ]
+}

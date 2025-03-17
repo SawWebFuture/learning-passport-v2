@@ -1,0 +1,292 @@
+﻿{
+  "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "AppSetting_idpSelection_Value": {
+      "value": 1
+    },
+
+
+    "AuthenticationParameters": {
+      "value": {
+        "Email": {
+          "AzureADB2CExternalAuthClientId": "cab6ebdb-9e44-4412-976a-b0a772ce8b34",
+          "AzureADB2CExternalAuthClientSecret": "",
+          "AzureADB2CExternalAuthTenant": "sangamteam",
+          "AzureADB2CExternalAuthPolicy": "B2C_1_sangam_signin_signup"
+        }
+      }
+    },
+
+
+    "AppSetting_ida:AuthTenant_Value": {
+      "value": "sangamteam.onmicrosoft.com"
+    },
+
+
+    "AppSetting_ida:AuthClientId_Value": {
+      "value": "cab6ebdb-9e44-4412-976a-b0a772ce8b34"
+    },
+
+
+    "AppSetting_ida:AuthAadInstance_Value": {
+      "value": "https://login.microsoftonline.com/{0}/v2.0/.well-known/openid-configuration?p={1}"
+    },
+
+
+    "AppSetting_ida:AuthSignInPolicyId_Value": {
+      "value": "B2C_1_sangam_signin_signup"
+    },
+
+
+    "AppSetting_siteRoot_Value": {
+      "value": "https://devsangam.azurewebsites.net/"
+    },
+
+    "AppSetting_LanguagesSupported": {
+      "value": "en-US;hi-IN;te-IN;ar-BH;vi-VN;ms-MY;es-ES;fr-FR"
+    },
+
+    "AppSetting_LiveDebugging": {
+      "value": "true"
+    },
+
+    "AppSetting_ida:Realm_Value": {
+      "value": "https://devsangam.azurewebsites.net/"
+    },
+
+
+    "AppSetting_ida:AudienceUri_Value": {
+      "value": "https://devsangam.azurewebsites.net/"
+    },
+
+
+    "AppSetting_Audience_Value": {
+      "value": "https://devsangam.azurewebsites.net/"
+    },
+
+
+    "AppSetting_AppTitle_Value": {
+      "value": "devSANGAM"
+    },
+
+
+    "AppSetting_BannerTitle_Value": {
+      "value": "Learn a skill. Get a job."
+    },
+
+
+    "AppSetting_BannerBgImage_Value": {
+      "value": "/content/images/contoso_random_1.png"
+    },
+
+
+    "AppSetting_Features:CustomHomeTitle_Value": {
+      "value": "SANGAM"
+    },
+
+
+    "AppSetting_Features:DeploymentName_Value": {
+      "value": "devSANGAM"
+    },
+
+
+    "AppSetting_Features:InstitutionTypeNames_Value": {
+      "value": "Organization,Organization,Categories,Category,courses,course"
+    },
+
+
+    "hostingPlanName": {
+      "value": "sangamtwodevhostingplan"
+    },
+
+
+    "webSiteName": {
+      "value": "devsangam"
+    },
+
+
+    "mediaServicesAccountName": {
+      "value": "devsangammediasvc"
+    },
+
+
+    "DefaultStorageAccountName": {
+      "value": "devsangamstorageaccount"
+    },
+
+
+    "sqlserverLocation": {
+      "value": "Southeast Asia"
+    },
+
+
+    "sqlserverName": {
+      "value": "devsangamsqlserver"
+    },
+
+
+    "databaseName": {
+      "value": "devsangamdb"
+    },
+
+
+    "keyVaultName": {
+      "value": "devsangamkeyvault"
+    },
+
+
+    "administratorLogin": {
+      "reference": {
+        "keyVault": {
+          "id": "/subscriptions/1a6a0aeb-fd1f-405c-ada5-540e1891b44d/resourceGroups/devsangam/providers/Microsoft.KeyVault/vaults/devsangamkeyvault"
+        },
+        "secretName": "administratorLogin"
+      }
+    },
+
+
+    "administratorLoginPassword": {
+      "reference": {
+        "keyVault": {
+          "id": "/subscriptions/1a6a0aeb-fd1f-405c-ada5-540e1891b44d/resourceGroups/devsangam/providers/Microsoft.KeyVault/vaults/devsangamkeyvault"
+        },
+        "secretName": "administratorLoginPassword"
+      }
+    },
+
+
+    "databasePassword": {
+      "reference": {
+        "keyVault": {
+          "id": "/subscriptions/1a6a0aeb-fd1f-405c-ada5-540e1891b44d/resourceGroups/devsangam/providers/Microsoft.KeyVault/vaults/devsangamkeyvault"
+        },
+        "secretName": "databasePassword"
+      }
+    },
+
+
+    "AppSetting_Features:ShowCookiesBanner_Value": {
+      "value": "false"
+    },
+
+
+    "DefaultStorageAccountType": {
+      "value": "Standard_LRS"
+    },
+
+
+    "AppSetting_Features:ForceProfileOnSignIn_Value": {
+      "value": "true"
+    },
+
+
+    "AppSetting_Features:EmailOnRegistration_Value": {
+      "value": "false"
+    },
+
+
+    "AppSetting_Features:DisableAutoCertificateFeature_Value": {
+      "value": "false"
+    },
+
+
+    "AppSetting_contentSelection_Value": {
+      "value": 0
+    },
+
+
+    "skuName": {
+      "value": "S1"
+    },
+
+
+    "edition": {
+      "value": "Standard"
+    },
+
+
+    "maxSizeBytes": {
+      "value": "268435456000"
+    },
+
+
+    "requestedServiceObjectiveName": {
+      "value": "S0"
+    },
+
+
+    "MultiTenantEnabled": {
+      "value": "False"
+    },
+
+
+    "AppSetting_KeyVaultCertificateUrl_Value": {
+      "value": "https://devsangamkeyvault.vault.azure.net/certificates/devsangamselfsignedcert/be2e0a7204894e1eb8f642d295a73c84"
+    },
+
+
+    "AppSetting_KeyVaultSecretUrl_Value": {
+      "value": "https://devsangamkeyvault.vault.azure.net/secrets/devsangamselfsignedcert/be2e0a7204894e1eb8f642d295a73c84"
+    },
+
+
+    "AppSetting_KeyVaultKeysUrl_Value": {
+      "value": "https://devsangamkeyvault.vault.azure.net/keys/devsangamselfsignedcert/be2e0a7204894e1eb8f642d295a73c84"
+    },
+
+
+    "AppSetting_KeyVaultCertThumbprint_Value": {
+      "value": "43409DEC47F966FA5E060EE076DCEAAE9DA2CBCF"
+    },
+
+
+    "AppSetting_DiagnosticLogsSASUrl_Value": {
+      "reference": {
+        "keyVault": {
+          "id": "/subscriptions/1a6a0aeb-fd1f-405c-ada5-540e1891b44d/resourceGroups/devsangam/providers/Microsoft.KeyVault/vaults/devsangamkeyvault"
+        },
+        "secretName": "LogsSASUrl"
+      }
+    },
+
+    "AppInsightsAutoscaleSettingsName": {
+      "value": "sangamtwodevhostingplan-devsangam"
+    },
+
+    "createUpdateProduction": {
+      "value": "false"
+    },
+
+
+    "stagingDatabaseName": {
+      "value": "devsangamstaging"
+    },
+
+
+    "Staging_siteRoot_Value": {
+      "value": "https://devsangam-staging.azurewebsites.net/"
+    },
+
+
+    "Staging_ida:Realm_Value": {
+      "value": "https://devsangam-staging.azurewebsites.net/"
+    },
+
+
+    "Staging_ida:AudienceUri_Value": {
+      "value": "https://devsangam-staging.azurewebsites.net/"
+    },
+
+
+    "Staging_Audience_Value": {
+      "value": "https://devsangam-staging.azurewebsites.net/"
+    },
+
+
+    "PublishDataUniqueGUID": {
+      "value": "beedccb4-734a-4dfd-abe9-3eda910de643"
+    }
+
+  }
+}

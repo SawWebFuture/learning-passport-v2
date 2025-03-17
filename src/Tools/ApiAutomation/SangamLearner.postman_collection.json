@@ -1,0 +1,5766 @@
+{
+	"info": {
+		"_postman_id": "d86a2fef-f639-4b04-b68d-9e446eba9fa6",
+		"name": "SangamLearner",
+		"description": "Sangam API testing",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "16008142"
+	},
+	"item": [
+		{
+			"name": "LoginController",
+			"item": [
+				{
+					"name": "CommonLogin",
+					"item": [
+						{
+							"name": "ExternalAuthenticationController - Login - Redirect",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var loc = postman.getResponseHeader(\"Location\");\r",
+											"pm.environment.set(\"Location\", loc);\r",
+											"\r",
+											"if (loc.indexOf('signin-phone') > 0)\r",
+											"{\r",
+											"    postman.setNextRequest(\"ExternalAuthenticationController - Callback - PhoneLoginRedirect\");\r",
+											"}\r",
+											"else if (loc.indexOf('signin-b2c') > 0)\r",
+											"{\r",
+											"    postman.setNextRequest(\"ExternalAuthenticationController - Callback - ExternalAuthSelector\");\r",
+											"}\r",
+											"else if(loc.indexOf('signin-azureAD') > 0)\r",
+											"{\r",
+											"    postman.setNextRequest(\"ExternalAuthenticationController - Callback - MicrosoftADLoginRedirect\");\r",
+											"}"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseurl}}/ExternalAuthentication/Login",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"ExternalAuthentication",
+										"Login"
+									]
+								},
+								"description": "Login redirect"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "PhoneLogin",
+					"item": [
+						{
+							"name": "ExternalAuthenticationController - Callback - PhoneLoginRedirect",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"if ( pm.response.code === 302)\r",
+											"{\r",
+											"    pm.environment.set(\"Location\", postman.getResponseHeader(\"Location\"));\r",
+											"}\r",
+											"else if ( pm.response.code === 200)\r",
+											"{\r",
+											"    var texttoCheck = 'Uncheck the permissions you do not wish to grant';\r",
+											"    const $ = cheerio.load(pm.response.text())\r",
+											"    // pm.test($.html().indexOf(texttoCheck));\r",
+											"    if($.html().indexOf(texttoCheck) > 0)\r",
+											"    {\r",
+											"        var state = 'state = ';\r",
+											"        var startIndex = $.html().indexOf(state);\r",
+											"        if (startIndex < 0)\r",
+											"        {\r",
+											"            state = 'state=';\r",
+											"            startIndex = $.html().indexOf(state);\r",
+											"        }\r",
+											"        if (startIndex >= 0)\r",
+											"        {\r",
+											"            startIndex += state.length;\r",
+											"            var end = $.html().indexOf(' & quot', startIndex);\r",
+											"            if (end < 0)\r",
+											"            {\r",
+											"                end = $.html().indexOf('&quot', startIndex);\r",
+											"            }\r",
+											"            var sub = $.html().substr(startIndex , end-startIndex);\r",
+											"            pm.environment.set(\"state\", sub);\r",
+											"            var stateVal =pm.environment.get(\"state\");\r",
+											"            pm.test(\"LoginController - PhoneLoginRedirect - It should have a state : \" + stateVal + \" \", () => { \r",
+											"                pm.expect(stateVal).to.not.be.empty \r",
+											"            })\r",
+											"        }\r",
+											"        \r",
+											"        var xsrfTag = 'idsrv.xsrf&quot;,&quot;value&quot;:&quot;';\r",
+											"        startIndex = $.html().indexOf(xsrfTag);\r",
+											"        if (startIndex >= 0)\r",
+											"        {\r",
+											"            startIndex += xsrfTag.length;\r",
+											"            var end = $.html().indexOf('&quot', startIndex);\r",
+											"            var sub = $.html().substr(startIndex , end-startIndex);\r",
+											"            pm.environment.set(\"xsrftoken\", sub);\r",
+											"            var xsrftoken =pm.environment.get(\"xsrftoken\");\r",
+											"            pm.test(\"LoginController - PhoneLoginRedirect - It should have a xsrftoken : \" + xsrftoken + \" \", () => { \r",
+											"                pm.expect(xsrftoken).to.not.be.empty \r",
+											"            })\r",
+											"        }\r",
+											"        postman.setNextRequest(\"Consent\");\r",
+											"     //   pm.test('great');\r",
+											"    }\r",
+											"}\r",
+											"else\r",
+											"{\r",
+											"    postman.setNextRequest(null);\r",
+											"}\r",
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{Location}}",
+									"host": [
+										"{{Location}}"
+									]
+								},
+								"description": "Phone login redirect"
+							},
+							"response": []
+						},
+						{
+							"name": "ExternalAuthenticationController - Callback - LoginRedirect",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"if (pm.response.code === 302)\r",
+											"{\r",
+											"    var loc = pm.environment.get(\"baseurl\") + postman.getResponseHeader(\"Location\");\r",
+											"    pm.environment.set(\"Location\", loc);\r",
+											"    postman.setNextRequest(\"ExternalAuthenticationController - Callback - Access&RefreshToken\");\r",
+											"}\r",
+											"else\r",
+											"{\r",
+											"    const $ = cheerio.load(pm.response.text());\r",
+											"    pm.environment.set(\"requestVerificationToken\", $(\"input[name='__RequestVerificationToken']\").val());\r",
+											"    const str = $(\"script\")[0].children[0].data;\r",
+											"    eval(str.substring(str.indexOf(\"var viewModel = JSON.parse\"), str.indexOf(\";\")));\r",
+											"    pm.environment.set(\"returnUrl\", viewModel.returnUrl);\r",
+											"}"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{Location}}",
+									"host": [
+										"{{Location}}"
+									]
+								},
+								"description": "Login redirect"
+							},
+							"response": []
+						},
+						{
+							"name": "OTP",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"LoginController - OTP - Validate OTP\", function () {",
+											"     // assert that the status code is 200",
+											"     pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+											"     // assert that the response has a valid JSON body",
+											"     pm.response.to.be.withBody;",
+											"     pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+											"});",
+											"pm.test(\"LoginController - OTP - Success Message\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.success).to.eql(true);",
+											"});",
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json, text/javascript, */*; q=0.01",
+										"type": "text"
+									},
+									{
+										"key": "RequestVerificationToken",
+										"value": "{{requestVerificationToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"MobileNumber\": \"{{username}}\",\n    \"ReturnUrl\": \"{{returnUrl}}\",\n    \"CountryCode\": \"+91\"\n}"
+								},
+								"url": {
+									"raw": "{{phoneURL}}/api/v1/otp",
+									"host": [
+										"{{phoneURL}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"otp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "OTPSubmission",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.environment.set(\"Location\", pm.environment.get(\"phoneURL\") + \"/\" + postman.getResponseHeader(\"Location\"));"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json, text/plain, */*",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "__RequestVerificationToken",
+											"value": "{{requestVerificationToken}}",
+											"type": "text"
+										},
+										{
+											"key": "ReturnUrl",
+											"value": "{{returnUrl}}",
+											"type": "text"
+										},
+										{
+											"key": "PhoneNumber",
+											"value": "{{phoneNumber}}",
+											"type": "text"
+										},
+										{
+											"key": "OTP",
+											"value": "{{passwd}}",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{phoneURL}}/Account/Validate",
+									"host": [
+										"{{phoneURL}}"
+									],
+									"path": [
+										"Account",
+										"Validate"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ExternalAuthenticationController - Callback - Token",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"const $ = cheerio.load(pm.response.text());\r",
+											"pm.environment.set(\"OIDC_code\", $(\"input[name='code']\").val());\r",
+											"pm.environment.set(\"OIDC_scope\", $(\"input[name='scope']\").val());\r",
+											"pm.environment.set(\"OIDC_state\", $(\"input[name='state']\").val());\r",
+											"pm.environment.set(\"OIDC_session_state\", $(\"input[name='session_state']\").val());\r",
+											"pm.environment.set(\"Location\", $(\"form\").attr(\"action\"));"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{Location}}",
+									"host": [
+										"{{Location}}"
+									]
+								},
+								"description": "Token"
+							},
+							"response": []
+						},
+						{
+							"name": "ExternalAuthenticationController - Callback - TokenRedirect",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.environment.set(\"Location\", pm.environment.get(\"baseurl\") + \"/\" + postman.getResponseHeader(\"Location\"));\r",
+											"postman.setNextRequest(\"ExternalAuthenticationController - Callback - Access&RefreshToken\");"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "code",
+											"value": "{{OIDC_code}}",
+											"type": "text"
+										},
+										{
+											"key": "scope",
+											"value": "{{OIDC_scope}}",
+											"type": "text"
+										},
+										{
+											"key": "state",
+											"value": "{{OIDC_state}}",
+											"type": "text"
+										},
+										{
+											"key": "session_state",
+											"value": "{{OIDC_session_state}}",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{Location}}",
+									"host": [
+										"{{Location}}"
+									]
+								},
+								"description": "Token redirect"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "EmailLogin",
+					"item": [
+						{
+							"name": "MicrosoftADLogin",
+							"item": [
+								{
+									"name": "ExternalAuthenticationController - Callback - MicrosoftADLoginRedirect",
+									"event": [
+										{
+											"listen": "test",
+											"script": {
+												"exec": [
+													"if ( pm.response.code === 302)\r",
+													"{\r",
+													"    var loc = postman.getResponseHeader(\"Location\");\r",
+													"    var startIndex = loc.indexOf('http');\r",
+													"    if (startIndex < 0)\r",
+													"    {\r",
+													"        loc = pm.environment.get(\"baseurl\") + loc;\r",
+													"        pm.environment.set(\"Location\", loc);\r",
+													"        postman.setNextRequest(\"ExternalAuthenticationController - Callback - LoginRedirect\");\r",
+													"    }\r",
+													"}\r",
+													"if(pm.response.code === 200)\r",
+													"{\r",
+													"    const $ = cheerio.load(pm.response.text())\r",
+													"    \r",
+													"    \r",
+													"    var objectid = 'Ctx\":\"';\r",
+													"    var startIndex = $.html().indexOf(objectid);\r",
+													"    if (startIndex >= 0)\r",
+													"    {\r",
+													"        startIndex += objectid.length;\r",
+													"        var end = $.html().indexOf('\",\"', startIndex);\r",
+													"        var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"        pm.environment.set(\"originalRequest\", sub);\r",
+													"        var originalRequest =pm.environment.get(\"originalRequest\");\r",
+													"        pm.test(\"ExternalAuthenticationController - MicrosoftADLoginRedirect - It should have CTX  : \" + originalRequest + \" \", () => { \r",
+													"            pm.expect(originalRequest).to.not.be.empty \r",
+													"        })\r",
+													"    }\r",
+													"    \r",
+													"    var flowToken = 'FT\":\"';\r",
+													"    startIndex = $.html().indexOf(flowToken);\r",
+													"    if (startIndex >= 0)\r",
+													"    {\r",
+													"        startIndex += flowToken.length;\r",
+													"        var end = $.html().indexOf('\",\"', startIndex);\r",
+													"        var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"        pm.environment.set(\"flowToken\", sub);\r",
+													"        flowToken =pm.environment.get(\"flowToken\");\r",
+													"        pm.test(\"ExternalAuthenticationController - MicrosoftADLoginRedirect - It should have a flowToken : \" + flowToken + \" \", () => {\r",
+													"            pm.expect(flowToken).to.not.be.empty \r",
+													"        })\r",
+													"    }\r",
+													"    \r",
+													"    var canary = '\"canary\":\"';\r",
+													"    startIndex = $.html().indexOf(canary);\r",
+													"    if (startIndex >= 0)\r",
+													"    {\r",
+													"        startIndex += canary.length;\r",
+													"        var end = $.html().indexOf('\",\"', startIndex);\r",
+													"        var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"        pm.environment.set(\"canary\", sub);\r",
+													"        canary =pm.environment.get(\"canary\");\r",
+													"        pm.test(\"ExternalAuthenticationController - MicrosoftADLoginRedirect - It should have a canary : \" + canary + \" \", () => { \r",
+													"            pm.expect(canary).to.not.be.empty \r",
+													"        })\r",
+													"    }\r",
+													"    \r",
+													"    var sessionId = '\"sessionId\":\"';\r",
+													"    startIndex = $.html().indexOf(sessionId);\r",
+													"    if (startIndex >= 0)\r",
+													"    {\r",
+													"        startIndex += sessionId.length;\r",
+													"        var end = $.html().indexOf('\",\"', startIndex);\r",
+													"        var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"        pm.environment.set(\"sessionId\", sub);\r",
+													"        sessionId =pm.environment.get(\"sessionId\");\r",
+													"        pm.test(\"ExternalAuthenticationController - MicrosoftADLoginRedirect - It should have a sessionId : \" + sessionId + \" \", () => {\r",
+													"            pm.expect(sessionId).to.not.be.empty \r",
+													"        })\r",
+													"    }\r",
+													"    \r",
+													"    var urlPasswd = '\"urlPost\":\"';\r",
+													"    startIndex = $.html().indexOf(urlPasswd);\r",
+													"    if (startIndex >= 0)\r",
+													"    {\r",
+													"        startIndex += urlPasswd.length;\r",
+													"        var end = $.html().indexOf('\",\"', startIndex);\r",
+													"        var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"        sub = \"https://login.microsoftonline.com\" + sub;\r",
+													"        pm.environment.set(\"urlPasswd\", sub);\r",
+													"        urlPasswd = pm.environment.get(\"urlPasswd\");\r",
+													"        pm.test(\"ExternalAuthenticationController - MicrosoftADLoginRedirect - It should have a urlPassword : \" + urlPasswd + \" \", () => {\r",
+													"            pm.expect(urlPasswd).to.not.be.empty \r",
+													"        })\r",
+													"    }\r",
+													"    \r",
+													"    var urlGetCredentialType = '\"urlGetCredentialType\":\"';\r",
+													"    startIndex = $.html().indexOf(urlGetCredentialType);\r",
+													"    if (startIndex >= 0)\r",
+													"    {\r",
+													"        startIndex += urlGetCredentialType.length;\r",
+													"        var end = $.html().indexOf('\",\"', startIndex);\r",
+													"        var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"        pm.environment.set(\"urlGetCredentialType\", sub);\r",
+													"        urlGetCredentialType = pm.environment.get(\"urlGetCredentialType\");\r",
+													"        pm.test(\"ExternalAuthenticationController - MicrosoftADLoginRedirect - It should have a urlGetCredentialType : \" + urlGetCredentialType + \" \", () => { \r",
+													"            pm.expect(urlGetCredentialType).to.not.be.empty \r",
+													"        })\r",
+													"    }\r",
+													"    postman.setNextRequest(\"Credentials\");\r",
+													"}"
+												],
+												"type": "text/javascript"
+											}
+										}
+									],
+									"request": {
+										"method": "GET",
+										"header": [],
+										"url": {
+											"raw": "{{Location}}",
+											"host": [
+												"{{Location}}"
+											]
+										},
+										"description": "MicrosoftADLoginRedirect"
+									},
+									"response": []
+								},
+								{
+									"name": "ExternalAuthenticationController - Callback - LoginRedirect",
+									"event": [
+										{
+											"listen": "test",
+											"script": {
+												"exec": [
+													"var loc = postman.getResponseHeader(\"Location\");\r",
+													"var startIndex = loc.indexOf('http');\r",
+													"if (startIndex < 0)\r",
+													"{\r",
+													"    loc = pm.environment.get(\"baseurl\") + loc;\r",
+													"}\r",
+													"pm.environment.set(\"Location\", loc);\r",
+													"postman.setNextRequest(\"ExternalAuthenticationController - Authentication - Callback\");"
+												],
+												"type": "text/javascript"
+											}
+										}
+									],
+									"request": {
+										"method": "GET",
+										"header": [],
+										"url": {
+											"raw": "{{Location}}",
+											"host": [
+												"{{Location}}"
+											]
+										},
+										"description": "Login redirect"
+									},
+									"response": []
+								},
+								{
+									"name": "Credentials",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"name": "Content-Type",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\"username\":\"{{MicrosoftADUserName}}\",\"isOtherIdpSupported\":true,\"checkPhones\":false,\"isRemoteNGCSupported\":false,\"isCookieBannerShown\":false,\"isFidoSupported\":false,\"originalRequest\":\"{{originalRequest}}\",\"country\":\"IN\",\"forceotclogin\":false,\"flowToken\":\"{{flowToken}}\"}"
+										},
+										"url": {
+											"raw": "{{urlGetCredentialType}}",
+											"host": [
+												"{{urlGetCredentialType}}"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Password",
+									"event": [
+										{
+											"listen": "test",
+											"script": {
+												"exec": [
+													"const $ = cheerio.load(pm.response.text());\r",
+													"var objectid = 'Ctx\":\"';\r",
+													"var startIndex = $.html().indexOf(objectid);\r",
+													"if (startIndex >= 0)\r",
+													"{\r",
+													"    startIndex += objectid.length;\r",
+													"    var end = $.html().indexOf('\",\"', startIndex);\r",
+													"    var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"    pm.environment.set(\"originalRequest\", sub);\r",
+													"    var originalRequest =pm.environment.get(\"originalRequest\");\r",
+													"    pm.test(\"LoginController - Password - It should have a CTX  : \" + originalRequest + \" \", () => { \r",
+													"        pm.expect(originalRequest).to.not.be.empty \r",
+													"    })\r",
+													"}\r",
+													"    \r",
+													"var flowToken = 'FT\":\"';\r",
+													"startIndex = $.html().indexOf(flowToken);\r",
+													"if (startIndex >= 0)\r",
+													"{\r",
+													"    startIndex += flowToken.length;\r",
+													"    var end = $.html().indexOf('\",\"', startIndex);\r",
+													"    var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"    pm.environment.set(\"flowToken\", sub);\r",
+													"    flowToken =pm.environment.get(\"flowToken\");\r",
+													"    pm.test(\"LoginController - Password - It should have a flowToken : \" + flowToken + \" \", () => { \r",
+													"        pm.expect(flowToken).to.not.be.empty \r",
+													"    })\r",
+													"}\r",
+													"\r",
+													"var canary = '\"canary\":\"';\r",
+													"startIndex = $.html().indexOf(canary);\r",
+													"if (startIndex >= 0)\r",
+													"{\r",
+													"    startIndex += canary.length;\r",
+													"    var end = $.html().indexOf('\",\"', startIndex);\r",
+													"    var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"    pm.environment.set(\"canary\", sub);\r",
+													"    canary =pm.environment.get(\"canary\");\r",
+													"    pm.test(\"LoginController - Password - It should have a canary : \" + canary + \" \", () => { \r",
+													"        pm.expect(canary).to.not.be.empty \r",
+													"    })\r",
+													"}\r",
+													"\r",
+													"var sessionId = '\"sessionId\":\"';\r",
+													"startIndex = $.html().indexOf(sessionId);\r",
+													"if (startIndex >= 0)\r",
+													"{\r",
+													"    startIndex += sessionId.length;\r",
+													"    var end = $.html().indexOf('\",\"', startIndex);\r",
+													"    var sub = $.html().substr(startIndex , end-startIndex);\r",
+													"    pm.environment.set(\"sessionId\", sub);\r",
+													"    sessionId =pm.environment.get(\"sessionId\");\r",
+													"    pm.test(\"LoginController - Password - It should have a sessionId : \" + sessionId + \" \", () => { \r",
+													"        pm.expect(sessionId).to.not.be.empty \r",
+													"    })\r",
+													"}"
+												],
+												"type": "text/javascript"
+											}
+										}
+									],
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"name": "Content-Type",
+												"value": "application/x-www-form-urlencoded",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "urlencoded",
+											"urlencoded": [
+												{
+													"key": "i13",
+													"value": "0",
+													"type": "text"
+												},
+												{
+													"key": "login",
+													"value": "{{MicrosoftADUserName}}",
+													"type": "text"
+												},
+												{
+													"key": "loginfmt",
+													"value": "{{MicrosoftADUserName}}",
+													"type": "text"
+												},
+												{
+													"key": "type",
+													"value": "11",
+													"type": "text"
+												},
+												{
+													"key": "LoginOptions",
+													"value": "3",
+													"type": "text"
+												},
+												{
+													"key": "lrt",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "lrtPartition",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "hisRegion",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "hisScaleUnit",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "passwd",
+													"value": "{{MicrosoftADPasswd}}",
+													"type": "text"
+												},
+												{
+													"key": "ps",
+													"value": "2",
+													"type": "text"
+												},
+												{
+													"key": "psRNGCDefaultType",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "psRNGCEntropy",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "psRNGCSLK",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "canary",
+													"value": "{{canary}}",
+													"type": "text"
+												},
+												{
+													"key": "ctx",
+													"value": "{{originalRequest}}",
+													"type": "text"
+												},
+												{
+													"key": "hpgrequestid",
+													"value": "{{sessionId}}",
+													"type": "text"
+												},
+												{
+													"key": "flowToken",
+													"value": "{{flowToken}}",
+													"type": "text"
+												},
+												{
+													"key": "PPSX",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "NewUser",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "FoundMSAs",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "fspost",
+													"value": "0",
+													"type": "text"
+												},
+												{
+													"key": "i21",
+													"value": "0",
+													"type": "text"
+												},
+												{
+													"key": "CookieDisclosure",
+													"value": "0",
+													"type": "text"
+												},
+												{
+													"key": "IsFidoSupported",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "i2",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "i17",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "i18",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "i19",
+													"value": "55152",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{urlPasswd}}",
+											"host": [
+												"{{urlPasswd}}"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Redirect",
+									"event": [
+										{
+											"listen": "test",
+											"script": {
+												"exec": [
+													"pm.environment.set(\"Location\", postman.getResponseHeader(\"Location\"));"
+												],
+												"type": "text/javascript"
+											}
+										}
+									],
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"name": "Content-Type",
+												"value": "application/x-www-form-urlencoded",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "urlencoded",
+											"urlencoded": [
+												{
+													"key": "LoginOptions",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "ctx",
+													"value": "{{originalRequest}}",
+													"type": "text"
+												},
+												{
+													"key": "hpgrequestid\n",
+													"value": "{{sessionId}}",
+													"type": "text"
+												},
+												{
+													"key": "flowToken",
+													"value": "{{flowToken}}",
+													"type": "text"
+												},
+												{
+													"key": "canary",
+													"value": "{{canary}}",
+													"type": "text"
+												},
+												{
+													"key": "i2",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "i17",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "i18",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "i19",
+													"value": "4071",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "https://login.microsoftonline.com/kmsi",
+											"protocol": "https",
+											"host": [
+												"login",
+												"microsoftonline",
+												"com"
+											],
+											"path": [
+												"kmsi"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "ExternalAuthenticationController - Authentication - Callback",
+									"event": [
+										{
+											"listen": "test",
+											"script": {
+												"exec": [
+													"var loc = postman.getResponseHeader(\"Location\");\r",
+													"var startIndex = loc.indexOf('http');\r",
+													"if (startIndex < 0)\r",
+													"{\r",
+													"    loc = pm.environment.get(\"baseurl\") + loc;\r",
+													"}\r",
+													"pm.environment.set(\"Location\", loc);\r",
+													"postman.setNextRequest(\"ExternalAuthenticationController - Callback - Access&RefreshToken\");"
+												],
+												"type": "text/javascript"
+											}
+										}
+									],
+									"request": {
+										"method": "GET",
+										"header": [],
+										"url": {
+											"raw": "{{Location}}",
+											"host": [
+												"{{Location}}"
+											]
+										},
+										"description": "Authentication callback"
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "ADB2C",
+							"item": [
+								{
+									"name": "ADB2CCommon",
+									"item": [
+										{
+											"name": "ExternalAuthenticationController - Callback - ExternalAuthSelector",
+											"event": [
+												{
+													"listen": "test",
+													"script": {
+														"exec": [
+															"if ( pm.response.code === 200)",
+															"{",
+															"    var texttoCheck = 'Sign in with your social account';",
+															"    const $ = cheerio.load(pm.response.text())",
+															"    var url = \"https://login.microsoftonline.com\";",
+															"    // pm.test($.html().indexOf(texttoCheck));",
+															"    if($.html().indexOf(texttoCheck) > 0)",
+															"    {",
+															"        // Build the URL",
+															"        texttoCheck =  '\"tenant\":\"';",
+															"        var startIndex = $.html().indexOf(texttoCheck);",
+															"        if (startIndex < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        ",
+															"        startIndex += texttoCheck.length;",
+															"        var end = $.html().indexOf('\"', startIndex);",
+															"        if (end < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"        pm.test(\"ExternalAuthenticationController - ExternalAuthSelector - It should have a tenant : \" + texttoCheck + \" \", () => { ",
+															"            pm.expect(texttoCheck).to.not.be.empty ",
+															"        })",
+															"        url += texttoCheck;",
+															"        ",
+															"        // API",
+															"        texttoCheck =  '\"api\":\"';",
+															"        startIndex = $.html().indexOf(texttoCheck);",
+															"        if (startIndex < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        ",
+															"        startIndex += texttoCheck.length;",
+															"        end = $.html().indexOf('\"', startIndex);",
+															"        if (end < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"        pm.test(\"ExternalAuthenticationController - ExternalAuthSelector - It should have a api : \" + texttoCheck + \" \", () => { ",
+															"            pm.expect(texttoCheck).to.not.be.empty ",
+															"        })",
+															"        ",
+															"        url += '/api/' + texttoCheck + '/unified?social=MicrosoftAccountExchange&';",
+															"        ",
+															"        // csrf",
+															"        texttoCheck =  '\"csrf\":\"';",
+															"        startIndex = $.html().indexOf(texttoCheck);",
+															"        if (startIndex < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        ",
+															"        startIndex += texttoCheck.length;",
+															"        end = $.html().indexOf('\"', startIndex);",
+															"        if (end < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"        pm.test(\"ExternalAuthenticationController - ExternalAuthSelector - It should have a csrf : \" + texttoCheck + \" \", () => { ",
+															"            pm.expect(texttoCheck).to.not.be.empty ",
+															"        })",
+															"        url += 'csrf_token=' + texttoCheck + '&';",
+															"        ",
+															"        // csrf",
+															"        texttoCheck =  '\"transId\":\"';",
+															"        startIndex = $.html().indexOf(texttoCheck);",
+															"        if (startIndex < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        ",
+															"        startIndex += texttoCheck.length;",
+															"        end = $.html().indexOf('\"', startIndex);",
+															"        if (end < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"        pm.test(\"ExternalAuthenticationController - ExternalAuthSelector - It should have a transId : \" + texttoCheck + \" \", () => { ",
+															"            pm.expect(texttoCheck).to.not.be.empty ",
+															"        })",
+															"        url += 'tx=' + texttoCheck + '&';",
+															"        ",
+															"        // Policy",
+															"        texttoCheck =  '\"policy\":\"';",
+															"        startIndex = $.html().indexOf(texttoCheck);",
+															"        if (startIndex < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        ",
+															"        startIndex += texttoCheck.length;",
+															"        end = $.html().indexOf('\"', startIndex);",
+															"        if (end < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"        pm.test(\"ExternalAuthenticationController - ExternalAuthSelector - It should have a policy : \" + texttoCheck + \" \", () => { ",
+															"            pm.expect(texttoCheck).to.not.be.empty ",
+															"        })",
+															"        ",
+															"        url += 'p=' + texttoCheck;",
+															"        pm.environment.set(\"Location\",url);",
+															"    }",
+															"}"
+														],
+														"type": "text/javascript"
+													}
+												}
+											],
+											"request": {
+												"method": "GET",
+												"header": [],
+												"url": {
+													"raw": "{{Location}}",
+													"host": [
+														"{{Location}}"
+													]
+												},
+												"description": "ExternalAuthSelector"
+											},
+											"response": []
+										}
+									]
+								},
+								{
+									"name": "MicrosoftLogin",
+									"item": [
+										{
+											"name": "ExternalAuthenticationController - Callback - MicrosoftADRedirect",
+											"event": [
+												{
+													"listen": "test",
+													"script": {
+														"exec": [
+															"var loc = postman.getResponseHeader(\"Location\");\r",
+															"pm.environment.set(\"Location\", loc);"
+														],
+														"type": "text/javascript"
+													}
+												}
+											],
+											"request": {
+												"method": "GET",
+												"header": [],
+												"url": {
+													"raw": "{{Location}}",
+													"host": [
+														"{{Location}}"
+													]
+												},
+												"description": "MicrosoftADRedirect"
+											},
+											"response": []
+										},
+										{
+											"name": "ExternalAuthenticationController - Callback - MicrosoftADRedirect",
+											"event": [
+												{
+													"listen": "test",
+													"script": {
+														"exec": [
+															"if ( pm.response.code === 200)",
+															"{",
+															"    pm.environment.set(\"Location\", null);",
+															"    ",
+															"    const $ = cheerio.load(pm.response.text())",
+															"    var texttoCheck = 'urlLogin:\\'';",
+															"    var startIndex = $.html().indexOf(texttoCheck);",
+															"    ",
+															"    if(startIndex > 0)",
+															"    {",
+															"        if(startIndex > 0)",
+															"        {",
+															"            // Build the URL",
+															"            startIndex += texttoCheck.length;",
+															"            var end = $.html().indexOf('\\',', startIndex);",
+															"            if (end < 0)",
+															"            {",
+															"                postman.setNextRequest(null);",
+															"            }",
+															"            texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"            pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a Url : \" + texttoCheck + \" \", () => { ",
+															"                pm.expect(texttoCheck).to.not.be.empty ",
+															"            })",
+															"            pm.environment.set(\"Location\", texttoCheck);",
+															"        }",
+															"        ",
+															"        // Password URL",
+															"        texttoCheck = 'urlPost:\\'';",
+															"        var startIndex = $.html().indexOf(texttoCheck);",
+															"        if(startIndex > 0)",
+															"        {",
+															"            // Build the URL",
+															"            startIndex += texttoCheck.length;",
+															"            var end = $.html().indexOf('\\',', startIndex);",
+															"            if (end < 0)",
+															"            {",
+															"                postman.setNextRequest(null);",
+															"            }",
+															"            texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"            pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a Post URL : \" + texttoCheck + \" \", () => {",
+															"                pm.expect(texttoCheck).to.not.be.empty ",
+															"            })",
+															"            pm.environment.set(\"PostLocation\", texttoCheck);",
+															"        }",
+															"        // Get Flow token",
+															"        texttoCheck = 'sFTTag:\\'<input type=\"hidden\" name=\"PPFT\" id=\"i0327\" value=\"';",
+															"        ",
+															"        var startIndex = $.html().indexOf(texttoCheck);",
+															"        if(startIndex > 0)",
+															"        {",
+															"            // Build the URL",
+															"            ",
+															"            startIndex += texttoCheck.length;",
+															"            var end = $.html().indexOf('\",', startIndex);",
+															"            if (end < 0)",
+															"            {",
+															"                postman.setNextRequest(null);",
+															"            }",
+															"            texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"            pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a flowToken : \" + texttoCheck + \" \", () => { ",
+															"                pm.expect(texttoCheck).to.not.be.empty ",
+															"            })",
+															"            pm.environment.set(\"flowToken\", texttoCheck);",
+															"        }",
+															"        ",
+															"        // Get uaid",
+															"        texttoCheck = 'uaid=';",
+															"        ",
+															"        var startIndex = $.html().indexOf(texttoCheck);",
+															"        if(startIndex > 0)",
+															"        {",
+															"            // Build the URL",
+															"            ",
+															"            startIndex += texttoCheck.length;",
+															"            var end = $.html().indexOf('&', startIndex);",
+															"            if (end < 0)",
+															"            {",
+															"                postman.setNextRequest(null);",
+															"            }",
+															"            texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"            pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a uaid : \" + texttoCheck + \" \", () => { ",
+															"                pm.expect(texttoCheck).to.not.be.empty ",
+															"            })",
+															"            pm.environment.set(\"uaid\", texttoCheck);",
+															"        }",
+															"    }",
+															"    else",
+															"    {",
+															"        texttoCheck = 'action=\"';",
+															"        startIndex = $.html().indexOf(texttoCheck);",
+															"        if(startIndex > 0)",
+															"        {",
+															"            // Build the URL",
+															"            startIndex += texttoCheck.length;",
+															"            var end = $.html().indexOf('\"', startIndex);",
+															"            if (end < 0)",
+															"            {",
+															"                postman.setNextRequest(null);",
+															"            }",
+															"            texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"            pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a Action : \" + texttoCheck + \" \", () => { ",
+															"                pm.expect(texttoCheck).to.not.be.empty ",
+															"            })",
+															"            pm.environment.set(\"Location\", texttoCheck);",
+															"        }",
+															"        ",
+															"        $('input[type=hidden]').each(function( index  ) {",
+															"            if($(this).attr('name') === 'code')",
+															"            {",
+															"                pm.environment.set(\"code\", $(this).val());",
+															"                var code = pm.environment.get(\"code\");",
+															"                pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a code: \" + code + \" \", () => { ",
+															"                    pm.expect(code).to.not.be.empty ",
+															"                })",
+															"            }",
+															"            else if($(this).attr('name') === 'state')",
+															"            {",
+															"                pm.environment.set(\"state\", $(this).val());",
+															"                var state = pm.environment.get(\"state\");",
+															"                pm.test(\"ExternalAuthenticationController - MicrosoftADRedirect - It should have a state : \" + state + \" \", () => { ",
+															"                    pm.expect(state).to.not.be.empty ",
+															"                })",
+															"            }",
+															"        });",
+															"        postman.setNextRequest(\"ExternalAuthenticationController - Callback - oauthRequest\");",
+															"    }",
+															"}"
+														],
+														"type": "text/javascript"
+													}
+												}
+											],
+											"request": {
+												"method": "GET",
+												"header": [],
+												"url": {
+													"raw": "{{Location}}",
+													"host": [
+														"{{Location}}"
+													]
+												},
+												"description": "MicrosoftADRedirect"
+											},
+											"response": []
+										},
+										{
+											"name": "ExternalAuthenticationController - Callback - MicrosoftADUserNamePost",
+											"request": {
+												"method": "POST",
+												"header": [
+													{
+														"key": "Content-Type",
+														"name": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\"username\":\"{{MicrosoftADB2CUserName}}\",\"uaid\":{{uaid}},\"isOtherIdpSupported\":false,\"checkPhones\":false,\"isRemoteNGCSupported\":true,\"isCookieBannerShown\":false,\"isFidoSupported\":false,\"flowToken\":\"{{flowtoken}}\"}"
+												},
+												"url": {
+													"raw": "{{Location}}",
+													"host": [
+														"{{Location}}"
+													]
+												},
+												"description": "MicrosoftADUserNamePost"
+											},
+											"response": []
+										},
+										{
+											"name": "MicrosoftADUserPassPost",
+											"event": [
+												{
+													"listen": "test",
+													"script": {
+														"exec": [
+															"if ( pm.response.code === 200)",
+															"{",
+															"    pm.environment.set(\"Location\", null);",
+															"    const $ = cheerio.load(pm.response.text())",
+															"    var texttoCheck = 'action=\"';",
+															"    var startIndex = $.html().indexOf(texttoCheck);",
+															"    if(startIndex > 0)",
+															"    {",
+															"        // Build the URL",
+															"        startIndex += texttoCheck.length;",
+															"        var end = $.html().indexOf('\"', startIndex);",
+															"        if (end < 0)",
+															"        {",
+															"            postman.setNextRequest(null);",
+															"        }",
+															"        texttoCheck = $.html().substr(startIndex , end-startIndex);",
+															"        pm.test(\"LoginController - MicrosoftADUserPassPost - It should have a Action : \" + texttoCheck + \" \", () => { ",
+															"            pm.expect(texttoCheck).to.not.be.empty ",
+															"        })",
+															"        pm.environment.set(\"Location\", texttoCheck);",
+															"    }",
+															"    ",
+															"    $('input[type=hidden]').each(function( index  ) {",
+															"        if($(this).attr('name') === 'code')",
+															"        {",
+															"            pm.environment.set(\"code\", $(this).val());",
+															"            var code = pm.environment.get(\"code\");",
+															"            pm.test(\"LoginController - MicrosoftADUserPassPost - It should have a code: \" + code + \" \", () => { ",
+															"                pm.expect(code).to.not.be.empty ",
+															"            })",
+															"        }",
+															"        else if($(this).attr('name') === 'state')",
+															"        {",
+															"            pm.environment.set(\"state\", $(this).val());",
+															"            var state = pm.environment.get(\"state\");",
+															"            pm.test(\"LoginController - MicrosoftADUserPassPost - It should have a state : \" + state + \" \", () => { ",
+															"                pm.expect(state).to.not.be.empty ",
+															"            })",
+															"        }",
+															"    });",
+															"}"
+														],
+														"type": "text/javascript"
+													}
+												}
+											],
+											"request": {
+												"method": "POST",
+												"header": [
+													{
+														"key": "Content-Type",
+														"name": "Content-Type",
+														"value": "application/x-www-form-urlencoded",
+														"type": "text"
+													}
+												],
+												"body": {
+													"mode": "urlencoded",
+													"urlencoded": [
+														{
+															"key": "loginfmt",
+															"value": "{{MicrosoftADB2CUserName}}",
+															"type": "text"
+														},
+														{
+															"key": "i13",
+															"value": "0",
+															"type": "text"
+														},
+														{
+															"key": "login",
+															"value": "{{MicrosoftADB2CUserName}}",
+															"type": "text"
+														},
+														{
+															"key": "type",
+															"value": "11",
+															"type": "text"
+														},
+														{
+															"key": "LoginOptions",
+															"value": "3",
+															"type": "text"
+														},
+														{
+															"key": "lrt",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "lrtPartition",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "hisRegion",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "hisScaleUnit",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "passwd",
+															"value": "{{MicrosoftADB2CPasswd}}",
+															"type": "text"
+														},
+														{
+															"key": "ps",
+															"value": "2",
+															"type": "text"
+														},
+														{
+															"key": "psRNGCDefaultType",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "psRNGCEntropy",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "psRNGCSLK",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "canary",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "ctx",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "hpgrequestid",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "PPFT",
+															"value": "{{flowToken}}",
+															"type": "text"
+														},
+														{
+															"key": "PPSX",
+															"value": "Passp",
+															"type": "text"
+														},
+														{
+															"key": "NewUser",
+															"value": "1",
+															"type": "text"
+														},
+														{
+															"key": "FoundMSAs",
+															"value": "",
+															"type": "text"
+														},
+														{
+															"key": "fspost",
+															"value": "0",
+															"type": "text"
+														},
+														{
+															"key": "i21",
+															"value": "0",
+															"type": "text"
+														},
+														{
+															"key": "CookieDisclosure",
+															"value": "0",
+															"type": "text"
+														},
+														{
+															"key": "IsFidoSupported",
+															"value": "1",
+															"type": "text"
+														},
+														{
+															"key": "i2",
+															"value": "1",
+															"type": "text"
+														},
+														{
+															"key": "i17",
+															"value": "0",
+															"type": "text"
+														},
+														{
+															"key": "i18",
+															"value": "__ConvergedLoginPaginatedStrings|1,__ConvergedLogin_PCore|1,",
+															"type": "text"
+														},
+														{
+															"key": "i19",
+															"value": "9865225",
+															"type": "text"
+														}
+													]
+												},
+												"url": {
+													"raw": "{{PostLocation}}",
+													"host": [
+														"{{PostLocation}}"
+													]
+												}
+											},
+											"response": []
+										},
+										{
+											"name": "ExternalAuthenticationController - Callback - oauthRequest",
+											"event": [
+												{
+													"listen": "test",
+													"script": {
+														"exec": [
+															"var loc = postman.getResponseHeader(\"Location\");\r",
+															"var startIndex = loc.indexOf('http');\r",
+															"if (startIndex < 0)\r",
+															"{\r",
+															"    loc = pm.environment.get(\"baseurl\") + loc;\r",
+															"}\r",
+															"pm.environment.set(\"Location\", loc);"
+														],
+														"type": "text/javascript"
+													}
+												}
+											],
+											"request": {
+												"method": "POST",
+												"header": [
+													{
+														"key": "Content-Type",
+														"name": "Content-Type",
+														"value": "application/x-www-form-urlencoded",
+														"type": "text"
+													}
+												],
+												"body": {
+													"mode": "urlencoded",
+													"urlencoded": [
+														{
+															"key": "code",
+															"value": "{{code}}",
+															"type": "text"
+														},
+														{
+															"key": "state",
+															"value": "{{state}}",
+															"type": "text"
+														}
+													]
+												},
+												"url": {
+													"raw": "{{Location}}",
+													"host": [
+														"{{Location}}"
+													]
+												},
+												"description": "oauthRequest"
+											},
+											"response": []
+										},
+										{
+											"name": "ExternalAuthenticationController - Callback - MicrosodADB2Ccallback",
+											"event": [
+												{
+													"listen": "test",
+													"script": {
+														"exec": [
+															"var loc = postman.getResponseHeader(\"Location\");\r",
+															"var startIndex = loc.indexOf('http');\r",
+															"if (startIndex < 0)\r",
+															"{\r",
+															"    loc = pm.environment.get(\"baseurl\") + loc;\r",
+															"}\r",
+															"pm.environment.set(\"Location\", loc);\r",
+															"postman.setNextRequest(\"ExternalAuthenticationController - Callback - Access&RefreshToken\");"
+														],
+														"type": "text/javascript"
+													}
+												}
+											],
+											"request": {
+												"method": "GET",
+												"header": [],
+												"url": {
+													"raw": "{{Location}}",
+													"host": [
+														"{{Location}}"
+													]
+												},
+												"description": "MicrosoftADB2Ccallback"
+											},
+											"response": []
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "TokenExtractor",
+					"item": [
+						{
+							"name": "ExternalAuthenticationController - Callback - Access&RefreshToken",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var location = postman.getResponseHeader(\"Location\");\r",
+											"var accessToken = 'access_token=';\r",
+											"startIndex = location.indexOf(accessToken);\r",
+											"\r",
+											"if (startIndex >= 0)\r",
+											"{\r",
+											"    startIndex += accessToken.length;\r",
+											"    var end = location.indexOf('&', startIndex);\r",
+											"    var sub = location.substr(startIndex , end-startIndex);\r",
+											"    pm.environment.set(\"accessToken\", sub);\r",
+											"    var accessToken =pm.environment.get(\"accessToken\");\r",
+											"    pm.test(\"ExternalAuthenticationController - Access&RefreshToken - It should have a accessToken : \" + accessToken + \" \", () => { \r",
+											"        pm.expect(accessToken).to.not.be.empty \r",
+											"    })\r",
+											"}\r",
+											"\r",
+											"var refreshToken = 'refresh_token=';\r",
+											"startIndex = location.indexOf(refreshToken);\r",
+											"if (startIndex >= 0)\r",
+											"{\r",
+											"    startIndex += refreshToken.length;\r",
+											"    var sub = location.substr(startIndex);\r",
+											"    pm.environment.set(\"refreshToken\", sub);\r",
+											"    var refreshToken =pm.environment.get(\"refreshToken\");\r",
+											"    pm.test(\"ExternalAuthenticationController - Access&RefreshToken - It should have a refreshToken : \" + refreshToken + \" \", () => { \r",
+											"        pm.expect(refreshToken).to.not.be.empty \r",
+											"    })\r",
+											"}\r",
+											"\r",
+											"postman.setNextRequest(\"ProfileController - UpdateProfile - Name Fields\");"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{Location}}",
+									"host": [
+										"{{Location}}"
+									]
+								},
+								"description": "Access&RefreshToken"
+							},
+							"response": []
+						}
+					]
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"//Get request name and join with common scenarios name",
+							"var reqName = pm.info.requestName;",
+							"reqName = reqName.split(\"- \");",
+							"if(reqName.length == 3){",
+							"\treqName.pop();",
+							"}",
+							"reqName = reqName.join(\"- \");",
+							"",
+							"pm.test(reqName+\"- Response time check 5 sec\", function(){",
+							"    pm.expect(pm.response.responseTime).to.be.below(5000);",
+							"});"
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "ProfileController",
+			"item": [
+				{
+					"name": "ProfilePositiveScenarios",
+					"item": [
+						{
+							"name": "ProfileController - UpdateProfile - Name Fields",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Successful message from response",
+											"pm.test(\"ProfileController - UpdateProfile - Name Fields Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.ProfileUpdateMessage);",
+											"});",
+											"//Checking the content type",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status code",
+											"pm.test(\"ProfileController - UpdateProfile - Successful POST Call\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								},
+								{
+									"listen": "prerequest",
+									"script": {
+										"exec": [
+											"let isrun=pm.environment.get(\"RunForTestSangam\");",
+											"var profile={};",
+											"if(isrun){",
+											"    profile={",
+											"\t\"First Name\": \"Sangam\",",
+											"    \"Last Name\": \"User\",",
+											"    \"Avatar Name\": \"Avatar\",",
+											"    \"City\": \"Hyderabad\"",
+											"    }",
+											"}",
+											"else{",
+											"     profile={",
+											"\t\"First Name\": \"Sangam\",",
+											"    \"Last Name\": \"User\",",
+											"    \"Location\" : \"Hyderabad\"",
+											"    }",
+											"}",
+											"var jsonData = JSON.stringify(profile);",
+											"pm.environment.set(\"DataJson\", jsonData);"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									},
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{{DataJson}}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile"
+									]
+								},
+								"description": "UpdateProfile with name fields"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Location Field",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Successful message from response",
+											"pm.test(\"ProfileController - UpdateProfile - Location Field Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.ProfileUpdateMessage);",
+											"});",
+											"//Checking the content type",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status code",
+											"pm.test(\"ProfileController - UpdateProfile - Successful POST Call\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								},
+								{
+									"listen": "prerequest",
+									"script": {
+										"exec": [
+											"let isrun=pm.environment.get(\"RunForTestSangam\");",
+											"var profile={};",
+											"if(isrun){",
+											"    profile={",
+											"\t\"First Name\": \"Sangam\",",
+											"    \"Last Name\": \"User\"",
+											"    }",
+											"}",
+											"else{",
+											"     profile={",
+											"\t\"First Name\": \"Sangam\",",
+											"    \"Last Name\": \"User\",",
+											"    \"Location\" : \"Hyderabad\"",
+											"    }",
+											"}",
+											"var jsonData = JSON.stringify(profile);",
+											"pm.environment.set(\"DataJson\", jsonData);"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									},
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"Location\": \"Hyderabad\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Skills",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Successful message from response",
+											"pm.test(\"ProfileController - UpdateProfile - With Only Skills Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.ProfileUpdateMessage);",
+											"});",
+											"//Checking the content type",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status code",
+											"pm.test(\"ProfileController - UpdateProfile - Successful PUT Call\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{{SkillsJson}}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Profile",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With education",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Successful message from response",
+											"pm.test(\"ProfileController - UpdateProfile - With Only education Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.ProfileUpdateMessage);",
+											"});",
+											"//Checking the content type",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status code",
+											"pm.test(\"ProfileController - UpdateProfile - Successful PUT Call\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"Education\": \"Computer Engineering\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Profile",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - GetRoles - Response Validation",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Validating the status code",
+											"pm.test(\"ProfileController - GetProfileRole - Valid Response Body\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});",
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/Role",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										"Role"
+									]
+								},
+								"description": "Get profile fields"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - GetProfile V2 - Response Validation",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"ProfileController - GetProfileV2 - Valid Response Body\", function () {",
+											"    // assert that the status code is 200",
+											"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+											"    // assert that the response has a valid JSON body",
+											"    pm.response.to.be.withBody;",
+											"    pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+											"});",
+											"//Profile check to ensure names are same",
+											"pm.test(\"ProfileController - GetProfileV2 - Check Profile\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.ProfileFields[2].Value).eql(pm.environment.get(\"phoneNumber\"));",
+											"    pm.expect(jsonData.ProfileFields[0].Value).eql(data.User.FirstName);",
+											"    pm.expect(jsonData.ProfileFields[1].Value).eql(data.User.LastName);",
+											"    pm.expect(jsonData.ProfileFields[6].Value).eql(data.User.Location);",
+											"    var skillsApiVal=jsonData.ProfileFields[7].Value;",
+											"    var skillsDataVal= data.User.Skills;",
+											"    pm.expect(skillsApiVal).to.deep.equal(skillsDataVal)",
+											"    ",
+											"    pm.expect(jsonData.ProfileFields[4].Value).eql(data.User.PrivacyTerms);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Profile",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Profile"
+									]
+								},
+								"description": "GetProfile"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Only Firstname",
+							"event": [
+								{
+									"listen": "prerequest",
+									"script": {
+										"exec": [
+											"let isrun=pm.environment.get(\"RunForTestSangam\");",
+											"var profile={};",
+											"if(isrun){",
+											"    profile={",
+											"\t\"First Name\": \"Sangam\"",
+											"    }",
+											"}",
+											"else{",
+											"     profile={",
+											"\t\"First Name\": \"Sangam\",",
+											"    \"Location\" : \"Hyderabad\"",
+											"    }",
+											"}",
+											"var jsonData = JSON.stringify(profile);",
+											"pm.environment.set(\"FNameJson\", jsonData);"
+										],
+										"type": "text/javascript"
+									}
+								},
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Successful message from response",
+											"pm.test(\"ProfileController - UpdateProfile - With Only Firstname Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.ProfileUpdateMessage);",
+											"});",
+											"//Checking the content type",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status code",
+											"pm.test(\"ProfileController - UpdateProfile - Successful POST Call\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{{FNameJson}}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										""
+									]
+								},
+								"description": "Update profile"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Only Lastname",
+							"event": [
+								{
+									"listen": "prerequest",
+									"script": {
+										"exec": [
+											"let isrun=pm.environment.get(\"RunForTestSangam\");",
+											"var profile={};",
+											"if(isrun){",
+											"    profile={",
+											"\t\"Last Name\": \"Sangam\"",
+											"    }",
+											"}",
+											"else{",
+											"     profile={",
+											"\t\"Last Name\": \"Sangam\",",
+											"    \"Location\" : \"Hyderabad\"",
+											"    }",
+											"}",
+											"var jsonData = JSON.stringify(profile);",
+											"pm.environment.set(\"LastNameJson\", jsonData);"
+										],
+										"type": "text/javascript"
+									}
+								},
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Successful message from response",
+											"pm.test(\"ProfileController - UpdateProfile - With Only Lastname Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.ProfileUpdateMessage);",
+											"});",
+											"//Checking the content type",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status code",
+											"pm.test(\"ProfileController - UpdateProfile - Successful POST Call\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{{LastNameJson}}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										""
+									]
+								},
+								"description": "Update profile"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "ProfilePositiveScenarioSlow",
+					"item": [
+						{
+							"name": "ProfileController - ProfilePicture - Update",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Assert the status code",
+											"pm.test(\"ProfileController - PostProfilePicture - With Image\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});",
+											"//Checking whether the blob url is returned or not",
+											"pm.test(\"ProfileController - PostProfilePicture - Blob Url returned\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.TestConstants.BlobUrlPath);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"protocolProfileBehavior": {
+								"disabledSystemHeaders": {}
+							},
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/octet-stream",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "profileImageKey",
+											"type": "file",
+											"src": "2.jpeg"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/Picture",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										"Picture"
+									]
+								},
+								"description": "UpdateProfilePicture"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "ProfileNegativeScenarioSlow",
+					"item": [
+						{
+							"name": "ProfileController - ProfilePicture - Update With Invalid Extension-Dev bug",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Validation for invalid extension",
+											"pm.test(\"ProfileController - PostProfilePicture - Update With Invalid Extension\", function () {",
+											"});",
+											"",
+											"//Assert status code",
+											"pm.test(\"ProfileController - PostProfilePicture - Status Code 400\", function () {",
+											"    pm.response.to.have.status(415);",
+											"});",
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"warning": "This is a duplicate header and will be overridden by the Content-Type header generated by Postman.",
+										"key": "Content-Type",
+										"value": "application/octet-stream",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "file",
+									"file": {
+										"src": "invalid_Extension.jfif"
+									}
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/Picture",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										"Picture"
+									]
+								},
+								"description": "UpdateProfilePicture with not valid extension"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfilePicture - With Big Image Size",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Validate for big size image",
+											"pm.test(\"ProfileController - UpdateProfilePicture - Big Image Size \", function () {",
+											"    pm.expect(pm.response.text()).to.include(\"Image is too big! Please upload images that are less than 500 KB in size!\");",
+											"});",
+											"",
+											"//Assert status code",
+											"pm.test(\"ProfileController - UpdateProfilePicture - Status Code 400\", function () {",
+											"    pm.response.to.have.status(400);",
+											"});",
+											"",
+											"//Set the Image Url to environment",
+											"pm.test(\"ProfileController - UpdateProfilePicture - Set Image Url To Environment\", function () {",
+											"    pm.environment.set(\"profileImageKey\", pm.request.profileImageKey);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/octet-stream",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "profileImageKey",
+											"type": "file",
+											"src": "Enrique 6MB.jpg"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/Picture",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										"Picture"
+									]
+								},
+								"description": "Update profile picture"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfilePicture - Without Image",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Check without sending valid inputs",
+											"if(pm.response.code == 400){",
+											"    pm.test(\"ProfileController - UpdateProfilePicture - Without Image\", function () {",
+											"        pm.expect(pm.response.text()).to.include(data.ErrorConstants.ImageNotProvided);",
+											"    });",
+											"    ",
+											"    //Assert status code",
+											"    pm.test(\"ProfileController - UpdateProfilePicture - Status Code 400\", function () {",
+											"        pm.response.to.have.status(400);",
+											"    });",
+											"}else if(pm.response.code == 415){",
+											"    pm.test(\"ProfileController - UpdateProfilePicture - Without Image\", function () {",
+											"        pm.expect(pm.response.text()).to.include(data.ErrorConstants.ImageNotProvided);",
+											"    });",
+											"    ",
+											"    //Assert status code",
+											"    pm.test(\"ProfileController - UpdateProfilePicture - Status Code 415\", function () {",
+											"        pm.response.to.have.status(415);",
+											"    });",
+											"}"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "profileImageKey",
+											"type": "file",
+											"src": []
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/Picture",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										"Picture"
+									]
+								},
+								"description": "Update profile pic without image"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Empty Fields",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Validation without sending valid inputs",
+											"pm.test(\"ProfileController - UpdateProfile - With Empty Fields\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.ErrorConstants.MandatoryFirstNameCheck);",
+											"});",
+											"//Assert status code",
+											"pm.test(\"ProfileController - UpdateProfile - Status Code 412\", function () {",
+											"    pm.response.to.have.status(412);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"First Name\": \"\",\n\t\"Last Name\": \"\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										""
+									]
+								},
+								"description": "Update profile with empty inputs"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - Without ReqBody",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Assert Status code ",
+											"pm.test(\"ProfileController - UpdateProfile - No Req Body status 400\", function () {",
+											"    pm.response.to.have.status(400);",
+											"});",
+											"",
+											"//Sending invalid phone number check",
+											"pm.test(\"ProfileController - UpdateProfile - Invalid Input\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.ErrorConstants.ErrorReadingValues);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile",
+										""
+									]
+								},
+								"description": "Update profile with no body"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Empty Firstname",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Assert the message string from response",
+											"pm.test(\"ProfileController - UpdateProfile - With Empty Firstname Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.ErrorConstants.MandatoryFirstNameCheck);",
+											"});",
+											"//Assert the content type is present",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status",
+											"pm.test(\"ProfileController - UpdateProfile - Successful POST Call\", function () {",
+											"    pm.expect(pm.response.code).eql(412);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"First Name\": \"\",\n    \"Last Name\": \"test\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile"
+									]
+								},
+								"description": "Update profile"
+							},
+							"response": []
+						},
+						{
+							"name": "ProfileController - UpdateProfile - With Empty Lastname",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Assert the message string from response",
+											"pm.test(\"ProfileController - UpdateProfile - With Empty Lastname Updated\", function () {",
+											"    pm.expect(pm.response.text()).to.include(data.ErrorConstants.MandatoryLastNameCheck);",
+											"});",
+											"//Assert the content type is present",
+											"pm.test(\"ProfileController - UpdateProfile - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"//Assert the status",
+											"pm.test(\"ProfileController - UpdateProfile - Successful POST Call\", function () {",
+											"    pm.expect(pm.response.code).eql(412);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"First Name\": \"Sangam Test\",\n    \"Last Name\": \"\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Profile",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Profile"
+									]
+								},
+								"description": "Update first name, last name as empty"
+							},
+							"response": []
+						}
+					]
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"//Get request name and join with common scenarios name",
+							"var reqName = pm.info.requestName;",
+							"reqName = reqName.split(\"- \");",
+							"if(reqName.length == 3){",
+							"\treqName.pop();",
+							"}",
+							"reqName = reqName.join(\"- \");",
+							"",
+							"//Response time check",
+							"pm.test(reqName+\"- Response time check 2 sec\", function(){",
+							"    pm.expect(pm.response.responseTime).to.be.below(2000);",
+							"});",
+							"",
+							"//Check auth header",
+							"pm.test(reqName+\"- Auth Header Present\", function () {",
+							"    pm.expect(pm.response.text()).to.not.include(data.ErrorConstants.AuthorizationDenied);",
+							"});",
+							"",
+							"//Unauthorized 401 ",
+							"if(pm.response.code == 401){",
+							"    pm.test(reqName+\"- Status Code 401\", function () {",
+							"        pm.response.to.have.status(401);",
+							"    });",
+							"}",
+							"",
+							"//Check API deprecated",
+							"var val = postman.getResponseHeader(\"is-api-deprecated\");",
+							"pm.test(reqName+\"- API Deprecated\", function () {",
+							"    pm.response.to.not.have.header(\"is-api-deprecated\");",
+							"});"
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "CourseController",
+			"item": [
+				{
+					"name": "CoursePositiveScenarios",
+					"item": [
+						{
+							"name": "CourseController - GetCourses - MyCourses",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var jsonData = pm.response.json();",
+											"//Save the courseid",
+											"pm.environment.set(\"courseId\", jsonData.Categories[0].Courses[0].ProductId);",
+											"pm.environment.set(\"ForceOrderCourseID\", jsonData.Categories[0].Courses[0].ProductId);",
+											"//Save course Ids for shuffle scenario to the environment\",",
+											"jsonData.Categories.map(function(data){",
+											"    data.Courses.map(function(coursedata){",
+											"        if (coursedata.CourseName === 'Content V2'){",
+											"\t        pm.environment.set('courseIdShuffleEnabled', coursedata.ProductId);",
+											"\t    }",
+											"\t    if (coursedata.CourseName === 'ContentV2Unshuffled'){",
+											"\t        pm.environment.set('courseIdShuffleDisabled', coursedata.ProductId);",
+											"\t    }",
+											"    });",
+											"});",
+											"",
+											"//Check for status code",
+											"pm.test(\"CourseController - GetMyCourses - Status Code 200\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});",
+											"//Check alteast one Category is present",
+											"pm.test(\"CourseController - GetMyCourses - Courses Present\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.Categories.length).gt(0);",
+											"    pm.expect(jsonData.Categories[0].Courses.length).gt(0);",
+											"});",
+											"//Check alteast one course is present",
+											"pm.test(\"CourseController - GetMyCourses - My Courses Count Check\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.Categories[0].Courses.length).gt(0);",
+											"    pm.expect(jsonData.Categories[1].Courses.length).gt(0);",
+											"});",
+											"//Check for course name",
+											"pm.test(\"CourseController - GetMyCourses - My Courses Name Check\", function () {",
+											"    let isrun=pm.environment.get(\"RunForTestSangam\");",
+											"    if(isrun){",
+											"        var jsonData = pm.response.json();",
+											"        jsonData.Categories.forEach(function(category){",
+											"            category.Courses.forEach(function(item){",
+											"                pm.expect(item.CourseName).not.eq(undefined);",
+											"            });",
+											"        });",
+											"    }",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses"
+									]
+								},
+								"description": "MyCourses"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourses -GetCourseCertificate",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Check for status code\r",
+											"pm.test(\"CourseController - GetMyCourseCertificate - Status Code 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});\r",
+											"\r",
+											"//Check for certificate pdf url\r",
+											"pm.test(\"CourseController - GetMyCourseCertificate - Pdf url present\", function () {\r",
+											"    var jsonData = pm.response.json();\r",
+											"    pm.expect(pm.response.text()).to.include(pm.environment.get(\"certificateURL\"))});\r",
+											"    //pm.expect(jsonData.to.eql(pm.environment.get(\"certificateURL\")));\r",
+											"  // });"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/2880/Certificate",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"2880",
+										"Certificate"
+									]
+								},
+								"description": "MyCourses"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourses -GetCourseMetadata",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"",
+											"//Check for status code",
+											"pm.test(\"CourseController - GetMyCourses - Status Code 200\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});",
+											"",
+											"//check lesson count",
+											"pm.test(\"CourseController - GetMyCourseMetadata - get lesson Count Check\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"});",
+											"",
+											"//check that a response header is present",
+											"pm.test(\"Content-Type header is present\", () => {",
+											"  pm.response.to.have.header(\"Content-Type\");",
+											"});",
+											"",
+											"//check the response header having a particular value",
+											"pm.test(\"content-type is application/json\", function () {",
+											"    let responseHeaders = pm.response.headers.all();",
+											"    let index = -1;",
+											"    for(var i = 0; i < responseHeaders.length-1; i++)",
+											"    {",
+											"        if(responseHeaders[i].key === 'Content-Type')",
+											"        {",
+											"            index = i;",
+											"            break;",
+											"        }",
+											"    }",
+											"    ",
+											"    pm.expect(index).to.not.equal(-1);",
+											"    pm.expect(responseHeaders[index].value).to.equal('application/json; charset=utf-8');",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{courseId}}/Metadata",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{courseId}}",
+										"Metadata"
+									]
+								},
+								"description": "MyCourses"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourse - Lessons",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Get course urls result check",
+											"pm.test(\"CourseController - GetCourseLessons - Check Lessons & URL Format\", function () {",
+											"    var jsonData = pm.response.json(),",
+											"    arr = jsonData.filter(function(e) { return e.LessonId == pm.environment.get(\"lessonId\"); });",
+											"    if (arr.length > 0) {",
+											"        pm.expect(arr[0].LessonId).eql(Number(pm.environment.get(\"lessonId\")));",
+											"        pm.expect(arr[0].LessonDownloadURL).to.include(\"azurefd.net/storage/\");",
+											"    }",
+											"});",
+											"",
+											"//Lesson count check",
+											"pm.test(\"CourseController - GetCourseLessons - Lessons Present\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.length).gt(0);",
+											"});",
+											"//Checking content type of the response",
+											"pm.test(\"CourseController - GetCourseLessons - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{courseId}}/Lesson",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{courseId}}",
+										"Lesson"
+									]
+								},
+								"description": "GetCourseUrls"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourses - Registered",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Status code is 200",
+											"pm.test(\"CourseController - GetRegisteredCourses - Status Code 200\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});",
+											"//GET All courses count verification",
+											"pm.test(\"CourseController - GetRegisteredCourses - Check Courses Content Is Valid\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.Categories.length).gt(0);",
+											"    pm.expect(jsonData.Categories[0].Courses.length).gt(0);",
+											"    pm.expect(jsonData.Categories[1].Courses.length).gt(0);",
+											"    pm.expect(jsonData.Categories[0].CategoryName).to.be.eql(\"Basic Computers\");",
+											"    pm.expect(jsonData.Categories[0].Courses[0].IsRegistered).to.be.eql(true);",
+											"    pm.expect(jsonData.Categories[1].CategoryName).to.be.eql(\"BPO\");",
+											"    pm.expect(jsonData.Categories[0].Courses[1].CourseName).not.eql(undefined);",
+											"    pm.expect(jsonData.Categories[0].Courses[1].IsRegistered).to.be.eql(true);",
+											"    pm.expect(jsonData.Categories[0].Courses[1].Priority).to.be.eql(\"Default\");",
+											"    if(jsonData.Categories[1].Courses[0].CourseName===\"Team Leadership\"){",
+											"        pm.environment.set(\"courseIdForExtLink\", jsonData.Categories[1].Courses[0].ProductId);",
+											"    }",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses?registrationStatus=Registered",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses"
+									],
+									"query": [
+										{
+											"key": "registrationStatus",
+											"value": "Registered"
+										}
+									]
+								},
+								"description": "Get registered courses"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - Register - Valid CourseId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Status code is 200",
+											"pm.test(\"CourseController - RegisteredForCourse - With Valid Course\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\"courseModuleStatus\" :[ {\"id\":{{lessonId}},\"status\":\"completed\", \"type\":\"lesson\" }]}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{LearnerAPISelfEnrollCourse}}/Register",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{LearnerAPISelfEnrollCourse}}",
+										"Register"
+									]
+								},
+								"description": "Register for course"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetMyCourses V2 - Incomplete Course",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Check response time\r",
+											"  pm.expect(pm.response.responseTime).to.be.below(3000);\r",
+											"var jsonData = pm.response.json();\r",
+											"\r",
+											"//Get my courses V2 - success check\r",
+											"pm.test(\"CourseController - GetMyCourses - success check\", function () {\r",
+											"    // assert that the status code is 200\r",
+											"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants\r",
+											"    pm.response.to.be.json; // this assertion also checks if a body  exists\r",
+											"});\r",
+											"\r",
+											"//Get my courses V2 - valid response check\r",
+											"pm.test(\"CourseController - GetMyCourses - Verify Response\", function () {\r",
+											"\r",
+											"    pm.expect(jsonData.Categories.length).gt(0);\r",
+											"    pm.expect(jsonData.Categories[0].Courses.length).gt(0);\r",
+											"});\r",
+											"\r",
+											"//Get my courses V2 - IsCertificateEnabled key is present when course is incomplete but CourseCompletionDate key is absent and verify thier values\r",
+											"pm.test(\"CourseController - GetMyCourses - Verify response keys and values when course incomplete\", function () {\r",
+											"\r",
+											"pm.expect(jsonData.Categories[0].Courses[0].CompletionPercentage).eql(0);\r",
+											"pm.expect(jsonData.Categories[0].Courses[0].IsCertificateEnabled).eql(false);\r",
+											"pm.expect(jsonData.Categories[0].Courses[1]).to.be.an('object').has.any\r",
+											"    .keys('IsCertificateEnabled');\r",
+											"pm.expect(jsonData.Categories[1].Courses[0]).to.be.an('object').to.have.any.keys('CourseCompletionDate');\r",
+											"});\r",
+											"\r",
+											"//Check the count of Learning path\r",
+											"pm.test(\"CourseController - GetMyCourses - Learning Path Count Check\", function () {\r",
+											"    var jsonData = pm.response.json();\r",
+											"    pm.expect(jsonData.LearningPaths.length).gte(0);\r",
+											"});\r",
+											"\r",
+											"//Check the count of learning path\r",
+											"pm.test(\"CourseController - GetMyCourses - Learning Path Attribute Check\", function () {\r",
+											"    var jsonData = pm.response.json();\r",
+											"    jsonData.LearningPaths.map(function(learningPath){\r",
+											"        if (learningPath.name === \"Learning Path Without Order Restriction\"){\r",
+											"            pm.expect(learningPath.isOrderRestrictionEnabled).eq(false);\r",
+											"        }\r",
+											"        if (learningPath.name === \"Learning Path With Order Restriction\"){\r",
+											"            pm.expect(learningPath.isOrderRestrictionEnabled).eq(true);\r",
+											"        }\r",
+											"    });\r",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses?registrationStatus=Registered",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses"
+									],
+									"query": [
+										{
+											"key": "registrationStatus",
+											"value": "Registered"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "CourseNegativeScenarios",
+					"item": [
+						{
+							"name": "CourseController - UpdateCourse - ModuleStatus With Invalid Input",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Status code is 400",
+											"pm.test(\"CourseController - UpdateCourseModuleStatus - With Invalid Request Status Check\", function () {",
+											"    pm.response.to.have.status(400);",
+											"});",
+											"",
+											"//Invalid body check",
+											"pm.test(\"CourseController - UpdateCourseModuleStatus - With Invalid Request - Response Body Check\", function () {",
+											"    var jsondata= pm.response.json();",
+											"    pm.expect(jsondata.errors.CourseModules).to.include(data.ErrorConstants.UpdatedCourseModuleError);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/Status",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"Status"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseLesson - With Invalid CourseId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 404",
+											"pm.test(\"CourseController - GetCourseLesson - With Invalid CourseId Status 404\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});",
+											"//Checking content type of the response",
+											"pm.test(\"CourseController - GetCourseLesson - Content-Type Present\", function () {",
+											"    pm.response.to.have.header(\"Content-Type\");",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/0/Lesson",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"0",
+										"Lesson"
+									]
+								},
+								"description": "Get course lessons with invalid courseid"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseLesson - With Invalid Data",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"CourseController - GetCourseLesson - Malformed Url Status 404\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{courseId}}/{{lessonId}}",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{courseId}}",
+										"{{lessonId}}"
+									]
+								},
+								"description": "Get course lesson with invalid data"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - RegisterForCourse - With Invalid CourseId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Status code is 404",
+											"pm.test(\"CourseController - RegisterForCourse - With Invalid CourseId Status 404\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/-1/Register",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"-1",
+										"Register"
+									]
+								},
+								"description": "Register for course with invalid courseid"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent - With Invalid Data",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//If the string present in result",
+											"pm.test(\"CourseController - GetCourseContentV1 - With Invalid Data\", function () {",
+											"    pm.response.to.have.status(405);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{}}/Content",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{}}",
+										"Content"
+									]
+								},
+								"description": "Get course content with invalid data"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent V2 - With Invalid CourseId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 404",
+											"pm.test(\"CourseController - GetCourseContentV2 - With Invalid CourseId\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/0/Content",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"0",
+										"Content"
+									]
+								},
+								"description": "Get Course Content V2 with invalid courseId"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent V2 - With Missing CourseId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 400",
+											"pm.test(\"CourseController - GetCourseContentV2 - Status Code 400\", function () {",
+											"    pm.response.to.have.status(400);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{}}/Content",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{}}",
+										"Content"
+									]
+								},
+								"description": "Get course content v2 with missing course id"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "CoursePositiveScenarioSlow",
+					"item": [
+						{
+							"name": "CourseController - GetMyCourses V2 - Course Completed",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var jsonData = pm.response.json();\r",
+											"\r",
+											"//Get my courses V2- success check\r",
+											"pm.test(\"CourseController - GetMyCourses - success check\", function () {\r",
+											"    // assert that the status code is 200\r",
+											"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants\r",
+											"    pm.response.to.be.json; // this assertion also checks if a body  exists\r",
+											"});\r",
+											"\r",
+											"//Get my courses V2 - verify response\r",
+											"pm.test(\"CourseController - GetMyCourses - Verify Response\", function () {\r",
+											"    pm.expect(jsonData.Categories.length).gt(0);\r",
+											"    pm.expect(jsonData.Categories[0].Courses.length).gt(0);\r",
+											"});\r",
+											"\r",
+											"//Get my courses V2 - course completion date present when course is completed check\r",
+											"pm.test(\"CourseController - GetMyCourses - Verify CourseCompletion and Course Completion Date\", function () {\r",
+											"\r",
+											"pm.expect(jsonData.Categories[0].Courses[0].CompletionPercentage).eql(0);\r",
+											"pm.expect(jsonData.Categories[1].Courses[0]).to.be.an('object').has.any\r",
+											".keys('CourseCompletionDate', 'IsCertificateEnabled');\r",
+											"});\r",
+											"\r",
+											"//Get my courses V2 - course completion date is in correct format check\r",
+											"pm.test(\"CourseController - GetMyCourses - Verify CourseCompletion Date format\", function () {\r",
+											"let dateFormat = /([12]\\d{3}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))/;\r",
+											"pm.expect(jsonData.Categories[1].Courses[0].CourseCompletionDate).to.match(dateFormat);\r",
+											"});\r",
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses?registrationStatus=Registered",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses"
+									],
+									"query": [
+										{
+											"key": "registrationStatus",
+											"value": "Registered"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetAllCourses - Anonymous",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Get all courses check",
+											"pm.test(\"CourseController - GetAllCourses - Anonymous Also Check Response\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.Categories.length).gt(0);",
+											"    pm.expect(jsonData.Categories[0].Courses.length).gt(0);",
+											"    pm.expect(jsonData.Categories[0].CategoryName).to.be.eql(data.Categories[0].Name);",
+											"    pm.expect(jsonData.Categories[0].Courses[1].CourseName).to.be.oneOf(data.CourseNames);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses"
+									]
+								},
+								"description": "AnonymousGetAllCourses"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCoursesContent V2 - Response Validation",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var jsonData = pm.response.json();",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Response OK\", function () {",
+											"    // assert that the status code is 200",
+											"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+											"    // assert that the response has a valid JSON body",
+											"    pm.response.to.be.withBody;",
+											"    pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+											"});",
+											"",
+											"//Get course content result check and saving relevant information to environment",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Valid Response Check\", function () {",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"    pm.environment.set(\"lessonId\", null);",
+											"    jsonData.CourseItems.map(function(data){",
+											"        var lessonId=pm.environment.get(\"lessonId\");",
+											"        if(data.ItemType == 'Lesson' && lessonId === null){",
+											"           pm.environment.set(\"lessonId\", data.Data.Id);",
+											"        }",
+											"        if(data.ItemType == 'Quiz' && data.Data.QuizData.QuizType == 'Practice'){",
+											"            pm.environment.set(\"quizId\",data.Data.QuizData.Id);",
+											"             pm.environment.set(\"kcid\",data.Data.QuizData.Id);",
+											"            pm.environment.set(\"qId\",data.Data.Questions[0].Id);",
+											"        }",
+											"        ",
+											"    });",
+											"});",
+											"",
+											"// Check that answer related information does not exist for exam and the API is secure",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Exam Answer Absent\", function () {",
+											"    jsonData.CourseItems.map(function(data){",
+											"        if(data.ItemType == 'Quiz' && data.Data.QuizData.QuizType == 'Exam'){",
+											"            var examQstn = data.Data.Questions[0];",
+											"            pm.expect(examQstn[\"Answer\"]).eql(undefined);",
+											"            // Save question ids in environment to verify shuffling in the next request",
+											"            pm.environment.set(\"examIdShuffleEnabled\",data.Data.QuizData.Id);",
+											"            pm.environment.set(\"exqIds\",[data.Data.Questions[0].Id, data.Data.Questions[1].Id, data.Data.Questions[2].Id, data.Data.Questions[3].Id]);",
+											"        }",
+											"    })",
+											"});",
+											"",
+											"//PDF COntent result check",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Pdf Content Check\", function () {",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"    jsonData.CourseItems.map(function(data){",
+											"    if(data.Data.FileType === \"pdf\")",
+											"    {",
+											"        pm.expect(data.Data.DownloadUrl).to.include(\"pdf\");",
+											"        pm.expect(data.Data.Url).to.include(\"pdf\");",
+											"    }",
+											"    })",
+											"});",
+											"",
+											"//Video Content result check",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Video Content Check\", function () {",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"    jsonData.CourseItems.map(function(data){",
+											"    if (data.Data.ItemType === \"Lesson\" && data.Data.FileType === \"Video\")",
+											"    {",
+											"        pm.expect(pm.response.text()).to.include(\"azurefd.net/storage/\");",
+											"    }",
+											"    })",
+											"});",
+											"",
+											"//Learning Flow Type check",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Learning Flow Type False check\", function () {",
+											"var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.LearningFlowType).eql(false);",
+											"});",
+											"",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Feedback Form Null check\", function () {",
+											"var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.FeedbackFormUrl).eql(undefined);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{courseIdShuffleEnabled}}/Content/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{courseIdShuffleEnabled}}",
+										"Content",
+										""
+									]
+								},
+								"description": "Get content v2"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent V2 - With No Feedback Form",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Feedback Form Type check",
+											"pm.test(\"CourseController - GetCourseContentV2 - With No Feedback Form\", function () {",
+											"var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.FeedbackFormUrl).eql(undefined);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{ForceOrderCourseID}}/Content",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{ForceOrderCourseID}}",
+										"Content"
+									]
+								},
+								"description": "Get Course Content V2 with invalid courseId"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCoursesContent V2 - Second Attempt",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var jsonData = pm.response.json();",
+											"",
+											"// Check that answer related information does not exist for exam and the API is secure",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Save Second Attempt Ids\", function () {",
+											"    jsonData.CourseItems.map(function(data){",
+											"        if(data.ItemType == 'Quiz' && data.Data.QuizData.QuizType == 'Exam'){",
+											"            var examQstn = data.Data.Questions[0];",
+											"            pm.expect( examQstn[\"Answer\"]).eql(undefined);",
+											"            // Save question ids in environment to verify shuffling in the next request",
+											"            pm.environment.set(\"examIdShuffleEnabled\",data.Data.QuizData.Id);",
+											"            pm.environment.set(\"exqq0Id\",data.Data.Questions[0].Id);",
+											"            pm.environment.set(\"exqq1Id\",data.Data.Questions[1].Id);",
+											"            pm.environment.set(\"exqq2Id\",data.Data.Questions[2].Id);",
+											"            pm.environment.set(\"exqq3Id\",data.Data.Questions[3].Id);",
+											"        }",
+											"    })",
+											"});",
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{courseIdShuffleEnabled}}/Content/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{courseIdShuffleEnabled}}",
+										"Content",
+										""
+									]
+								},
+								"description": "Get content v2"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent V2 - Verify Shuffle Enabled For Exam",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Check that questions in exam are shuffled",
+											"pm.test(\"CourseController - GetCourseContentV2 - Check Shuffled Exam Questions\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"    jsonData.CourseItems.map(function(data){",
+											"        if(data.ItemType == 'Quiz' && data.Data.QuizData.QuizType == 'Exam' && data.Data.QuizData.IsShuffleQuestions === true){",
+											"            pm.expect([data.Data.Questions[0].Id, data.Data.Questions[1].Id, data.Data.Questions[2].Id, data.Data.Questions[3].Id]).not.eql(pm.environment.get(\"exqIds\"));",
+											"        }",
+											"    })",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{courseIdShuffleEnabled}}/Content/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{courseIdShuffleEnabled}}",
+										"Content",
+										""
+									]
+								},
+								"description": "GetContentV2 Verify Shuffle Enabled for Exam"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - Register - Prerequisite courseIdShuffleDisabled",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\"courseModuleStatus\" :[ {\"id\":{{lessonId}},\"status\":\"completed\", \"type\":\"lesson\" }]}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{courseIdShuffleDisabled}}/Register",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{courseIdShuffleDisabled}}",
+										"Register"
+									]
+								},
+								"description": "Register for course"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent V2 - Shuffle Disabled",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Get course content result check and saving unshuffled questions to environment",
+											"pm.test(\"CourseController - GetCourseContentV2 - UnShuffled Questions Stored In Environment Variable\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"    //pm.environment.set(\"lessonId\", null);// this causing DeprecatedUpdateCourseModuleStatus automation case to break due to null value",
+											"    jsonData.CourseItems.map(function(data){",
+											"        if(data.ItemType == 'Quiz' && data.Data.QuizData.QuizType == 'Exam' && data.Data.QuizData.IsShuffleQuestions === false){",
+											"            pm.environment.set(\"exqIds\",[data.Data.Questions[0].Id, data.Data.Questions[1].Id, data.Data.Questions[2].Id, data.Data.Questions[3].Id, data.Data.Questions[4].Id]);",
+											"        }",
+											"    });",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{courseIdShuffleDisabled}}/Content/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{courseIdShuffleDisabled}}",
+										"Content",
+										""
+									]
+								},
+								"description": "GetContentV2ShuffleDisabled"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourseContent V2 - Verify Shuffle Disabled For Exam",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Get course content result check and verify that questions are not shuffled",
+											"pm.test(\"CourseController - GetCourseContentV2 - Shuffle Disabled\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.CourseItems.length).gt(0);",
+											"    jsonData.CourseItems.map(function(data){",
+											"        if(data.ItemType == 'Quiz' && data.Data.QuizData.QuizType == 'Exam' && data.Data.QuizData.IsShuffleQuestions === false){",
+											"            pm.expect([data.Data.Questions[0].Id, data.Data.Questions[1].Id, data.Data.Questions[2].Id, data.Data.Questions[3].Id, data.Data.Questions[4].Id]).eql(pm.environment.get(\"exqIds\"));",
+											"        }",
+											"    })",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{courseIdShuffleDisabled}}/Content/",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{courseIdShuffleDisabled}}",
+										"Content",
+										""
+									]
+								},
+								"description": "GetContentV2 Verify Shuffle Disabled for Exam"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - GetCourses - V2 content - Sequential Learning",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Learning Flow Type check",
+											"pm.test(\"CourseController - GetCoursesContentV2 - Learning Flow Type False check\", function () {",
+											"var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.LearningFlowType).eql(false);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v2/Courses/{{ForceOrderCourseID}}/Content",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v2",
+										"Courses",
+										"{{ForceOrderCourseID}}",
+										"Content"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - Token - GenerateToken",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"var responsetime=pm.response.responseTime;",
+											"//Check for token result",
+											"pm.test(\"CourseController - Token - Token Present\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData).to.have.property('Token');",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/{{courseId}}/Token",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"{{courseId}}",
+										"Token"
+									]
+								},
+								"description": "GenerateToken"
+							},
+							"response": []
+						},
+						{
+							"name": "CourseController - UpdateCourse - ModuleStatus",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Checking the result of update coursemodule",
+											"pm.test(\"CourseController - UpdateCourseModuleStatus - With Valid Data\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.updateCourseModuleStatus[0].Id).eql(Number(pm.environment.get(\"lessonId\")));",
+											"    pm.expect(jsonData.updateCourseModuleStatus[0].Status).eql(\"Success\");",
+											"    pm.expect(jsonData.updateCourseModuleStatus[0].ErrorCode).eql(0);",
+											"    pm.expect(jsonData.updateCourseModuleStatus[0].ErrorMessage).eql(null);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\"courseModuleStatus\" :[ {\"id\":{{lessonId}},\"status\":\"Completed\"}]}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/Courses/Status",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"Courses",
+										"Status"
+									]
+								},
+								"description": "UpdateCourseModuleStatus"
+							},
+							"response": []
+						}
+					]
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"//Get request name and join with common scenarios name",
+							"var reqName = pm.info.requestName;",
+							"reqName = reqName.split(\"- \");",
+							"if(reqName.length == 3){",
+							"\treqName.pop();",
+							"}",
+							"reqName = reqName.join(\"- \");",
+							"",
+							"//Response time check",
+							"pm.test(reqName+\"- Response time check 2 sec\", function(){",
+							"    pm.expect(pm.response.responseTime).to.be.below(2000);",
+							"});",
+							"",
+							"//Check auth header",
+							"pm.test(reqName+\"- Auth Header Present\", function () {",
+							"    pm.expect(pm.response.text()).to.not.include(data.ErrorConstants.AuthorizationDenied);",
+							"});",
+							"",
+							"//Unauthorized 401 ",
+							"if(pm.response.code == 401){",
+							"    pm.test(reqName+\"- Status Code 401\", function () {",
+							"        pm.response.to.have.status(401);",
+							"    });",
+							"}",
+							"",
+							"//Check API deprecated",
+							"var val = postman.getResponseHeader(\"is-api-deprecated\");",
+							"pm.test(reqName+\"- API Deprecated\", function () {",
+							"    pm.response.to.not.have.header(\"is-api-deprecated\");",
+							"});"
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "LessonController",
+			"item": [
+				{
+					"name": "LessonPositiveScenarios",
+					"item": [
+						{
+							"name": "LessonController - PostBlobUrl - Valid URL",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//BLOB URL check",
+											"pm.test(\"LessonController - GetLessonsBlobUrl - Check Valid URL\", function () {",
+											"    if(pm.response.text()!==''){",
+											"    var jsonData = pm.response.json();",
+											"    pm.expect(jsonData.BlobUrl).to.include(\"azurefd.net/storage/\");",
+											"    }",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"BlobUrl\" : \"{{Lessonurl}}\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/{{lessonId}}/sasurl",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"{{lessonId}}",
+										"sasurl"
+									]
+								},
+								"description": "GetBlobUrl"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LessonNegativeScenarios",
+					"item": [
+						{
+							"name": "LessonController - GetLessonForums - With Invalid LessonId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"LessonController - GetLessonForums - With Invalid LessonId Status 404\", function () {",
+											"    pm.expect(pm.response.code).eql(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/0/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"0",
+										"forums"
+									]
+								},
+								"description": "GetLessonForums with invalid lesson id"
+							},
+							"response": []
+						},
+						{
+							"name": "LessonController - PostForumComments - With Empty String",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 412",
+											"pm.test(\"LessonController - PostForumComments - With Empty String Status 412\", function () {",
+											"    pm.response.to.have.status(412);",
+											"});",
+											"//String is present in response",
+											"pm.test(\"LessonController - PostForumComments - Atleast 1 Character\", function () {",
+											"    pm.expect(pm.response.text()).to.include(\"Forum post should have at least 1 character and not all white spaces\");",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"PostMessage\": \"\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/{{lessonId}}/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"{{lessonId}}",
+										"forums"
+									]
+								},
+								"description": "Post forum comments with empty string"
+							},
+							"response": []
+						},
+						{
+							"name": "LessonController - PostBlobUrl - Without ReqBody",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 400",
+											"pm.test(\"LessonController - PostLessonsBlobUrl - Without ReqBody Status Code 400\", function () {",
+											"    pm.response.to.have.status(400);",
+											"});",
+											"//Response contains a empty string",
+											"pm.test(\"LessonController - PostLessonsBlobUrl - No Blob URL Returned\", function () {",
+											"    pm.expect(pm.response.text()).to.include(\"\");",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"BlobUrl\" : \"\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/{{lessonId}}/sasurl",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"{{lessonId}}",
+										"sasurl"
+									]
+								},
+								"description": "Bloburl without body"
+							},
+							"response": []
+						},
+						{
+							"name": "LessonController - PostBloburl - With Malformed Url",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 404",
+											"pm.test(\"LessonController - GetLessonsBloburl - Status Code 404\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"BlobUrl\" : \"{{Lessonurl}}\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/sasurl",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"sasurl"
+									]
+								},
+								"description": "Get blob url with malformed url"
+							},
+							"response": []
+						},
+						{
+							"name": "LessonController - PostLessonsForum - With Malformed Url",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 404",
+											"pm.test(\"LessonController - PostLessonsForum - With Malformed Url Status 404\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"forums"
+									]
+								},
+								"description": "submit forum with malformed uri"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LessonPositiveScenarioSlow",
+					"item": [
+						{
+							"name": "LessonController - PostLessonForums - Valid Message",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//Forum lessons fields check",
+											"pm.test(\"LessonController - PostLessonForums - With Message\", function () {",
+											"    var jsonData = pm.response.json();",
+											"    pm.environment.set(\"forumLessonId\", jsonData.Id);",
+											"    pm.expect(jsonData.Id).not.eql('null');",
+											"    pm.expect(jsonData.PostMessage).eql('h r u');",
+											"    pm.expect(jsonData.AuthorName).not.eql('null');",
+											"    pm.expect(jsonData.DatePosted).not.eql('null');",
+											"    pm.expect(jsonData.AuthorId).not.eql('null');",
+											"});",
+											"//Status code is 200",
+											"pm.test(\"LessonController - PostLessonForums - Status Code 200\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"PostMessage\": \"h r u\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/{{lessonId}}/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"{{lessonId}}",
+										"forums"
+									]
+								},
+								"description": "PostLessonForums"
+							},
+							"response": []
+						},
+						{
+							"name": "LessonController - GetLessonForums - Validate Response",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"pm.test(\"LessonController - GetLessonForums - Status Code 200\", function () {",
+											"    pm.expect(pm.response.code).eql(200);",
+											"});",
+											"",
+											"pm.test(\"LessonController - GetLessonForums - Valid Lessons Forums Data\", function () {",
+											"    if(pm.response.code === 200){",
+											"        var jsonData = pm.response.json();",
+											"        pm.expect(jsonData.length).gt(0);",
+											"        pm.expect(jsonData[jsonData.length-1].Id).not.eql('null');",
+											"        pm.expect(jsonData[jsonData.length-1].PostMessage).not.eql('null');",
+											"    }",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									}
+								],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/{{lessonId}}/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"{{lessonId}}",
+										"forums"
+									]
+								},
+								"description": "GetLessonForums"
+							},
+							"response": []
+						},
+						{
+							"name": "LessonController - PostForumComments - With Reply",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 200",
+											"pm.test(\"LessonController - PostForumComments - Reply To Comment Status Code 200\", function () {",
+											"    pm.response.to.have.status(200);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{accessToken}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"PostMessage\": \"hello\",\n    \"ParentPost\": \"{{forumLessonId}}\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/{{lessonId}}/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"{{lessonId}}",
+										"forums"
+									]
+								},
+								"description": "Post forum comments with reply"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LessonNegativeScenarioSlow",
+					"item": [
+						{
+							"name": "LessonController - PostForumComments - Reply With Invalid LessonId",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 200",
+											"    pm.test(\"LessonController - PostForumComments - With Invalid LessonId Status 404\", function () {",
+											"    pm.response.to.have.status(404);",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"type": "text",
+										"value": "Bearer {{accessToken}}"
+									},
+									{
+										"key": "Content-Type",
+										"type": "text",
+										"value": "application/json"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n\t\"PostMessage\": \"hello\",\n    \"ParentPost\": \"f47164f0-0839-4012-a682-843b062c674f\"\n}"
+								},
+								"url": {
+									"raw": "{{baseurl}}/api/v1/lessons/0/forums",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"lessons",
+										"0",
+										"forums"
+									]
+								},
+								"description": "post forum comments for reply with invalid lessonid"
+							},
+							"response": []
+						}
+					]
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"//Get request name and join with common scenarios name",
+							"var reqName = pm.info.requestName;",
+							"reqName = reqName.split(\"- \");",
+							"if(reqName.length == 3 || reqName.length == 4){",
+							"\treqName.pop();",
+							"}",
+							"reqName = reqName.join(\"- \");",
+							"",
+							"//Response time check",
+							"pm.test(reqName+\"- Response time check 2 sec\", function(){",
+							"    pm.expect(pm.response.responseTime).to.be.below(2000);",
+							"});",
+							"",
+							"//Check auth header",
+							"pm.test(reqName+\"- Auth Header Present\", function () {",
+							"    pm.expect(pm.response.text()).to.not.include(data.ErrorConstants.AuthorizationDenied);",
+							"});",
+							"",
+							"//Unauthorized 401 ",
+							"if(pm.response.code == 401){",
+							"    pm.test(reqName+\"- Status Code 401\", function () {",
+							"        pm.response.to.have.status(401);",
+							"    });",
+							"}",
+							"",
+							"//Check API deprecated",
+							"var val = postman.getResponseHeader(\"is-api-deprecated\");",
+							"pm.test(reqName+\"- API Deprecated\", function () {",
+							"    pm.response.to.not.have.header(\"is-api-deprecated\");",
+							"});"
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "NotificationController",
+			"item": [
+				{
+					"name": "NotificationController - Notifications - GetNotification",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"//Get notification validation",
+									"pm.test(\"NotificationController - GetNotifications - Notifications Check\", function () {",
+									"    if(pm.response.text() !== ''){",
+									"        pm.expect(pm.response.code).eql(200);",
+									"        if (pm.response.code === 200)",
+									"        {",
+									"            var jsonData = pm.response.json();",
+									"            ",
+									"            // Check the length of the notification response > 0",
+									"            pm.expect(jsonData.Notifications.length).gt(0);",
+									"            ",
+									"            // Check if details field is of type object            ",
+									"            pm.expect(JSON.parse(jsonData.Notifications[0].DetailsJSON)).to.be.an(\"object\"); //Newly added",
+									"            ",
+									"            // Check if response has notification for CourseWithSubtitles Course",
+									"            pm.expect(pm.response.text()).to.include(\"You have been added by admin to course Customer Interaction\");",
+									"            ",
+									"            // Check if response has notification for Team Leadership Course",
+									"            pm.expect(pm.response.text()).to.include(\"You have been added by admin to course Team Leadership\");",
+									"",
+									"            jsonData.Notifications.forEach(notification => {",
+									"                // Check if response has notification type as Action Performed / Read / Unread",
+									"               pm.expect(notification.Status).to.be.oneOf([\"ActionPerformed\", \"Read\", \"Unread\"]);",
+									"",
+									"",
+									"                // Check if response has notification action as Course Enrollment",
+									"                pm.expect(notification.Action).to.be.oneOf([\"CourseEnrollment\", \"GroupAnnouncement\",\"CourseAssignment\"]);",
+									"                ",
+									"                // Check if response has notification type as Notification",
+									"                pm.expect(notification.Type).to.be.oneOf([\"Notification\", \"Announcement\"]);",
+									"            });",
+									"",
+									"            // Set environment varialble \"notificationId\" to be the specified value",
+									"            pm.environment.set(\"notificationId\", jsonData.Notifications[0].NotificationId);",
+									"        }",
+									"    }",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							}
+						],
+						"url": {
+							"raw": "{{baseurl}}/api/v1/Notifications",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"Notifications"
+							]
+						},
+						"description": "GetNotification"
+					},
+					"response": []
+				},
+				{
+					"name": "NotificationController - UpdateNotifications - Unread",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"if(pm.response.code === 200){",
+									"       //Validating notification fields",
+									"    pm.test(\"NotificationController - NotificationsUpdate - Unread Status Present\", function () {",
+									"        var jsonData = pm.response.json();",
+									"        pm.expect(jsonData[0].Id).eql(Number(pm.environment.get(\"notificationId\")));",
+									"        pm.expect(jsonData[0].Status).to.be.true;",
+									"        pm.expect(jsonData[0].ErrorCode).eql(0);",
+									"        pm.expect(jsonData[0].ErrorMessage).eql(null);",
+									"    });",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"type": "text",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"NotificationList\":[{\"id\":{{notificationId}},\"status\":\"Unread\"}]}"
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/Notifications",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"Notifications"
+							]
+						},
+						"description": "NotificationStatus Unread"
+					},
+					"response": []
+				},
+				{
+					"name": "NotificationController - UpdateNotifications - Read",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"//status code is 200",
+									"pm.test(\"NotificationController - NotificationsUpdate - Read Status Code 200 - Dev Bug\", function () {",
+									"    pm.expect(pm.response.code).eql(400);",
+									"});",
+									"//Validating notification fields",
+									"pm.test(\"NotificationController - NotificationsUpdate - Read Status Present\", function () {",
+									"    if(pm.response.code === 200){",
+									"        var jsonData = pm.response.json();",
+									"        pm.expect(jsonData[0].Id).eql(Number(pm.environment.get(\"notificationId\")));",
+									"        pm.expect(jsonData[0].Status).to.be.true;",
+									"        pm.expect(jsonData[0].ErrorCode).eql(0);",
+									"        pm.expect(jsonData[0].ErrorMessage).eql(null);",
+									"    }",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"type": "text",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"NotificationList\":[{\"id\":{{notificationId}},\"status\":\"Read\"}]}"
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/Notifications",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"Notifications"
+							]
+						},
+						"description": "NotificationStatus Read"
+					},
+					"response": []
+				},
+				{
+					"name": "NotificationController - UpdateNotifications - ActionPerformed",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"if(pm.response.code === 200){",
+									"    //Validating notification fields for action performed body",
+									"    pm.test(\"NotificationController - UpdateNotifications - Action Performed\", function () {",
+									"        var jsonData = pm.response.json();",
+									"        pm.expect(jsonData[0].Id).eql(Number(pm.environment.get(\"notificationId\")));",
+									"        pm.expect(jsonData[0].Status).to.be.true;",
+									"        pm.expect(jsonData[0].ErrorCode).eql(0);",
+									"        pm.expect(jsonData[0].ErrorMessage).eql(null);",
+									"    });",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"type": "text",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"NotificationList\":[{\"id\":{{notificationId}},\"status\":\"ActionPerformed\"}]} "
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/Notifications",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"Notifications"
+							]
+						},
+						"description": "NotificationStatus action performed"
+					},
+					"response": []
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"//Get request name and join with common scenarios name",
+							"var reqName = pm.info.requestName;",
+							"reqName = reqName.split(\"- \");",
+							"if(reqName.length == 3 || reqName.length == 4){",
+							"\treqName.pop();",
+							"}",
+							"reqName = reqName.join(\"- \");",
+							"",
+							"//Response time check",
+							"pm.test(reqName+\"- Response time check 2 sec\", function(){",
+							"    pm.expect(pm.response.responseTime).to.be.below(2000);",
+							"});",
+							"",
+							"",
+							"//Unauthorized 401 ",
+							"if(pm.response.code == 401){",
+							"    pm.test(reqName+\"- Status Code 401\", function () {",
+							"        pm.response.to.have.status(401);",
+							"    });",
+							"}",
+							"",
+							"//Check API deprecated",
+							"var val = postman.getResponseHeader(\"is-api-deprecated\");",
+							"pm.test(reqName+\"- API Deprecated\", function () {",
+							"    pm.response.to.not.have.header(\"is-api-deprecated\");",
+							"});"
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "QuizController",
+			"item": [
+				{
+					"name": "QuizController - GetQuiz - With Invalid QuizId",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"//status code is 404    ",
+									"pm.test(\"QuizController - GetQuiz - With Invalid QuizId\", function () {",
+									"    pm.response.to.have.status(404);",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							}
+						],
+						"url": {
+							"raw": "{{baseurl}}/api/v1/quizzes/0.05",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"quizzes",
+								"0.05"
+							]
+						},
+						"description": "GetCourseQuiz with invalid quiz id"
+					},
+					"response": []
+				},
+				{
+					"name": "QuizController - PostQuiz - Answers",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"QuizController - PostQuiz - With Valid Data\", function () {",
+									"    // assert that the status code is 200",
+									"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+									"    // assert that the response has a valid JSON body",
+									"    pm.response.to.be.withBody;",
+									"    pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"quizId\":{{quizId}},\"submittedAnswers\":[{\"QuestionId\":11,\"Answer\":\"2\"},{\"QuestionId\":12,\"Answer\":\"4\"}]}"
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/quizzes/{{kcid}}/answer",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"quizzes",
+								"{{kcid}}",
+								"answer"
+							]
+						},
+						"description": "Submit AnswerstoQuiz API"
+					},
+					"response": []
+				},
+				{
+					"name": "QuizController - PostQuiz - With Invalid Answers",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"QuizController - PostQuiz - With Invalid Answers\", function () {",
+									"    // assert that the status code is 200",
+									"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+									"    // assert that the response has a valid JSON body",
+									"    pm.response.to.be.withBody;",
+									"    pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"type": "text",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"quizId\":{{quizId}},\"submittedAnswers\":[{\"QuestionId\":11,\"Answer\":\"1\"},{\"QuestionId\":12,\"Answer\":\"1\"}]}"
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/quizzes/{{kcid}}/answer",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"quizzes",
+								"{{kcid}}",
+								"answer"
+							]
+						},
+						"description": "Submit AnswerstoQuiz with wrong answers"
+					},
+					"response": []
+				},
+				{
+					"name": "QuizController - PostQuiz - Answers Without Attempting",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"QuizController - PostQuiz - Submit Without Attempting\", function () {",
+									"    // assert that the status code is 200",
+									"    pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+									"    // assert that the response has a valid JSON body",
+									"    pm.response.to.be.withBody;",
+									"    pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"type": "text",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\t\"quizId\":{{quizId}},\n\t\"submittedAnswers\":[]\n}"
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/quizzes/{{kcid}}/answer",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"quizzes",
+								"{{kcid}}",
+								"answer"
+							]
+						},
+						"description": "SubmitAnswerstoQuiz with unattempted answers"
+					},
+					"response": []
+				},
+				{
+					"name": "QuizController - PostQuiz - Answers With Invalid QuizId",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"QuizController - PostQuiz - With Invalid QuizId\", function () {",
+									"    pm.response.to.have.status(404);",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							},
+							{
+								"key": "Content-Type",
+								"name": "Content-Type",
+								"type": "text",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\t\"quizId\":0,\n\t\"submittedAnswers\":[]\n} "
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/quizzes/{{kcid}}/answer",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"quizzes",
+								"{{kcid}}",
+								"answer"
+							]
+						},
+						"description": "SubmitAnswerstoQuiz with wrong quiz id"
+					},
+					"response": []
+				},
+				{
+					"name": "QuizController - PostQuizAnswers - Exam",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"QuizController - PostQuizAnswers - With Answers\", function () {",
+									"    if(pm.response.code == 200){",
+									"        // assert that the status code is 200",
+									"        pm.response.to.be.ok; // info, success, redirection, clientError,  serverError, are other variants",
+									"        // assert that the response has a valid JSON body",
+									"        pm.response.to.be.withBody;",
+									"        pm.response.to.be.json; // this assertion also checks if a body  exists, so the above check is not needed",
+									"    }",
+									"    if(pm.response.code == 403){",
+									"        pm.expect(pm.response.json().Reason).eql(\"User attempts exceeded the total allowed attempts\");",
+									"    }",
+									"});",
+									"",
+									"pm.test(\"QuizController - PostQuizAnswers - Check Response Body\", function () {",
+									"    if(pm.response.code == 200){",
+									"       var jsonData = pm.response.json();",
+									"       pm.expect(jsonData).to.have.property('QuizId');",
+									"       pm.expect(jsonData).to.have.property('TotalCorrectAnswers');",
+									"       pm.expect(jsonData).to.have.property('RemainingAttempts');",
+									"    }",
+									"    if(pm.response.code == 403){",
+									"        pm.expect(pm.response.json().Reason).eql(\"User attempts exceeded the total allowed attempts\");",
+									"    }",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{accessToken}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\"quizId\":{{examIdShuffleEnabled}},\"submittedAnswers\":[{\"QuestionId\":{{exqIds[0].Id}},\"Answer\":\"1\"},{\"QuestionId\":{{exqIds[1].Id}},\"Answer\":\"2\"},{\"QuestionId\":{{exqIds[2].Id}},\"Answer\":\"4\"}, {\"QuestionId\":{{exqIds[3].Id}},\"Answer\":\"3\"}, {\"QuestionId\":{{exqIds[4].Id}},\"Answer\":\"3\"}]}"
+						},
+						"url": {
+							"raw": "{{baseurl}}/api/v1/quizzes/{{examIdShuffleEnabled}}/answer",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"quizzes",
+								"{{examIdShuffleEnabled}}",
+								"answer"
+							]
+						},
+						"description": "SubmitAnswersToQuiz - Exam"
+					},
+					"response": []
+				}
+			],
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"//Get request name and join with common scenarios name",
+							"var reqName = pm.info.requestName;",
+							"reqName = reqName.split(\"- \");",
+							"if(reqName.length == 3 || reqName.length == 4){",
+							"\treqName.pop();",
+							"}",
+							"reqName = reqName.join(\"- \");",
+							"",
+							"//Response time check",
+							"pm.test(reqName+\"- Response time check 2 sec\", function(){",
+							"    pm.expect(pm.response.responseTime).to.be.below(2000);",
+							"});",
+							"",
+							"//Check auth header",
+							"pm.test(reqName+\"- Auth Header Present\", function () {",
+							"    pm.expect(pm.response.text()).to.not.include(data.ErrorConstants.AuthorizationDenied);",
+							"});",
+							"",
+							"//Unauthorized 401 ",
+							"if(pm.response.code == 401){",
+							"    pm.test(reqName+\"- Status Code 401\", function () {",
+							"        pm.response.to.have.status(401);",
+							"    });",
+							"}",
+							"",
+							"//Check API deprecated",
+							"var val = postman.getResponseHeader(\"is-api-deprecated\");",
+							"pm.test(reqName+\"- API Deprecated\", function () {",
+							"    pm.response.to.not.have.header(\"is-api-deprecated\");",
+							"});"
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "LearningPathLearnerController",
+			"item": [
+				{
+					"name": "LearningPathLearnerPositiveScenarios",
+					"item": [
+						{
+							"name": "LearningPathLearnerController - GetLearningPathCourses - Valid Learning path Id",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 200\r",
+											"pm.test(\"LearningPathLearnerController - GetLearningPathCourses - Status Code 200\", function () {\r",
+											"    pm.response.to.have.status(200);\r",
+											"});\r",
+											"    \r",
+											"//If the Data present in result is proper\r",
+											"pm.test(\"LearningPathLearnerController - GetLearningPathCourses - Response Body Check\", function () {\r",
+											"    var jsonData = pm.response.json();\r",
+											"    pm.expect(jsonData.courses.length).gte(2);\r",
+											"    pm.expect(jsonData.isOrderRestrictionEnabled).eq(false);    \r",
+											"    jsonData.courses.map(function(course){\r",
+											"        if (course.CourseName === \"Content V2\"){\r",
+											"            pm.expect(course.CategoryName).eq(\"Basic Computers\");\r",
+											"        }\r",
+											"    });\r",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/learner/learningpath/{{testLearningPathIdForLearner}}/courses",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"learner",
+										"learningpath",
+										"{{testLearningPathIdForLearner}}",
+										"courses"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LearningPathLearnerNegativeScenarios",
+					"item": [
+						{
+							"name": "LearningPathLearnerController - GetLearningPathCourses - Invalid Learning path Id",
+							"event": [
+								{
+									"listen": "test",
+									"script": {
+										"exec": [
+											"//status code is 200\r",
+											"pm.test(\"LearningPathLearnerController - GetLearningPathCourses - Status Code 400\", function () {\r",
+											"    pm.response.to.have.status(400);\r",
+											"});"
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseurl}}/api/v1/learner/learningpath/-1/courses",
+									"host": [
+										"{{baseurl}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"learner",
+										"learningpath",
+										"-1",
+										"courses"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "CertificateController",
+			"item": [
+				{
+					"name": "CertificateController - GetCertificates",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"//Check for status code",
+									"pm.test(\"CertificateController - GetAllCertificates - Status Code 200\", function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"// Check for content",
+									"pm.test(\"CertificateController - GetAllCertificates - data validation\", function () {",
+									"    var jsonData = pm.response.json();",
+									"    courseCertificates = jsonData.courseCertificates;",
+									"    lpCertificates = jsonData.learningPathCertificates;",
+									"",
+									"    pm.expect(courseCertificates.length).gte(1);",
+									"    pm.expect(courseCertificates[0].courseName).to.be.eql(data.CertificateTestData.courseName);",
+									"    pm.expect(courseCertificates[0].courseId).to.be.eql(data.CertificateTestData.courseId);",
+									"    pm.expect(courseCertificates[0].url).to.include(data.CertificateTestData.certificateUrlPrefix);",
+									"    ",
+									"    pm.expect(lpCertificates.length).eq(0);    ",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"type": "text",
+								"value": "Bearer {{accessToken}}"
+							}
+						],
+						"url": {
+							"raw": "{{baseurl}}/api/v1/certificates",
+							"host": [
+								"{{baseurl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"certificates"
+							]
+						},
+						"description": "Get all certificates for a user"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

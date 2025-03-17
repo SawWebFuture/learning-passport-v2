@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>Veuillez sélectionner une réponse, puis cliquer sur le bouton Vérifier la réponse</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>Envoyer</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>QUESTIONS</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>Afficher les résultats</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>Commencer</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>Introduction</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>% %index%% sur %%total%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%attempts%%/%%total%% tentatives</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>Vous avez utilisé toutes les tentatives disponibles pour ce test.</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>Félicitations</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>Félicitations, votre score est de %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>Réessayer</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>Noter le test</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>Retourner au test</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>Résumé des résultats</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>Votre score est %%correct%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>Votre score est de %%percent%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>Revenir à la première question sans réponse</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>Cliquez sur le bouton Noter le test pour noter automatiquement vos réponses</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>% %number%% question(s) restante(s)</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>Poser une question %%number%%</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>Réessayer l’évaluation</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>Rapport de commentaires</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>terminé</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>échec</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>incomplet</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>Réponse incorrecte</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>réussite</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>Commentaires</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>Accéder à la vidéo de la leçon</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>Le rappel est en cours de création en arrière-plan. Vous pouvez à présent fermer la fenêtre contextuelle si vous le souhaitez</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>Utiliser un point-virgule pour séparer les adresses e-mail</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>Aucune entrée trouvée</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>ANNULER</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>FERMER</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Commentaire</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Conseils (facultatifs)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Cours</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>Erreur lors de l’obtention du calendrier</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>Erreur lors de l’obtention des adresses e-mail</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>SUPPRIMER</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>Adresse e-mail</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>Notes enregistrées dans OneDrive</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>Oups ! Une erreur est survenue lors de l’enregistrement des notes dans OneDrive.</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrer</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Ajoutez votre réponse ici...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>cliquez pour ajouter une nouvelle ressource</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>Entrez un commentaire ci-dessous avant de cliquer sur Envoyer.</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>Entrez votre question avant de l’envoyer.</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>Entrez un titre de conversation pour indiquer le sujet de cette conversation.</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la suppression de la publication. Réessayez ultérieurement.</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>Marquer ce contenu comme inapproprié</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>Un utilisateur a signalé la publication du forum ayant pour id =</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>comme inapproprié, avec la note suivante :</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>Cliquez sur le lien ci-dessous pour afficher la publication signalée :</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>Entrée non valide.</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>Vous devez être connecté pour participer aux forums. Connectez-vous ci-dessus pour continuer.</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>Patientez pendant l’envoi de votre conversation</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>Entrez le motif de votre signalement ci-dessous avant de cliquer sur envoyer.</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>Entrez le motif de la suppression de la publication ci-dessous</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>supprimer/masquer ce contenu</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>Un utilisateur a supprimé la publication du forum ayant pour id =</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>comme inapproprié, avec la note suivante :</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>Supprimer cette publication et la signaler comme étant injurieuse</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>se connecter pour participer au forum</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>cliquer pour envoyer votre commentaire</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>cliquer pour envoyer votre réponse</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>Envoi en cours... Merci de patienter.</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>voter pour le contenu utile</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>voter pour le contenu utile</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>Ajouter ou modifier l’image du logo de l’université</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>Ajouter un nouveau module de leçon</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>Ajouter une nouvelle option</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>Ajouter une question</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>Ajouter une question dans la Banque</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>Ajouter à l’évaluation</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>Si vous le souhaitez, vous pouvez ajouter jusqu’à 5 fichiers pour référence supplémentaire.</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>Informations sur l’auteur</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>En publiant cette ${0}, toutes les modifications apportées à cette ${1} seront rendues publiques. Continuer ?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>Impossible d’afficher cette question, car elle n’est pas dans la banque de questions.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>Cliquez ici pour modifier les informations de {0}. Ces informations seront affichées aux étudiants.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>Cliquez ici pour modifier ce module</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>Cliquez sur le bouton Parcourir ci-dessous pour charger un fichier CSV</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>Informations sur le {0}</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>Image du {0}</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>Supprimer ce module</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>Supprimer la question</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>Modification d’un {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>Entrez un code si celui-ci est nécessaire pour l’inscription des étudiants.</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>Facultatif : Entrez les informations concernant la fin du {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>Facultatif : Entrez les informations concernant le début du {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>Entrer d’autres détails, comme la planification de l’évaluation, les critères du certificat, etc.</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>Entrez l’admissibilité de {0}, avec un résumé du programme ou des sujets de {1}</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>Facultatif : Entrez l’ID Lync de l’auteur pour communiquer avec les étudiants via messages instantanés</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>Entrez le nom ici</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>Obligatoire : Entrez les noms des auteurs avec la désignation séparée par des virgules</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>Facultatif : Entrez l’ID skype de l’auteur pour communiquer avec les étudiants via appels ou messages instantanés</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>Entrez l’url</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>Entrez une URL web pour un fichier existant.</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>Filtrer les questions</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>Cette page vous permet de modifier un {0}. &lt;br/&gt;Cliquez sur le bouton Ajouter sur le côté gauche pour ajouter des leçons et des évaluations à un {1}.&lt;br/&gt; Cliquez sur le nom d’une leçon ou le nom d’une évaluation pour modifier son contenu. &lt;br/&gt; Cliquez sur le bouton d’informations de {2} dans le coin supérieur gauche pour modifier les informations de {3}. &lt;br/&gt; Après avoir éditer un {4}, cliquez sur Publier pour publier le contenu. Vous pouvez prendre votre temps pour créer votre {5} et publier plusieurs jours de travail en une seule fois.</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>Importer des questions à partir d’un fichier CSV</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>Importer des questions</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>Évaluation en vidéo</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>Cet élément fait partie du {0} de base et ne peut pas être modifié ici. Modifier les {1} de base pour modifier cet élément</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>Contenu de la leçon</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>Description de la leçon</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>Titre de la leçon</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>Id Lync</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>Marquer cette question comme privée</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>Marquer ${0} comme réponse correcte</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>Marquer comme sélectionné</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>Marquer ceci comme sous-leçon</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>Plus d’informations</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>Décalage</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>facultatif</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>Confidentialité</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>Contenu protégé</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>Empêcher le téléchargement de ce contenu. Autoriser uniquement la diffuser en continu à partir de Azure Media Services.</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>Publier {0}</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>Banque de questions</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>Éditeur de questions</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>Propriétés de l’évaluation</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>Documents de référence</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>Code d’inscription</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>Supprimer le filtre</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>Supprimer cette option</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>Supprimer la question de cette évaluation</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>Enregistrer la leçon</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>Enregistrer l’évaluation</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>Planifier</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>Balises de recherche</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>Disposer les choix dans un ordre différent pour chaque utilisateur</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>Vous devez vous connecter pour accéder à cette page. Commencez par vous connectez.</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>ID Skype</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>Date de début de l’évaluation : les étudiants peuvent voir et passer l’évaluation après cette date</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>Heure</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>Pour ajouter des questions à la vidéo, accédez à l’emplacement souhaité dans l’aperçu de la vidéo ci-dessus&lt;br /&gt; et cliquez sur le bouton « Ajouter une question » ci-dessous.</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>Score total pour cette évaluation. Définir un chiffre supérieur à 1, comme 10 ou 100 par exemple.</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>Certaines modifications n’ont pas été publiées dans ce {0}. &lt;br /&gt;Publier le {1} pour que les modifications soient prises en compte.</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>Chargement en cours... Merci de patienter.</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>Sélectionnez et chargez une vidéo ou un document pour la leçon à partir de votre ordinateur.</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>Charger nouveau</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>Auteurs</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>Échec de la publication de ${0}. Réessayez ultérieurement.</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>Publication réussie.</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>Vous ne pouvez pas modifier un {0} avec la actuelle de l’écran.</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>Informations sur {0}</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>Télécharger la leçon</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>Contactez mecfeedback [at] microsoft.com si vous avez des questions.</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>Enregistrer les modifications</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>Cliquez sur OK pour actualiser la page et afficher toutes les questions.</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu importer le fichier CSV, car nous avons rencontré une erreur. Veuillez vérifier que la taille du fichier CSV chargé ne dépasse pas 50 Mo</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>Chargez un fichier avec l’extension .csv.</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>n’est pas une entrée valide. Assurez-vous que les plages sont des entiers positifs et/ou que la valeur de début est inférieure à la valeur de fin</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>Ajoutez des questions à l’évaluation avant de l’enregistrer.</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>Vérifiez le score total, la date de début et la date de fin.</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>Voulez-vous vraiment fermer sans enregistrer les modifications ?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>Créez au moins une option de réponse.</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer cette question ?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>Entrez le texte de la question.</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>Entrez un score valide.</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>Erreur lors du chargement des questions. Essayez d’actualiser la page.</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>Erreur lors du chargement des informations concernant l’évaluation. Réessayez.</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>Impossible de signaler l’erreur. Réessayez.</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>Erreur rencontrée lors de la mise à jour de la question. Réessayez.</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>Erreur lors de l’enregistrement de la question. Réessayez.</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>Erreur lors de l’enregistrement des informations de l’évaluation. Réessayez.</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>Une erreur s’est produite pendant la recherche. Réessayez.</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>Désignez une option comme étant la bonne réponse.</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>Donnez une description de l’erreur pour marquer la question comme étant erronée.</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>La question n’a pas pu être marquée comme étant inactive. Réessayez.</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>La question n’a pas pu être mise à jour. Réessayez plus tard.</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>La question a été signalée comme étant erronée.</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>Erreur de rapport</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>Sélectionnez des dates de début et de fin valides. La date de fin doit être postérieure à la date de début.</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la communication avec le système de gestion des formations. Obtention : %%name%%. Code d’erreur : %%errCode%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la communication avec le système de gestion des formations : erreur JavaScript dans GetValue(%%name%%)</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la communication avec le système de gestion des formations : la carte API est introuvable dans GetValue(%%name%%)</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la communication avec le système de gestion des formations. Paramètre : %%name%% à %%value%%</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la communication avec le système de gestion des formations : erreur JavaScript dans SetValue(%%name%%,%%value%%)</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la communication avec le système de gestion des formations : impossible de trouver l’adaptateur API dans SetValue(%%name%%)</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>Désolé... Vous avez rencontré une erreur !</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>Vous n’avez aucun e-mail dans votre boîte de réception.</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Désolé... Outlook services n’a pas pu effectuer l’opération. S’il s’agit d’une opération de création ou de modification, cette erreur tient souvent à des valeurs non valides dans un ou plusieurs des champs.</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>Veuillez réessayez, puis vérifiez que les valeurs entrées sont valides.</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>Me renvoyer à la liste</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>Afficher plus</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>Désolé... Nous n’avons trouvé aucun e-mail</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>Ajouter un utilisateur</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>Ajouter un utilisateur unique</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>Notification</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Option</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>ou</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Publier</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>publications</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>Questions</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>récent</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>ENREGISTRER</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>Ajouter un nouveau groupe</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>Ajouter manuellement des utilisateurs</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>Ajouter automatiquement des utilisateurs</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>Fermer la boîte de dialogue Ajouter des utilisateurs</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>Score</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>Impossible de communiquer avec le système de gestion des formations</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>Vous ne pouvez pas vous supprimer vous-même.</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>Vous êtes déjà inscrit au même {0} par le biais d’un autre université. Une seule inscription par {0} est autorisée pour le moment.</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>Votre domaine de courrier n’est pas approuvé pour l’inscription dans cette {0}. Contactez l’administrateur {0} pour les restrictions de domaine de courrier.</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>Au moins un administrateur pour l’organisation est requis dans le système. Il s’agit du seul super administrateur du système, il ne peut donc pas être supprimé. Ajoutez un autre administrateur, puis supprimez celui-ci.</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>Un code d’inscription est obligatoire pour s’inscrire dans cette {0}. Votre code d’inscription ne correspond pas. Entrez un code d’inscription correct, puis réessayez.</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>Nous n’avons pas pu créer votre événement de calendrier : </value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>Le fichier CSV n’a pas de contenu ou ne peut pas être lu. Ouvrez et vérifiez le fichier CSV, puis réessayez.</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>Une erreur s’est produite lors de l’analyse du fichier CSV</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>Accès refusé.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\nVous devez indiquer les auteurs.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>\nLe nom du {0} ne peut pas être vide.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>Erreur : le fichier CSV ne contient pas d’en-têtes</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>Erreur : Le fichier CSV contient une ou plusieurs entrées non valides. Exemple – Valeur :</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>Erreurs lors de l’enregistrement :\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>Leçons</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>Évaluations</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>Échec de l’opération d’importation. Si le fichier CSV est ouvert dans un autre programme, fermez le programme, puis réessayez. Si ce n’est pas le cas, contactez l’administrateur système avec le message d’erreur suivant :</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>Échec de l’opération. Réessayez ou contactez l’administrateur système.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>Importation réussie </value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value> des questions sur </value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>Vous devez vous connecter pour envoyer des réponses. Vérifiez que vous êtes connecté et que le délai d’attente n’est pas expiré.</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>A terminé le tutoriel</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>Erreur : Le fichier CSV contient un ou plusieurs adresses e-mail dans un format non valide. Exemple :</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>au numéro de ligne :</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>Échec de l’opération d’importation. Assurez-vous que le fichier CSV n’est ouvert dans aucun programme, puis réessayez. Si le problème persiste, essayez ultérieurement ou contactez l’administrateur système.</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>Format de l’adresse e-mail non valide. Vérifiez l’adresse e-mail :</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>Format de domaine de courrier non valide. Vérifiez le domaine de courrier : </value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>Cours, adresse E-mail, Nom, Leçons terminées, Évaluations terminées, Score,</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>Vous ne pouvez pas vous recommander vous-même. Entrez l’adresse e-mail de la personne que vous souhaitez recommandée ou laissez le champ vide.</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>Échec de l’inscription.</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>enfants</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>format d’entrée non valide</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>Paramètres de GetAllSelected non valides</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>Aucun certificat n’a été trouvé pour le Nom du sujet {0}</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>parents</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>produits</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>subjectName</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>subjectName ne peut pas être null ou vide.</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>Ajouter ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>Ajouté.</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>Impossible de charger l’image du {0}.\nVérifiez si le fichier est une image valide.\nÉchec de l’enregistrement. Réessayez.</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>Description de ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>Nom du ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>Valeur par défaut : base</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>Entrez le nom complet du cours</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>Entrer la description {0}</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu effectuer l’ajout, car nous avons rencontré une erreur.</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu charger les éléments, car nous avons rencontré une erreur.</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>URL de l’icône</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>Entrez un nom.</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>Sélectionnez, puis chargez une icône depuis votre ordinateur.</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>Date de fin</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>Entrez vos commentaires ici...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>Entrez la question ici</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>Page suivante</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>Page précédente</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>Afficher uniquement mes questions</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>Date de début</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>Score total</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>Tapez votre commentaire ou votre question ici...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>Veuillez contacter l’administrateur système ou le support technique.</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>Désolé... Nous avons rencontré une erreur inattendue.</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>Nom du module</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>État/score</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>Problème</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>J'aime</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>Requête</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>Suggestion</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>Terminé</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Verrouillé</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Priorité</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>Obligatoire</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>Recommandé</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Facultatif</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>Accès à l’apprentissage limité au cours.</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Verrouillé</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>Déverrouillé</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>Nom de la leçon</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>Leçons</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>Nom de l’évaluation</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>Scores</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>Vous devez vous connecter pour accéder à cette page. Veuillez vous connecter d’abord.</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Envoyer</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Étiquettes</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>Accès refusé</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>Vous n’êtes pas inscrit à ce {0} pour le moment.</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>pour obtenir des crédits universitaires.</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>Vous n’êtes pas autorisé à afficher cet élément. Si cela est inattendu, contactez l’administrateur système.</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>Vous n’avez pas l’autorisation nécessaire pour accéder à la gestion d’une université.</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>Vous n’êtes pas connecté. Connectez-vous pour gagner des points et suivre vos progrès.</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>Vous n'êtes pas connecté ou la session a expiré. Connectez-vous et réessayez.</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>Impossible de mettre à jour l'image de la carte d'identité ! Fournissez des images valides (jpg, jpeg, tiff, png, gif) pour votre carte d'identité.</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>L’image dépasse la taille autorisée. Chargez des images ne dépassant pas 500 ko.</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>La leçon a été enregistrée. Publiez la {0} pour que les modifications soient prises en compte.</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>Impossible de mettre à jour le profil ! Fournissez des entrées valides pour tous les champs.</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>Impossible de mettre à jour le profil. Fournissez des images valides (jpg, jpeg, tiff, png, gif) pour vos photos de profil.</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>Profil mis à jour.</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>Vous n’êtes pas connecté. Connectez-vous pour vous inscrire à {0} et suivre vos progrès.</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>Connectez-vous pour voir le contenu de la leçon.</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>Universités,Université,Sous-universités,Sous-université,Cours,Cours</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Oui</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>Erreur : Le fichier CSV contient un ou plusieurs numéros de téléphone dans un format non valide. Exemple :</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>ID ressource :</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>Cette opération peut prendre du temps. Revenez vérifier de temps en temps.</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>Chargement terminé. Validation du fichier en cours... Merci de patienter.</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Emplacement du fichier :</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>Vous avez ajouté une ou plusieurs questions à supprimer à une ou plusieurs évaluations existantes. Veuillez vérifiée que vous n’avez ajouté aucune des questions à une évaluation avant de tenter de les supprimer.</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>La suppression des questions sélectionnées a abouti.</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>Supprimer les questions</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>Au moins une option de réponse par question est attendue : </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>Cette extension de fichier n’est pas prise en charge.</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>L'extension de fichier n'est pas prise en charge. Nous prenons actuellement en charge le chargement des extensions de fichier suivantes sous forme de vignettes : jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>Le dernier contenu chargé pour cette leçon a provoqué une erreur. Réessayez de charger le contenu.</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>contenu0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value> avant la publication.</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>Certaines évaluations ne comportent aucune question. Ajoutez des questions à la ou aux évaluations : </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>Certaines leçons n’ont pas de contenu. Ajoutez du contenu à la ou aux leçons : </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>Vous ne pouvez pas publier {0} sans contenu. Ajoutez une leçon avant de procéder à la publication.</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>Certaines leçons n’ont pas de contenu ou d’évaluations. Ajoutez du contenu à la ou aux leçons : </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>  et à la ou aux évaluations :  </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>Vous ne pouvez pas publier un ${0} sans contenu. Ajoutez une leçon ou une évaluation avant de procéder à la publication.</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>Nombre de tentatives</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>Pourcentage moyen de l’évaluation</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>Fin du ${0}</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>Nom de la leçon</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>Achèvements des leçons</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>Difficulté de l’évaluation</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>Nom de l'évaluation</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>Nombre de questions</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>Adresse e-mail de l’étudiant</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>Ajouter une leçon</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>Sélectionnez le type d’inscription de l’étudiant.</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>Inscription de l’étudiant</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>Nom ${0}</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>Nom du ${0}</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>Nombre d’apprenants</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>Nombre de &lt;span class='text-capitalize'&gt;{0}&lt;/span&gt;</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>Nombre d’étudiants</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>ID de l’étudiant</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>Nombre de leçons</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>Nom de module</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>Nombre d’évaluations</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>Est terminée</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>A reçu une réponse correcte</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>Texte de la question</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>Pondération des questions</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>Désolés... Votre locataire n’existe pas.</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>Désolé... La configuration du locataire dans la base de données est incorrecte.</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu charger les configurations de l’interface utilisateur du locataire admis. Veuillez vérifier que le locataire est admis.</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Votre publication est envoyée. Notez qu'une publication peut être supprimée par un administrateur si elle ne répond pas aux critères de publication ou si elle n'est pas pertinente pour le contenu.</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Entrez un commentaire avant de cliquer sur Envoyer.</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Entrée non valide !</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>La taille de l'image de profil ne doit pas dépasser {0} Mo.</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>Numéro de téléphone</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>Adresse e-mail</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>Informations d’identification</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>Indiquez un {0} valide.</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>L’utilisateur n’a pas pu être ajouté au cours.</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value> pour télécharger un exemple de fichier CSV.</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>Indiquez un prénom valide.</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>Indiquez un nom de famille valide.</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>L’utilisateur a été ajouté.</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>Pourcentage moyen de l’évaluation</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>SCORE MOYEN D’ÉVALUATION</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>Modules inscrits</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>Inscrit pour</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>% de progression dans le cours</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>MODULES TERMINÉS</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>MODULES INSCRITS</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>Évaluations terminées</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>Entrez une URL web sécurisée (https) valide.</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>La sélection d’une URL provoquera une altération de l’expérience. Vous n’obtiendrez pas toutes les fonctionnalités disponibles pour une vidéo ou un document chargé. Voulez-vous vraiment continuer ?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>Nouveau ${0}</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Créer</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>Une erreur s’est produite lors du chargement des catégories.</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Nouveau ${0}</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>Gérer les administrateurs</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>Modifier les informations concernant ${0}</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>Supprimer ${0}</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Gérer les utilisateurs</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>Modifier les informations concernant ${0}</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>Supprimer ${0}</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Mettre à jour</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>Miniature ${0}</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>Miniature du ${0}</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>Ajouter un cours</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>Plus</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>Impossible de charger l’image du cours.\nVérifiez si le fichier est une image valide.\nÉchec de l’enregistrement. Réessayez.</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>Impossible de mettre à jour cet élément.</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>Impossible de supprimer cet élément.</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>Entrez un nom pour ${0}.</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>Entrez un nom pour ${0}.</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>Veuillez entrer un nom de leçon.</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>glisser-déplacer un fichier</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Charger</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>Coller un lien</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Chargement du fichier en cours... Merci de patienter.</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>Traitement...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>Supprimer la leçon</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>Modifier la leçon</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>Mettre à jour à jour la leçon</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>Modifier l’évaluation</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>Supprimer l’évaluation</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Leçons</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>Évaluations</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>Modifier la note</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>Remplacer</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>Nouvelle leçon</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>Nouvelle évaluation</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>Ajouter manuellement une évaluation</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>% terminé(s)</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer cet élément ?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>Impossible de charger le fichier. Réessayez ultérieurement.</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>Aucune page index.html ou home.html n’a été trouvée dans le répertoire racine du fichier zip.</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publier</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>Veuillez entrer le texte de la question.</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>Veuillez entrer le texte ${0}.</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>Veuillez créer au moins une option de réponse.</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>Veuillez marquer une option comme étant la bonne réponse.</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu enregistrer la question, car nous avons rencontré une erreur. Veuillez réessayer.</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>Veuillez ajouter des questions à l’évaluation avant de l’enregistrer.</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu enregistrer les informations de l’évaluation, car nous avons rencontré une erreur. Veuillez réessayer.</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>Veuillez charger un fichier avec l’extension .csv.</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu importer le fichier CSV, car nous avons rencontré une erreur. Veuillez vérifier que la taille du fichier CSV chargé ne dépasse pas 50 Mo</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> Veuillez cliquer sur OK pour actualiser la page, puis afficher toutes les questions.</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>Évaluation enregistrée.</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>Titre de la question</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>Ajouter une option</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>Ajouter une question</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>Chargement en bloc de questions</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>Veuillez entrer le titre de l’évaluation.</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>Titre de l’évaluation non classée</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>Importer au format CSV</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>Enregistrer l’évaluation</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>Évaluation des mises à jour</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>Charger un fichier CSV avec votre liste de questions à ajouter à cette évaluation</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>Terminé</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>Option</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>Ajouter un administrateur</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>Ajouter un utilisateur</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>Ajouter un utilisateur unique</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>Ajouter un utilisateur (CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Administrateur</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Cliquer</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>Glisser-déplacer ou charger un fichier CSV</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>Les utilisateurs ont été ajoutés ! La mise à jour des groupes intelligents est en cours et se terminera dans un moment.</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>CourseUser</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>GroupUser</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Nom de groupe</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>Tous les utilisateurs</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>Date ajoutée</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Terminé</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Entrez le prénom</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Entrez le nom de famille.</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>Entrez une adresse de messagerie valide.</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>Entrez une adresse e-mail ou un numéro de téléphone valide.</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>Entrez un numéro de téléphone valide</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Prénom</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>ici</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>Charger des utilisateurs en block</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Nom de famille</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>Gérer l’utilisateur</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer l’inscription de cet utilisateur pour ce cours ?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>Erreur lors de l’importation du fichier CSV : Vérifiez que la taille du fichier CSV chargé ne dépasse pas 50 Mo</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Utilisateurs</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>Personnaliser la marque</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>Appliquer les modifications</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>Logo</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>Le logo sera appliqué sur le web et sur les applications mobiles</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>Le logo sera appliqué à l’écran de démarrage de l’application mobile et à l’icône de la barre d’état.</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>Image de bannière de site web</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>La bannière sera appliquée sur le web. Évitez de mettre du texte sur la bannière.</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>Texte d’accueil</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>Le texte sera appliqué sur le web.</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 caractères</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>Message du pied de page</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer ce ${0} ?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer ce ${0} ?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer cet administrateur ?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>Active un certificat pour les apprenants à la fin de ce cours</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>Activer le certificat</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>La hauteur du logo ne doit pas être dépasser ${0} px</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>La hauteur de la bannière ne doit pas être dépasser ${0} px</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>Titre de l’application</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>Titre du pied de page</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer ce groupe ?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Groupe</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>Le nom de ${0} n’est pas valide </value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>Paramètres mis à jour.</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>L’importation des questions a abouti.</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la mise à jour des modifications des paramètres.</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>Une erreur s’est produite lors du chargement des paramètres.</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer l’administrateur de ce groupe ?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer l’utilisateur de ce groupe ?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer cet utilisateur ?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment ajouter les cours sélectionnés au groupe ?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Leçon</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Évaluation</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Publié</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>L’affectation du cours a abouti. L’affectation de contenu aux utilisateurs peut prendre quelques minutes.</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>% du ${0} terminé</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>Inscription au ${0}</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>Leçons terminées</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>Évaluations terminées</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>NON APPLICABLE</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>AUCUNE TENTATIVE EFFECTUÉE</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0} où l’utilisateur est administrateur</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>État du cours, Nom {0}, Pourcentage d’achèvement {1}, Pourcentage de score moyen de l’évaluation, Inscrit le, Terminé le, Nombre d’évaluations effectuées, Priorité</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>Nom {0}, nom de la leçon, terminé, terminé le</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>Nom {0}, nom de l’évaluation, question, la réponse est correcte</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>Nom {0}, nom de l’évaluation, score d’évaluation, terminé, terminé le</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Inconnu</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>Type d’action, Texte d’action, Texte de contexte, Accès refusé, Texte d’erreur, Date</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>Nom du groupe, description</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>Groupes créés par l’administrateur</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>Nom de la leçon, description</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>Leçons créées par l’administrateur</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>Question, Réponse, Options de réponse, Pondération</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>Questions créées par l’administrateur</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>Nom de l’évaluation, description, nombre total de questions, score total</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>Évaluations créées par l’administrateur</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>Nom du groupe, Nombre d’utilisateurs</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>Utilisateurs ajoutés au groupe par l’administrateur</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>Tout le temps</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>ANALYSE {0}</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>PAR ACHÈVEMENTS</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>PAR INSCRIPTIONS</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>{0} SANS INSCRIPTION</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>Achèvements dans</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>Fins du ${0}</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>Inscriptions aux ${0}</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>Inscriptions au ${0} dans</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} JAMAIS TERMINÉS</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0} AVEC</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>Inscriptions dans</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>Inscriptions de l’étudiant</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>Niveau de performance de l’étudiant</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>LES ÉTUDIANTS ONT TERMINÉ 0 % DU COURS</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>AUCUN ACHÈVEMENT</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>AUCUNE INSCRIPTION</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Présentation</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>ÉVALUATIONS JAMAIS TENTÉES</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>Ce mois</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>Cette semaine</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>TOP ${0}</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>Achèvements sur ${0}</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>Inscriptions aux ${0} dans ${1}</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>Inscriptions sur ${0}</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>Nombre d’inscriptions et d’achèvements pour ${0}</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>L’élément n’existe pas.</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Modifier ${0}</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>Modifier {0}</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>Nombre total de fois où le {0} a été terminé dans cette {1}</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>Nombre total d’étudiants uniques inscrits dans tous les ${0}</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>Nombre total de fois où les ${0} ont été terminés dans cette ${1} &lt;div class='tooltip-subtext'&gt;&lt;span&gt;calculé comme suit :&lt;/span&gt;&lt;span&gt;Les étudiants ont terminé ${2} 1+&lt;/span&gt;&lt;span&gt;Les étudiants ont terminé ${3} 2...&lt;/span&gt;&lt;span&gt;Les étudiants ont terminé ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>Nombre total de ${0} dans cette ${1}</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>Nombre total d’étudiants dans cette ${0}</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>Nombre total d’étudiants uniques inscrits dans cette ${0}</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>Score moyen pour toutes les évaluations effectuées par ce apprenant &lt;div class=tooltip-subtext&gt;&lt;span&gt;calculé comme suit : &lt;/span&gt;&lt;span&gt;somme des scores de toutes les évaluations terminées/nombre d’évaluations&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>Score moyen de tous les apprenants ayant terminé cette évaluation</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>Nombre total de fois où les {0} ont été terminés dans cette ${1}</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>Nombre total de fois où tous les ${0} ont été terminés dans cette ${1} &lt;div class='tooltip-subtext'&gt;&lt;span&gt;calculé comme suit :&lt;/span&gt;&lt;span&gt;Les étudiants ont terminé ${2} 1+&lt;/span&gt;&lt;span&gt;Les étudiants ont terminé ${3} 2...&lt;/span&gt;&lt;span&gt;Les étudiants ont terminé ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>Niveau de difficulté de l’évaluation basé sur les scores de l’étudiant &lt;div class=tooltip-subtext&gt;&lt;span&gt;calculé comme suit :&lt;/span&gt;&lt;span&gt;Facile : si le score moyen est supérieur à 66 %&lt;/span&gt;&lt;span&gt;Moyen : si le score moyen est compris entre 33 % et 66 %&lt;/span&gt;&lt;span&gt;Difficile : si le score moyen est inférieur à 33 %&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>Nombre total d’étudiants inscrits pour ce ${0}</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>Nombre total d’études de cette leçon entière</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>Nombre total de leçons terminées par cet apprenant</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>Progression de l’apprentissage dans ${0} &lt;div class=tooltip-subtext&gt;&lt;span&gt;calculée comme : &lt;/span&gt;&lt;span&gt; (nombre des leçons et d’évaluations terminées) nombre total de leçons et d’évaluations&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>Nombre total d’évaluations terminées par cet apprenant</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>Nombre total d’étudiants ayant terminé ${0}</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>Nombre total de leçons dans : ${0}</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>Nombre total de leçons inscrites pour ce {0}</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>Nombre total de tentatives dans cette évaluation</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>Nombre total de questions dans cette évaluation</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>Nombre d’évaluations dans : ${0}</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>Nombre total d’étudiants uniques inscrits dans cette ${0}</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>Nombre total de {0} auquel un étudiant est inscrit dans cette {1}</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>Nombre total de {0} terminées par l’étudiant dans ce {1}</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>Nombre total d’étudiants ayant terminé ce ${0}</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Administrateurs</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>Télécharger les utilisateurs</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>Aucun utilisateur de cours disponible</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>Supprimer l’administrateur</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>Supprimer un utilisateur</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>Modifier l’icône de ${0}</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>Modifier les informations de ${0}</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Erreur</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Afficher en tant qu’apprenant</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>Image du cours correctement mise à jour</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>Champs de profil supplémentaires</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>Les utilisateurs doivent entrer leur prénom, leur nom et leur photo de profil lors de leur inscription. Vous pouvez ajouter jusqu’à 15 champs supplémentaires.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Nom de champ</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>La mise à jour des champs du profil a abouti !</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>Le nom de champ ne peut pas contenir les caractère suivants : point (.), virgules (,)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Entrez un nom de champ.</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>Tous les nouveaux utilisateurs devront fournir ces informations lors de leur inscription. La suppression ou la mise à jour des champs existants est une opération fastidieuse et les profils des utilisateurs existants seront également modifiés.</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>Créer vos propres champs utilisateur</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>Ajoutez jusqu’à 15 champs supplémentaires pour interroger vos utilisateurs.</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>Prêt pour la publication ?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>Tapez « Publier » pour nous indiquer que vous êtes sûr.</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>Tapez « Publier » pour appliquer ces modifications</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>Désolé... Aucun administrateur n’est disponible.</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>Désolé... Vous n’avez ajouté aucun administrateur de groupe à ce groupe.</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>Désolé... Vous n’avez ajouté aucun utilisateur à ce groupe. Ajoutez des utilisateurs à ce groupe pour envoyer des annonces, affectez ${0}, puis affichez l’analyse.</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>Sélectionnez le contenu du${0}</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>Analyse</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>jours</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>mois</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>semaines</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>années</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>Afficher l’analyse</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>Désolé... Nous n’avons rien trouvé ici.</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>Performances de &lt;i&gt;&lt;/i&gt; dans &lt;i&gt;{0}&lt;/i&gt; {1}</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>AverageAssessmentScore</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CertificatesReceived</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>CourseCompletionPercentage</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesRegistered</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>Supprimer un groupe</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>Modifier les informations concernant le groupe</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>Nom du portail</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>Il s’agit du nom qui apparaîtra à tous les endroits.</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>Ces conditions de confidentialité apparaîtront sur les systèmes de vos utilisateurs pour qu’ils utilisent la plateforme.</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>Accès utilisateur restreint</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>Si cette option est activée, seuls les utilisateurs que vous avez ajoutés seront autorisés à s’inscrire et à accéder à votre portail.</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>Accès restreint</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>Afficher les conditions de confidentialité</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>Personnalisation </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Certificats reçus</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>Inscriptions aux cours</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Général</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>Fin du cours</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>Score d’évaluation</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesCompleted</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>Tous les utilisateurs</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>Informations de contact</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>% de progression du ${0}</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>Télécharger la liste</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>Télécharger le bulletin scolaire</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>l’utilisateur n’est inscrit dans aucun ${0}.</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>Supprimer des utilisateurs</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>Mes groupes</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>La bulletin de notes de l’étudiant n’est pas disponible.</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>Annonces passées</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Envoyer</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>Envoyer une annonce</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>Désolé... Nous n’avons trouvé aucun utilisateur</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>Étiquettes suggérées</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>L’envoi de l’annonce a abouti.</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu envoyer l’annonce, car nous avons rencontré une erreur.</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>Une erreur s’est produite lors de la récupération des annonces.</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>La liste des expéditeurs et les champs de message ne doivent pas être vides.</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>Veuillez entrer un nom pour le portail.</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Utilisateur</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>Sélectionnez un fichier</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>Désolé... Aucune annonce n’est disponible</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>Impossible d’effectuer une publication quand une opération de chargement de vidéo est toujours en cours</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Afficher plus</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt;Score en pourcentage moyen de ${0} achèvement par apprenant&lt;/b&gt;&lt;span&gt;Calculé comme (nombre total de ${1} terminés/nombre total de ${2} inscrits)*100&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;Score moyen pour toutes les évaluations effectuées par le stagiaire. &lt;/b&gt;&lt;span&gt;Calculé comme (somme des scores dans toutes les évaluations terminées/nombre total d’évaluations terminées)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>Date de fin</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>Date de fin du cours.</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;Nombre de certificats reçus par le stagiaire&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt;Nombre total de {0} auxquelles un stagiaire s’est inscrit&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>Contenu</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>Ajouter un message à envoyer aux participants du groupe</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>Le message suivant sera envoyé à </value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Vous avez été ajouté au nouveau cours </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Vous avez été ajouté par l'administrateur au cours </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>Une erreur s’est produite lors de l’encodage de la vidéo. Vérifiez votre AuthClientId et/ou votre courseId</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>groupe</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>Une erreur s’est produite lors de l’enregistrement des informations concernant ${0}.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Indisponible</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>Supprimer l’administrateur</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>Administrateur de l’organisation</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer le privilège Administrateur de l’Organisation de cet utilisateur administrateur :</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>La taille maximale autorisée pour le téléchargement est de 100 Mo pour Word et PowerPoint et de 5 Mo pour les fichiers Excel. Si vous voulez charger un fichier plus volumineux, convertissez-le au format PDF.</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>Ajouter des étiquettes</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>Télécharger la liste</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>Veuillez entrer une valeur supérieure à 0.</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>Nombre maximum de tentatives autorisées</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>Une erreur s’est produite lors du chargement de l’analyse.</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>Une erreur s’est produite lors du chargement de l’étudiant.</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>L’entrée de recherche des utilisateurs doit comporter au minimum 3 caractères.</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>Taille recommandée : 960 x 540 px</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>Taille recommandée : 320 x 180 px</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Recherche</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>Taille recommandée : 150 x 60 px</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>La couleur sera appliquée à la barre supérieure pour l’étudiant.</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>Activer l’apprentissage pour ce groupe pour afficher les utilisateurs, puis attribuer du contenu à ce groupe</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>Démarrage de la formation</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Succès</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>Échec</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>Toute chaîne autre que null</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>Administrateurs de l’organisation</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>Entrez un numéro de téléphone</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Zoom avant</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Zoom arrière</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>La validation a abouti. La mise à jour du contenu peut prendre quelques minutes.</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>Les règles ont été mises à jour pour le groupe. Ajout d’utilisateurs.</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Parcourir</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>Réessayer</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>Veuillez charger un fichier avec l’extension ${0}.</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>Déplacez un fichier ${0} par glisser-déposer ou cliquez sur Parcourir</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu charger le fichier</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>Charger un fichier ${0} contenant votre ${1}</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>Chargement en bloc de ${0}</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>pour télécharger un exemple de ${0}</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>Chargement en bloc de cours</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>Chargement en bloc de leçons</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>bouton</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>Image du logo</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>sortie</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>Titre de bannière</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>Autres couleurs</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>Titre du pied de page</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>Texte de pied de page</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>Bouton bascule Liste verte</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>Conditions de confidentialité</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>Bouton bascule Conditions de confidentialité</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>Description du cours</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modules</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>Évaluation de la leçon</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>Ajouter une règle</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>Bouton basculer Réduire</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>En-tête du panneau</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>Affecter du contenu dans le groupe</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>Ouvrir un nouvel utilisateur</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>Ouvrir Chargement en bloc d’utilisateurs</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Retour</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Ignorer</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>Synchroniser les utilisateurs</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>Case à cocher</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>Ajouter une évaluation classée</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>Ajouter une évaluation non classée</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>Nouvelle évaluation</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>COURS TERMINÉS</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>Cours inscrits</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>Nom du cours</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>Le code du pays est manquant ou incorrect.</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Erreur lors de la lecture ou de l’analyse des données. Vérifiez que le format des données est correct.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Erreur de validation des données dans les lignes</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Un ou plusieurs en-têtes sont incorrects ou manquants.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>est manquant pour un ou plusieurs utilisateurs. Échec de l'importation.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>La valeur de</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>Désolé... Vous n’avez pas spécifié les en-obligatoire pour le fournisseur d’identité.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>Désolé... Nous avons rencontré une erreur : un ou plusieurs en-têtes du fichier CSV sont manquants ou incorrects.</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>Informations d’identification</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>Icône Remplacer le cours</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>Logo de votre programme de formation</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Nouveauté</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>Charger le fichier de miniatures du cours</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>Cette liste est limitée à 1000 apprenants. Pour afficher tous les apprenant, téléchargez la liste.</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>Importer des données utilisateur</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>Exporter les données utilisateur</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>Restreindre l’ordre des leçons</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>Paramètres du cours</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>Les étudiants peuvent suivre les ${0} uniquement dans l’ordre. Sauter des ${0} est interdit.</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>Ajouter un sous-titre</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>Sous-titres</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>Nous avons ajouté le suivi de texte ${0} avec succès.</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>Nous avons supprimé le suivi de texte ${0} avec succès.</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>À l’instant</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>Dernière mise à jour</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>La largeur du logo ne doit pas être dépasser ${0} px</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>Nom de l’étudiant</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>Veuillez réessayer plus tard.</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>Désolé... La quantité de données est insuffisante pour afficher ce rapport.</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>Nombre de cours</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>Nombre total d’étudiants inscrits pour ce cours</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>Graphique en courbes affichant le nombre d’inscriptions et d’achèvement du cours de {0} à {1}</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>Graphique en courbes affichant le nombre d’inscriptions de {0} à {1}</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} apprenants ont terminé le cours {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>{0} apprenants inscrits pour le cours {1}</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>La taille maximale autorisée pour les images des questions est de 1 Mo.</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>L’extension de fichier n’est pas prise en charge. Nous prenons actuellement en charge le chargement des extensions de fichier suivantes pour les images des questions : jpeg, jpg, png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>L’apprenant peut sélectionner une ou plusieurs des options ajoutées</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>Les apprenants ne peuvent sélectionner qu’une seule des options ajoutées</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>Champ de texte</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>Veuillez entrez le texte ${0} ou ajouter une image.</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>L’image est trop grande. La taille ne doit pas dépasser</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>Ajouter une image</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>Insérer une image pour ${0}</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>Supprimer l’image de ${0}</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>Remplacer l’image ${0}</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>Ce type de fichier n’est pas pris en charge. Chargez un fichier image valide.</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>Toutes les langues</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>Langues</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>Vos utilisateurs peuvent choisir d’afficher l’interface de la plateforme dans l’une des langues sélectionnées.</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>Langues sélectionnées</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(Par défaut)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>Anglais (par défaut)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>Supprimer du groupe</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer définitivement l’utilisateur sélectionné de ce groupe ?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>Le modèle s’appliquera à tous les nouveaux certificats d’apprentissage</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>Modèles de certificats</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>Télécharger le modèle PowerPoint</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>Téléchargez le modèle PowerPoint à personnaliser. Quand vous êtes prêt, enregistrez-le au format PDF et chargez-le.</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>Glissez-déplacez le modèle PDF personnalisé ou cliquez sur le bouton remplacer pour charger le modèle.</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>Charger le modèle PDF personnalisé</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>La taille du modèle dépasse 1 Mo.</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>Type de document non valide.</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu générer le certificat d’aperçu, car nous avons rencontré une erreur.</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>Supprimer le modèle chargé</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>Modal d’aperçu du certificat</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>Choisissez au moins une langue</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>Sélectionnez au moins une langue.</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>Marquer comme modifiable</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>Les utilisateurs ne verront pas ce champ</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>Masquer le champ</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>Marquer comme obligatoire</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>Désolé... Les utilisateurs ne seront pas en mesure de modifier ce champ</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>Marquer comme non modifiable</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>Marquer comme facultatif</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>Afficher le champ</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>Masqué</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>Obligatoire</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>Non modifiable</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>TotalCourseItems</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>CourseItemsCompleted</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>Valeurs de champ</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>Langue du contenu non valide.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>ID du cours parent non valide.</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>Image du champ</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>Désolé... Il n’y a plus de valeurs pour ce champ</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>Ajouter du texte</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>Message d’erreur</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>Accès limité à l’attribution des cours</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>Si cette option est activée, seuls les cours que vous marquez comme pertinents seront activés pour être attribués à un groupe d’utilisateurs.</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>Bouton bascule RestrictedGroup</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>Le modèle de certificat n’existe pas.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>Les cours inscrits automatiquement ne dispose pas de traduction linguistique.</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>Sélectionner une langue</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>Entrez un nom de certificat</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>Remplacer le modèle de certificat</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>Prêt à enregistrer ?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>Glisser-déplacer un fichier</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer ?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>Ce modèle, s’il est déjà utilisé, sera remplacé par le modèle par défaut du système. Le modèle supprimé ne sera PAS accessible ultérieurement dans le portail de gestion.</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>Tous les cours proposeront une option permettant d’utiliser ce fichier PDF comme modèle de certificat. Les modifications apportées au modèle par la suite ne s’appliqueront pas sur les certificats déjà émis.</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>Entrez un nom unique pour le modèle.</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>Modèle de certificat créé.</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>Modèle de certificat supprimé</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>Modèle de certificat mis à jour</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>Cliquez sur « Nouveau modèle » pour ajouter des modèles de certificat personnalisés.</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>Ajouter des catégories</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>Cours</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>Supprimer le Parcours d’apprentissage</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer ce Parcours d’apprentissage ?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>Modifier le Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>Erreur lors de l’ajout du Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>Ce cours fait partie d’un Parcours d’apprentissage attribué</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>Erreur lors de la récupération des Parcours d’apprentissage pour le groupe</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>Erreur lors de la recherche de l’utilisateur pour ce Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>Erreur lors du chargement des Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>Entrez le nom du Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>Erreur lors de la récupération des cours pour ce Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>Erreur lors de la récupération des administrateurs du Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>Erreur lors de la récupération des cours ajoutés à ce Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>Erreur lors de la récupération de la liste des Utilisateurs pour le Parcours d’apprentissage</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>Erreur lors de la mise à jour du Parcours d’apprentissage</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>Parcours d’apprentissage</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>Sélectionner les cours à ajouter à ce parcours d’apprentissage</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>Commencer à ajouter des cours au parcours d'apprentissage</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>Nouveau parcours d’apprentissage</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>Désolé... Vous n’avez affecté aucun cours à ce groupe.</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>Créez un nouveau chemin d’apprentissage, puis commencez à y ajouter des cours.</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>Aucun cours à afficher</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>Désolé... Vous n’avez attribué aucun chemin d’apprentissage à ce groupe.</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>Désolé... Aucun utilisateur ne s’est inscrit pour ce parcours d’apprentissage</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>Nous avons supprimé l’administrateur du parcours d’apprentissage avec succès</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>L’affectation du chemin d’apprentissage a abouti. L’affectation de contenu aux utilisateurs peut prendre quelques minutes.</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>Certaines modifications ne sont pas enregistrées. Enregistrez-les avant de passer à l’onglet Attribution du parcours d’apprentissage.</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>Certaines modifications ne sont pas enregistrées. Enregistrez-les avant de passer à l’onglet Attribution des cours.</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>Catégories</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>Utilisez l’option ci-dessous pour créer une Catégorie</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>Utilisez l’option ci-dessous pour créer un Parcours d’apprentissage</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>Vous avez mis à jour le parcours d’apprentissage avec succès !</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>Actions pour l’organisation</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>Actions pour l’administrateur de l’organisation</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>Ajouter une organisation</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>Supprimer l’organisation</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>Supprimer l’Administrateur de l’organisation</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>Organisation</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>Administrateurs de l’organisation</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>Description de l’organisation</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>Sélectionnez des organisations pour l’administrateur.</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>Nom de l’organisation</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>Définir l’organisation à lier aux administrateurs</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>Organisations</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>Modifier l’organisation</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>Modifier l’Administrateur de l’organisation</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>Aucun administrateur d’organisation à afficher</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>Cliquez sur « Ajouter un administrateur » pour créer un administrateur pour l’organisation</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>Commencez par créer une organisation, puis assignez-la à un administrateur</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>Gérer les organisations</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>Nouvelle organisation</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>L’ajout de l’administrateur de l’organisation a abouti.</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>L’ajout de l’organisation a abouti.</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>Administrateur de l’organisation supprimé.</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>Organisation supprimée.</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>Administrateur de l’organisation mis à jour.</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>Organisation mise à jour.</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>Administrateurs généraux</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>Sélectionner l’organisation</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>Si vous supprimez cette organisation, toutes ses entités associées à l’organisation par défaut seront accessibles aux administrateurs généraux et aux administrateurs de contenu et des utilisateurs respectifs.</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>Administrateur général</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>Les formats pris en charge sont les suivants : vidéo, audio, pdf, doc, ppt, xls, epub et html.</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>Sélectionner une option</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Modifier le profil</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>La modification du profil pour cet utilisateur sera effectuée sur toute la plateforme sur les portails d’apprentissage et de gestion.</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>Profil enregistré avec succès</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>Champ obligatoire</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>Prêt à enregistrer ?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>Ajouter un utilisateur</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Autoriser</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>Attribuer du contenu</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>Inscriptions automatiques</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>Nous ajoutons automatiquement les utilisateurs à ce groupe quand</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>Pourcentage moyen d’achèvement des cours</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>Chargement en bloc d’utilisateurs</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>Choisir une langue</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>Modifier le cours</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>Activer les cours</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Activé</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>Évaluation classée</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>Image du type de fichier</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>Erreur lors de l’obtention des règles de groupe</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>est</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>Description du Parcours d’apprentissage</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>Nom du Parcours d’apprentissage</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>Paramètres du parcours d’apprentissage</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>Nouveau cours</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>Pourcentage de réussite</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>Performances de ${0} dans ${1}</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>Évaluation non classée</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Inscrit</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>Restreindre l’ordre</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>Règles appliquées</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>Sélectionnez le contenu à attribuer à ce groupe.</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>Sélectionnez les cours pertinents pour ce groupe.</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>Sélectionner</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>Sélectionner un fichier de sous-titres</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>Mélanger les questions</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>Vous ne voyez pas une équipe dont vous êtes propriétaire ?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>Non inscrit</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>Aligner au centre</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>Aligner à gauche</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>Aligner à droite</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>Aperçu du certificat</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Confirmer</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>Boîte de dialogue de confirmation</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Contactez-nous</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>L’extension du fichier chargé n’est pas prise en charge.</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}Clic pour suivre le lien\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>Aide</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>Insérer un lien</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>Insérer un lien</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>Nouveau modèle</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>Rechercher des catégories ou des cours</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>Support</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>À</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Tous les cours</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>précédent</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>Image de bannière</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Désolé... Nous n’avons pas pu charger l’image de la page</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Image du cours</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>Télécharger le contenu de la catégorie</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>Télécharger le contenu du cours</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Développer</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>Type de fichier</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>Image du champ de profil à choix multiples masquée</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>Image du champ de profil à choix unique masquée</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>Image du champ de profil de texte masquée</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>Image pour ${0}</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>Miniature du parcours d’apprentissage</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>Image de champ de profil à choix multiples obligatoire</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>Image de champ de profil à choix unique obligatoire</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>Image de champ de profil de texte obligatoire</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>Marquer comme valeur par défaut</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>Image de champ de profil à choix multiples</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>Choix multiple</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Aucun contenu</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>Aucun cours</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>Image de champ de profil à choix multiples non modifiable</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>Image de champ de profil à choix unique non modifiable</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>Image de champ de profil de texte non modifiable</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>Image de superposition</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>Lire-URL</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>Miniature d’évaluation non classée</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>Image du champ de profil à choix unique</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>Couleur de la marque</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>Un seul choix</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>URL de la miniature</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>Image de champ de profil de texte</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>Ko</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>Image chargée</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>La taille de l’image de la bannière ne doit pas dépasser ${0} Mo.</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>La taille de l’image du logo ne doit pas dépasser ${0} Mo.</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>Demande de suppression envoyée avec succès. Suppression des utilisateurs du groupe. Cette opération peut prendre quelques secondes.</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>Description du cours</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>Nom du cours</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>Désolé... Vous n’avez créé aucune catégorie</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>Désolé... Vous n’avez créé aucun parcours d’apprentissage créé</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>Entrez l’URL du formulaire</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>Active un lien permettant aux étudiants de donner leur avis sur ce cours.</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>Activer le formulaire Contactez-nous</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>Pour prérempli le formulaire avec les valeurs, veuillez suivre la structure d’URL de </value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>cet article.</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Faire glisser pour ajuster la photo dans le cadre</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>Ajouter un cours dans une autre langue</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>Langue du cours</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>Ajouter une traduction du cours</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>Sélectionner la langue du cours</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Nous sommes désolés, un problème s'est produit.</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Essayez d'actualiser la page ou réessayez un peu plus tard.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer la traduction de ce cours ?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>Supprimer la traduction du cours</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>Toutes les traductions de ce cours seront supprimées si vous le supprimez. Voulez-vous vraiment continuer ?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>L’affectation du cours a abouti.</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>L’affectation du parcours d’apprentissage a abouti.</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>Utilisateur supprimé.</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>Personnaliser le texte du certificat</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>Modifiez les champs du fichier HTML pour personnaliser le certificat en fonction de votre exigence.</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>Voir les instructions à personnaliser</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>Titre de l’évaluation classée</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>Entrez le titre de l’évaluation classée</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>Cours supprimé.</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>Demande de suppression envoyée. Cette opération peut prendre quelques minutes.</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>Nous avons rencontré un problème.</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>Terminé le</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Chargement...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>Désolé... Nous ne pouvons pas marquer un cours traduit en d’autres langues comme inscrit automatiquement.</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>Des traductions de cours existent déjà dans toutes les langues activées.</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>Désolé... Nous ne prenons pas en charge les traductions en langues étrangères pour les cours à inscription automatique.</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>Vous devez activer au moins deux langues pour ajouter des traductions de cours.</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>Vous n’avez accès à aucune catégorie pour le moment. Contactez votre administrateur général pour obtenir l’accès.</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>Vous devez sélectionner au moins un règle.</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Cette opération modifie l’affectation des cours pour tous les utilisateurs du groupe. Voulez-vous vraiment continuer ?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Cette opération modifie l’affectation du Parcours d’apprentissage pour tous les utilisateurs du groupe. Voulez-vous vraiment continuer ?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>Cette opération modifie l’affectation des utilisateurs du groupe. Voulez-vous vraiment continuer ?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>ID de conférence : {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>Échec de la copie</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>Réunion créée</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>En savoir plus sur Teams</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>Participer à une réunion Microsoft Teams</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>Créer un lien de réunion</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>Fermer le sélecteur de dates</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>Aller à aujourd’hui</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>Aller au mois suivant</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>Aller à l’année suivante</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>Aller au mois précédent</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>Aller à l’année précédente</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>Graphique d’erreur</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>Retour</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>Oups ! Votre réunion n’a pas été créée correctement.</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>Veuillez réessayer. Si le problème persiste, contactez votre administrateur informatique pour vous assurer que vous disposez des autorisations appropriées.</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>Réessayer</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>Se déconnecter</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>Logo du lanceur</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>Créer</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{days} j</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{hours} h</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{minutes} m</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>Nouvelle réunion</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>Objet non valide</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>Ajouter un titre</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>Créez des réunions Teams pour votre cours.</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>Démarrez sur Teams en créant une réunion que vous pouvez partager avec des personnes de votre cours.</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>Se connecter</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>Bienvenue dans les réunions Microsoft Teams</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>Logo de connexion</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>Rassemblez les enseignants et les étudiants avec des réunions en ligne dans Teams.</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>Connectez-vous à Microsoft Teams à l’aide de votre compte scolaire pour commencer.</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>Ajouter les participants obligatoires</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>Mettre à jour</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>Modifier la réunion</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>Aucun utilisateur sélectionné</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>Sélectionner les utilisateurs à ajouter à la réunion</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>Le lien a été copié</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>Une fenêtre contextuelle peut apparaître à des fins d’authentification</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>Ajouter à la liste des réunions</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>Copier le lien</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>Invite indiquant que la copie a réussi</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>Copier le lien pour le partager avec les utilisateurs et les apprenants</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>Image indiquant que la réunion a été créée</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>Titre</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>Créer une réunion</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>Groupes</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>Impossible de créer une réunion pour ${0} de plus de ${1} utilisateurs</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>Tous les utilisateurs de</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>Détails du type pour cette réunion</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>Entrez un nom de groupe valide.</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>Entrez un nom d'organisation valide.</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>Vous avez créé le parcours d’apprentissage avec succès !</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>Cours inscrits</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>Groupes inscrits</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>GROUPES INSCRITS</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>PARCOURS D’APPRENTISSAGE INSCRITS</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>Les groupes d’utilisateurs ne sont pas disponibles.</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>Les parcours d'apprentissage ne sont pas disponibles.</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>Afficher le profil</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>Détails du profil</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Afficher en tant qu’apprenant</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>La gestion des utilisateurs n'est pas prise en charge pour les cours à inscription automatique.</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>Cet utilisateur n'est inscrit dans aucun groupe.</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>Cet utilisateur n'est inscrit à aucun parcours d'apprentissage.</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>Ce cours n’est affecté à aucun groupe.</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>Ce chemin d’apprentissage n’est affecté à aucun groupe.</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>Ajouter un administrateur général</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>Ajouter un administrateur de groupe</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>Ajouter un administrateur d’organisation</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>Veuillez entrer un nom de contact valide.</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Catégories</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Cours</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>La catégorie a été créée avec succès !</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>La catégorie a été mise à jour !</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>Cours créé avec succès !</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>Le cours a été mis à jour !</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>Application mobile</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>La couleur est appliquée à l’écran de démarrage de l’application mobile.</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>Couleur d’arrière-plan de l’application</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>Nom de l’application mobile</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>Le texte sera appliqué à l’appareil mobile.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>Le texte s’affiche sur l’écran de démarrage de l’application mobile.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>Le texte s’affiche avec l’icône de la barre d’état de l’application mobile.</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>Nom court de l’application mobile</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>Logo de l’application (512 px par 512 px)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>Taille requise : 512 px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 caractères</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 caractères</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>Reportez-vous à ce document pour créer des fichiers AAB pour l’application mobile</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>Guide de création d’applications mobiles</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>Ajouter un cours</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>Ajouter ou importer un nouveau cours</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>Revenir à la Place de marché de contenu</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>Parcourir et charger un fichier zip</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>Chargement en bloc</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>Place de marché de contenu</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>Fournisseurs de contenu</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>Importer le cours</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>Qu'aimeriez-vous faire ?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>Charger du contenu à partir de votre ordinateur/lecteur ou importer du contenu à partir de la Place de marché</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>Place de marché</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>Explorer et importer du contenu à partir de Place de marché</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>Importer</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>Charger du contenu à partir de votre ordinateur ou disque hors connexion</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>Nouveau cours</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>Voir plus de détails</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>Impossible d’importer le cours. Veuillez recommencer ultérieurement.</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>Cours importé dans ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>Nombre d'utilisateurs</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>Nombre total d'utilisateurs</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>Nombre total d’utilisateurs sur la plateforme</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Revenir au cours</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Choisir une catégorie</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>Sélectionnez la catégorie pour importer le cours :</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>heures</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>heure</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>minutes</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>Afficher moins</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>En savoir plus</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>Afficher les détails du cours comme indiqué à l’apprenant</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>Afficher les réponses à l’élève</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>Ajouter une explication de réponse</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>Ajouter une explication</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>Il s’agit d’une question avec plusieurs réponses correctes</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>Rechercher des parcours d’apprentissage</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>Rechercher des groupes</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>Taper le nom de la catégorie</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>La modification de l’option entre les réponses unique/multiple efface la sélection de réponse actuelle. Voulez-vous vraiment continuer ?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>Ajouter dans une autre langue</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>Modifier les champs pour ajouter le champ ${0} dans plusieurs langues</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>Créer une expression régulière</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>Langue par défaut</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>Modifier les champs</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>Entrez un message d’erreur</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>Ce message s’affiche aux utilisateurs s’ils s’écartent des critères de validation.</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>Remplissez tous les champs</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>En-tête</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Langue</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>Actuellement localisé dans une seule langue.</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>Chiffres</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>Chiffres (0-9) uniquement</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>Expression régulière</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>Entrez une expression régulière qui décrit un modèle d’entrée</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>Définir les critères de validation</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>Définir les validations pour</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>Les critères de validation et le message d’erreur définis ici seront affichés aux utilisateurs lors de la mise à jour des valeurs des champs de profil.</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>Ceci s’affichera aux utilisateurs dans la zone d’entrée du champ de texte du panneau de profil</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>Message d’erreur</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>Ajouter dans d’autres langues</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Non</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>Traduction</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>Les modifications apportées à la règle de validation supprimeront toutes les valeurs d’apprenant existantes pour le champ de profil.</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>Enregistrer les modifications apportées à la validation</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>Veuillez marquer au moins une option comme réponse correcte.</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>Si</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>Rechercher une valeur de champ de profil valide</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>TenantId non valide</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>Valider TenantId</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>TenantId valide</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>Pour plus d’informations, visitez ${0}</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>Nom d’utilisateur/mot de passe non valide. Le nom d’utilisateur doit comporter au moins 2 caractères. Le mot de passe doit comporter au moins 6 caractères, une majuscule, une minuscule, un caractère alphanumérique et un caractère spécial.</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>La sélection de l’organisation comme « Commune » rendra le contenu disponible pour toutes les organisations</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>Mettre à jour le mot de passe</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>Vous ne pouvez pas lire le mot de passe antérieur/actuel. Tapez nouveau à mettre à jour.</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>Créer manuellement</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Entrer le mot de passe</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>Mot de passe de l’apprenant</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>Définir un mot de passe</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>Système généré</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>Mot de passe généré par le système</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Nom d'utilisateur</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>Entrez au moins trois caractères</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>Entrez le nom d’utilisation</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Le mot de passe doit comporter au moins quatre caractères</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>Options de réponse aléatoire</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>Titre</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>Type de question :</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>Sélectionner le type de question</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ – Réponses correctes uniques</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ – Plusieurs réponses correctes</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>Remplir les espaces vides</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>Vrai et faux</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>Champ vide n° ${0}</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>Vrai</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>Faux</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>Correspondance exacte</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>Contient</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>La ou les réponses correctes pour la question sont manquantes. Indiquez et réessayez.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>Indiquez au moins un champ vide et réessayez.</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>Utilisez l’icône bin pour supprimer le champ vide.</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>Contenu commun</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>Ajouter du contenu</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>Fichiers joints</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>Copiez et collez un lien pour le fichier.</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>Remplacer le fichier</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>Il s’agit d’un fichier SCORM.zip</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>Charger à partir de l'ordinateur</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>Le chargement de fichiers SCORM nécessite le format .zip.</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>Chargez un fichier à partir de formats pris en charge.</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>La réponse de l’apprenant est marquée comme correcte si elle correspond à l’une des valeurs fournies par l’administrateur. Plusieurs valeurs dans le texte de réponse peuvent être fournies sous la forme « Chat ; Le chat ; Chats », etc.</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>Pour ajouter un nouveau champ vide, ajoutez-le via le bouton « Ajouter un champ vide »</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>Utilisez le chargement en bloc pour ajouter d’autres options</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>Téléchargez le fichier CSV existant et chargez-le après la mise à jour des options. Le chargement d’un autre fichier CSV entraînera la perte des options existantes pour le champ de profil</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>Tapez le nom du cours</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>Aucune catégorie n’est disponible</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>Aucun cours n’est disponible</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>L’entrée de recherche doit comporter au minimum 3 caractères.</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>${0} utilisateur trouvé correspondant au terme de recherche</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>La réponse de l’apprenant est marquée comme correcte si elle correspond à l’une des valeurs fournies par l’administrateur. Plusieurs valeurs dans le texte de réponse peuvent être fournies sous la forme « Chat ; Le chat ; Chats », etc.</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>Cette option n’accepte qu’une seule valeur et l’évaluation des réponses respecte la casse.</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>Sélectionner le critère de correspondance</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>Ajouter à l’organisation</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>La modification de l’organisation entraînerait une modification des champs et peut entraîner une perte de données</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>L’utilisateur existe déjà dans une autre organisation. Voulez-vous mettre à jour l’organisation ?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>L’utilisateur ne fait pas partie de l’organisation</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>Inscrire l’utilisateur</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>Inscrire l’utilisateur</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>Modification de l’organisation</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>Organisation mise à jour</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>Procéder</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>L’utilisateur existe déjà dans la même organisation. Voulez-vous continuer ?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>Toute l’organisation</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>Inscription en bloc</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>Ajouter une dépendance</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>Impossible d’effectuer cette opération, car elle est associée à un autre champ</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Ce champ est associé au champ ${0}</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>Choisir une dépendance</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>La modification des associations aux champs existants entraînerait une perte de données. Voulez-vous continuer ?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>Ajouter dans une autre langue</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>Actuellement localisé dans la langue :</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>Supprimer cette langue</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>Modifier les langues</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>Sélectionner une nouvelle langue</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>Ajouter/modifier dans d’autres langues</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>Modifier les champs pour ajouter/taper un titre de champ dans plusieurs langues</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>Modifier les champs</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>Paramètres globaux</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>Chargez le fichier options(.csv) à l’aide du chargement en bloc.</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>Ce champ est associé à un autre champ</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>L’ajout d’un utilisateur existant faisant partie d’une autre organisation entraîne un changement d’organisation pour l’utilisateur. Voulez-vous continuer ?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>Paramètres de l'organisation</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>Vous ne pouvez pas vous supprimer en tant qu’administrateur</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>Paramètres du cours. Les élèves peuvent accéder à cette leçon hors connexion</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>Modifier les règles</value>
+  </data>
+</root>

@@ -1,0 +1,282 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "alertName": {
+            "type": "string",
+            "minLength": 1,
+            "metadata": {
+                "description": "Name of the alert."
+            }
+        },
+        "location": {
+            "type": "string",
+            "metadata": {
+                "description": "Resource location."
+            }
+        },
+        "alertDescription": {
+            "type": "string",
+            "defaultValue": "This is a metric alert",
+            "metadata": {
+                "description": "Description of alert"
+            }
+        },
+        "alertSeverity": {
+            "type": "int",
+            "defaultValue": 3,
+            "allowedValues": [
+                0,
+                1,
+                2,
+                3,
+                4
+            ],
+            "metadata": {
+                "description": "Severity of alert {0,1,2,3,4}."
+            }
+        },
+        "alertEnabled": {
+            "type": "bool",
+            "defaultValue": true,
+            "metadata": {
+                "description": "Specifies whether the alert is enabled."
+            }
+        },
+        "alertScopes": {
+            "type": "string",
+            "minLength": 1,
+            "metadata": {
+                "description": "Full Resource ID of the resource emitting the metric that will be used for the comparison. For example /subscriptions/00000000-0000-0000-0000-0000-00000000/resourceGroups/ResourceGroupName/providers/Microsoft.compute/virtualMachines/VM_xyz."
+            }
+        },
+        "alertEvaluationFrequency": {
+            "type": "string",
+            "defaultValue": "PT1M",
+            "allowedValues": [
+                "PT1M",
+                "PT5M",
+                "PT15M",
+                "PT30M",
+                "PT1H"
+            ],
+            "metadata": {
+                "description": "How often the metric alert is evaluated represented in ISO 8601 duration format."
+            }
+        },
+        "alertWindowSize": {
+            "type": "string",
+            "defaultValue": "PT5M",
+            "allowedValues": [
+                "PT1M",
+                "PT5M",
+                "PT15M",
+                "PT30M",
+                "PT1H",
+                "PT6H",
+                "PT12H",
+                "P1D"
+            ],
+            "metadata": {
+                "description": "Period of time used to monitor alert activity based on the threshold. Must be between one minute and one day. ISO 8601 duration format."
+            }
+        },
+        "criteriaOdataType": {
+            "type": "string",
+            "defaultValue": "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria",
+            "allowedValues": [
+                "Microsoft.Azure.Monitor.SingleResourceMultipleMetricCriteria",
+                "Microsoft.Azure.Monitor.MultipleResourceMultipleMetricCriteria",
+                "Microsoft.Azure.Monitor.WebtestLocationAvailabilityCriteria"
+            ],
+            "metadata": {
+                "description": "Name of the metric used in the comparison to activate the alert."
+            }
+        },
+        "criterionType1": {
+            "type": "string",
+            "defaultValue": "StaticThresholdCriterion",
+            "allowedValues": [
+                "StaticThresholdCriterion",
+                "DynamicThresholdCriterion"
+            ],
+            "metadata": {
+                "description": "Specifies the type of threshold criteria."
+            }
+        },
+        "criteriaMetricName1": {
+            "type": "string",
+            "minLength": 1,
+            "metadata": {
+                "description": "Name of the metric used in the comparison to activate the alert."
+            }
+        },
+        "criteriaMetricNamespace1": {
+            "type": "string",
+            "metadata": {
+                "description": "Namespace of the metric. Eg: Microsoft.Sql/servers/databases."
+            }
+        },
+        "criteriaName1": {
+            "type": "string",
+            "minLength": 1,
+            "defaultValue": "Metric1",
+            "metadata": {
+                "description": "Name of the criteria."
+            }
+        },
+        "criteriaOperator1": {
+            "type": "string",
+            "defaultValue": "GreaterThan",
+            "allowedValues": [
+                "Equals",
+                "NotEquals",
+                "GreaterThan",
+                "GreaterThanOrEqual",
+                "LessThan",
+                "LessThanOrEqual"
+            ],
+            "metadata": {
+                "description": "Operator comparing the current value with the threshold value."
+            }
+        },
+        "criteriaThreshold1": {
+            "type": "string",
+            "defaultValue": "0",
+            "metadata": {
+                "description": "The threshold value at which the alert is activated."
+            }
+        },
+        "criteriaTimeAggregation1": {
+            "type": "string",
+            "defaultValue": "Average",
+            "allowedValues": [
+                "Average",
+                "Minimum",
+                "Maximum",
+                "Total",
+                "Count"
+            ],
+            "metadata": {
+                "description": "How the data that is collected should be combined over time."
+            }
+        },
+        "criterionType2": {
+            "type": "string",
+            "defaultValue": "StaticThresholdCriterion",
+            "allowedValues": [
+                "StaticThresholdCriterion",
+                "DynamicThresholdCriterion"
+            ],
+            "metadata": {
+                "description": "Specifies the type of threshold criteria."
+            }
+        },
+        "criteriaMetricName2": {
+            "type": "string",
+            "minLength": 1,
+            "metadata": {
+                "description": "Name of the metric used in the comparison to activate the alert."
+            }
+        },
+        "criteriaMetricNamespace2": {
+            "type": "string",
+            "metadata": {
+                "description": "Namespace of the metric. Eg: Microsoft.Sql/servers/databases."
+            }
+        },
+        "criteriaName2": {
+            "type": "string",
+            "minLength": 1,
+            "defaultValue": "Metric2",
+            "metadata": {
+                "description": "Name of the criteria."
+            }
+        },
+        "criteriaOperator2": {
+            "type": "string",
+            "defaultValue": "GreaterThan",
+            "allowedValues": [
+                "Equals",
+                "NotEquals",
+                "GreaterThan",
+                "GreaterThanOrEqual",
+                "LessThan",
+                "LessThanOrEqual"
+            ],
+            "metadata": {
+                "description": "Operator comparing the current value with the threshold value."
+            }
+        },
+        "criteriaThreshold2": {
+            "type": "string",
+            "defaultValue": "0",
+            "metadata": {
+                "description": "The threshold value at which the alert is activated."
+            }
+        },
+        "criteriaTimeAggregation2": {
+            "type": "string",
+            "defaultValue": "Average",
+            "allowedValues": [
+                "Average",
+                "Minimum",
+                "Maximum",
+                "Total",
+                "Count"
+            ],
+            "metadata": {
+                "description": "How the data that is collected should be combined over time."
+            }
+        },
+        "alertAutoMitigate": {
+            "type": "bool",
+            "defaultValue": true,
+            "metadata": {
+                "description": "The flag that indicates whether the alert should be auto resolved or not. The default is true."
+            }
+        }
+    },
+    "resources": [
+        {
+            "name": "[parameters('alertName')]",
+            "type": "Microsoft.Insights/metricAlerts",
+            "location": "[parameters('location')]",
+            "apiVersion": "2018-03-01",
+            "properties": {
+                "description": "[parameters('alertDescription')]",
+                "severity": "[parameters('alertSeverity')]",
+                "enabled": "[parameters('alertEnabled')]",
+                "scopes": [
+                    "[parameters('alertScopes')]"
+                ],
+                "evaluationFrequency": "[parameters('alertEvaluationFrequency')]",
+                "windowSize": "[parameters('alertWindowSize')]",
+                "criteria": {
+                    "odata.type": "[parameters('criteriaOdataType')]",
+                    "allOf": [
+                        {
+                            "criterionType": "[parameters('criterionType1')]",
+                            "metricName": "[parameters('criteriaMetricName1')]",
+                            "metricNamespace": "[parameters('criteriaMetricNamespace1')]",
+                            "name": "[parameters('criteriaName1')]",
+                            "operator": "[parameters('criteriaOperator1')]",
+                            "threshold": "[parameters('criteriaThreshold1')]",
+                            "timeAggregation": "[parameters('criteriaTimeAggregation1')]"
+                        },
+                        {
+                            "criterionType": "[parameters('criterionType2')]",
+                            "metricName": "[parameters('criteriaMetricName2')]",
+                            "metricNamespace": "[parameters('criteriaMetricNamespace2')]",
+                            "name": "[parameters('criteriaName2')]",
+                            "operator": "[parameters('criteriaOperator2')]",
+                            "threshold": "[parameters('criteriaThreshold2')]",
+                            "timeAggregation": "[parameters('criteriaTimeAggregation2')]"
+                        }
+                    ]
+                },
+                "autoMitigate": "[parameters('alertAutoMitigate')]"
+            }
+        }
+    ]
+}

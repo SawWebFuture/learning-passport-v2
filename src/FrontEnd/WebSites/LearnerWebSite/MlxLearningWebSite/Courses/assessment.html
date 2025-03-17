@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html id="htmlrefid" class="no-js light_theme">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <title></title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+</head>
+<body class="assessmentBody" ng-app="AssessmentApp" ng-controller="assessmentctrl" style="width: 1px; min-width: 100%">
+    <div id="loadingMask" style="position:fixed; height:100%;width:100%;background-color:white;text-align:center;padding-top:100px;z-index:1000;"><span id="loadspan" style="vertical-align:top;"></span><img style="margin-top:-3px;margin-left:10px;" alt="" src="images/processing.gif" /></div>
+    <div>
+        <div ng-if="ExamFlag == false && IsPracticeQuiz == false">
+            <div class="assessmentContainer">
+                <h3 class="heading-caption text-center">{{assessment.ExamLocked}}</h3>
+                <p class="text-center caption-desc" ng-bind-html="assessment.ExamLockDesc"></p>
+                <div class="text-center">
+                    <img src="/Content/images/Exam-text-lock.svg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div ng-if="ExamFlag == true && IsPracticeQuiz == false && StartExamFlag == false">
+            <div class="assessmentContainer">
+                <h3 class="heading-caption f-20 text-center">{{assessment.AreYouReady}}</h3>
+                <div class="text-center m-30">
+                    <img src="/Content/images/Exam-test.svg" alt="" />
+                </div>
+                <h2 class="text-center subheading">{{assessment.kcquestions.length}} {{assessment.QuestionText + (assessment.kcquestions.length > 1 ? "s" : "")}}</h2>
+                <ul class="ul-stat">
+                    <li>{{assessment.OverallLearningCourse}} {{CourseTitle}}</li>
+                    <li>{{assessment.YouWillReceive}} <b>{{assessment.CourseCompletion + " " + passingpercentage + assessment.marksAbove}}</b></li>
+                </ul>
+                <div class="clearfix">
+                    <p class="pull-left text-caption">{{assessment.AuditedDuringExam}}</p>
+                    <a href="" ng-click="StartExam()" class="pull-right btn-startExam">{{assessment.StartExam}}</a>
+                </div>
+            </div>
+        </div>
+        <!--<a href="" class="pull-right btn-startExam">Submit</a>-->
+        <div id="myCarousel" class="owl-carousel owl-theme" ng-if="(summaryflag == false && StartExamFlag == true)">
+            <div class="item" ng-repeat="question in assessment.kcquestions">
+                <div class="assessmentContainer">
+                    <h4 class="QuestionCount text-center">{{assessment.QuestionText}}<span></span></h4>
+
+                    <h3 class="MainQuestion text-center" ng-bind-html="question.QuestionContent"></h3>
+                    <div class="form-radio-list" data-questionid="{{question.Id}}">
+                        <div class="radio" ng-repeat="elem in (question.AnswerOptions | OptionsFilter) track by $index">
+                            <input type="radio" data-questionid="{{question.Id}}" id="radioId{{question.Id + ($index+100)}}" name="radioName{{question.Id}}" value="{{$index+1}}" />
+                            <span class="checkmark"></span>
+                            <label for="radioId{{question.Id + ($index+100)}}">{{elem}}</label>
+                        </div>
+                    </div>
+                    <div>{{ BindCarouselView(assessment.questioncount,($index+1)) }}</div>
+                </div>
+            </div>
+        </div>
+        <input type="hidden" id="hdnQuestionsCount" value="{{assessment.questioncount}}" />
+        <div id="kcsummary" ng-if="summaryflag == true" ng-include="'summary.html'"></div>
+    </div>
+    <script>
+        (function () {
+            document.getElementById("htmlrefid").setAttribute("dir", window.parent.FlowDirection);
+            document.head.appendChild(window.parent.getLocalizedCSS(window.parent.assessmentCssBundleUrl));
+            var script = document.createElement("script");
+            script.type = "text/javascript";
+            script.src = window.parent.assessmentJSBundleUrl;
+            document.head.appendChild(script)
+        })();
+    </script>
+</body>
+</html>

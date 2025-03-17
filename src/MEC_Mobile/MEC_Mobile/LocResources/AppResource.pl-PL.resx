@@ -1,0 +1,1047 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CoursesPageTitle" xml:space="preserve">
+    <value>Moje kursy</value>
+  </data>
+  <data name="DownloadsMenuTitle" xml:space="preserve">
+    <value>Moje pobrane pliki</value>
+  </data>
+  <data name="LessonsTitle" xml:space="preserve">
+    <value>Lekcja</value>
+  </data>
+  <data name="OfflineCoursesBtnTitle" xml:space="preserve">
+    <value>Kursy offline</value>
+  </data>
+  <data name="OnlineCoursesBtnTitle" xml:space="preserve">
+    <value>Kursy online</value>
+  </data>
+  <data name="PrivacyStmt" xml:space="preserve">
+    <value>Oświadczenie o ochronie prywatności</value>
+  </data>
+  <data name="DownloadFailedTitle" xml:space="preserve">
+    <value>Pobieranie nie powiodło się</value>
+  </data>
+  <data name="OKTitle" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Hi" xml:space="preserve">
+    <value>Witaj, </value>
+  </data>
+  <data name="LessonsNotFound" xml:space="preserve">
+    <value>Ten kurs nie ma żadnych lekcji. </value>
+  </data>
+  <data name="NetworkError" xml:space="preserve">
+    <value>Wystąpił jakiś problem. Sprawdź, czy masz połączenie z Internetem i spróbuj ponownie.</value>
+  </data>
+  <data name="ServiceNetworkFailureRetry" xml:space="preserve">
+    <value>Nie można połączyć się z siecią. Spróbuj ponownie.</value>
+  </data>
+  <data name="CoursesNotFound" xml:space="preserve">
+    <value>Nie zarejestrowano się na żaden kurs. Zarejestruj się na kurs lub skontaktuj się z instruktorem.</value>
+  </data>
+  <data name="DatabaseOperationFailure" xml:space="preserve">
+    <value>Wystąpił błąd. Spróbuj ponownie.</value>
+  </data>
+  <data name="CoursesTabTitle" xml:space="preserve">
+    <value>NAUKA</value>
+    <comment>Header title on learn page</comment>
+  </data>
+  <data name="JobsTabTitle" xml:space="preserve">
+    <value>Oferty pracy</value>
+    <comment>Header title on jobs page</comment>
+  </data>
+  <data name="LinkedInTitle" xml:space="preserve">
+    <value>LinkedIn</value>
+  </data>
+  <data name="PoweredBy" xml:space="preserve">
+    <value>Obsługiwane przez</value>
+    <comment>Locked</comment>
+  </data>
+  <data name="RecommendedJobs" xml:space="preserve">
+    <value>Polecane oferty pracy</value>
+  </data>
+  <data name="JobsNotFound" xml:space="preserve">
+    <value>Niestety, nie znaleziono żadnych ofert pracy.</value>
+  </data>
+  <data name="LogoutMenuTitle" xml:space="preserve">
+    <value>Wyloguj się</value>
+  </data>
+  <data name="ProfileMenuTitle" xml:space="preserve">
+    <value>Mój profil</value>
+  </data>
+  <data name="SettingsMenuTitle" xml:space="preserve">
+    <value>Ustawienia</value>
+  </data>
+  <data name="FatalErrorTitle" xml:space="preserve">
+    <value>Błąd krytyczny</value>
+  </data>
+  <data name="NoCoursesFound" xml:space="preserve">
+    <value>Nie znaleziono zarejestrowanych kursów.</value>
+  </data>
+  <data name="LessonsRetrieveFailure" xml:space="preserve">
+    <value>Wystąpił jakiś problem. Nie można wyświetlić lekcji.
+</value>
+  </data>
+  <data name="AadharTitle" xml:space="preserve">
+    <value>Zalogowano przy użyciu identyfikatora Aadhaar</value>
+  </data>
+  <data name="PhonenumberTitle" xml:space="preserve">
+    <value>Numer telefonu</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Imię</value>
+    <comment>User profile placeholder for firstname</comment>
+  </data>
+  <data name="DoneButtonTitle" xml:space="preserve">
+    <value>GOTOWE</value>
+  </data>
+  <data name="EditButtonTitle" xml:space="preserve">
+    <value>EDYTUJ</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Nazwisko</value>
+  </data>
+  <data name="BlankUsername" xml:space="preserve">
+    <value>Witaj!</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Błąd</value>
+  </data>
+  <data name="DownloadFailedMsg" xml:space="preserve">
+    <value>Pobieranie nie powiodło się. Spróbuj ponownie.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Niepowodzenie otwierania lekcji</value>
+    <comment>Alert title when open lesson action failed</comment>
+  </data>
+  <data name="OpenFailedMsg" xml:space="preserve">
+    <value>Nie można otworzyć lekcji</value>
+    <comment>Alert message when open lesson action failed</comment>
+  </data>
+  <data name="FileAccessError" xml:space="preserve">
+    <value>Nie można otworzyć pliku.</value>
+  </data>
+  <data name="EmailTitle" xml:space="preserve">
+    <value>Zalogowano przy użyciu adresu e-mail</value>
+  </data>
+  <data name="PhoneTitle" xml:space="preserve">
+    <value>Zalogowano przy użyciu numeru telefonu</value>
+  </data>
+  <data name="LinkedInLoginDetailText" xml:space="preserve">
+    <value>Adres e-mail / numer telefonu</value>
+  </data>
+  <data name="LinkedinTitleText" xml:space="preserve">
+    <value>Zalogowano się za pomocą konta LinkedIn</value>
+  </data>
+  <data name="NoUserDetails" xml:space="preserve">
+    <value>Nowy użytkownik? Zakończ swoją rejestrację tutaj: {0}.</value>
+  </data>
+  <data name="UserDetailsErrorText" xml:space="preserve">
+    <value>Nie można pobrać danych użytkownika</value>
+  </data>
+  <data name="LoadingJobsData" xml:space="preserve">
+    <value>Trwa wyszukiwanie ofert pracy dla Ciebie... </value>
+  </data>
+  <data name="SalaryUnavailable" xml:space="preserve">
+    <value>Wynagrodzenie niedostępne</value>
+  </data>
+  <data name="DismissText" xml:space="preserve">
+    <value>Odrzuć</value>
+    <comment>Action title to dimiss the exception alert view</comment>
+  </data>
+  <data name="ErrorOccuredText" xml:space="preserve">
+    <value>Niestety, wystąpił jakiś problem.</value>
+  </data>
+  <data name="ExceptionMessageText" xml:space="preserve">
+    <value>Komunikat o wyjątku: </value>
+  </data>
+  <data name="LoginFailureText" xml:space="preserve">
+    <value>Logowanie nie powiodło się. Spróbuj ponownie.</value>
+  </data>
+  <data name="DeleteDownloadLessonAlertMessage" xml:space="preserve">
+    <value>Czy na pewno chcesz usunąć tę lekcję?</value>
+  </data>
+  <data name="YesTitle" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+  <data name="NoTitle" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="DeleteDownloadLessonErrorMessage" xml:space="preserve">
+    <value>Nie można usunąć lekcji. Spróbuj ponownie.</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Usuwanie</value>
+    <comment>Delete action title in downloads section</comment>
+  </data>
+  <data name="EmptyLessonsListText" xml:space="preserve">
+    <value>W tym kursie nie dodano żadnych lekcji.</value>
+  </data>
+  <data name="VideoQuizError" xml:space="preserve">
+    <value>Klipy wideo z testami nie są obecnie obsługiwane na urządzeniach przenośnych. Pracujemy nad tym.</value>
+  </data>
+  <data name="OpenText" xml:space="preserve">
+    <value>Otwórz</value>
+  </data>
+  <data name="NoSalaryInformation" xml:space="preserve">
+    <value>BRAK INFORMACJI O WYNAGRODZENIU</value>
+  </data>
+  <data name="JobApplyStatusUpdateSuccess" xml:space="preserve">
+    <value>Twoja aplikacja została wysłana. Powodzenia!</value>
+  </data>
+  <data name="ApplyBtnText" xml:space="preserve">
+    <value>ZASTOSUJ</value>
+  </data>
+  <data name="JobAlreadyApplied" xml:space="preserve">
+    <value>Wysłano już aplikację. Poczekaj, aż pracodawca skontaktuje się z Tobą.</value>
+  </data>
+  <data name="JobApplyStatusUpdateFailure" xml:space="preserve">
+    <value>Nie można aplikować na to stanowisko. Spróbuj ponownie za jakiś czas.</value>
+  </data>
+  <data name="JobApplyStatusFailureNoNetworkMsg" xml:space="preserve">
+    <value>Nie można aplikować na to stanowisko. Sprawdź połączenie sieciowe i spróbuj ponownie.</value>
+  </data>
+  <data name="KnowMoreBtnText" xml:space="preserve">
+    <value>WIĘCEJ</value>
+    <comment>More action title to view more context of the job description</comment>
+  </data>
+  <data name="ApplyingJobMessage" xml:space="preserve">
+    <value>Wysyłamy Twoją aplikację</value>
+  </data>
+  <data name="UserNotRegistered" xml:space="preserve">
+    <value>Użytkownik nie jest zarejestrowany. Ukończ rejestrację tutaj "{0}" i spróbuj ponownie.</value>
+  </data>
+  <data name="NoDownloadsHeaderMessage" xml:space="preserve">
+    <value>Brak pobranych plików</value>
+    <comment>No downloads lable messge shown when there is no downloaded items</comment>
+  </data>
+  <data name="NoDownloadLongMessage" xml:space="preserve">
+    <value>Naciśnij przycisk Pobierz, aby zapisać lekcje. Obejrzyj je, gdy będziesz w trybie offline.</value>
+  </data>
+  <data name="AppliedJobMessage" xml:space="preserve">
+    <value>Wysłano aplikację na to stanowisko.</value>
+  </data>
+  <data name="QuestionCountText" xml:space="preserve">
+    <value>Pytanie {0} z {1}</value>
+    <comment>E.g. Question 1 of 5.. shows up as indicator of questions to use</comment>
+  </data>
+  <data name="QuizMessage" xml:space="preserve">
+    <value>Niestety, w tym teście nie ma żadnych pytań.</value>
+  </data>
+  <data name="QuizTitle" xml:space="preserve">
+    <value>Test</value>
+  </data>
+  <data name="NextBtnString" xml:space="preserve">
+    <value>DALEJ</value>
+    <comment>Next button title</comment>
+  </data>
+  <data name="PreviosBtnString" xml:space="preserve">
+    <value>WSTECZ</value>
+  </data>
+  <data name="RetryBtnString" xml:space="preserve">
+    <value>PONÓW PRÓBĘ</value>
+  </data>
+  <data name="SubmitBtnString" xml:space="preserve">
+    <value>PRZEŚLIJ</value>
+  </data>
+  <data name="QuizStartMessage" xml:space="preserve">
+    <value>Chcesz rozpocząć test praktyczny?</value>
+  </data>
+  <data name="StartQuizBtnTxt" xml:space="preserve">
+    <value>ROZPOCZNIJ TEST</value>
+  </data>
+  <data name="CorrectAnsString" xml:space="preserve">
+    <value>Poprawna odpowiedź</value>
+    <comment>Side heading for correct answer.</comment>
+  </data>
+  <data name="CorrectString" xml:space="preserve">
+    <value>Poprawne</value>
+    <comment>Shows how much percent is correct like (10% Correct)</comment>
+  </data>
+  <data name="GreatJobString" xml:space="preserve">
+    <value>Doskonale!</value>
+    <comment>Appears on quiz results, if the score is &gt; 80%</comment>
+  </data>
+  <data name="UserAnsString" xml:space="preserve">
+    <value>Twoja odpowiedź</value>
+  </data>
+  <data name="QuizNotCompletedTitle" xml:space="preserve">
+    <value>Czy na pewno chcesz zakończyć test?</value>
+  </data>
+  <data name="ExamQuizNotCompletedTitle" xml:space="preserve">
+    <value>Czy na pewno chcesz zakończyć egzamin?</value>
+  </data>
+  <data name="QuizNotCompletedMessage" xml:space="preserve">
+    <value>Nie podjęto próby odpowiedzi na kilka pytań.</value>
+  </data>
+  <data name="NotAttemptedString" xml:space="preserve">
+    <value>Nie podjęto próby</value>
+    <comment>Indicates user does not selected the answer for the specific question</comment>
+  </data>
+  <data name="WrongAnsCountText" xml:space="preserve">
+    <value>Liczba nieprawidłowych odpowiedzi: {0}.</value>
+  </data>
+  <data name="ResultCountString" xml:space="preserve">
+    <value>{0}/{1}</value>
+  </data>
+  <data name="AzureADTitle" xml:space="preserve">
+    <value>Zalogowano się za pomocą usługi Azure Active Directory</value>
+  </data>
+  <data name="DoBetterString" xml:space="preserve">
+    <value>Stać Cię na więcej!</value>
+  </data>
+  <data name="PerfectScoreString" xml:space="preserve">
+    <value>Doskonały wynik!</value>
+    <comment>Appears on quiz results, if the score is 100%</comment>
+  </data>
+  <data name="WellDoneString" xml:space="preserve">
+    <value>Bardzo dobrze!</value>
+    <comment>Appears on quiz results, if the score is &gt; 50%</comment>
+  </data>
+  <data name="PerfectScoreAnsString" xml:space="preserve">
+    <value>Gratulacje! Wszystkie Twoje odpowiedzi były poprawne.</value>
+  </data>
+  <data name="DownloadString" xml:space="preserve">
+    <value>Pobierz</value>
+  </data>
+  <data name="CommentString" xml:space="preserve">
+    <value>Dyskusja</value>
+    <comment>Button title for the comment action. OnClick it will open the commnet section.</comment>
+  </data>
+  <data name="ForumsNavHeaderText" xml:space="preserve">
+    <value>Dodaj komentarz</value>
+    <comment>Forum view header title</comment>
+  </data>
+  <data name="RepliesHeaderText" xml:space="preserve">
+    <value>Dodawanie odpowiedzi</value>
+    <comment>Title for the reply screen</comment>
+  </data>
+  <data name="AddCommentString" xml:space="preserve">
+    <value>Dodaj komentarz...</value>
+    <comment>Placeholder for Forum comment entry box.</comment>
+  </data>
+  <data name="ReplyString" xml:space="preserve">
+    <value>ODPOWIEDŹ</value>
+    <comment>Action title to reply a specific comment discussed in forums</comment>
+  </data>
+  <data name="CommentPostError" xml:space="preserve">
+    <value>Nie można opublikować komentarza. Spróbuj ponownie.</value>
+  </data>
+  <data name="CommentsRetrieveFailure" xml:space="preserve">
+    <value>Nie można wyświetlić komentarzy. Spróbuj ponownie.</value>
+  </data>
+  <data name="NoCommentsData" xml:space="preserve">
+    <value>Masz wątpliwości? Bądź pierwszą osobą, która zada tutaj pytanie</value>
+  </data>
+  <data name="ReplyCommentPostError" xml:space="preserve">
+    <value>Nie można opublikować odpowiedzi. Spróbuj ponownie.</value>
+  </data>
+  <data name="ViewLessonTxt" xml:space="preserve">
+    <value>WYŚWIETL LEKCJĘ</value>
+  </data>
+  <data name="AddReplyString" xml:space="preserve">
+    <value>Dodaj odpowiedź...</value>
+    <comment>Placeholder string to add a reply to a comment</comment>
+  </data>
+  <data name="LoginBtnText" xml:space="preserve">
+    <value>ZALOGUJ SIĘ</value>
+  </data>
+  <data name="RegisterBtnText" xml:space="preserve">
+    <value>ZAREJESTRUJ SIĘ</value>
+  </data>
+  <data name="CourseProgressCompleted" xml:space="preserve">
+    <value>Ukończone</value>
+    <comment>Shows the percentage of course completion (100% Completed)</comment>
+  </data>
+  <data name="CourseText" xml:space="preserve">
+    <value>KURSY</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value> Test praktyczny </value>
+    <comment>Used to indicate quiz in lessons list</comment>
+  </data>
+  <data name="NotificationDownloading" xml:space="preserve">
+    <value>Pobieranie</value>
+    <comment>Indicates lesson downloading</comment>
+  </data>
+  <data name="NotificationDownloadDone" xml:space="preserve">
+    <value>Ukończono pobieranie</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>Wybierz preferowany język</value>
+    <comment>Language selection view header message</comment>
+  </data>
+  <data name="LanguageSelectionContinue" xml:space="preserve">
+    <value>KONTYNUUJ</value>
+    <comment>Continue action after localizable language selection</comment>
+  </data>
+  <data name="WelcomeTitle" xml:space="preserve">
+    <value>Witaj</value>
+  </data>
+  <data name="ServiceFailureError" xml:space="preserve">
+    <value>Wystąpił nieoczekiwany błąd. Spróbuj ponownie.</value>
+  </data>
+  <data name="RepliesTxt" xml:space="preserve">
+    <value>Odpowiedzi</value>
+  </data>
+  <data name="ProfileEmailHeader" xml:space="preserve">
+    <value>Jaki jest Twój identyfikator e-mail?</value>
+    <comment>Title for edit profile email</comment>
+  </data>
+  <data name="ProfileHeader" xml:space="preserve">
+    <value>Opowiedz nam o sobie</value>
+    <comment>Appears in profile registration</comment>
+  </data>
+  <data name="ProfileNameHeader" xml:space="preserve">
+    <value>Witaj, jak się nazywasz?</value>
+  </data>
+  <data name="ProfilePhoneHeader" xml:space="preserve">
+    <value>Jaki jest Twój numer telefonu komórkowego?</value>
+  </data>
+  <data name="ProfilePhotoHeader" xml:space="preserve">
+    <value>Zdjęcie profilowe</value>
+    <comment>Side heading to take or select the profile picture</comment>
+  </data>
+  <data name="ProfileGallery" xml:space="preserve">
+    <value>Wybierz z galerii</value>
+  </data>
+  <data name="ProfileTakePhoto" xml:space="preserve">
+    <value>Zrób zdjęcie</value>
+  </data>
+  <data name="ProfileEmailValidation" xml:space="preserve">
+    <value>Wprowadź prawidłowy identyfikator poczty e-mail.</value>
+  </data>
+  <data name="ProfileNameValidation" xml:space="preserve">
+    <value>Wprowadź prawidłową nazwę użytkownika.</value>
+  </data>
+  <data name="ProfilePhoneValidation" xml:space="preserve">
+    <value>Wprowadź prawidłowy numer telefonu.</value>
+  </data>
+  <data name="CameraFailureHeader" xml:space="preserve">
+    <value>Błąd kamery</value>
+  </data>
+  <data name="CameraFailureMsg" xml:space="preserve">
+    <value>Brak kamery.</value>
+  </data>
+  <data name="ProfilePictureValidation" xml:space="preserve">
+    <value>Wybierz swoje zdjęcie profilowe.</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>POMIŃ</value>
+  </data>
+  <data name="FindMore" xml:space="preserve">
+    <value>Znajdź kursy</value>
+    <comment>Text used in button to display in Courses screen banner</comment>
+  </data>
+  <data name="FindMoreCourses" xml:space="preserve">
+    <value>Znajdź więcej kursów</value>
+    <comment>Text used as a navigation bar title on Find More Course page.</comment>
+  </data>
+  <data name="CoursesLookingfor" xml:space="preserve">
+    <value>Szukam</value>
+    <comment>Text used to display in Courses screen banner</comment>
+  </data>
+  <data name="CoursesMoreCourses" xml:space="preserve">
+    <value>więcej kursów?</value>
+    <comment>Text used to display in Courses screen banner</comment>
+  </data>
+  <data name="FindCoursesDiscoverTxt" xml:space="preserve">
+    <value>ODKRYJ</value>
+    <comment>Text used to display in Find Courses screen banner</comment>
+  </data>
+  <data name="LessonsCaps" xml:space="preserve">
+    <value>LEKCJE</value>
+    <comment>Text to display the count of lessons for un registered</comment>
+  </data>
+  <data name="MoreCoursesTxt" xml:space="preserve">
+    <value>WIĘCEJ KURSÓW</value>
+    <comment>Text used to display in Find Courses screen banner</comment>
+  </data>
+  <data name="StartButton" xml:space="preserve">
+    <value>ROZPOCZNIJ</value>
+    <comment>Text to display in button for Register course in Find Courses screen</comment>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>LEKCJE</value>
+  </data>
+  <data name="NoUnRegCoursesFound" xml:space="preserve">
+    <value>Biblioteka kursów jest pusta. Aby uzyskać więcej informacji, skontaktuj się z administratorem.</value>
+  </data>
+  <data name="EnrollCourse" xml:space="preserve">
+    <value>Zapisz się na kurs &gt;</value>
+  </data>
+  <data name="CourseRegisterFailure" xml:space="preserve">
+    <value>Nie można zarejestrować kursu, spróbuj ponownie</value>
+  </data>
+  <data name="CertificateDoneMessage" xml:space="preserve">
+    <value>Gratulacje — otrzymujesz certyfikat ukończenia kursu</value>
+  </data>
+  <data name="CertificateDoneTitle" xml:space="preserve">
+    <value>Certyfikat został odblokowany!</value>
+  </data>
+  <data name="CertificateLockMessage" xml:space="preserve">
+    <value>Ukończ ten kurs, aby odblokować certyfikat</value>
+  </data>
+  <data name="CertificateLockTitle" xml:space="preserve">
+    <value>Możesz także otrzymać certyfikat!</value>
+  </data>
+  <data name="CertificateText" xml:space="preserve">
+    <value>Certyfikat</value>
+    <comment>It is an action item string will open the certificate</comment>
+  </data>
+  <data name="ChooseOption" xml:space="preserve">
+    <value>Wybierz opcję</value>
+    <comment>Used for edit Profile drop down label</comment>
+  </data>
+  <data name="ProfileLastNameValidation" xml:space="preserve">
+    <value>Wprowadź prawidłowe nazwisko.</value>
+    <comment>Validation message for empty last name</comment>
+  </data>
+  <data name="ProfileWhatIsYour" xml:space="preserve">
+    <value>{0} {1}</value>
+    <comment>Text to dispaly in Profile header label
+</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="VideoLoadingError" xml:space="preserve">
+    <value>Wystąpił problem podczas ładowania tego klipu wideo.</value>
+    <comment>Error to display if any error in Video loading</comment>
+  </data>
+  <data name="Oops" xml:space="preserve">
+    <value>Niestety</value>
+    <comment>Oops message</comment>
+  </data>
+  <data name="AboutTitle" xml:space="preserve">
+    <value>Informacje</value>
+    <comment>About view has the information about the privacy and licence in terms of app</comment>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Prywatność</value>
+  </data>
+  <data name="PrivacySubmitText" xml:space="preserve">
+    <value>Utworzenie profilu oznacza zgodę na następujące warunki</value>
+    <comment>Text to display in profile submit</comment>
+  </data>
+  <data name="PrivacyUpdateText" xml:space="preserve">
+    <value>Zaktualizowanie profilu oznacza zgodę na następujące warunki</value>
+    <comment>Text to display in profile privacy update</comment>
+  </data>
+  <data name="TermsAndConditionsText" xml:space="preserve">
+    <value>Postanowienia</value>
+    <comment>Text for terms and conditions</comment>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>TABLICA OGŁOSZEŃ</value>
+  </data>
+  <data name="AnnouncementMessage" xml:space="preserve">
+    <value>wysłano wiadomość</value>
+    <comment>Used in the notice board to indicate user sent a message</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Powiadomienia</value>
+    <comment>Notifications page title</comment>
+  </data>
+  <data name="CourseAdded" xml:space="preserve">
+    <value>dodano kurs dla Ciebie</value>
+  </data>
+  <data name="ForumPost" xml:space="preserve">
+    <value>dodano nowy komentarz</value>
+  </data>
+  <data name="ForumReply" xml:space="preserve">
+    <value>odpowiedziano na Twój komentarz</value>
+  </data>
+  <data name="AnnouncementsNotFound" xml:space="preserve">
+    <value>Nie masz żadnych ogłoszeń</value>
+  </data>
+  <data name="NotificationsNotFound" xml:space="preserve">
+    <value>Nie masz żadnych powiadomień</value>
+  </data>
+  <data name="DateTimeDayAgoMessage" xml:space="preserve">
+    <value>dzień temu</value>
+  </data>
+  <data name="DateTimeDaysAgoMessage" xml:space="preserve">
+    <value>dni temu</value>
+  </data>
+  <data name="DateTimeDefaultMessage" xml:space="preserve">
+    <value>jakiś czas temu</value>
+  </data>
+  <data name="DateTimeHourAgoMessage" xml:space="preserve">
+    <value>godzinę temu</value>
+  </data>
+  <data name="DateTimeHoursAgoMessage" xml:space="preserve">
+    <value>godz. temu</value>
+  </data>
+  <data name="DateTimeMinuteAgoMessage" xml:space="preserve">
+    <value>minutę temu</value>
+  </data>
+  <data name="DateTimeMinutesAgoMessage" xml:space="preserve">
+    <value>min temu</value>
+  </data>
+  <data name="DateTimeMonthAgoMessage" xml:space="preserve">
+    <value>miesiąc temu</value>
+  </data>
+  <data name="DateTimeMonthsAgoMessage" xml:space="preserve">
+    <value>mies. temu</value>
+  </data>
+  <data name="DateTimeSecondAgoMessage" xml:space="preserve">
+    <value>sekundę temu</value>
+  </data>
+  <data name="DateTimeSecondsAgoMessage" xml:space="preserve">
+    <value>s temu</value>
+  </data>
+  <data name="DateTimeYearAgoMessage" xml:space="preserve">
+    <value>rok temu</value>
+  </data>
+  <data name="DateTimeYearsAgoMessage" xml:space="preserve">
+    <value>l. temu</value>
+  </data>
+  <data name="DateTimeYesterday" xml:space="preserve">
+    <value>Wczoraj</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Użytkownik</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Pokaż więcej</value>
+  </data>
+  <data name="NoMoreAnnouncementsNotFound" xml:space="preserve">
+    <value>Nie ma więcej ogłoszeń dla Ciebie</value>
+  </data>
+  <data name="NoMoreNotificationsNotFound" xml:space="preserve">
+    <value>Nie ma więcej powiadomień dla Ciebie</value>
+  </data>
+  <data name="FinalTest" xml:space="preserve">
+    <value>  Egzamin  </value>
+  </data>
+  <data name="ExamQuizStartMessage" xml:space="preserve">
+    <value>Chcesz przystąpić do egzaminu?</value>
+  </data>
+  <data name="QuizStartSupportMessage" xml:space="preserve">
+    <value>Odśwież zdobytą wiedzę.</value>
+  </data>
+  <data name="ExamQuizStartSupportMessage" xml:space="preserve">
+    <value>Sprawdź swoją wiedzę i otrzymaj certyfikat po pomyślnym zakończeniu testu.</value>
+  </data>
+  <data name="ExamRule1" xml:space="preserve">
+    <value>Ten egzamin sprawdza wiedzę z całego kursu: {0} {1} {2}</value>
+  </data>
+  <data name="ExamViewTitle" xml:space="preserve">
+    <value>Egzamin</value>
+  </data>
+  <data name="MinsTxt" xml:space="preserve">
+    <value>Minuty</value>
+    <comment>used to inform the duration of the quiz</comment>
+  </data>
+  <data name="QuestionsTxt" xml:space="preserve">
+    <value>Pytania</value>
+    <comment>used to show the number of questions</comment>
+  </data>
+  <data name="ReadyForTheExam" xml:space="preserve">
+    <value>Chcesz przystąpić do egzaminu?</value>
+  </data>
+  <data name="StartExamQuizTxt" xml:space="preserve">
+    <value>ROZPOCZNIJ EGZAMIN</value>
+  </data>
+  <data name="UnlockQuizMessage" xml:space="preserve">
+    <value>Przed przystąpieniem do egzaminu ukończ wszystkie lekcje.</value>
+  </data>
+  <data name="AppValidationErrorText" xml:space="preserve">
+    <value>Problem z weryfikacją wersji aplikacji.</value>
+  </data>
+  <data name="DownloadNewVersionText" xml:space="preserve">
+    <value>Musisz pobrać najnowszą wersję aplikacji.  Czy chcesz zaktualizować teraz?</value>
+  </data>
+  <data name="NewUpdateText" xml:space="preserve">
+    <value>Nowa aktualizacja</value>
+    <comment>Title for App update</comment>
+  </data>
+  <data name="PlayStoreConnectionError" xml:space="preserve">
+    <value>Błąd podczas nawiązywania połączenia ze Sklepem Play</value>
+  </data>
+  <data name="ExamQuizReattempt" xml:space="preserve">
+    <value>Dozwolona liczba podejść do egzaminu to {0}.</value>
+  </data>
+  <data name="BeforeYouStart" xml:space="preserve">
+    <value>Zanim zaczniesz</value>
+    <comment>Capture picture instructions view title</comment>
+  </data>
+  <data name="ExamPicRule1" xml:space="preserve">
+    <value>Uwaga: aby zweryfikować Twoją tożsamość {0}, zrobimy Ci automatycznie zdjęcie{1}</value>
+  </data>
+  <data name="ExamPicRule2" xml:space="preserve">
+    <value>Klikając przycisk „Rozpocznij egzamin”, zobowiązujesz się nie korzystać z żadnych pomocy zewnętrznych podczas egzaminu</value>
+  </data>
+  <data name="VideoNetworkError" xml:space="preserve">
+    <value>Sprawdź, czy masz prawidłowe połączenie sieciowe, i spróbuj ponownie.</value>
+  </data>
+  <data name="ProfileMandatoryFields" xml:space="preserve">
+    <value>Podaj wartość {0}, aby kontynuować.</value>
+    <comment>Displays message if any mandatory fields missing on user profile registration for the first time.</comment>
+  </data>
+  <data name="ProfileMandatoryFieldsAlert" xml:space="preserve">
+    <value>Wypełnij wszystkie wymagane pola, aby kontynuować.</value>
+    <comment>Displays generic alert if any mandatory fields missing on user profile registration.</comment>
+  </data>
+  <data name="UpdateProfilePictureFailure" xml:space="preserve">
+    <value>Nie można zaktualizować zdjęcia profilowego. Spróbuj ponownie.</value>
+  </data>
+  <data name="ExamRuleQuiz" xml:space="preserve">
+    <value>Otrzymasz certyfikat ukończenia kursu, jeśli uzyskasz minimum ${0}%.</value>
+  </data>
+  <data name="AddedTxt" xml:space="preserve">
+    <value>DODANO</value>
+    <comment>indicates that the course was already registered</comment>
+  </data>
+  <data name="AddTxt" xml:space="preserve">
+    <value>DODAJ</value>
+    <comment>Add text to say user, to get register course</comment>
+  </data>
+  <data name="EnrolledCourse" xml:space="preserve">
+    <value>Zarejestrowano się</value>
+  </data>
+  <data name="LicensesText" xml:space="preserve">
+    <value>Licencje na oprogramowanie</value>
+  </data>
+  <data name="SecurityAlertButtonTitle" xml:space="preserve">
+    <value>Zakończ</value>
+    <comment>Appears on rooted devices</comment>
+  </data>
+  <data name="SecurityAlertMessage" xml:space="preserve">
+    <value>Zabezpieczenia tego urządzenia zostały naruszone. Aplikacja zostanie zamknięta.</value>
+    <comment>Appears on rooted devices</comment>
+  </data>
+  <data name="SecurityAlertTitle" xml:space="preserve">
+    <value>Zdezaktywowana aplikacja</value>
+    <comment>Appears on rooted devices</comment>
+  </data>
+  <data name="CertificateDownloadDone" xml:space="preserve">
+    <value>Certyfikat został pomyślnie zapisany w folderze pobierania.</value>
+  </data>
+  <data name="LogoutAlertMessage" xml:space="preserve">
+    <value>Czy na pewno chcesz się wylogować?</value>
+  </data>
+  <data name="ChooseAnApplicationText" xml:space="preserve">
+    <value>Wybierz aplikację</value>
+  </data>
+  <data name="NoAppToOpenFileMsg" xml:space="preserve">
+    <value>Nie jest dostępna żadna aplikacja do wyświetlania tego typu plików.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Błąd</value>
+  </data>
+  <data name="ProfileDropDownPlaceholder" xml:space="preserve">
+    <value>Wybierz opcję</value>
+  </data>
+  <data name="AddCoursesButtonText" xml:space="preserve">
+    <value>DODAJ KURSY</value>
+  </data>
+  <data name="AddFewCourses" xml:space="preserve">
+    <value>Dodaj kilka kursów, aby rozpocząć</value>
+    <comment>Appears on empty state view in courses page when there are no registered courses for user</comment>
+  </data>
+  <data name="WelcomeTo" xml:space="preserve">
+    <value>{0} — zapraszamy!</value>
+    <comment>Appears on empty state view in courses page like Welcome to &lt;app name&gt;</comment>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>Wersja {0}</value>
+  </data>
+  <data name="OpenSettingsAlertMessage" xml:space="preserve">
+    <value>Włącz uprawnienia z poziomu ustawień.</value>
+  </data>
+  <data name="OpenSettingsText" xml:space="preserve">
+    <value>Otwórz ustawienia</value>
+  </data>
+  <data name="PermissionAlertText" xml:space="preserve">
+    <value>Odmowa uprawnień</value>
+  </data>
+  <data name="Downloaded" xml:space="preserve">
+    <value>Pobrane</value>
+  </data>
+  <data name="Downloading" xml:space="preserve">
+    <value>Pobieranie</value>
+  </data>
+  <data name="CourseSearchPlaceholderText" xml:space="preserve">
+    <value>Wyszukaj kursy tutaj</value>
+    <comment>Appears on course search bar as a place holder text.</comment>
+  </data>
+  <data name="MandatoryProfilePopSubTitle" xml:space="preserve">
+    <value>Zanim przejdziemy dalej, pomóż nam uzyskać pewne informacje.</value>
+  </data>
+  <data name="MandatoryFieldPopupTitle" xml:space="preserve">
+    <value>Witaj ponownie</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Opcjonalne</value>
+  </data>
+  <data name="Proceed" xml:space="preserve">
+    <value>KONTYNUUJ</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Wszystko</value>
+    <comment>Category name to show all courses under it.</comment>
+  </data>
+  <data name="PleaseWait" xml:space="preserve">
+    <value>Czekaj</value>
+  </data>
+  <data name="CourseDescriptionText" xml:space="preserve">
+    <value>Co będzie omawiane?</value>
+  </data>
+  <data name="FindMoreCoursesInvalidSearchMsg" xml:space="preserve">
+    <value>Brak wyników.</value>
+  </data>
+  <data name="UpNextCaps" xml:space="preserve">
+    <value>NASTĘPNE</value>
+  </data>
+  <data name="CheckInternetMsg" xml:space="preserve">
+    <value>Sprawdź połączenie internetowe i spróbuj ponownie.</value>
+  </data>
+  <data name="LessonLoadingError" xml:space="preserve">
+    <value>Niestety, wystąpił problem z załadowaniem tej strony.</value>
+  </data>
+  <data name="DeleteLessonAlertTitle" xml:space="preserve">
+    <value>Usuwanie lekcji</value>
+    <comment>Appears on an Alert which will be shown while deleting a downlaoded lesson as a Title</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Kursy z "{0}"</value>
+    <comment>Appears on course library page on search courses</comment>
+  </data>
+  <data name="PressBackToExit" xml:space="preserve">
+    <value>Naciśnij przycisk Wstecz, aby zakończyć.</value>
+  </data>
+  <data name="DownloadAll" xml:space="preserve">
+    <value>Pobierz wszystko</value>
+  </data>
+  <data name="DownloadCourseConfirmMessage" xml:space="preserve">
+    <value>Czy na pewno chcesz pobrać wszystkie lekcje z tego kursu? Wymaga to stabilnego połączenia internetowego.</value>
+  </data>
+  <data name="DownloadCourseConfirmTitle" xml:space="preserve">
+    <value>Pobrać kurs?</value>
+  </data>
+  <data name="DownloadCourse" xml:space="preserve">
+    <value>Pobierz kurs</value>
+  </data>
+  <data name="CannotDownloadCourseMsg" xml:space="preserve">
+    <value>Trwa pobieranie innego kursu. Spróbuj ponownie później.</value>
+  </data>
+  <data name="DownloadingLesson" xml:space="preserve">
+    <value>Trwa pobieranie wszystkich lekcji...</value>
+  </data>
+  <data name="CancelDownloadMsg" xml:space="preserve">
+    <value>Pobieranie nie zostało ukończone. Czy na pewno chcesz anulować pobieranie?</value>
+  </data>
+  <data name="CancelDownloadTitle" xml:space="preserve">
+    <value>Anulować pobieranie?</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Kontynuuj</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Ponów próbę</value>
+  </data>
+  <data name="CourseDownloadSuccessMsg" xml:space="preserve">
+    <value>Kurs został pomyślnie pobrany.</value>
+  </data>
+  <data name="UnauthorizedMessage" xml:space="preserve">
+    <value>Nie masz uprawnień dostępu do tej aplikacji. Aby uzyskać dostęp, skontaktuj się z administratorem.</value>
+    <comment>Appears as Message on Alert shown when user is not authorised to use app.</comment>
+  </data>
+  <data name="UnauthorizedTitle" xml:space="preserve">
+    <value>Brak autoryzacji</value>
+    <comment>Appears as Title on Alert shown when user is not authorised to use app.</comment>
+  </data>
+  <data name="LessonBackText" xml:space="preserve">
+    <value>Powrót z ekranu lekcji</value>
+    <comment>Appears on lessons back click for screen readers for accessability </comment>
+  </data>
+  <data name="ForumBackText" xml:space="preserve">
+    <value>Powrót z ekranu forum</value>
+    <comment>Appears on Forums back click for screen readers for accessability </comment>
+  </data>
+  <data name="NotificationBackText" xml:space="preserve">
+    <value>Powrót z ekranu powiadomień</value>
+    <comment>Appears on notifications back click for screen readers for accessability </comment>
+  </data>
+  <data name="DownloadsBack" xml:space="preserve">
+    <value>Powrót z ekranu pobierania</value>
+    <comment>Appears on downloads back click for screen readers for accessability </comment>
+  </data>
+  <data name="ProfileBack" xml:space="preserve">
+    <value>Powrót z ekranu profilu</value>
+    <comment>Appears on profile back click for screen readers for accessability </comment>
+  </data>
+  <data name="ExamPassingScoreText" xml:space="preserve">
+    <value>Kryteria zdania egzaminu to {0}%.</value>
+  </data>
+  <data name="ExamPreviousAttemptScore" xml:space="preserve">
+    <value>Twój najwyższy wynik to: {0}%.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>Dodano Cię do nowego kursu {0}. </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>Administrator dodał Cię do kursu {0}. </value>
+  </data>
+  <data name="ExamQuizStartSupportMessage1" xml:space="preserve">
+    <value>Sprawdź swoją wiedzę.</value>
+  </data>
+  <data name="ExamRuleQuizNoCertificate" xml:space="preserve">
+    <value>Minimum potrzebne do zdania tego egzaminu to ${0}%.</value>
+  </data>
+  <data name="DownloadErrorDescription" xml:space="preserve">
+    <value>Nie można kontynuować pobierania.</value>
+  </data>
+  <data name="DownloadErrorTitle" xml:space="preserve">
+    <value>Niestety, pobieranie zostało zatrzymane.</value>
+  </data>
+  <data name="CommentSentText" xml:space="preserve">
+    <value>Opublikowano komentarz</value>
+  </data>
+  <data name="SubmitExamToServiceFailedString" xml:space="preserve">
+    <value>Wystąpił jakiś problem i nie można przesłać egzaminu. Spróbuj ponownie później.</value>
+  </data>
+  <data name="ExitTitle" xml:space="preserve">
+    <value>Zakończ</value>
+  </data>
+  <data name="EnableChromeText" xml:space="preserve">
+    <value>Włącz przeglądarkę Chrome, aby zalogować się do aplikacji.</value>
+  </data>
+  <data name="LockedLessonAlert" xml:space="preserve">
+    <value>Ta lekcja jest zablokowana</value>
+  </data>
+  <data name="LockedLessonMessage" xml:space="preserve">
+    <value>Ukończ wszystkie poprzednie lekcje, aby odblokować tę lekcję.</value>
+  </data>
+  <data name="LockedQuizAlert" xml:space="preserve">
+    <value>Ten test jest zablokowany</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>Adres e-mail</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Numer telefonu</value>
+  </data>
+  <data name="VideoSkipErrorMessage" xml:space="preserve">
+    <value>Nie można pominąć tej lekcji</value>
+  </data>
+</root>

@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>PDFHelper</RootNamespace>
+    <SignAssembly>true</SignAssembly>
+    <DelaySign>false</DelaySign>
+    <AssemblyOriginatorKeyFile>..\MlxSigningKey.snk</AssemblyOriginatorKeyFile>
+    <CodeAnalysisRuleSet>..\stylecop.ruleset</CodeAnalysisRuleSet>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <BuildPlatform Condition="$(BuildPlatform) == ''">windows</BuildPlatform>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="..\stylecop.json" Link="stylecop.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HtmlAgilityPack" Version="1.11.73" />
+    <PackageReference Include="IronPdf" Version="2023.1.11416" Condition="$(BuildPlatform) != 'linux'" />
+    <PackageReference Include="IronPdf.Linux" Version="2023.1.11416" Condition="$(BuildPlatform) == 'linux'" />
+    <PackageReference Include="PDFsharp" Version="6.1.1" />
+    <PackageReference Include="QuestPDF" Version="2025.1.3" />
+    <!--SixLabors.ImageSharp package should me removed, once update the IronPdf package with required changes-->
+	 <PackageReference Include="SixLabors.ImageSharp" Version="2.1.9" /> 
+	
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataAbstractionLayer\DataAbstractionLayer.csproj" />
+  </ItemGroup>
+
+</Project>

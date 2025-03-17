@@ -1,0 +1,14 @@
+exclusion_groups:
+  - accounts:
+      - csiusers
+    files:
+      - /**/*.lcl
+    unique_id: id_1
+
+branch_groups:
+  - source_branches:
+      - (.*?)
+    target_branches:
+      - dev
+    exclusion_ids:
+      - id_1

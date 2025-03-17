@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+             xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+             xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+             xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                 xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+             AutomationId="{x:Static common:AutomationConstants.CourseMetaDetailsPopupview}"
+             x:Class="MEC_Mobile.View.CourseDetailsPopupView">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ValueConverters:TranslateText x:Key="translateText" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <StackLayout HorizontalOptions="FillAndExpand"
+                 VerticalOptions="FillAndExpand">
+        <Frame HasShadow="True"
+                   BorderColor="{StaticResource AppBackgroundColor}"
+                   BackgroundColor="{StaticResource WhiteColor}"
+                   HorizontalOptions="FillAndExpand"
+                   IsClippedToBounds="True"
+                   VerticalOptions="CenterAndExpand"
+                   Padding="5"
+                   Margin="30"
+                   CornerRadius="10">
+            <ScrollView x:Name="scrollView"
+                        Orientation="Vertical" 
+                        VerticalScrollBarVisibility="Never">
+                <Grid  BackgroundColor="White"
+                        HorizontalOptions="FillAndExpand"
+                        VerticalOptions="CenterAndExpand"
+                        ColumnSpacing="0"
+                        Padding="10"
+                        Margin="0"
+                        RowSpacing="10">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <ffimageloadingsvg:SvgCachedImage x:Name="crossIcon"
+                                                      Margin="0"
+                                                      Source="{x:Static common:IconConstantsHelper.CloseIcon}"
+                                                      HorizontalOptions="EndAndExpand"
+                                                      VerticalOptions="StartAndExpand"
+                                                      Grid.Row="0"
+                                                      HeightRequest="23"
+                                                      WidthRequest="23"
+                                                      AutomationProperties.Name="{resources:AccessibilityTranslate AddCoursePopUpName}"
+                                                      AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToActivateHelpText}">
+                        <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="Cancel_Button_Clicked" NumberOfTapsRequired="1">
+                            </TapGestureRecognizer>
+                        </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                    </ffimageloadingsvg:SvgCachedImage>
+                    <StackLayout Grid.Row="1"
+                             IsClippedToBounds="True">
+                        <ffimageloading:CachedImage
+                                            x:Name="CourseImage"                                         
+                                            Margin="0"                                           
+                                            Aspect="AspectFill"
+                                            HeightRequest="{x:Static common:StringConstants.CourseImageHeight}"
+                                            HorizontalOptions="FillAndExpand"
+                                            LoadingPlaceholder="{x:Static common:IconConstantsHelper.FallbackIcon}"
+                                            VerticalOptions="Start"
+                                            DownsampleToViewSize="True" />
+                    </StackLayout>
+                    <StackLayout 
+                    Grid.Row="2" 
+                    Padding="0" 
+                    Margin="0" 
+                    Spacing="5" 
+                    Orientation="Vertical" 
+                    HorizontalOptions="FillAndExpand" 
+                    BackgroundColor="White" 
+                    VerticalOptions="FillAndExpand">
+                        <Label x:Name="CourseName"  
+                              FontSize="Large" 
+                              FontAttributes="None" 
+                              LineBreakMode="TailTruncation" 
+                             TextColor="{StaticResource CourseNameTextColor}">
+                            <Label.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="ExpandCourseName"></TapGestureRecognizer>
+                            </Label.GestureRecognizers>
+                        </Label>
+                        <Label 
+                        Text="{resources:Translate CourseDescriptionText}" 
+                        FontSize="Small"  
+                        FontAttributes="None" 
+                        LineBreakMode="TailTruncation" 
+                        TextColor="{StaticResource CourseCategoryTextColor}"/>
+                        <ListView x:Name="LessonsListView" 
+                              Margin="0" 
+                              BackgroundColor="White" 
+                              HeightRequest="100"  
+                              SeparatorVisibility="None"  
+                              HorizontalOptions="FillAndExpand"  
+                              VerticalOptions="StartAndExpand"  
+                              HorizontalScrollBarVisibility="Never" 
+                              VerticalScrollBarVisibility="Never" 
+                              HasUnevenRows="True">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <ViewCell IsEnabled="False">
+                                        <Grid 
+                                          BackgroundColor="White" 
+                                          Margin="0,5,0,5" 
+                                          Padding="5,0,5,0" 
+                                          RowSpacing="0" 
+                                          ColumnSpacing="5"  
+                                          VerticalOptions="FillAndExpand" 
+                                          HorizontalOptions="FillAndExpand">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <BoxView 
+                                            Margin="0" 
+                                            Grid.Row="0"  
+                                            Grid.Column="0" 
+                                            HeightRequest="5"
+                                            WidthRequest="5" 
+                                            CornerRadius="5" 
+                                            BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"  
+                                            HorizontalOptions="CenterAndExpand" 
+                                            VerticalOptions="CenterAndExpand" />
+                                            <Label 
+                                            Margin="0"
+                                            Grid.Row="0" 
+                                            Grid.Column="1"
+                                            FontSize="Default" 
+                                            TextColor="Black" 
+                                            Text="{Binding .}" 
+                                            HorizontalOptions="CenterAndExpand" 
+                                            VerticalTextAlignment="Center"  
+                                            VerticalOptions="CenterAndExpand"/>
+                                        </Grid>
+                                    </ViewCell>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </StackLayout>
+                    <StackLayout  
+                        Grid.Row="3"
+                        Grid.Column="0" 
+                        Margin="0" 
+                        Spacing="5" 
+                        Padding="0" 
+                        Orientation="Horizontal" 
+                        BackgroundColor="White" 
+                        HorizontalOptions="EndAndExpand" 
+                        VerticalOptions="FillAndExpand" >
+                        <Button  
+                            Text="{resources:Translate Cancel}" 
+                            Font="Bold"
+                            FontSize="Small"
+                            BorderWidth="2"
+                            BorderColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                            TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                            Padding="0,10"
+                            BorderRadius="20"
+                            WidthRequest="100" 
+                            Clicked="Cancel_Button_Clicked" 
+                            HorizontalOptions="EndAndExpand" 
+                            VerticalOptions="FillAndExpand" 
+                            BackgroundColor="Transparent"/>
+                        <Button  
+                            Text="{resources:Translate AddTxt}" 
+                             BorderRadius="20"
+                             Padding="0,10"
+                             WidthRequest="100"                        
+                             HorizontalOptions="EndAndExpand"
+                             VerticalOptions="FillAndExpand" 
+                             Clicked="Register_Clicked" 
+                             TextColor="#FFFFFF" 
+                             FontAttributes="Bold"
+                             FontSize="Small"
+                             AutomationProperties.IsInAccessibleTree="True"
+                             BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"/>
+                    </StackLayout>
+                </Grid>
+            </ScrollView>
+        </Frame>
+    </StackLayout>
+</pages:PopupPage>

@@ -1,0 +1,171 @@
+{
+  "modulesContent": {
+    "$edgeAgent": {
+      "properties.desired": {
+        "schemaVersion": "1.0",
+        "runtime": {
+          "type": "docker",
+          "settings": {
+            "minDockerVersion": "v1.25",
+            "loggingOptions": "",
+            "registryCredentials": {
+              "<REGISTRY_NAME>": {
+                "username": "<REGISTRY_USERNAME>",
+                "password": "<REGISTRY_PASSWORD>",
+                "address": "<REGISTRY_NAME>.azurecr.io"
+              }
+            }
+          }
+        },
+        "systemModules": {
+          "edgeAgent": {
+            "type": "docker",
+            "settings": {
+              "image": "mcr.microsoft.com/azureiotedge-agent:1.0",
+              "createOptions": "{}"
+            }
+          },
+          "edgeHub": {
+            "type": "docker",
+            "status": "running",
+            "restartPolicy": "always",
+            "settings": {
+              "image": "mcr.microsoft.com/azureiotedge-hub:1.0",
+              "createOptions": "{\"HostConfig\":{\"PortBindings\":{\"5671/tcp\":[{\"HostPort\":\"5671\"}],\"8883/tcp\":[{\"HostPort\":\"8883\"}],\"443/tcp\":[{\"HostPort\":\"444\"}]}}}"
+            }
+          }
+        },
+        "modules": {
+          "blobedge": {
+            "version": "1.0",
+            "type": "docker",
+            "status": "running",
+            "restartPolicy": "always",
+            "settings": {
+              "image": "mcr.microsoft.com/azure-blob-storage:1.4",
+              "createOptions": "{\"HostConfig\":{\"PortBindings\":{\"11002/tcp\":[{\"HostPort\":\"11002\"}]}}}"
+            },
+            "env": {
+              "LOCAL_STORAGE_ACCOUNT_NAME": {
+                "value": "mctstorage"
+              },
+              "LOCAL_STORAGE_ACCOUNT_KEY": {
+                "value": "<STORAGE_ACCOUNT_KEY>"
+              }
+            }
+          },
+          "sqledge": {
+            "version": "1.0",
+            "type": "docker",
+            "status": "running",
+            "restartPolicy": "always",
+            "settings": {
+              "image": "mcr.microsoft.com/azure-sql-edge/premium:1.0.3",
+              "createOptions": "{\"HostConfig\":{\"CapAdd\":[\"SYS_PTRACE\"],\"Binds\":[\"sqlvolume:/sqlvolume\"],\"PortBindings\":{\"1433/tcp\":[{\"HostPort\":\"1433\"}]},\"Mounts\":[{\"Type\":\"volume\",\"Source\":\"sqlvolume\",\"Target\":\"/var/opt/mssql\"}]},\"Env\":[\"MSSQL_AGENT_ENABLED=TRUE\",\"ClientTransportType=AMQP_TCP_Only\",\"PlanId=asde-premium-on-iot-edge\"]}"
+            },
+            "env": {
+              "ACCEPT_EULA": {
+                "value": "Y"
+              },
+              "MSSQL_SA_PASSWORD": {
+                "value": "<SQL_PASSWORD>"
+              },
+              "MSSQL_LCID": {
+                "value": "1033"
+              },
+              "MSSQL_COLLATION": {
+                "value": "SQL_Latin1_General_CP1_CI_AS"
+              }
+            }
+          },
+          "loginserver": {
+            "version": "1.0",
+            "type": "docker",
+            "status": "running",
+            "restartPolicy": "always",
+            "settings": {
+              "image": "<REGISTRY_NAME>.azurecr.io/loginserver:1.0"
+            },
+            "env": {
+              "ConnectionStrings:DatabaseConnection": {
+                "value": "<LOGINSERVER_SQL_CONNECTION_STRING>"
+              },
+              "ASPNETCORE_ENVIRONMENT": {
+                "value": "Production"
+              }
+            }
+          },
+          "mctwebsite": {
+            "version": "1.0",
+            "type": "docker",
+            "status": "running",
+            "restartPolicy": "always",
+            "settings": {
+              "image": "<REGISTRY_NAME>.azurecr.io/mctwebsite:1.0"
+            },
+            "env": {
+              "ConnectionStrings:MlxContainer": {
+                "value": "<MCTWEBSITE_SQL_CONNECTION_STRING>"
+              },
+              "MlxStorageConnectionString": {
+                "value": "<STORAGE_CONNECTION_STRING>"
+              },
+              "PhoneAuthMetadataAddress": {
+                "value": "http://loginserver/.well-known/openid-configuration"
+              },
+              "AlternateIssuerAddress": {
+                "value": "https://127.0.0.1/signin"
+              },
+              "ASPNETCORE_ENVIRONMENT": {
+                "value": "Production"
+              },
+              "AdminEmailAddress": {
+                "value": "<ADMIN_DETAILS>"
+              },
+              "WebsiteAddress": {
+                "value": "https://127.0.0.1"
+              },
+              "SQLAdminUsername": {
+                "value": "<SQL_USERNAME>"
+              },
+              "SQLAdminPassword": {
+                "value": "<SQL_PASSWORD>"
+              },
+              "ContentEndpoint": {
+                "value": "https://127.0.0.1/storage"
+              },
+              "idp__PhoneBaseEndpoint": {
+                "value": "http://loginserver"
+              }
+            }
+          },
+          "server": {
+            "version": "1.0",
+            "type": "docker",
+            "status": "running",
+            "restartPolicy": "always",
+            "settings": {
+              "image": "<REGISTRY_NAME>.azurecr.io/server:1.0",
+              "createOptions": "{\"HostConfig\":{\"Binds\":[\"/home/<USERNAME>/certificates/server/:/server/\"],\"PortBindings\":{\"443/tcp\":[{\"HostPort\":\"443\"}]}}}"
+            }
+          }
+        }
+      }
+    },
+    "$edgeHub": {
+      "properties.desired": {
+        "schemaVersion": "1.0",
+        "routes": {
+          "blobedgeToIoTHub": "FROM /messages/modules/blobedge/outputs/* INTO $upstream",
+          "sqledgeToIoTHub": "FROM /messages/modules/sqledge/outputs/* INTO $upstream",
+          "loginserverToIoTHub": "FROM /messages/modules/loginserver/outputs/* INTO $upstream",
+          "mctwebsiteToIoTHub": "FROM /messages/modules/mctwebsite/outputs/* INTO $upstream",
+          "serverToIoTHub": "FROM /messages/modules/server/outputs/* INTO $upstream"
+        },
+        "storeAndForwardConfiguration": {
+          "timeToLiveSecs": 7200
+        }
+      }
+    }
+  }
+}

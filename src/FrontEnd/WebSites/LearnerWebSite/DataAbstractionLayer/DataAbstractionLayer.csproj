@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<RootNamespace>Microsoft.Learning.Mlx.DAL</RootNamespace>
+		<SignAssembly>true</SignAssembly>
+		<DelaySign>false</DelaySign>
+		<AssemblyOriginatorKeyFile>..\MlxSigningKey.snk</AssemblyOriginatorKeyFile>
+		<CodeAnalysisRuleSet>..\stylecop.ruleset</CodeAnalysisRuleSet>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<AdditionalFiles Include="..\stylecop.json" Link="stylecop.json" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Azure.Data.Tables" Version="12.7.1" />
+		<PackageReference Include="Azure.Identity" Version="1.13.2" />
+		<PackageReference Include="Microsoft.Azure.Management.Media" Version="3.0.4" />
+		<PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="16.7.56" />
+		<PackageReference Include="Polly" Version="7.2.3" />
+		<PackageReference Include="System.Security.Cryptography.Xml" Version="9.0.0" />
+		<PackageReference Include="protobuf-net" Version="3.2.16" />
+		<PackageReference Include="StyleCop.Analyzers" Version="1.1.118">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="System.Runtime.Caching" Version="4.7.0" />
+		<PackageReference Include="StackExchange.Redis" Version="2.0.601" />
+		<PackageReference Include="StandardSocketsHttpHandler" Version="2.2.0.1" />
+		<PackageReference Include="System.Text.Json" Version="8.0.5" />
+		<PackageReference Include="Microsoft.Azure.Devices" Version="1.35.0" />
+		<PackageReference Include="AutoMapper" Version="10.1.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Mlx.DataAccess\Mlx.DataAccess.csproj" />
+		<ProjectReference Include="..\Diagnostics\Diagnostics.csproj" />
+		<ProjectReference Include="..\Models\Models.csproj" />
+		<ProjectReference Include="..\Commons\Commons.csproj" />
+		<ProjectReference Include="..\SearchAbstractionLayer\SearchAbstractionLayer.csproj" />
+		<ProjectReference Include="..\StorageAbstractionLayer\StorageAbstractionLayer.csproj" />
+	</ItemGroup>
+
+</Project>
