@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>Vui lòng chọn một phản hồi, rồi bấm vào nút Kiểm tra câu trả lời</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>CÂU HỎI</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>Xem kết quả</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>Bắt đầu</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>Giới thiệu</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>%%index%% trên %%total%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%attempts%%/%%total%% lần thử</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>Bạn đã sử dụng tất cả các lần thử có sẵn cho bài kiểm tra này.</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>Chúc mừng</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>Xin chúc mừng, điểm của bạn là %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>Kiểm tra điểm</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>Quay lại kiểm tra</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>Tóm tắt kết quả</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>Điểm của bạn là %%correct%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>Điểm số của bạn là %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>Dẫn hướng trở lại câu hỏi chưa được trả lời đầu tiên</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>Bấm vào nút kiểm tra điểm để tự động chấm điểm câu trả lời của bạn</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>Còn lại %%number%% câu hỏi</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>Hiển thị câu hỏi %%number%%</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>Thử đánh giá lại</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>Hiện</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>Báo cáo phản hồi</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>đã hoàn thành</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>không thành công</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>chưa hoàn thành</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>Câu trả lời không chính xác</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>đạt</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>Phản hồi</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>Câu hỏi</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>Đi tới Video bài học</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>Lời nhắc đang được tạo trong nền. Bây giờ bạn có thể đóng cửa sổ bật lên, nếu bạn muốn</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>Sử dụng dấu chấm phẩy để phân tách địa chỉ email</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>Không tìm thấy mục nhập nào</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>HỦY BỎ</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>ĐÓNG</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Nhận xét</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Gợi ý (tùy chọn)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Khóa học</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>Lỗi khi tải lịch</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>Lỗi khi nhận email</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>XÓA</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>Địa chỉ email</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>Đã lưu ghi chú vào OneDrive thành công</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>Rất tiếc! Đã xảy ra lỗi khi lưu ghi chú vào OneDrive!</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Bộ lọc</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Thêm câu trả lời vào đây...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>nhấp để thêm chủ đề trao đổi mới</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>Vui lòng nhập nhận xét ở bên dưới trước khi nhấn gửi.</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>Vui lòng nhập câu hỏi trước khi gửi.</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>Vui lòng nhập tiêu đề chủ đề trao đổi để mọi người biết nội dung của chủ đề trao đổi.</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi xóa bài đăng này! Vui lòng thử lại.</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>gắn cờ nội dung này là không phù hợp</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>Người dùng đã gắn cờ bài đăng có ID= trên diễn đàn</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>nếu không phù hợp, hãy ghi chú như sau:</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>Nhấp vào liên kết bên dưới để xem bài đăng được gắn cờ:</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>Mục nhập không hợp lệ!</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>Bạn phải đăng nhập để tham gia diễn đàn - vui lòng đăng nhập ở trên để tiếp tục.</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>Vui lòng chờ trong lúc gửi chủ đề trao đổi của bạn</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>Vui lòng nhập lý do gắn cờ ở bên dưới trước khi nhấn gửi.</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>Vui lòng nhập lý do để xóa bài đăng bên dưới</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>loại bỏ/ẩn nội dung này</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>Người dùng đã xóa bài đăng có ID= trên diễn đàn</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>nếu không phù hợp, hãy ghi chú như sau:</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>Xóa bài đăng bị báo cáo là lạm dụng này</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>đăng nhập để tham gia diễn đàn</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>bấm để gửi nhận xét</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>bấm để gửi câu trả lời</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>Đang gửi...</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>bình chọn cho nội dung hữu ích</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>bình chọn cho nội dung hữu ích</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>Thêm hoặc thay đổi logo hình ảnh trường đại học</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>Thêm mô-đun của bài học mới</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>Thêm tùy chọn mới</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>Thêm câu hỏi</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>Thêm câu hỏi vào ngân hàng</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>Thêm vào Đánh giá</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>Bạn có thể tùy ý thêm tối đa 5 tệp để tham khảo thêm.</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>Chi tiết về tác giả</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>Khi công bố ${0} này, toàn bộ thay đổi thực hiện đối với ${1} này cũng sẽ được công bố. Bạn muốn tiếp tục không?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>Không thể xem câu hỏi này vì đây là câu hỏi bị thiếu trong ngân hàng câu hỏi.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>Nhấp vào đây để chỉnh sửa thông tin của {0}. Thông tin này sẽ hiển thị đến học viên.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>Nhấp vào đây để chỉnh sửa mô-đun này</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>nhấp vào nút duyệt bên dưới để tải tệp CSV lên</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>{0} Chi tiết</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>{0} hình ảnh</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>Xóa mô-đun này</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>Xóa câu hỏi</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>Đang chỉnh sửa {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>Nhập mã (nếu bắt buộc) khi học viên đăng ký</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>Tùy chọn: Nhập thông tin kết thúc {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>Tùy chọn: Nhập thông tin bắt đầu {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>Nhập các chi tiết khác như lịch biểu đánh giá, tiêu chí của chứng chỉ, v.v.</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>Nhập tiêu chí của {0} cùng đề cương khóa học/chủ đề của {1}</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>Tùy chọn: Nhập ID Lync của tác giả để kết nối với học viên qua IM</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>Nhập tên tại đây</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>Bắt buộc: Nhập tên tác giả cùng chức danh được phân cách bằng dấu phẩy</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>Tùy chọn: Nhập ID Skype của tác giả để kết nối với học viên qua cuộc gọi/IM</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>Nhập URL</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>Nhập URL web cho tệp hiện có.</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>Lọc câu hỏi</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>Trang này cho phép bạn chỉnh sửa {0}. &lt;br/&gt;Nhấp vào nút Thêm ở bên trái để thêm bài học và nội dung đánh giá vào {1}.&lt;br/&gt; Nhấp vào tên bài học hoặc nội dung đánh giá để chỉnh sửa nội dung. &lt;br/&gt; Nhấp vào nút thông tin {2} ở phía trên cùng bên trái để chỉnh sửa thông tin {3}. &lt;br/&gt; Sau khi chỉnh sửa {4}, hãy nhấp vào công bố để công bố nội dung. Bạn có thể dành thời gian để xây dựng {5} và công bố thành quả sau nhiều ngày làm việc chỉ với một cú nhấp chuột.</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>Nhập câu hỏi từ tệp CSV</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>Nhập câu hỏi</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>Đánh giá trong video</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>Mục này là một phần của {0} cơ bản và không thể sửa đổi tại đây. Hãy chỉnh sửa {1} cơ bản để chỉnh sửa mục này</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>Nội dung bài học</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>Mô tả bài học</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>Tiêu đề bài học</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>ID Lync</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>Đặt câu hỏi này là riêng tư</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>Đánh dấu ${0} là câu trả lời đúng</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>Đánh dấu là đã chọn</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>Đánh dấu bài học này là bài học phụ</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>Chi tiết khác</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>Phần bù trừ</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>không bắt buộc</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>Quyền riêng tư</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>Nội dung được bảo vệ</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>Bảo vệ nội dung này khỏi bị tải xuống. Chỉ cho phép phát trực tuyến từ Azure Media Services.</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>Đăng tải {0}</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>Ngân hàng câu hỏi</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>Trình soạn câu hỏi</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>Thuộc tính bài đánh giá</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>Tài liệu tham khảo</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>Mã đăng ký</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>Loại bỏ bộ lọc</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>Loại bỏ tùy chọn này</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>Xóa câu hỏi khỏi bài đánh giá này</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>Lưu bài học</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>Lưu bài đánh giá</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>Lịch biểu</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>Thẻ tìm kiếm</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>Phát ngẫu nhiên các lựa chọn cho từng người dùng</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>Cần phải đăng nhập để truy nhập trang này. Trước tiên, vui lòng đăng nhập.</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>ID Skype</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>ngày bắt đầu đánh giá - học viên có thể xem và làm bài đánh giá sau ngày này</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>Thời gian</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>Để thêm câu hỏi vào video, hãy chuyển đến vị trí mong muốn trong bản xem trước video ở trên&lt;br /&gt; rồi bấm vào nút 'Thêm câu hỏi' bên dưới.</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>Tổng điểm cho bài đánh giá này - đặt thành cao hơn 1, chẳng hạn như 10 hoặc 100.</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>Có các thay đổi chưa đăng tải trong {0} này.&lt;br /&gt;Hãy đăng tải {1} để các thay đổi có hiệu lực.</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>Đang tải lên...</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>Chọn và tải lên video bài học hoặc tài liệu từ máy tính của bạn.</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>Tải mục mới lên</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>Tác giả</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>Không đăng tải được ${0}. Vui lòng thử lại sau.</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>Đã hoàn tất đăng tải thành công.</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>Bạn không thể chỉnh sửa {0} với kích thước màn hình hiện tại.</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>Thông tin {0}</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>Tải bài học xuống</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>Hãy liên hệ với mecfeedback [at] microsoft.com nếu bạn có câu hỏi.</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>Lưu thay đổi</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>Vui lòng bấm Ok để làm mới trang và xem tất cả các câu hỏi.</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>Xảy ra lỗi khi nhập tệp CSV: Hãy đảm bảo kích cỡ tệp CSV được tải lên không vượt quá 50MB</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>Vui lòng tải lên tệp có phần mở rộng .csv.</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>không phải là nội dung nhập hợp lệ. Vui lòng đảm bảo phạm vi là số nguyên dương và/hoặc giá trị bắt đầu nhỏ hơn giá trị kết thúc</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>Vui lòng thêm câu hỏi vào bài đánh giá trước khi lưu.</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>Vui lòng kiểm tra tổng điểm, ngày bắt đầu và ngày kết thúc.</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn đóng mà không lưu các thay đổi không?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>Vui lòng tạo ít nhất một tùy chọn câu trả lời.</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn xóa câu hỏi này không?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>Vui lòng nhập văn bản câu hỏi.</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>Vui lòng nhập điểm hợp lệ.</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>Lỗi khi tải câu hỏi. Hãy thử làm mới trang.</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>Lỗi khi tải chi tiết Đánh giá. Vui lòng thử lại!</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>Không thể báo cáo lỗi. Vui lòng thử lại.</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>Đã xảy ra lỗi trong khi cập nhật câu hỏi. Vui lòng thử lại.</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>Lỗi khi lưu câu hỏi. Vui lòng thử lại!</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>Lỗi khi lưu thông tin đánh giá. Vui lòng thử lại.</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>Đã xảy ra lỗi trong quá trình tìm kiếm. Vui lòng thử lại.</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>Vui lòng đánh dấu một tùy chọn là câu trả lời đúng.</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>Vui lòng cung cấp mô tả lỗi để đánh dấu câu hỏi là sai.</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>Không thể đánh dấu câu hỏi là không hiện hoạt. Vui lòng thử lại.</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>Không thể cập nhật câu hỏi. Vui lòng thử lại.</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>Câu hỏi đã được báo cáo là sai.</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>Lỗi báo cáo</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>Vui lòng chọn ngày Bắt đầu và Kết thúc hợp lệ. Ngày kết thúc phải sau ngày bắt đầu.</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi giao tiếp với LMS. Đang nhận: %%name%%. Mã lỗi:%%errCode%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi giao tiếp với LMS - lỗi JavaScript trong GetValue(%%name%%)</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi giao tiếp với LMS - không thể tìm thấy bộ điều hợp API trong GetValue(%%name%%)</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi giao tiếp với LMS. Cài đặt: %%name%% thành %%value%%</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi giao tiếp với LMS - lỗi JavaScript trong SetValue(%%name%%,%%value%%)</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi giao tiếp với LMS - không thể tìm thấy bộ điều hợp API trong SetValue(%%name%%)</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>Rất tiếc, đã xảy ra lỗi!</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>Bạn không có email trong hộp thư đến.</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Dịch vụ Outlook không thể thực hiện thao tác. Nếu đó là thao tác tạo hoặc chỉnh sửa thì một trong những lý do phổ biến nhất cho lỗi này là có giá trị không hợp lệ trong một hoặc nhiều trường.</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>Vui lòng thử lại và đảm bảo các giá trị bạn nhập đã hợp lệ.</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>Đưa tôi trở lại danh sách</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>Xem thêm</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>Không tìm thấy email</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Tin nhắn</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>Thêm Người dùng</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>Thêm một người dùng</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>Thông báo</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>hoặc</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Đăng</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>bài đăng</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Câu hỏi</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>Câu hỏi</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>gần đây</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Đổi tên</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>LƯU</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>Thêm nhóm mới</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>Thêm người dùng theo cách thủ công</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>Tự động thêm người dùng</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>Đóng hộp thoại thêm người dùng</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>Điểm</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>không thể giao tiếp với hệ thống quản lý đào tạo</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>Bạn không thể tự xóa chính mình.</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>Bạn đã đăng ký cùng một {0} qua một trường đại học khác. Hiện chỉ được phép Đăng ký một lần cho mỗi {0}.</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>Miền email của bạn không được chấp thuận để đăng ký trong {0} này. Vui lòng liên hệ với quản trị viên {0} để biết các hạn chế về miền email.</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>Cần có ít nhất một quản trị viên tổ chức trong hệ thống. Đây là siêu quản trị viên duy nhất trong hệ thống nên không thể bị xóa. Hãy thêm quản trị viên khác, rồi xóa quản trị viên này.</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>Cần phải có mã đăng ký để đăng ký trong {0} này. Mã đăng ký của bạn không khớp. Vui lòng nhập mã đăng ký chính xác và thử lại.</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>Chúng tôi không tạo được sự kiện trên lịch của bạn:</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>Tệp CSV không có nội dung hoặc không thể đọc được. Vui lòng mở và kiểm tra tệp CSV, rồi thử lại.</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi lấy thông tin từ tệp CSV.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>Truy nhập bị từ chối.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\nKhông thể để trống tác giả.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>\n{0} không thể để trống tên.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>Lỗi: Tệp CSV không chứa một hoặc nhiều tiêu đề</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>Lỗi: Tệp CSV chứa một hoặc nhiều mục nhập không hợp lệ. Ví dụ - Giá trị:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>Lỗi khi lưu:\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>Bài học</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>Đánh giá</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>Thao tác nhập không thành công. Nếu tệp CSV đang được mở trong chương trình khác, vui lòng đóng chương trình đó và thử lại. Nếu không, vui lòng liên hệ với quản trị viên hệ thống về thông báo lỗi này:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>Thao tác không thành công. Vui lòng thử lại hoặc liên hệ với quản trị viên hệ thống.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>Đã nhập thành công</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value>câu hỏi trong số</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>Cần đăng nhập để gửi câu trả lời. Hãy đảm bảo bạn đã đăng nhập và chưa hết thời gian chờ.</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>Đã hoàn thành hướng dẫn thành công</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>Lỗi: Tệp CSV chứa một hoặc nhiều ID email ở định dạng không hợp lệ. Ví dụ:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>ở hàng số:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>Thao tác nhập không thành công. Vui lòng đảm bảo tệp CSV không được mở trong bất kỳ chương trình nào khác và thử lại. Nếu vẫn không thành công, vui lòng thử lại sau hoặc liên hệ với quản trị viên hệ thống.</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>Định dạng địa chỉ email không hợp lệ. Vui lòng xác minh địa chỉ email:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>Định dạng miền email không hợp lệ. Vui lòng xác minh miền email:</value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>Khóa học, Địa chỉ email, Tên, Bài học đã hoàn thành, Bài tập đã hoàn thành, Điểm,</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>Bạn không thể tự giới thiệu mình. Hãy nhập địa chỉ email ngừoi giới thiệu hoặc để trống trường giới thiệu.</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>Đăng ký không thành công.</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>trẻ em</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>định dạng thông tin đầu vào không hợp lệ</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>Tham số để GetAllSelected không hợp lệ</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>Không tìm thấy chứng chỉ nào cho môn học có tên {0}</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>phụ huynh</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>sản phẩm</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>subjectName</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>subjectName không thể là null hoặc để trống</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>Thêm ${0}</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>Đã thêm thành công.</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>Không thể tải hình ảnh {0} lên.\nKiểm tra xem tệp có phải là hình ảnh hợp lệ hay không.\nLưu không thành công. Vui lòng thử lại.</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>${0} mô tả</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>${0} Tên</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>Mặc định: Cơ sở</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>Nhập tên đầy đủ của khóa học</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>Nhập mô tả của {0}</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi thêm.</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tải mục.</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>URL biểu tượng</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>Vui lòng nhập tên.</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>Chọn và tải biểu tượng từ máy tính lên.</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>Ngày kết thúc</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>Nhập nhận xét của bạn tại đây...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>Nhập câu hỏi tại đây</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>Trang tiếp theo</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>Trang trước</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>Chỉ hiện câu hỏi của tôi</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>Ngày bắt đầu</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>Tổng điểm</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>nhập nhận xét hoặc câu hỏi của bạn tại đây...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>Vui lòng liên hệ với người quản trị hệ thống hoặc bộ phận hỗ trợ.</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>Đã xảy ra lỗi không mong muốn!</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>Tên mô-đun</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>Trạng thái/Điểm</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>Danh mục</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>Phát hành</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>Lượt thích</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>Truy vấn</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>Đề xuất</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>Đã hoàn thành</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Bị khóa</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Ưu tiên</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>Bắt buộc</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>Được đề xuất</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Không bắt buộc</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>Quyền truy nhập vào khóa học của học viên bị hạn chế.</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Bị khóa</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>Đã mở khóa</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>Tên bài học</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>Bài học</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>Tên bài đánh giá</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>ĐIỂM</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>Cần phải đăng nhập để truy nhập trang này. Trước tiên, vui lòng đăng nhập.</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Thẻ</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>Truy nhập bị Từ chối</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>Bạn hiện không được đăng ký cho tài khoản {0} này. Vui lòng</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>để lấy tín chỉ với trường cao đẳng của bạn.</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>Truy cập Bị từ chối để xem mục này. Nếu điều này nằm ngoài dự kiến, vui lòng liên hệ với người quản trị hệ thống.</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>Bạn không có quyền truy nhập quản lý vào bất kỳ trường đại học nào.</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>Bạn chưa đăng nhập! Vui lòng đăng nhập để kiếm điểm và theo dõi tiến độ của bạn.</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>Bạn chưa đăng nhập hoặc phiên đã hết giờ. Vui lòng đăng nhập và thử lại.</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>Không thể cập nhật hình ảnh của giấy tờ tùy thân! Vui lòng cung cấp hình ảnh hợp lệ (jpg, jpeg, tiff, png, gif) cho giấy tờ tùy thân của bạn.</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>Hình ảnh quá lớn! Vui lòng tải lên hình ảnh có kích thước nhỏ hơn 500 KB!</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>Đã lưu bài học thành công. Vui lòng phát hành {0} để các thay đổi có hiệu lực.</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>Không thể cập nhật hồ sơ! Vui lòng nhập thông tin hợp lệ vào tất cả các trường.</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>Không thể cập nhật hồ sơ! Vui lòng cung cấp hình ảnh hợp lệ (jpg, jpeg, tiff, png, gif) để làm ảnh hồ sơ.</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>Đã cập nhật thành công hồ sơ!</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>Bạn chưa đăng nhập! Vui lòng đăng nhập để đăng ký {0} và theo dõi tiến độ của bạn.</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>Vui lòng đăng nhập để xem nội dung bài học.</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>Các trường đại học,Trường đại học,Các trường cao đẳng,Trường cao đẳng,Các trường dưới cao đẳng,Trường dưới cao đẳng,Các khóa học,Khóa học</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>Lỗi: Tệp CSV chứa một hoặc nhiều số điện thoại ở định dạng không hợp lệ. Ví dụ:</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>ID Tài nguyên:</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>Quá trình này có thể mất một lúc. Hãy kiểm tra lại sau.</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>Tải lên hoàn tất. Đang xác thực tệp ...</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Vị trí tệp:</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>Một hoặc nhiều câu hỏi mà bạn muốn xóa đã được thêm vào một hoặc nhiều bài đánh giá hiện có. Vui lòng đảm bảo không có câu hỏi nào được thêm vào bài đánh giá trước khi thử xóa câu hỏi tương tự.</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>Đã xóa thành công (các) câu hỏi được chọn.</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>Xóa câu hỏi</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>Đã dự kiến có ít nhất một tùy chọn lựa chọn trong câu hỏi: </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>Phần mở rộng tệp này không được hỗ trợ!</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Chúng tôi không hỗ trợ đuôi tệp này! Chúng tôi hiện hỗ trợ tải lên các tệp có đuôi sau dưới dạng hình thu nhỏ - jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>Nội dung cuối cùng được tải lên cho bài học này dẫn đến lỗi. Vui lòng thử tải lên lại nội dung.</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>content0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value> trước khi đăng tải.</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>Một hoặc nhiều bài đánh giá không có bất kỳ câu hỏi nào. Vui lòng thêm câu hỏi vào (các) bài đánh giá: </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>Một hoặc nhiều bài học không có bất kỳ nội dung nào. Vui lòng thêm nội dung vào (các) bài học: </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>Bạn không thể đăng tải {0} mà không có bất kỳ nội dung nào. Vui lòng thêm bài học trước khi đăng tải.</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>Một hoặc nhiều bài học và bài đánh giá không có bất kỳ nội dung nào. Vui lòng thêm nội dung vào (các) bài học: </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>  và vào (các) bài đánh giá:  </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>Bạn không thể đăng tải ${0} mà không có bất kỳ nội dung nào. Vui lòng thêm bài học hoặc bài đánh giá trước khi đăng tải.</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>Số lần thử</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>Điểm đánh giá trung bình %</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>Đã hoàn thành ${0}</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>Tên bài học</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>Bài học đã hoàn thành</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>Độ khó của bài đánh giá</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>Tên bài đánh giá</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>Số lượng câu hỏi</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>Email của học viên</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>Thêm bài học</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>Chọn loại đăng ký của học viên.</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>Lượt đăng ký học viên</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>Tên ${0}</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>${0} Tên</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>Số lượng học viên</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>&lt;span class='text-capitalize'&gt;{0}&lt;/span&gt; số:</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>Số lượng học viên</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>ID học viên</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>Số lượng bài học</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>Tên mô-đun</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>Số lượng bài đánh giá</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>Đã hoàn thành</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>Được trả lời đúng</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>Nội dung câu hỏi</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>Độ khó của câu hỏi</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>Rất tiếc, đối tượng thuê của bạn không tồn tại.</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>Cấu hình đối tượng thuê trong cơ sở dữ liệu không chính xác.</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>Không thể tải cấu hình giao diện người dùng cho đối tượng thuê đã đạt. Vui lòng kiểm tra lại đối tượng thuê đã đạt.</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Đã gửi bài đăng của bạn. Xin lưu ý rằng quản trị viên có thể xóa bài đăng nếu bài đăng đó không tuân theo tiêu chí đăng hoặc không liên quan đến nội dung.</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Vui lòng nhập nhận xét trước khi nhấn vào nút Gửi.</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Mục nhập không hợp lệ!</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Kích cỡ ảnh hồ sơ không được vượt quá {0}MB.</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>Liên hệ</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>Số Điện thoại</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>Địa chỉ email</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>Thông tin xác thực</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>Vui lòng cung cấp {0} hợp lệ.</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>Không thêm được người dùng vào khóa học.</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value> để tải tệp CSV mẫu xuống.</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>Vui lòng cung cấp Tên hợp lệ.</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>Vui lòng cung cấp Họ hợp lệ.</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>Đã thêm người dùng thành công.</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>Điểm đánh giá trung bình %</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>ĐIỂM SỐ ĐÁNH GIÁ TRUNG BÌNH</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>Mô-đun đã đăng ký</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>Đã đăng ký vào</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>Tiến độ của khóa học %</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>MÔ-ĐUN ĐÃ HOÀN THÀNH</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>MÔ-ĐUN ĐÃ ĐĂNG KÝ</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>Đã hoàn thành bài đánh giá</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>Vui lòng nhập url web (https) bảo mật hợp lệ.</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>Việc chọn url sẽ dẫn đến trải nghiệm dưới mức tối ưu, nơi bạn sẽ không nhận được tất cả các tính năng có sẵn với video hoặc tài liệu đã tải lên. Bạn có chắc chắn muốn tiếp tục không?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>${0} mới</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Tạo</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tải danh mục.</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>${0} mới</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>Quản lý người quản trị</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>Chỉnh sửa chi tiết ${0}</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>Xóa ${0}</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Quản lý người dùng</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>Chỉnh sửa chi tiết ${0}</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>Xóa ${0}</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Cập nhật</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>Hình thu nhỏ ${0}</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>Hình thu nhỏ ${0}</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>Thêm khóa học</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>Không thể tải hình ảnh khóa học lên.\nHãy kiểm tra xem tệp có phải là hình ảnh hợp lệ không.\nKhông lưu được. Vui lòng thử lại.</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>Không thể cập nhật mục này.</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>Không thể xóa mục này.</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>Vui lòng nhập tên ${0}.</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>Vui lòng nhập tên ${0}.</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>Vui lòng nhập tên bài học.</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>kéo và thả tệp</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Tải lên</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>Dán liên kết</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Đang tải lên tệp...</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>Đang xử lý...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>Xóa bài học</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>Chỉnh sửa bài học</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>Cập nhật bài học</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>Chỉnh sửa bài đánh giá</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>Xóa bài đánh giá</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Bài học</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>Bài đánh giá</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>Chỉnh sửa ghi chú</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>Thay thế</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>Bài học mới</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>Bài đánh giá mới</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>Thêm bài đánh giá theo cách thủ công</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>Đã hoàn thành %</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa mục này không?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>Không thể tải tệp lên. Vui lòng thử lại sau giây lát.</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>Không tìm thấy trang index.html hoặc home.html trong thư mục gốc của tệp nén.</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Công bố</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>Vui lòng nhập văn bản câu hỏi.</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>Vui lòng nhập văn bản ${0}.</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>Vui lòng tạo ít nhất một tùy chọn câu trả lời.</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>Vui lòng đánh dấu một tùy chọn là câu trả lời đúng.</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>Lỗi khi lưu câu hỏi. Vui lòng thử lại!</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>Vui lòng thêm câu hỏi vào bài đánh giá trước khi lưu.</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>Lỗi khi lưu thông tin đánh giá. Vui lòng thử lại.</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>Vui lòng tải lên tệp có phần mở rộng .csv.</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>Xảy ra lỗi khi nhập tệp CSV: Hãy đảm bảo kích cỡ tệp CSV được tải lên không vượt quá 50MB</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> Vui lòng bấm Ok để làm mới trang và xem tất cả các câu hỏi.</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>Đã lưu đánh giá.</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>Tiêu đề câu hỏi</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>Thêm tùy chọn</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>Thêm câu hỏi</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>Tải lên hàng loạt câu hỏi</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>Vui lòng nhập tiêu đề đánh giá.</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>Tiêu đề bài đánh giá không chấm điểm</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>Nhập CSV</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>Lưu bài đánh giá</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>Cập nhật đánh giá</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>Tải lên một CSV với danh sách câu hỏi của bạn để thêm vào đánh giá này</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>Hoàn tất</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>Câu hỏi</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>Tùy chọn</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Thêm</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>Thêm người quản trị</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>Thêm Người dùng</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>Thêm một người dùng</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>Thêm người dùng (CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Người quản trị</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Bấm</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>Kéo và thả tệp CSV hoặc tải lên</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>Đã thêm thành công người dùng! Đang cập nhật nhóm thông minh và sẽ hoàn tất sau một thời gian.</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>CourseUser</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>GroupUser</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Tên nhóm</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>Tất cả người dùng</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Liên hệ</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>Đã thêm ngày</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Hoàn tất</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Vui lòng nhập tên</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Vui lòng nhập họ</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>Vui lòng nhập địa chỉ email hợp lệ.</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>Vui lòng nhập địa chỉ email hoặc số điện thoại hợp lệ</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>Vui lòng nhập số điện thoại hợp lệ</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>tại đây</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>Tải lên hàng loạt người dùng</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Họ</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>Quản lý người dùng</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn loại bỏ đăng ký khóa học của người dùng này không?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>Xảy ra lỗi khi nhập tệp CSV: Hãy đảm bảo kích cỡ tệp CSV được tải lên không vượt quá 50MB</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Người dùng</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>Tùy chỉnh xây dựng thương hiệu</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>Áp dụng thay đổi</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>Logo</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>Sẽ áp dụng logo cho web và ứng dụng dành cho thiết bị di động</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>Logo sẽ được áp dụng cho màn hình khởi động và biểu tượng khay của ứng dụng dành cho thiết bị di động.</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>Hình ảnh biểu ngữ trang web</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>Sẽ áp dụng biểu ngữ cho web. Tránh đặt văn bản trong biểu ngữ.</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>Văn bản chào mừng</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>Sẽ áp dụng văn bản cho web.</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 ký tự</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>Nội dung chân trang</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa ${0} này không?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa ${0} này không?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn xóa Người quản trị này không?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>Cấp chứng chỉ cho học viên khi hoàn thành khóa học này</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>Bật chứng chỉ</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>Chiều cao logo không được vượt quá ${0}px</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>Chiều cao biểu ngữ không được vượt quá ${0}px</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>Tiêu đề ứng dụng</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>Tiêu đề chân trang</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa nhóm này không?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Nhóm</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>Tên ${0} không hợp lệ </value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>Đã cập nhật cài đặt thành công.</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>Đã nhập thành công câu hỏi.</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi cập nhật thay đổi cài đặt.</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tải cài đặt.</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa người quản trị khỏi nhóm này không?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa người dùng khỏi nhóm này không?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa người dùng này không?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn thêm các khóa học đã chọn vào nhóm không?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Bài học</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Bài đánh giá</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Đã công bố</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>Chỉ định khóa học thành công. Có thể mất vài phút để giao nội dung cho người dùng.</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>Đã hoàn thành % ${0}</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>Đăng ký ${0}</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>Bài học đã hoàn thành</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>Đã hoàn thành bài đánh giá</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>KHÔNG ÁP DỤNG</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>CHƯA THỬ</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0} mà người dùng là người quản trị</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>Trạng thái khóa học, Tên {0}, Phần trăm hoàn thành {1}, Phần trăm điểm đánh giá trung bình, Đăng ký vào, Hoàn thành vào, Số bài đánh giá đã thực hiện, Mức độ ưu tiên</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>{0} Tên, Tên bài học, Đã hoàn thành, Hoàn thành vào</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>{0} Tên, Tên bài đánh giá, Câu hỏi, Là câu trả lời đúng</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>{0} Tên, Tên bài đánh giá, Điểm bài đánh giá, Đã hoàn thành, Hoàn thành vào</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Không xác định</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>Loại hành động, Văn bản hành động, Văn bản ngữ cảnh, Quyền truy nhập bị từ chối, Văn bản lỗi, Ngày</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>Tên nhóm, Mô tả</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>Nhóm do người quản trị tạo</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>Tên bài học, mô tả</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>Bài học do người quản trị tạo</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>Câu hỏi, Câu trả lời, Tùy chọn cho câu trả lời, Độ khó</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>Câu hỏi do người quản trị tạo</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>Tên bài đánh giá, Mô tả, Tổng số câu hỏi, Tổng điểm</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>Bài đánh giá do người quản trị tạo</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>Tên nhóm, số lượng người dùng</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>Người dùng đã được người quản trị thêm vào nhóm</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>Tất cả thời gian</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>PHÂN TÍCH {0}</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>THEO MỤC HOÀN THÀNH</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>THEO ĐĂNG KÝ</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>{0} KHÔNG CÓ ĐĂNG KÝ</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>Hoàn tất trong</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>Đã hoàn thành ${0}</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>${0} lượt đăng ký</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>${0} lượt đăng ký trong</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} CHƯA BAO GIỜ HOÀN THÀNH</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0} VỚI</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>Lượt đăng ký trong</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>Lượt đăng ký học viên</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>Thành tích của học viên</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>HỌC VIÊN ĐÃ HOÀN THÀNH KHÓA HỌC 0%</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>CHƯA HOÀN THÀNH</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>CHƯA ĐĂNG KÝ</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>CHƯA BAO GIỜ THỬ LÀM BÀI ĐÁNH GIÁ</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>Tháng này</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>Tuần này</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>CÁC ${0} HÀNG ĐẦU</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>Hoàn tất trên ${0}</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${0} lượt đăng ký trên ${1}</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>Lượt đăng ký trên ${0}</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>Số lượng ${0} đã đăng ký và hoàn thành</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>Mục này không tồn tại.</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Chỉnh sửa ${0}</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>Chỉnh sửa {0}</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Loại bỏ</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>Tổng số lần hoàn thành của {0} trên tất cả {1}</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>Tổng số học viên duy nhất đã đăng ký trên tất cả ${0}</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>Tổng số lần hoàn thành của ${0} trong ${1} này &lt;div class='tooltip-subtext'&gt;&lt;span&gt;được tính như sau:&lt;/span&gt;&lt;span&gt;Học viên đã hoàn thành ${2} 1+&lt;/span&gt;&lt;span&gt;Học viên đã hoàn thành ${3} 2...&lt;/span&gt;&lt;span&gt;Học viên đã hoàn thành ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>Tổng số ${0} trong ${1} này</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>Tổng số học viên trong ${0} này</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>Tổng số học viên duy nhất đã đăng ký ở ${0} này</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>Điểm trung bình trên tất cả các bài đánh giá do học viên này hoàn thành &lt;div class=tooltip-subtext&gt;&lt;span&gt;được tính là:&lt;/span&gt;&lt;span&gt;tổng điểm từ tất cả các bài đánh giá đã hoàn thành / số bài đánh giá&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>Điểm trung bình của tất cả học viên đã hoàn thành bài đánh giá này</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>Tổng số lần hoàn thành của ${0} trong ${1} này</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>Tổng số lần hoàn thành trên tất cả ${0} trong ${1} này &lt;div class='tooltip-subtext'&gt;&lt;span&gt;được tính như sau:&lt;/span&gt;&lt;span&gt;Học viên đã hoàn thành ${2} 1+&lt;/span&gt;&lt;span&gt;Học viên đã hoàn thành ${3} 2...&lt;/span&gt;&lt;span&gt;Học viên đã hoàn thành ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>Mức độ khó của bài đánh giá dựa trên điểm số của học viên &lt;div class=tooltip-subtext&gt;&lt;span&gt;được tính như sau:&lt;/span&gt;&lt;span&gt;Dễ: nếu số điểm trung bình nhiều hơn 66%&lt;/span&gt;&lt;span&gt;Trung bình: nếu số điểm trung bình nằm trong khoảng 33% - 66%&lt;/span&gt;&lt;span&gt;Khó: nếu số điểm trung bình ít hơn 33%&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>Tổng số học viên đã đăng ký cho ${0} này</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>Tổng số lần đã hoàn thành bài học này</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>Tổng số bài học mà học viên này đã hoàn thành</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>Tiến độ của học viên trong ${0} này &lt;div class=tooltip-subtext&gt;&lt;span&gt;được tính như sau:&lt;/span&gt;&lt;span&gt;(số lượng bài học và bài đánh giá đã hoàn thành) tổng số bài học và bài đánh giá&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>Tổng số bài đánh giá học viên này đã hoàn thành</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>Tổng số học viên đã hoàn thành ${0} này</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>Tổng số bài học trong ${0} này</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>Tổng số bài học đã được đăng ký cho {0} này</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>Tổng số lần thử trong bài đánh giá này</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>Tổng số câu hỏi trong bài đánh giá này</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>Tổng số bài đánh giá trong ${0} này</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>Tổng số học viên duy nhất đã đăng ký ở ${0} này</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>Tổng cộng {0} mà học viên đã đăng ký trong {1} này</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>Tổng số {0} chứa học viên đã hoàn thành {1} này</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>Tổng số học viên đã hoàn thành ${0} này</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Người quản trị</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>Tải người dùng xuống</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>Không có người dùng của khóa học</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>Đồng ý</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>Loại bỏ người quản trị</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>Loại bỏ người dùng</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>Chỉnh sửa biểu tượng ${0}</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>Chỉnh sửa thông tin ${0}</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Lỗi</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Xem với tư cách học viên</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>Đã cập nhật thành công hình ảnh khóa học</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>Các trường hồ sơ bổ sung</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>Người dùng sẽ được yêu cầu cung cấp tên, họ và ảnh hồ sơ khi đăng ký. Bạn có thể thêm tối đa 15 trường khác.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Tên trường</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>Đã cập nhật thành công trường hồ sơ!</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>Tên trường không thể chứa các ký tự sau: dấu chấm (.), dấu phẩy (,)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Vui lòng nhập tên trường.</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>Tất cả người dùng mới sẽ được yêu cầu cung cấp thông tin này khi đăng ký. Việc xóa hoặc cập nhật trường hiện có sẽ là thao tác gây tốn thời gian và thông tin tương tự sẽ hiển thị trong hồ sơ của người dùng hiện tại.</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>Tạo trường người dùng của riêng bạn</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>Thêm tối đa 15 trường khác để hỏi người dùng của bạn.</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>Sẵn sàng công bố?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>Nhập 'Công bố' để cho chúng tôi biết bạn đã chắc chắn.</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>Nhập 'Công bố' để áp dụng những thay đổi này</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>Không có người quản trị.</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>Không có người quản trị nhóm được thêm vào nhóm này.</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>Chưa thêm người dùng vào nhóm này. Hãy thêm người dùng vào nhóm này để gửi thông báo, gán ${0} và xem phân tích.</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>Vui lòng chọn nội dung ${0}</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>Phân tích</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>ngày</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>tháng</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>tuần</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>năm</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>Xem Phân tích</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>Không tìm thấy kết quả tại đây!</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>Hiệu năng của &lt;i&gt;&lt;/i&gt; trong &lt;i&gt;{0}&lt;/i&gt; {1}</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>Điểm số Đánh giá Trung bình</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>Đã nhận Chứng chỉ</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>CourseCompletionPercentage</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesRegistered</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>Xóa nhóm</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>Chỉnh sửa chi tiết nhóm</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>Tên cổng thông tin</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>Đây là tên sẽ xuất hiện ở mọi vị trí.</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>Người dùng của bạn sẽ xem được các điều khoản về quyền riêng tư này khi sử dụng nền tảng.</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>Quyền truy nhập của người dùng bị hạn chế</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>Nếu cho phép, chỉ những người dùng bạn đã thêm mới được phép đăng ký và truy nhập vào cổng thông tin của bạn.</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>Quyền truy nhập bị hạn chế</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>Hiện điều khoản về quyền riêng tư</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>Xây dựng thương hiệu </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Chứng chỉ đã nhận</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>Đăng ký khóa học</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Chung</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>Hoàn thành khóa học</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>Điểm đánh giá</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesCompleted</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>Tất cả người dùng</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>Thông tin liên hệ</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>Tiến độ % ${0}</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>Tải danh sách xuống</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>Tải thẻ báo cáo xuống</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>không được đăng ký trong bất kỳ ${0} nào.</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>Loại bỏ người dùng</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>Nhóm của tôi</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>Không có Thẻ báo cáo học viên.</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>Thông báo trước đây</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>Gửi thông báo</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>Không tìm thấy người dùng</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>Thẻ được đề xuất</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>Đã gửi thông báo thành công.</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>Đã xảy ra Lỗi khi gửi thông báo.</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi truy xuất thông báo.</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>Không được để trống danh sách người gửi và trường tin nhắn.</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>Vui lòng nhập tên của cổng thông tin.</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Người dùng</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>Vui lòng chọn một tệp</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>Không có thông báo</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>Không thể đăng tải khi video vẫn đang được tải lên</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Hiện thêm</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt;Điểm số phần trăm trung bình là ${0} hoàn thành bởi học viên&lt;/b&gt;&lt;span&gt;Được tính toán (Tổng số ${1} đã hoàn thành/ Tổng số ${2} đã đăng ký)*100&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;Điểm trung bình trên tất cả các bài đánh giá mà học viên đã hoàn thành.&lt;/b&gt;&lt;span&gt;Được tính bằng (Tổng điểm trong tất cả các bài đánh giá đã hoàn thành / Tổng số bài đánh giá đã hoàn thành)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>Ngày hoàn thành</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>Ngày hoàn thành khóa học.</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;Số lượng chứng chỉ mà học viên đã nhận&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt;Tổng số {0} mà một học viên được đăng ký&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>Nội dung</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>Thêm tin nhắn để gửi cho những người dự nhóm</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>Tin nhắn sau sẽ được gửi đến</value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Bạn đã được thêm vào khóa học mới </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Quản trị viên đã thêm bạn vào khóa học </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi mã hóa video. Vui lòng kiểm tra AuthClientId và/hoặc courseId của bạn</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>nhóm</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi lưu thông tin ${0}.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Không có</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>Loại bỏ người quản trị</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>Người quản trị tổ chức</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>Bạn có chắc muốn loại bỏ đặc quyền quản trị viên tổ chức của người dùng quản trị này không:</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>Chúng tôi cho phép kích cỡ tải lên tối đa là 100MB đối với tệp Word, PowerPoint và 5MB đối với tệp Excel. Trong trường hợp bạn muốn tải tệp có kích cỡ lớn hơn lên, vui lòng chuyển tệp tương tự sang định dạng PDF.</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>Thêm thẻ</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>Tải danh sách xuống</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>Vui lòng nhập giá trị lớn hơn 0.</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>Số lần thử tối đa được phép</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tải bản phân tích.</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tải học viên.</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>Mục nhập tìm kiếm người dùng phải dài tối thiểu 3 ký tự.</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>Kích cỡ được đề xuất: 960 x 540 px</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>Kích cỡ được đề xuất: 320 x 180 px</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>Kích cỡ đề xuất: 150 x 60 px</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>Sẽ áp dụng màu cho thanh trên cùng của học viên.</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>Kích hoạt tính năng đào tạo cho nhóm này để xem người dùng và nội dung giao cho nhóm này</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>Bắt đầu khóa đào tạo</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Thành công</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>Không thành công</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>Mọi xâu không null</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>Người quản trị tổ chức</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>Nhập số điện thoại</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Phóng to</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Thu nhỏ</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>Xác thực thành công. Có thể mất vài phút để cập nhật nội dung.</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>Đã cập nhật thành công quy tắc cho nhóm. Đang thêm người dùng.</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Duyệt</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>Vui lòng tải lên tệp có phần mở rộng .${0}</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>Kéo và thả một tệp ${0} hoặc bấm vào duyệt</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>Ôi! Tệp chưa được tải lên</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>Tải lên tệp ${0} chứa ${1} của bạn</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>Tải lên hàng loạt ${0}</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>để tải xuống mẫu ${0}</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>Các khóa học tải lên hàng loạt</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>Tải lên hàng loạt bài học</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>nút</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>Logo hình ảnh</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Thông tin</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>kết quả</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>Tiêu đề Biểu ngữ</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>Màu khác</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>Tiêu đề chân trang</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>Văn bản chân trang</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>Chuyển đổi danh sách ưu tiên</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>Điều khoản về quyền riêng tư</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>Chuyển đổi điều khoản về quyền riêng tư</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>Mô tả khóa học</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Mô-đun</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>Đánh giá bài học</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>Thêm Quy tắc</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>Chuyển đổi thu gọn</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>Tiêu đề pa nen</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>Gán nội dung trong nhóm</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>Mở người dùng mới</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>Mở tải lên hàng loạt người dùng</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>Đồng bộ hóa người dùng</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>hộp kiểm</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>Thêm bài đánh giá chấm điểm</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>Thêm bài đánh giá không chấm điểm</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>Bài đánh giá mới</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>CÁC KHÓA HỌC ĐÃ HOÀN THÀNH</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>Khóa học đã đăng ký</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>Tên khóa học</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>Mã quốc gia bị thiếu hoặc không chính xác.</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Xảy ra lỗi khi đọc hoặc phân tích cú pháp dữ liệu. Vui lòng kiểm tra để đảm bảo rằng dữ liệu ở định dạng chính xác.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Lỗi khi xác thực dữ liệu trong hàng</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Tối thiểu một tiêu đề không chính xác/bị thiếu.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>đang bị thiếu cho một hoặc nhiều người dùng. Nhập không thành công.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Giá trị của</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>Tiêu đề bắt buộc không được chỉ định cho IdP.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>Lỗi: Một hoặc nhiều tiêu đề trong CSV đang bị thiếu hoặc không chính xác.</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>Thông tin xác thực người dùng</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>Thay thế biểu tượng khóa học</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>Logo của chương trình đào tạo</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Người dùng mới</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>Tải tệp hình thu nhỏ của khóa học lên</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>Danh sách này giới hạn tối đa 1.000 học viên. Để xem toàn bộ học viên, hãy tải danh sách xuống.</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>Nhập dữ liệu người dùng</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>Xuất dữ liệu người dùng</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>Hạn chế sắp xếp bài học</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>Cài đặt khóa học</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>Học viên chỉ có thể sử dụng ${0} theo trình tự. Học viên sẽ không được phép bỏ qua ${0}</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>Thêm phụ đề</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>Phụ đề</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>Đã thêm thành công tính năng theo dõi văn bản ${0}.</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>Đã loại bỏ thành công tính năng theo dõi văn bản ${0}.</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>Ngay bây giờ</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>Cập nhật lần cuối</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>Chiều rộng logo không được vượt quá ${0}px</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>Ngày</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>Tên học viên</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>Vui lòng kiểm tra lại sau.</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>Không đủ dữ liệu để hiện báo cáo này.</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>Số lượng khóa học</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>Tổng số học viên đã đăng ký khóa học này</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>Biểu đồ đường hiển thị số lần đăng ký khóa học và hoàn thành từ {0} đến {1}</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>Biểu đồ đường hiển thị số lượt đăng ký từ {0} đến {1}</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} học viên đã hoàn thành khóa học {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>{0} học viên đã đăng ký khóa học {1}</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>Chúng tôi cho phép kích cỡ tải lên tối đa là 1mb cho hình ảnh câu hỏi.</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>Phần mở rộng tệp không được hỗ trợ! Chúng tôi hiện hỗ trợ tải lên các phần mở rộng tệp sau dưới dạng hình ảnh câu hỏi - jpeg, jpg, png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>Học viên có thể chọn một hoặc nhiều tùy chọn đã thêm</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>Học viên có thể chọn một trong các tùy chọn đã thêm.</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>Trường văn bản</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>Vui lòng nhập văn bản ${0} hoặc thêm hình ảnh.</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>Kích cỡ hình ảnh quá lớn. Kích cỡ không được vượt quá</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>Thêm hình ảnh</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>Chèn hình ảnh cho ${0}</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>Xóa hình ảnh khỏi ${0}</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>Thay thế hình ảnh cho ${0}</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>Loại tệp này không được hỗ trợ. Vui lòng tải lên tệp hình ảnh hợp lệ.</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>Tất cả ngôn ngữ</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>Người dùng của bạn có thể chọn xem giao diện của nền tảng bằng một trong các ngôn ngữ được chọn.</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>Ngôn ngữ đã chọn</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(Mặc định)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>Tiếng Anh (mặc định)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>Loại bỏ khỏi nhóm</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>Bạn có chắc muốn loại bỏ người dùng đã chọn khỏi nhóm này không?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>Mẫu sẽ được áp dụng cho tất cả các chứng chỉ học viên trong tương lai</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>Mẫu chứng chỉ</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>Tải mẫu PowerPoint xuống</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>Tải mẫu PowerPoint xuống để tùy chỉnh. Khi bạn đã sẵn sàng, hãy lưu dưới dạng PDF và tải lên.</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>Kéo và thả mẫu PDF tùy chỉnh hoặc bấm vào nút thay thế để tải mẫu lên.</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>Tải lên mẫu PDF tùy chỉnh</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>Kích cỡ mẫu vượt quá 1 MB.</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>Loại tài liệu không hợp lệ.</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi tạo bản xem trước của chứng chỉ.</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>Xóa mẫu đã tải lên</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>Chế độ xem trước chứng chỉ</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>Chọn ít nhất một ngôn ngữ</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>Vui lòng chọn ít nhất một ngôn ngữ</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>Đánh dấu là có thể chỉnh sửa</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>Người dùng sẽ không thấy trường này</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>Ẩn trường</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>Đánh dấu là bắt buộc</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>Người dùng sẽ không thể chỉnh sửa trường này</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>Đánh dấu là không thể chỉnh sửa</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>Đánh dấu là không bắt buộc</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>Bỏ ẩn trường</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>Bị ẩn</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>Bắt buộc</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>Không chỉnh sửa được</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>TotalCourseItems</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>CourseItemsCompleted</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>Giá trị trường</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>Ngôn ngữ của nội dung không hợp lệ.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>ID khóa học của phụ huynh không hợp lệ.</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>Hình ảnh trường</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>Không có giá trị khác cho trường này</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>Thêm văn bản</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>Thông báo lỗi</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>Quyền truy nhập vào bài tập của khóa học bị hạn chế</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>Nếu cho phép, chỉ những khóa học bạn đánh dấu có liên quan sẽ được phép gán cho nhóm người dùng.</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>Chuyển đổi RestrictedGroup</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>Mẫu chứng chỉ không tồn tại.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>Các khóa học đăng ký tự động không có tính năng dịch ngôn ngữ.</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>Chọn ngôn ngữ</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>Nhập tên chứng chỉ</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>Thay thế mẫu chứng chỉ</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>Bạn đã sẵn sàng lưu?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>Kéo và thả tệp</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa không?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>Nếu đã được sử dụng, mẫu này sẽ bị mẫu mặc định của hệ thống thay thế. Về sau người dùng sẽ KHÔNG thể truy nhập mẫu đã bị xóa từ cổng thông tin quản lý.</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>Tất cả các khóa học sẽ có tùy chọn để sử dụng tệp PDF này làm mẫu chứng chỉ. Việc chỉnh sửa mẫu này về sau sẽ không thể hiện trên chứng chỉ đã phát hành.</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>Vui lòng nhập tên duy nhất cho mẫu.</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>Đã tạo mẫu chứng chỉ thành công</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>Đã xóa mẫu chứng chỉ thành công</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>Đã cập nhật thành công mẫu chứng chỉ</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>Bấm vào 'Mẫu mới' để thêm các mẫu chứng chỉ tùy chỉnh.</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>Thêm thể loại</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>Khóa học</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>Xóa lộ trình học</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn xóa lộ trình học này không?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>Chỉnh sửa Lộ trình học</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>Xảy ra lỗi khi thêm Lộ trình học</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>Khóa học này thuộc một Lộ trình học đã chỉ định</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>Xảy ra lỗi khi truy xuất Lộ trình học cho nhóm</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>Xảy ra lỗi khi tìm kiếm Người dùng cho Lộ trình học này</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>Xảy ra lỗi khi tải Lộ trình học</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>Nhập tên Lộ trình học</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>Xảy ra lỗi khi truy xuất các khóa học cho Lộ trình học này</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>Xảy ra lỗi khi truy xuất Người quản trị lộ trình học</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>Xảy ra lỗi khi truy xuất các Khóa học được thêm vào Lộ trình học này</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>Xảy ra lỗi khi truy xuất danh sách Người dùng cho Lộ trình học</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>Xảy ra lỗi khi cập nhật Lộ trình học</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>Các lộ trình học</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>Chọn các khóa học để thêm vào lộ trình học này</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>Bắt đầu thêm khóa học vào lộ trình học</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>Lộ trình học mới</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>Không có khóa học được gán cho nhóm này.</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>Tạo lộ trình học mới, sau đó bắt đầu thêm khóa học cho lộ trình học.</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>Không có khóa học để hiển thị</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>Không có lộ trình học được gán cho nhóm này.</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>Không có người dùng đăng ký lộ trình học này</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>Đã xóa thành công người quản trị lộ trình học</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>Gán thành công định lộ trình học. Có thể mất vài phút để giao nội dung cho người dùng.</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>Bạn có các thay đổi chưa lưu, vui lòng lưu các thay đổi của bạn trước khi chuyển sang Tab Bài tập hướng dẫn học tập.</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>Bạn có các thay đổi chưa được lưu, vui lòng lưu các thay đổi của bạn trước khi chuyển sang Tab Bài tập của khóa học.</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>Thể loại</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>Vui lòng sử dụng tùy chọn bên dưới để tạo Danh mục mới</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>Vui lòng sử dụng tùy chọn bên dưới để tạo lộ trình học</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>Đã cập nhật thành công lộ trình học!</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>Hành động cho tổ chức</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>Hành động cho người quản trị tổ chức</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>Thêm tổ chức</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>Xóa tổ chức</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>Xóa người quản trị tổ chức</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Mô tả</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>Tổ chức</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>Người quản trị tổ chức</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>Mô tả tổ chức</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>Chọn tổ chức cho người quản trị.</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>Tên tổ chức</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>Xác định tổ chức để liên kết với người quản trị</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>Tổ chức</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>Chỉnh sửa tổ chức</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>Chỉnh sửa người quản trị tổ chức</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>Không có Người quản trị tổ chức nào để hiển thị</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>Bấm vào 'Thêm người quản trị' để tạo một Người quản trị tổ chức</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>Bắt đầu bằng cách tạo một tổ chức mới rồi gán tổ chức đó cho một người quản trị</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>Quản lý tổ chức</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>Tổ chức mới</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>Đã thêm thành công Người quản trị Tổ chức.</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>Đã thêm thành công tổ chức.</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>Đã xóa người quản trị tổ chức thành công.</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>Đã xóa tổ chức thành công.</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>Đã cập nhật thành công Người quản trị tổ chức.</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>Đã cập nhật thành công tổ chức.</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>Người quản trị toàn cầu</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>Chọn tổ chức</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>Việc xóa tổ chức này sẽ đánh dấu tất cả các thực thể có liên quan thành tổ chức mặc định mà người quản trị toàn cầu cũng như người quản trị người dùng và nội dung tương ứng có thể truy cập được.</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>Người quản trị toàn cầu</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>Các định dạng được hỗ trợ bao gồm video,âm thanh, PDF, doc, ppt, xls, epub và HTML.</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>Chọn một tùy chọn</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Chỉnh sửa hồ sơ</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>Thay đổi về hồ sơ cho người dùng này sẽ phản ánh trên toàn bộ nền tảng ở cả cổng thông tin học viên và cổng thông tin quản lý.</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>Đã lưu thành công hồ sơ người dùng</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>Trường bắt buộc</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>Bạn đã sẵn sàng lưu?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>Thêm người dùng</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Cho phép</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>Gán nội dung</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>Đăng ký tự động</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>Người dùng tự động được thêm vào nhóm này khi</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>Tỷ lệ phần trăm hoàn thành khóa học trung bình</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>Tải lên hàng loạt người dùng</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>Chọn ngôn ngữ</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>Chỉnh sửa khóa học</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>Bật khóa học</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Đã bật</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>Bài đánh giá chấm điểm</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>Hình ảnh loại tệp</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>Lỗi khi tải quy tắc nhóm</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>là</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>Mô tả lộ trình học</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>Tên lộ trình học</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>Cài đặt lộ trình học</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>Khóa học mới</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>Tỷ lệ phần trăm đạt</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>Hiệu năng của ${0} trong ${1}</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>Bài đánh giá không chấm điểm</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Đã đăng ký</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>Hạn chế sắp xếp</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>Đã áp dụng quy tắc</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>Chọn nội dung để giao cho nhóm này.</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>Chọn các khóa học liên quan đến nhóm này.</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>Chọn</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>Chọn tệp phụ đề</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>Xáo trộn thứ tự câu hỏi</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>Bạn không thấy nhóm mà bạn sở hữu?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>Hủy đăng ký</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>Căn giữa</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>Căn trái</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>Căn phải</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>Bản xem trước chứng chỉ</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Xác nhận</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>Hộp thoại xác nhận</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Liên hệ với chúng tôi</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>Phần mở rộng tệp được tải lên không được hỗ trợ.</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}Nhấp để đến trang web của liên kết\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>Chèn liên kết</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>Chèn liên kết</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>Mẫu mới</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>Tìm kiếm các danh mục hoặc khóa học</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>Bộ phận hỗ trợ</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>Đến</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>Url</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Tất cả khóa học</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>quay lại</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>Hình ảnh biểu ngữ</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Không thể tải hình ảnh trang</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Hình ảnh khóa học</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>Tải nội dung danh mục xuống</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>Tải nội dung khóa học xuống</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Mở rộng</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>Loại tệp</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ nhiều lựa chọn bị ẩn</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ một lựa chọn bị ẩn</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ có văn bản ẩn</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>Hình ảnh cho ${0}</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>Hình thu nhỏ của lộ trình học</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ nhiều lựa chọn bắt buộc</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ một lựa chọn bắt buộc</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ có văn bản bắt buộc</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>Đánh dấu là mặc định</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ nhiều lựa chọn</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>Nhiều lựa chọn</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Không có nội dung</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>Không có khóa học</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ nhiều lựa chọn không thể chỉnh sửa</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ một lựa chọn không thể chỉnh sửa</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ có văn bản không thể chỉnh sửa</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>Hình ảnh có lớp phủ</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>URL phát</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>Ảnh thu nhỏ bài đánh giá không chấm điểm</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ một lựa chọn</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>Màu sắc thương hiệu</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>Một lựa chọn</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>URL hình thu nhỏ</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>Hình ảnh trường hồ sơ có văn bản</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>đã tải lên hình ảnh</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>Kích cỡ ảnh biểu ngữ không được vượt quá ${0}MB.</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>Kích cỡ hình ảnh logo không được vượt quá ${0}MB.</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>Đã gửi yêu cầu xóa thành công. Xóa người dùng khỏi Nhóm, quá trình này có thể mất vài giây.</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>Mô tả khóa học</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>Tên khóa học</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>Chưa tạo danh mục</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>Chưa tạo lộ trình học</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>Nhập URL của biểu mẫu</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>Bật liên kết để học viên có thể đưa ra ý kiến phản hồi cho khóa học này.</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>Bật biểu mẫu phản hồi</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>Để điền trước vào biểu mẫu, vui lòng thực hiện theo cấu trúc URL từ</value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>bài viết này.</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Kéo để điều chỉnh ảnh trong khung</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>Thêm khóa học bằng ngôn ngữ khác</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>Ngôn ngữ của khóa học</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>Thêm bản dịch khóa học</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>Chọn ngôn ngữ của khóa học</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Rất tiếc, có vẻ như đã xảy ra lỗi.</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Hãy thử làm mới trang hoặc thử lại sau.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Làm mới</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa bản dịch của khóa học này không?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>Xóa bản dịch của khóa học</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>Thao tác xóa khóa học này cũng sẽ xóa tất cả các bản dịch của khóa học. Bạn có chắc muốn tiếp tục không?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>Bài tập khóa học đã thành công.</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>Chỉ định thành công lộ trình học.</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>Đã xóa thành công 1 người dùng.</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>Tùy chỉnh văn bản chứng chỉ</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>Chỉnh sửa các trường trong HTML để tùy chỉnh chứng chỉ theo yêu cầu của bạn.</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>Xem hướng dẫn để tùy chỉnh</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>Tiêu đề bài đánh giá chấm điểm</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>Vui lòng nhập tiêu đề bài đánh giá chấm điểm</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>Đã xóa khóa học thành công.</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>Đã gửi yêu cầu xóa thành công, quá trình này có thể mất vài phút.</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>Rất tiếc! Đã xảy ra lỗi.</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>Đã hoàn tất vào</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Đang tải...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>Một khóa học có bản dịch ngôn ngữ không thể được đánh dấu là đã đăng ký tự động.</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>Bản dịch khóa học đã tồn tại cho tất cả các ngôn ngữ được bật.</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>Bản dịch ngôn ngữ không được hỗ trợ cho các khóa học đăng ký tự động.</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>Phải bật ít nhất 2 ngôn ngữ để thêm bản dịch của khóa học.</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>Bạn hiện không có quyền truy nhập vào bất kỳ danh mục nào, vui lòng liên hệ với người quản trị toàn cầu để có quyền truy nhập.</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>Bạn phải chọn ít nhất một quy tắc.</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Thao tác này sẽ thay đổi bài tập trong khóa học đã giao cho tất cả người dùng của nhóm. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Thao tác này sẽ thay đổi mục gán Lộ trình học cho tất cả người dùng của nhóm. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>Thao tác này sẽ thay đổi chỉ định người dùng của nhóm. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>ID hội nghị: {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>Sao chép không thành công</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>Đã tạo cuộc họp</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>Tìm hiểu thêm về Teams</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>Tham gia cuộc họp trong Microsoft Teams</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>Tạo liên kết cuộc họp</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>Đóng trình chọn ngày</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>Chuyển đến mục Hôm nay</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>Đi đến tháng tiếp theo</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>Đi đến năm tiếp theo</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>Đi đến tháng trước</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>Đi đến năm trước</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>Lỗi đồ họa</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>Rất tiếc! Cuộc họp của bạn chưa được tạo thành công.</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>Vui lòng thử lại. Nếu sự cố vẫn tiếp diễn, hãy kiểm tra với người quản trị CNTT để đảm bảo bạn có quyền thích hợp.</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>Đăng xuất</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>Logo trình khởi chạy</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>Tạo</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{days} ngày</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{hours} giờ</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{minutes} phút</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>Cuộc họp mới</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>Chủ đề không hợp lệ</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>Thêm tiêu đề</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>Tạo cuộc họp trên Teams cho khóa học của bạn.</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>Bắt đầu tổ chức họp trên Teams bằng cách tạo cuộc họp mà bạn có thể chia sẻ với mọi người trong khóa học.</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>Chào mừng đến với cuộc họp trong Microsoft Teams</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>Logo đăng nhập</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>Cho phép giảng viên và học viên cùng tham gia cuộc họp trực tuyến trong Teams.</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>Đăng nhập vào Microsoft Teams bằng tài khoản trường học của bạn để bắt đầu.</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>Thêm người dự bắt buộc</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>Cập nhật</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>Chỉnh sửa cuộc họp</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>Chưa chọn người dùng nào</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>Chọn người dùng để thêm vào cuộc họp</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>Đã sao chép liên kết thành công</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>Cửa sổ thông báo có thể xuất hiện để yêu cầu xác thực</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>Thêm danh sách cuộc họp</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>Sao chép liên kết</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>Lời nhắc để thông báo đã sao chép thành công</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>Sao chép liên kết để chia sẻ với người dùng và học viên</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>Hình ảnh để thông báo đã tạo cuộc họp thành công</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>Tiêu đề</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>Tạo cuộc họp</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>Nhóm</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>Không thể tạo cuộc họp cho ${0} có nhiều hơn ${1} người dùng</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>Tất cả người dùng của</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>Nhập chi tiết cho cuộc họp này</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>Vui lòng nhập tên nhóm hợp lệ.</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>Vui lòng nhập tên tổ chức hợp lệ.</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>Đã tạo thành công lộ trình học!</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>Khóa học đã đăng ký</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>Nhóm đã đăng ký</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>NHÓM ĐÃ ĐĂNG KÝ</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>ĐÃ ĐĂNG KÝ LỘ TRÌNH HỌC</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>Nhóm người dùng không khả dụng.</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>Hướng dẫn học tập không khả dụng.</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>Xem hồ sơ</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>Chi tiết hồ sơ</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Xem với tư cách học viên</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>Quản lý người dùng không được hỗ trợ cho các khóa học đăng ký tự động.</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>Người dùng này không được đăng ký trong bất kỳ nhóm nào.</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>Người dùng này không được đăng ký trong bất kỳ lộ trình học nào.</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>Khóa học này không được gán cho bất kỳ nhóm nào.</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>Lộ trình học này không được gán cho bất kỳ nhóm nào.</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>Thêm người quản trị toàn cầu</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>Thêm người quản trị nhóm</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>Thêm người quản trị tổ chức</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>Vui lòng nhập một liên hệ hợp lệ.</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Danh mục</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Danh mục</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Khóa học</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>Đã tạo danh mục thành công!</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>Đã cập nhật danh mục thành công!</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>Đã tạo khóa học thành công!</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>Đã cập nhật khóa học thành công!</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>Ứng dụng dành cho thiết bị di động</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>Màu sắc sẽ được áp dụng với màn hình khởi động của ứng dụng dành cho thiết bị di động.</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>Màu nền ứng dụng</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>Tên ứng dụng dành cho thiết bị di động</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>Văn bản sẽ được áp dụng cho thiết bị di động.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>Văn bản sẽ xuất hiện trên màn hình khởi động của ứng dụng dành cho thiết bị di động.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>Văn bản sẽ xuất hiện với biểu tượng khay trong ứng dụng dành cho thiết bị di động.</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>Tên ngắn của ứng dụng dành cho thiết bị di động</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>Logo của ứng dụng (512 px x 512 px)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>Kích thước bắt buộc: 512px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 ký tự</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 ký tự</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>Vui lòng tham khảo tài liệu này để xây dựng tệp AAB cho ứng dụng dành cho thiết bị di động</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>Hướng dẫn tạo ứng dụng dành cho thiết bị di động</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>Thêm khóa học mới</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>Thêm hoặc nhập khóa học mới</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>Quay lại thị trường nội dung</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>Duyệt và tải tệp Zip lên</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>Tải lên hàng loạt</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>Thị trường nội dung</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>Nhà cung cấp Nội dung</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>Nhập khóa học</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>Bạn muốn làm gì?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>Tải lên nội dung từ máy tính / ổ đĩa của bạn hoặc nhập nội dung từ marketplace</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>Marketplace</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>Khám phá và nhập nội dung từ Marketplace</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>Nhập</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>Tải lên nội dung từ máy tính hoặc đĩa của bạn ngoại tuyến</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>Khóa học mới</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>Xem thêm chi tiết</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>Không thể nhập khóa học, vui lòng thử lại sau.</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>Đã nhập thành công khóa học vào ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>Số người dùng</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>Tổng số người dùng</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>Tổng số người dùng trên nền tảng</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Quay lại khóa học</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Chọn danh mục</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>Chọn danh mục để nhập khóa học:</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>giờ</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>giờ</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>phút</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>phút</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>Đọc ít hơn</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Đọc thêm</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>Xem chi tiết khóa học như được hiển thị cho học viên</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>Cho học viên biết câu trả lời</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>Thêm giải thích cho câu trả lời</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>Thêm giải thích</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>Đây là câu hỏi có nhiều câu trả lời chính xác</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>Tìm kiếm hướng dẫn học tập</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>Tìm kiếm nhóm</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>Nhập tên danh mục</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>Thay đổi tùy chọn giữa Một/Nhiều câu trả lời sẽ xóa lựa chọn câu trả lời hiện tại. Bạn có chắc chắn muốn tiếp tục không?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>Thêm một ngôn ngữ khác vào</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>Chỉnh sửa trường để thêm trường ${0} bằng nhiều ngôn ngữ</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>Tạo biểu thức chính quy</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Ngày</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>Ngôn ngữ mặc định</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>Chỉnh sửa trường</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>Vui lòng nhập thông báo lỗi</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>Thông báo này sẽ được hiển thị cho người dùng nếu họ lệch khỏi tiêu chí xác thực.</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>Vui lòng Điền tất cả các trường</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>Đầu đề</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>Hiện chỉ được bản địa hóa sang một ngôn ngữ.</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>Số</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>Chỉ chữ số (0-9)</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>Biểu thức chính quy</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>Vui lòng nhập biểu thức chính quy mô tả mẫu đầu vào</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>Đặt tiêu chí xác thực</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>Đặt xác thực cho</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>Tiêu chí xác thực và thông báo lỗi được đặt ở đây, sẽ được hiển thị cho người dùng trong khi cập nhật giá trị cho các trường hồ sơ.</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>Thông tin này sẽ được hiển thị cho người dùng trong hộp nhập trường văn bản trong pa nen hồ sơ</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>Thông báo lỗi</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>Thêm các ngôn ngữ khác vào</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>Bản dịch</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>Những thay đổi trong quy tắc xác thực sẽ xóa bỏ tất cả các giá trị học viên hiện có cho trường hồ sơ.</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>Lưu thay đổi vào xác thực</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>Vui lòng đánh dấu ít nhất một tùy chọn là câu trả lời đúng.</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>Nếu</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>Tìm kiếm giá trị trường cấu hình hợp lệ</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>TenantId không hợp lệ</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>Xác thực TenantId</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>TenantId hợp lệ</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>Vui lòng truy cập ${0} để biết chi tiết</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>Tên người dùng/mật khẩu không hợp lệ. Tên người dùng phải có ít nhất 2 ký tự. Mật khẩu phải có ít nhất 6 ký tự, một chữ hoa, chữ thường, chữ số và ký tự đặc biệt.</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>Việc chọn tổ chức là "Chung" sẽ giúp tất cả các tổ chức có thể xem được nội dung</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>Cập nhật mật khẩu</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>Bạn sẽ không thể xem mật khẩu cũ/hiện tại. Nhập mật khẩu mới để cập nhật.</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>Tạo thủ công</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Nhập mật khẩu</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>Mật khẩu của học viên</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>Đặt mật khẩu</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>Đã tạo hệ thống</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>Mật khẩu đã tạo của hệ thống</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Tên người dùng</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>Vui lòng nhập tối thiểu ba ký tự</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>Vui lòng nhập tên người dùng</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Mật khẩu phải có tối thiểu bốn ký tự</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>Tùy chọn trộn câu trả lời</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>Tiêu đề</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>Loại câu hỏi:</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>Chọn loại câu hỏi</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- Câu trả lời một phương án đúng</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- Câu trả lời nhiều phương án đúng</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>Điền vào chỗ trống</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>Đúng và sai</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>Trường trống số ${0}</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>Đúng</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>Sai</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>Khớp hoàn toàn</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>Chứa</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>Thiếu (các) câu trả lời chính xác cho câu hỏi. Vui lòng cung cấp và thử lại.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>Vui lòng cung cấp ít nhất một chỗ trống và thử lại.</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>Sử dụng biểu tượng thùng rác để loại bỏ chỗ trống.</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>Nội dung phổ biến</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>Thêm nội dung</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>Tệp đính kèm</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>Sao chép và dán liên kết cho tệp.</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>Thay thế tệp</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>Đây là tệp SCORM.zip</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>Tải lên từ máy tính</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>Cần có định dạng .zip để tải lên tệp SCORM.</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>Tải lên tệp từ các định dạng được hỗ trợ.</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>Câu trả lời từ người học được đánh dấu là chính xác nếu khớp với bất kỳ giá trị nào do Người quản trị cung cấp. Nhiều giá trị trong văn bản câu trả lời có thể được cung cấp dưới dạng "Cat;The cat;cats", v.v.</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>Để thêm trường trống mới, hãy thêm qua nút “Thêm trường trống”</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>Vui lòng sử dụng tính năng tải lên hàng loạt để thêm bất kỳ tùy chọn nào khác</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>Vui lòng tải xuống CSV hiện có rồi tải lên sau các tùy chọn cập nhật. Thao tác cập nhật CSV khác sẽ dẫn đến mất các tùy chọn hiện có cho trường hồ sơ</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>Nhập tên khóa học</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>Không có thể loại nào</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>Không có khóa học nào</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>Nội dung tìm kiếm phải dài tối thiểu 3 ký tự</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>Đã tìm thấy ${0} người dùng khớp với thuật ngữ tìm kiếm</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>Câu trả lời từ người học được đánh dấu là chính xác nếu khớp với bất kỳ giá trị nào do Người quản trị cung cấp. Nhiều giá trị trong văn bản câu trả lời có thể được cung cấp dưới dạng \"Cat;The cat;cats\", v.v.</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>Giá trị này chỉ chấp nhận 1 giá trị và đánh giá câu trả lời có phân biệt chữ hoa/thường.</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>Chọn tiêu chí khớp</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>Thêm vào tổ chức</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>Việc thay đổi tổ chức sẽ dẫn đến thay đổi các trường và có thể làm mất dữ liệu</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>Người dùng đã tồn tại trong tổ chức khác. Bạn có muốn cập nhật tổ chức không?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>Người dùng không thuộc tổ chức</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>Đăng ký người dùng</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>Đăng ký người dùng</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>Thay đổi tổ chức</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>Đã cập nhật thành công tổ chức</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>Tiếp tục</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>Người dùng đã tồn tại trong cùng một tổ chức. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>Tất cả tổ chức</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>Đăng ký hàng loạt</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>Thêm thành phần phụ thuộc</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>Không thể thực hiện thao tác này vì thao tác này liên kết với một trường khác</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Trường này được liên kết với trường ${0}</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>Chọn thành phần phụ thuộc</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>Việc thay đổi liên kết đến các trường hiện có sẽ dẫn đến mất dữ liệu. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>Thêm một ngôn ngữ khác vào</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>Hiện được bản địa hóa sang ngôn ngữ:</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>Xóa ngôn ngữ này</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>Chỉnh sửa Ngôn ngữ</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>Chọn ngôn ngữ mới</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>Thêm/Chỉnh sửa bằng nhiều ngôn ngữ hơn</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>Chỉnh sửa các trường để thêm/nhập đầu đề trường bằng nhiều ngôn ngữ</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>Chỉnh sửa các trường</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>Cài đặt toàn cầu</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>Vui lòng tải tệp options(.csv) lên bằng cách sử dụng tải lên hàng loạt.</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>Trường này liên kết với một trường khác</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>Khi bạn thêm người dùng hiện là thành viên của một tổ chức khác, phần tổ chức sẽ thay đổi theo người dùng đó. Bạn có muốn tiếp tục không?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>Cài đặt tổ chức</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>Bạn không thể loại bỏ chính mình với tư cách là Người quản trị</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>Cài đặt khóa học. Học viên có thể truy nhập bài học này ngoại tuyến</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>Chỉnh sửa quy tắc</value>
+  </data>
+</root>

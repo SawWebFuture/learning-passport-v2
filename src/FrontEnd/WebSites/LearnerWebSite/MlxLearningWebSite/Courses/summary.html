@@ -1,0 +1,103 @@
+﻿<div class="summary-main">
+    <div class="summaryDetail text-center">
+        <h3>{{assessment.statMsg}}</h3>
+        <img ng-src="{{assessment.statImg}}" alt="" class="score-image" />
+        <div class="score-stats">
+            <span>{{assessment.Score}} %</span><img src="images/incorrect.svg" alt="" ng-if="assessment.Score <= 50" /><img src="images/correct.svg" alt="" ng-if="assessment.Score > 50" />
+        </div>
+    </div>
+    <div class="nav-scroll-top">
+        <ul class="clearfix">
+            <li ng-class="{active : assessment.CorrectAnswerQuestions.length > 0}" ng-if="assessment.CorrectAnswerQuestions.length > 0">
+                <a href="#correct" data-toggle="tab">
+                    <img src="images/correct.svg" alt="" />
+                    <div class="progress-right">
+                        <div class="label-nav">{{assessment.Correct}}</div> <span>({{assessment.CorrectAnswerQuestions.length}}/{{assessment.questioncount}})</span>
+                        <div class="progress progress-success">
+                            <div class="bar" style="width: {{assessment.Score}}%;"></div>
+                        </div>
+                    </div>
+                </a>
+            </li>
+            <li ng-class="{active : assessment.CorrectAnswerQuestions.length == 0 && assessment.InCorrectAnswerQuestions.length > 0}" ng-if="assessment.InCorrectAnswerQuestions.length > 0">
+                <a href="#incorrect" data-toggle="tab">
+                    <img src="images/incorrect.svg" alt="" />
+                    <div class="progress-right">
+                        <div class="label-nav">{{assessment.Incorrect}}</div> <span>({{assessment.InCorrectAnswerQuestions.length}}/{{assessment.questioncount}})</span>
+                        <div class="progress progress-error">
+                            <div class="bar" style="width: {{assessment.InCorrectScore}}%;"></div>
+                        </div>
+                    </div>
+                </a>
+            </li>
+            <li ng-class="{active : assessment.CorrectAnswerQuestions.length == 0 && assessment.InCorrectAnswerQuestions.length == 0 && assessment.SkippedAnswerQuestions.length > 0 }" ng-if="assessment.SkippedAnswerQuestions.length > 0">
+                <a href="#skipped" data-toggle="tab">
+                    <img src="images/skipped.svg" alt="" />
+                    <div class="progress-right">
+                        <div class="label-nav">{{assessment.Skipped}}</div> <span>({{assessment.SkippedAnswerQuestions.length}}/{{assessment.questioncount}})</span>
+                        <div class="progress progress-skipped">
+                            <div class="bar" style="width: {{assessment.SkippedScore}}%;"></div>
+                        </div>
+                    </div>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div ng-if="IsPracticeQuiz == false" class="text-center">
+        <a ng-click="navigationCertificate()" class="btn-rounded-warning">{{assessment.ViewCertificate}}</a>
+    </div>
+    <div class="cntr-content tab-content" ng-if="IsPracticeQuiz == true">
+        <div class="tab-pane fade" id="correct" ng-class="{'active in' : assessment.CorrectAnswerQuestions.length > 0}" ng-if="assessment.CorrectAnswerQuestions.length > 0">
+            <div class="card-list-view clearfix" ng-repeat="question in assessment.CorrectAnswerQuestions">
+                <div class="question-left">
+                    <h3>
+                        <span>Q{{$index + 1}}</span>
+                        {{question.QuestionContent}}
+                    </h3>
+                </div>
+                <div class="option-right">
+                    <ul class="options-list" ng-repeat="elem in (question.AnswerOptions | OptionsFilter) track by $index">
+                        <li class="ops-success" ng-if="question.UserAnswer == ($index + 1)"><img src="images/correct.svg" alt="" /><div>{{getLetter($index)}}. {{elem}}</div><span>< {{assessment.YourAnswer}}</span></li>
+                        <li ng-if="question.UserAnswer != ($index + 1)"><div>{{getLetter($index)}}. {{elem}}</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="incorrect" ng-class="{ 'active in' : assessment.CorrectAnswerQuestions.length == 0 && assessment.InCorrectAnswerQuestions.length > 0}" ng-if="assessment.InCorrectAnswerQuestions.length > 0">
+            <div class="card-list-view clearfix" ng-repeat="question in assessment.InCorrectAnswerQuestions">
+                <div class="question-left">
+                    <h3>
+                        <span>Q{{$index + 1}}</span>
+                        {{question.QuestionContent}}
+                    </h3>
+                </div>
+                <div class="option-right">
+                    <ul class="options-list" ng-repeat="elem in (question.AnswerOptions | OptionsFilter) track by $index">
+                        <li class="ops-error" ng-if="question.UserAnswer == ($index + 1)"><img src="images/incorrect.svg" alt="" /><div>{{getLetter($index)}}. {{elem}}</div><span>< {{assessment.YourAnswer}}</span></li>
+                        <li class="ops-success" ng-if="getcorrectIndex(question) == ($index + 1)"><img src="images/correct.svg" alt="" /><div>{{getLetter($index)}}. {{elem}}</div></li>
+                        <li ng-if="question.UserAnswer != ($index + 1) && getcorrectIndex(question) != ($index + 1)"><div>{{getLetter($index)}}. {{elem}}</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="skipped" ng-class="{'active in' : assessment.CorrectAnswerQuestions.length == 0 && assessment.InCorrectAnswerQuestions.length == 0 && assessment.SkippedAnswerQuestions.length > 0 }" ng-if="assessment.SkippedAnswerQuestions.length > 0">
+            <div class="card-list-view clearfix" ng-repeat="question in assessment.SkippedAnswerQuestions">
+                <div class="question-left">
+                    <h3>
+                        <span>Q{{$index + 1}}</span>
+                        {{question.QuestionContent}}
+                    </h3>
+                </div>
+                <div class="option-right">
+                    <ul class="options-list" ng-repeat="elem in (question.AnswerOptions | OptionsFilter) track by $index">
+                        <li class="ops-success" ng-if="getcorrectIndex(question) == ($index + 1)"><img src="images/correct.svg" alt="" /><div>{{getLetter($index)}}. {{elem}}</div></li>
+                        <li ng-if="getcorrectIndex(question) != ($index + 1)"><div>{{getLetter($index)}}. {{elem}}</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

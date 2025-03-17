@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+    <style type="text/css">
+        body {
+            overflow:hidden;
+        }
+
+        iframe {
+            position: absolute;
+            z-index: 1;
+            top: 0px;
+            left: 0px;
+        }
+    </style>
+    <script src="/Content/js/jquery-3.3.1.min.js"></script> 
+    <script type="text/javascript">
+        function getQueryStringParamValue(param) {
+            var value = "";
+            param = param.replace(/[\[]/, "\\\[").replace(/[\]]/, "\\\]");
+            var regex = new RegExp("[\\?&]" + param + "=([^&#]*)");
+            var results = regex.exec(window.location.search);
+
+            if (results) {
+                value = decodeURIComponent(results[1].replace(/\+/g, " "));
+            }
+
+            return value;
+        }
+        $(function () {
+            var downloadUrl = getQueryStringParamValue("downloadUrl");
+            if (!downloadUrl) return;
+            $("#header").show();
+            document.location.replace(downloadUrl); // lgtm [js/client-side-unvalidated-url-redirection] - This is a redirect to a trusted source.
+        });
+
+
+    </script>
+</head>
+<body>
+    <div id="header" style="text-align:center;font-size:larger;display:none">Download started in background. Large reports could take a while to get downloaded. Please note that reports data could be up to 24 hours old.</div>
+</body>
+</html>

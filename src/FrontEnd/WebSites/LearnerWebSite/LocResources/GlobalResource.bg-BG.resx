@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>Добавяне</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>Изберете отговор и след това щракнете върху бутона "Проверка на отговора"</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>Подаване</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>ВЪПРОСИ</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>Преглед на резултатите</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>Начало</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>Въведение</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>%%index%% от %%total%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%attempts%%/%%total%% опити</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>Използвали сте всички налични опити за този тест.</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>Поздравления!</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>Поздравления, резултатът ви е %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>Опитай отново</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>Резултат от теста</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>Връщане към теста</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>Резюме на резултатите</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>Вашият резултат е %%correct%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>Вашият резултат е %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>Върнете се обратно към първия въпрос без отговор</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>Щракнете върху бутона за тестване на оценката, за да оценявате автоматично отговорите си</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>%%number%% оставащ(и) въпрос(и)</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>Показване на въпрос %%number%%</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>Повторен опит за оценяване</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>Показване</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>Отчет за обратна връзка</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>завършено</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>неуспешно</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>непълно</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>Неправилен отговор</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>предаване</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>Обратна връзка</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>Въпрос</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>Към видеото на урока</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>Напомнянето се създава във фонов режим. Сега можете да затворите изскачащия прозорец, ако желаете</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>Използвайте точка и запетая за разделяне на имейл адресите</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>Няма намерени записи</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>ОТКАЗ</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>Отказ</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>ЗАТВОРИ</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>Затваряне</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Коментар</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Подсказвания (по избор)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Курс</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>Грешка при получаване на календара</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>Грешка при получаване на имейли</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>ИЗТРИВАНЕ</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Имейл</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>Имейл адрес</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>Бележките са записани успешно в OneDrive</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>Опа! Възникна грешка при записването на бележките в OneDrive!</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Филтър</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Добавете отговора си тук...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>щракнете, за да добавите нова дискусия</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>Въведете коментар по-долу, преди да натиснете "Подаване".</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>Въведете въпроса си, преди да подадете.</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>Въведете заглавие на дискусия, така че хората да знаят за какво е тази дискусия.</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>Възникна грешка по време на публикуването. Опитайте отново.</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>Отбелязване с флаг на това съдържание като неподходящо</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>Потребител е маркирал с флаг ИД на публикация във форум=</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>като неподходящо, със следната бележка:</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>Щракнете върху връзката по-долу, за да видите маркираната с флаг публикация:</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>Невалиден запис!</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>Трябва да сте влезли, за да участвате във форумите – влезте по-горе, за да продължите.</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>Моля, изчакайте, докато дискусията се подаде</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>Въведете причината за отбелязването с флаг по-долу, преди да натиснете "Подаване".</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>Въведете причината за премахване на публикацията по-долу</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>премахване/скриване на това съдържание</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>Потребител е премахнал публикацията във форума с ИД=</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>като неподходящо, със следната бележка:</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>Премахване на тази публикация като оскърбителна</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>влезте, за да участвате във форума</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>щракнете, за да подадете своя коментар</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>щракнете, за да подадете своя отговор</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>Изпращане…</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>гласувайте за полезно съдържание</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>гласувайте за полезно съдържание</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>Добавяне или промяна на емблема на изображение на колеж</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>Добавяне на нов модул за уроци</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>Добавяне на нова опция</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>Добавяне на въпрос</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>Добавяне на въпрос към банка</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>Добавяне към оценката</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>Можете по желание да добавите до 5 файла за допълнителна справка.</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>Подробни данни за автора</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>С публикуването на този ${0} всички промени, направени в този ${1}, ще бъдат направени публични. Продължи?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>Този въпрос не може да бъде прегледан, тъй като липсва от банката с въпроси.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>Щракнете тук, за да редактирате {0} информация. Тази информация ще бъде показана на учениците.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>Щракнете тук, за да редактирате този модул</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>щракнете върху бутона за преглед по-долу, за да качите CSV файл</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>{0} Подробни данни</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>{0} изображение</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>Изтриване на този модул</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>Изтриване на въпрос</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>Редактиране на {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>Въведете код, ако е необходимо обучаваният да се регистрира</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>По избор: Въведете информация за край на {0}</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>Опционално: Въведете {0} начална информация</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>Въведете разни други подробности, като например график за оценка, критерии за сертификат и т.н.</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>Въведете {0} дали отговаряте на условията, с груба {1} учебна програма/теми</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>По избор: Въведете ИД на автора на lync, за да се свържете с ученици чрез незабавни съобщения</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>Въведете името тук</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>Задължително: Въведете имена на автори с разделени със запетая обозначения</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>По избор: Въведете ИД в Skype на автора, за да се свържете с ученици чрез Call/IM</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>Въведете URL адреса</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>Въведете уеб URL адрес за съществуващ файл.</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>Филтриране на въпроси</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>Тази страница ви позволява да редактирате {0}. &lt;br/&gt;Щракнете върху бутона "Добавяне" от лявата страна, за да добавите уроци и оценки към {1}.&lt;br/&gt; Щракнете върху име на урок или име на оценка, за да редактирате съдържанието. &lt;br/&gt; Щракнете върху бутона за информация за {2} в горния ляв ъгъл, за да редактирате {3} информация. &lt;br/&gt; След редактиране на {4} щракнете върху "Публикуване", за да публикувате съдържание. Можете да отделите време, за да изградите своя {5} и да публикувате много дни работа с една снимка.</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>Импортиране на въпроси от CSV файл</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>Импортиране на въпроси</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>Оценка във видео</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>Този елемент е част от основен {0} и не може да бъде модифициран тук. Редактиране на основния {1} за редактиране на този елемент</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>Съдържание на урока</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>Описание на урока</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>Заглавие на урока</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>ИД на Lync</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>Направете този въпрос частен</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>Маркиране на ${0} като правилен отговор</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>Маркиране като избрано</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>Маркиране на това като под-урок</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>Още подробности</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>Изместване</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>незадължително</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>Поверителност</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>Защитено съдържание</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>Защитете това съдържание от изтегляне. Разрешаване само на поточно предаване от мултимедийни услуги на Azure.</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>Публикуване {0}</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>Банка с въпроси</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>Редактор на въпроси</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>Свойства на оценката</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>Справочни материали</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>Код за регистрация</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>Премахване на филтър</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>Премахване на тази опция</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>Премахване на въпрос от тази оценка</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>Записване на урок</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>Записване на оценката</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>График</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>Етикети за търсене</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>Разбъркване на възможностите за избор за всеки потребител</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>Изисква се влизане за достъп до тази страница. Първо влезте.</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>ИД в Skype</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>начална дата на оценката – учащите могат да виждат и да вземат оценката след тази дата</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>Час</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>За да добавите въпроси към видеоклипа, преместете на желаното място във визуализацията на видеото по-горе&lt;br /&gt; и щракнете върху бутона "Добавяне на въпрос" по-долу.</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>Обща оценка за тази оценка – зададена на по-висока от 1, като например 10 или 100.</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>Има непубликувани промени в този {0}.&lt;br /&gt;Публикувайте {1}, за да влязат в сила промените.</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>Качване...</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>Изберете и качете видео или документ за уроци от вашия компютър.</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>Качване на нови</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>Автори</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>Неуспешно публикуване на ${0}. Опитайте отново по-късно.</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>Публикуването е завършено успешно.</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>Не можете да редактирате {0}, като използвате текущия размер на екрана.</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>{0} Информация</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>Изтегляне на урок</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>Свържете се с mecfeedback [at] microsoft.com, ако имате въпроси.</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>Записване на промените</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>Щракнете върху OK, за да обновите страницата и да видите всички въпроси.</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>Грешка при импортиране на CSV файл: Уверете се, че размерът на качения CSV файл не е повече от 50 МБ</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>Качете файл с разширение .csv.</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>не е валидно въвеждане. Уверете се, че диапазоните са положителни цели числа и/или началната стойност е по-малка от крайната стойност</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>Добавете въпроси към оценяването, преди да го запишете.</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>Проверете общата оценка, началната дата и крайната дата.</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>Наистина ли искате да затворите, без да запишете промените?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>Създайте поне една опция за отговор.</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>Наистина ли искате да изтриете този въпрос?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>Въведете текст на въпрос.</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>Въведете валиден резултат.</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>Грешка при зареждане на въпроси. Опитайте да обновите страницата.</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>Грешка при зареждане на подробните данни за оценката. Опитайте отново!</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>Грешката не можа да бъде докладвана. Опитайте отново.</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>Възникна грешка по време на актуализирането на въпроса. Опитайте отново.</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>Грешка при записване на въпроса. Опитайте отново!</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>Грешка при записването на информацията за оценяване. Опитайте отново.</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>Възникна грешка по време на търсенето. Опитайте отново.</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>Маркирайте една опция като правилен отговор.</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>Предоставете описание на грешката, за да маркирате въпроса като погрешен.</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>Въпросът не можа да бъде маркиран като неактивен. Опитайте отново.</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>Въпросът не можа да бъде актуализиран. Опитайте отново.</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>Въпросът е докладван като погрешен.</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>Съобщаване за грешка</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>Изберете валидна начална и крайна дата. Крайната дата трябва да бъде след началната дата.</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Възникна грешка при комуникацията със LMS. Получаване: %%name%%. Код на грешка: %%errCode%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Възникна грешка при комуникацията със LMS – грешка на JavaScript в GetValue(%%name%%)</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Възникна грешка при комуникацията със LMS – не можа да намери API адаптера в GetValue (%%name%%)</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Възникна грешка при комуникацията с LMS. Настройка: от %%name%% на %%value%%</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Възникна грешка при комуникацията със LMS – грешка на JavaScript в SetValue(%%name%%,%%value%%)</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Възникна грешка при комуникацията със LMS – не можа да намери API адаптера в SetValue (%%name%%)</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>Опа, достигнахте грешка!</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>Нямате имейл съобщения в папката си "Входящи".</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Outlook Services не можа да изпълни операцията. Ако това е операция за създаване или редактиране, една от най-често срещаните причини за тази грешка е невалидни стойности в едно или повече полета.</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>Опитайте отново и се уверете, че стойностите, които въвеждате, са валидни.</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>Върни ме обратно в списъка</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>Покажи повече</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>Няма намерени имейли</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Съобщение</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Име</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>Добавяне на потребител</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>Добавяне на единичен потребител</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>Известие</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Опция</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Опции</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>или</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Публикуване</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>Публикации</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Въпрос</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>Въпроси</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>Скорошни</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Преименуване</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>ЗАПИШИ</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>Записване</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>Добавяне на нова група</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>Ръчно добавяне на потребители</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>Автоматично добавяне на потребители</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>Затваряне на диалоговия прозорец за добавяне на потребители</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>Оценка</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>не може да комуникира с LMS</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>Не можете да премахнете себе си.</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>Вече сте регистрирани в същия {0} чрез друг колеж. В момента е разрешен само по един регистър на {0}.</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>Вашият имейл домейн не е одобрен за регистриране в този {0}. Обърнете се към администратора на {0} за ограничения на домейна за имейл.</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>Изисква се поне един администратор на организация в системата. Това е единственият суперадминистратор в системата и следователно не може да бъде изтрит. Добавете друг администратор и след това изтрийте този администратор.</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>Изисква се регистрационен код, за да се регистрирате в този {0}. Вашият регистрационен код не съвпада. Въведете правилния код за регистрация и опитайте отново.</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>Не можахме да създадем вашето календарно събитие: </value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>CSV файлът няма съдържание или не може да се чете. Отворете и проверете csv файла и опитайте отново.</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>Възникна грешка при анализиране на CSV файла</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>Достъпът е отказан.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\nАвторите не може да са празни.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>Името на \n{0} не може да бъде празно\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>Грешка: CSV файлът не съдържа една или повече заглавки</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>Грешка: CSV файлът съдържа един или повече невалидни записи. Пример – стойност:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>Грешки при записване:\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>Уроци</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>Оценки</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>Неуспешна операция за импортиране. Ако CSV файлът е отворен в друга програма, затворете програмата и опитайте отново. В противен случай се обърнете към системния администратор с това съобщение за грешка:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>Неуспешна операция. Опитайте отново или се свържете със системния администратор.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>Успешно импортиране </value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value> въпроси от </value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>За да подадете отговори, се изисква влизане. Уверете се, че сте влезли и че времето ви на изчакване не е изтекло.</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>Успешно завърши въвеждащия курс</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>Грешка: CSV файлът съдържа един или повече ИД на имейли в невалиден формат. Пример:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>по номер на ред:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>Неуспешна операция за импортиране. Уверете се, че CSV файлът не е отворен в никакви програми, и опитайте отново. Ако пак не успеете, опитайте по-късно или се обърнете към системния администратор.</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>Форматът на имейл адреса е невалиден. Потвърдете имейл адреса:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>Форматът на домейна на имейла е невалиден. Проверете домейна на имейла: </value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>Курс, имейл адрес, име, завършени уроци, завършени оценки, резултат,</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>Не можете да препоръчвате себе си. Въведете своя имейл адрес за препоръка или оставете полето за препоръка като празно.</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>Неуспешно регистриране.</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>деца</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>невалиден формат на въвеждане</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>Параметрите за GetAllSelected са невалидни</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>Не е намерен сертификат за името на субекта {0}</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>родители</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>продукти</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>subjectName</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>subjectName не може да е нулев0 или празно.</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>Добавяне на {0}</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>Добавен успешно.</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>Изображението на {0} не беше качено успешно.\nПроверете дали файлът е валидно изображение.\nЗаписването е неуспешно. Опитайте отново.</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>${0} описание</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>${0} име</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>По подразбиране: базова</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>Въведете пълното име на курса</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>Въведете описанието на {0}</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>Грешка при добавяне.</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>Грешка при зареждане на елементи.</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>URL адрес на икона</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>Въведете име.</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>Изберете и качете икона от вашия компютър.</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>Крайна дата</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>Въведете вашите коментари тук...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>Въведете въпроса тук</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>Следваща страница</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>Предишна страница</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>Показване само на моите въпроси</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>Начална дата</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>Обща оценка</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>въведете своя коментар или въпрос тук...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>Свържете се със системния администратор или с поддръжката.</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>Възникна неочаквана грешка</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>Име на модул</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>Състояние/резултат</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>Категория</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>Издаване</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>Като</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>Заявка</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>Предложение</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>Завършен(о)</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Заключено</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Приоритет</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>Задължително</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>Препоръчано</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Незадължително</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>По подразбиране</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>Достъпът на учащия е ограничен до курса.</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Заключено</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>Отключено</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>Име на урок</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>Уроци</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>Име на оценяването</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>Резултати</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>Изисква се влизане за достъп до тази страница. Първо влезте.</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Подаване</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Етикети</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>Достъпът е отказан</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>В момента не сте регистрирани за този {0}. Моля</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>за придобиване на кредити с вашия колеж.</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>Отказан достъп за преглед на този елемент. Ако не го очаквате, обърнете се към системния администратор.</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>Нямате достъп на ръководството до университети.</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>Не сте влезли! Влезте, за да печелите точки и да следите напредъка си.</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>Не сте влезли или сесията е изтекла. Влезте и опитайте отново.</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>Изображението на ИД картата не можа да бъде актуализирано! Предоставете валидни изображения (jpg,jpeg,tiff,png,gif) за вашата лична карта.</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>Изображението е твърде голямо! Качете изображения, които са с размер, по-малък от 500 КБ!</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>Урокът е записан успешно. Публикувайте {0}, за да влязат в сила промените.</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>Профилът не можа да бъде актуализиран! Предоставете валидни входни данни за всички полета.</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>Профилът не можа да бъде актуализиран! Предоставете валидни изображения (jpg,jpeg,tiff,png,gif) за вашите снимки на профила.</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>Профилът е актуализиран успешно</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>Не сте влезли! Влезте, за да се регистрирате за {0} и да следите напредъка си.</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>Влезте, за да видите съдържанието на урока.</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>университети, университет, колежи, колеж, под-колежи, под-колеж, курсове, курс</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Да</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>Грешка: CSV файлът съдържа един или повече телефонни номера в невалиден формат. Пример:</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>AssetID:</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>Това може да отнеме известно време. Проверете отново след известно време.</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>Качването е завършено. Проверка на файла...</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Местоположение на файла:</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>Един или повече въпроси, които искате да изтриете, се добавят към една или повече съществуващи оценки. Уверете се, че нито един от въпросите не е добавен към никоя оценка, преди да се опитате да изтриете същото.</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>Избраните въпроси бяха изтрити успешно.</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>Изтриване на въпроси</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>Очаквана е поне една опция за избор във въпрос: </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>Това разширение на файл не се поддържа!</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Разширението на файла не се поддържа! В момента поддържаме качването на следните файлови разширения като миниатюри – jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>Последното съдържание, което е качено за този урок, доведе до грешка. Опитайте да качите съдържанието отново.</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>content0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value> преди публикуване.</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>Едно или повече оценявания (zes) нямат въпроси. Добавете въпроси към оценяванията (zes): </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>Един или повече уроци нямат никакво съдържание. Добавете съдържание към уроците: </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>Не можете да публикувате {0} без никакво съдържание. Добавете урок, преди да публикувате.</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>Един или повече уроци или оценки нямат никакво съдържание. Добавете съдържание към уроците: </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>  и за оценяване (zes):  </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>Не можете да публикувате ${0} без никакво съдържание. Добавете урок или оценка, преди да публикувате.</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>Брой опити</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>% на средната оценка</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>${0} Завършване</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>Име на урок</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>Завършвания на уроци</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>Трудност при оценяване</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>Име на оценяването</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>Брой въпроси</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>Имейл на учащия</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>Добавяне на урок</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>Изберете тип регистрация на учащия.</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>Регистрации на учащи</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>${0} име</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>${0} име</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>Брой учащи</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>Брой &lt;span class='text-capitalize'&gt;{0}&lt;/span&gt;</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>Брой учащи</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>ИД на учащ</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>Брой уроци</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>Име на модул</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>Брой оценките</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>Е завършено</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>има правилен отговор</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>Текст на въпрос</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>Тежест на въпроса</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>За съжаление, вашият клиент не съществува.</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>Конфигурацията на клиента в базата данни е неправилна.</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>Конфигурациите на UI за подадения клиент не можаха да се заредят успешно. Проверете дали клиентът е преминал успешно.</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Публикацията ви е подадена. Обърнете внимание, че публикация може да бъде премахната от администратор, ако не отговаря на критериите за публикуване или не е подходяща за съдържанието.</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Въведете коментар, преди да натиснете "Подаване".</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Невалиден запис!</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Размерът на изображението на профила не трябва да надвишава {0}МБ.</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>Контакт</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>Телефонен номер</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>Имейл адрес</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>Идентификационни данни</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>Предоставете валиден {0}.</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>Добавянето на потребител към курса е неуспешно.</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value> за изтегляне на примерен CSV.</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>Предоставете валидно собствено име.</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>Предоставете валидно фамилно име.</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>Потребителят е добавен успешно.</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>% на средната оценка</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>СРЕДНА ОЦЕНКА</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>Регистрирани модули</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>Записан на</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>% ход на курса</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>ЗАВЪРШЕНИ МОДУЛИ</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>РЕГИСТРИРАНИ МОДУЛИ</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>Оценките са завършени</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>Въведете валиден защитен (https) уеб URL адрес.</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>Избирането на URL адрес ще доведе до подоптимални възможности, при които няма да получите всички възможности, както са налични с качен видеоклип или документ. Наистина ли искате да продължите?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>Ново ${0}</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Създаване</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>Възникна грешка при зареждане на категориите.</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Ново ${0}</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>Управление на администратори</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>Редактиране на подробни данни за ${0}</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>Изтриване на ${0}</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Управление на потребители</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>Редактиране на подробни данни за ${0}</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>Изтриване на ${0}</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Актуализиране</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>миниатюра на ${0}</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>миниатюра на ${0}</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>Добавяне на курс</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>Още</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>Изображението на курса не беше качено успешно.\nПроверете дали файлът е валидно изображение.\nЗаписването е неуспешно. Опитайте отново.</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>Този елемент не може да се актуализира.</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>Този елемент не може да бъде изтрит.</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>Въведете име ${0}.</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>Въведете име ${0}.</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>Въведете име на урок.</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>плъзгане и пускане на файл</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Качи</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>Поставяне на връзка</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Качване на файла...</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>Извършва се обработка...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>Изтриване на урок</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>Редактиране на урок</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>Актуализиране на урок</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>Редактиране на оценката</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>Изтриване на актуализацията</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Уроци</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>Оценки</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Редактиране</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>Редактиране на бележка</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>Замести</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>Нов урок</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>Ново оценяване</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>Ръчно добавяне на оценка</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>{0}% завършени</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете този елемент?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>Файлът не можа да бъде качен. Опитайте отново след известно време.</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>Не са намерени index.html или home.html страница в главната директория на zip файла.</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Публикуване</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>Въведете текст на въпрос.</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>Въведете текст ${0}.</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>Създайте поне една опция за отговор.</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>Маркирайте една опция като правилен отговор.</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>Грешка при записване на въпроса. Опитайте отново!</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>Добавете въпроси към оценяването, преди да го запишете.</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>Грешка при записването на информацията за оценяване. Опитайте отново.</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>Качете файл с разширение .csv.</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>Грешка при импортиране на CSV файл: Уверете се, че размерът на качения CSV файл не е повече от 50 МБ</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> Щракнете върху OK, за да обновите страницата и да видите всички въпроси.</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>Оценяването е записано.</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>Заглавие на въпрос</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>Добавяне на опция</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>Добавяне на въпрос</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>Въпроси за групово качване</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>Въведете заглавие на оценката.</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>Заглавие на неоценено оценяване</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>Импортиране на CSV файл</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>Записване на оценката</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>Оценка на актуализацията</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>Качете CSV файл със списъка си с въпроси, който да добавите към тази оценка</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>Въпрос</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>Опция</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Добавяне</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>Добавяне на администратор</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>Добавяне на потребител</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>Добавяне на единичен потребител</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>Добавяне на потребител (CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Администратор</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Щракнете</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>Плъзнете и пуснете CSV файл или качете</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>Потребителите са добавени успешно! Актуализирането на интелигентните групи е в ход и ще завърши след известно време.</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>CourseUser</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>GroupUser</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Име на групата</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>AllUsers</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Контакт</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>Дата на добавяне</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Въведете собствено име</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Въведете фамилно име</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>Въведете валиден имейл адрес.</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>Въведете валиден имейл адрес или телефонен номер.</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>Въведете валиден телефонен номер</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Собствено име</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>тук</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>Групово качване на потребители</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Фамилно име</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>Управление на потребител</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>Наистина ли искате да премахнете регистрацията на курса на този потребител?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>Грешка при импортиране на CSV файл: Уверете се, че размерът на качения CSV файл не е повече от 50 МБ</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Потребители</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>Персонализиране на брандирането</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>Приложи промените</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>Емблема</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>Емблемата ще бъде приложена към уеб и мобилното приложение</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>Емблемата ще бъде приложена към първоначалния екран на мобилното приложение и иконата на областта.</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>Изображение на банер на уеб сайт</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>Банерът ще бъде приложен към уеб. Избягвайте текст в банера.</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>Приветствен текст</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>Текстът ще бъде приложен към уеб.</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 знака</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>Съобщение в долния колонтитул</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете това ${0}?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете това ${0}?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>Сигурни ли сте, че искате да премахнете този администратор?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>Разрешава сертификат за учащи при завършване на този курс</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>Разрешаване на сертификат</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>Височината на емблемата не трябва да бъде повече от ${0}пиксела</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>Височината на банера не трябва да е повече от ${0}пиксела</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>Заглавие на приложението</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>Заглавие на долен колонтитул</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете тази група?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Група</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>името на ${0} е невалидно </value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>Настройките са актуализирани успешно.</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>Въпросите са импортирани успешно.</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>Възникна грешка при актуализиране на промените в настройките.</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>Възникна грешка при зареждане на настройките.</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете администратора на тази група?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете потребителя от тази група?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете този потребител?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да добавите избраните курсове към групата?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Урок</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Оценяване</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Публикувано</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>Присвояването на курса е успешно. Може да отнеме няколко минути, за да се присвои съдържание на потребителите.</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>% ${0} Завършване</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>${0} регистрация</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>Завършени уроци</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>Оценките са завършени</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>НЕ Е ПРИЛОЖИМО</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>НЕ Е НАПРАВЕН ОПИТ</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0}, където потребителят е администратор</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>Състояние на курса, име на {0}, процент на завършване на {1}, среден процент на оценката, записан, завършен на, брой на предприетите оценки, приоритет</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>{0} име, име на урок, завършен, завършен на</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>{0} име, име на оценката, въпрос, на който е отговорено правилно</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>{0} име, име на оценката, резултат от оценка, е завършена, завършена на</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>Тип действие, текст на действие, контекстен текст, отказан достъп, текст на грешка, дата</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>Име на група, описание</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>Групи, създадени от администратор</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>Име на урок, описание</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>Уроци, създадени от администратор</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>Въпрос, отговор, опции за отговор, тежест</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>Въпроси, създадени от администратор</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>Име на оценката, описание, общ брой въпроси, общ резултат</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>Оценки, създадени от администратор</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>Име на група, брой потребители</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>Потребители, добавени към групата от администратор</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>През цялото време</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>{0} АНАЛИЗ</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>ПО ЗАВЪРШВАНИЯ</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>ПО РЕГИСТРАЦИИ</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>{0} БЕЗ РЕГИСТРАЦИИ</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>Завършвания в</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>${0} завършвания</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>${0} Регистрации</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>${0} Регистрации в</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} НИКОГА НЕ Е ЗАВЪРШЕНО</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0} С</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>Регистрации в</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>Регистрации на учащи</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>Резултати на учащия</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>УЧАЩИТЕ СА ЗАВЪРШИЛИ 0% КУРС</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>НЯМА ЗАВЪРШВАНИЯ</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>НЯМА РЕГИСТРАЦИИ</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Общ преглед</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>НИКОГА НЕ СА ПРАВЕНИ ОПИТИ ЗА ОЦЕНЯВАНЕ</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>Този месец</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>Тази седмица</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>НАЙ-ВИСОКИ ${0}</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>Завършвания в рамките на ${0}</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${0} Регистрации в ${1}</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>Регистрации в ${0}</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>Брой ${0} регистрации и завършвания</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>Елементът не съществува.</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Редактиране на ${0}</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>Редактиране {0}</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Премахване</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>Общ брой завършвания на ${0} сред всички {1}</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>Общ брой уникални учащи, регистрирани във всички ${0}</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>Общ брой завършвания на ${0} в тази ${1} &lt;div class='tooltip-subtext'&gt;&lt;span&gt;изчислени като:&lt;/span&gt;&lt;span&gt;Учащите са завършили ${2} 1+&lt;/span&gt;&lt;span&gt;Учащите са завършили ${3} 2...&lt;/span&gt;&lt;span&gt;Учащите са завършили ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>Общ брой ${0} в тази ${1}</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>Общ брой на учащите в тази ${0}</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>Общ брой на уникалните учащи, регистрирани в тази ${0}</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>Среден резултат във всички оценки, завършени от този учащ &lt;div class=tooltip-subtext&gt;&lt;span&gt;изчислен като:&lt;/span&gt;&lt;span&gt;сбор на оценките от всички завършени оценки/брой оценки&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>Среден резултат за всички учащи, които са завършили това оценяване</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>Общ брой завършвания на ${0} в тази ${1}</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>Общ брой завършвания на ${0} сред всички ${1} &lt;div class='tooltip-subtext'&gt;&lt;span&gt;изчислени като:&lt;/span&gt;&lt;span&gt;Учащите са завършили ${2} 1+&lt;/span&gt;&lt;span&gt;Учащите са завършили ${3} 2...&lt;/span&gt;&lt;span&gt;Учащите са завършили ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>Ниво на трудност на оценяване въз основа на резултатите на учащия&amp;#39;&lt;div class=tooltip-subtext&gt;&lt;span&gt;изчислено като:&lt;/span&gt;&lt;span&gt;Лесно: ако средната оценка е по-голяма от 66%&lt;/span&gt;&lt;span&gt;Средно: ако средната оценка е между 33% - 66%&lt;/span&gt;&lt;span&gt;Трудно: ако средната оценка е по-малка от 33%&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>Общ брой на учащите, регистрирани за този ${0}</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>Общ брой пъти, в които е завършен този урок</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>Общ брой уроци, завършени от този учащ</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>Напредъкът на учащия в това ${0} &lt;div class=tooltip-subtext&gt;&lt;span&gt;изчислен като:&lt;/span&gt;&lt;span&gt;(не). от завършените уроци и оценки) общ брой уроци &amp;&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>Общ брой оценявания, завършени от този учащ</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>Общ брой на учащите, които са завършили тази ${0}</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>Общ брой уроци в тази ${0}</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>Общ брой на уроците, регистрирани за този {0}</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>Общ брой опити в тази оценка</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>Общ брой въпроси в тази оценка</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>Общ брой оценки в тази ${0}</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>Общ брой на уникалните учащи, регистрирани в тази ${0}</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>Общ брой на {0}, към които е регистриран учащ в тази {1}</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>Общ брой на {0}, които учащият е завършил в тази {1}</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>Общ брой на учащите, които са завършили тази ${0}</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Администратори</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>Изтегляне на потребители</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>Няма налични потребители на курса</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>Премахване на администратор</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>Премахване на потребител</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>Редактиране на ${0} икона</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>Редактиране на информация за ${0}</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Грешка</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Преглед като учащ</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>Изображението на курса е актуализирано успешно</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>Допълнителни полета на профила</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>Потребителите ще бъдат помолени за собственото им име, фамилното им име и снимката на профила при записването. Можете да добавите до 15 допълнителни полета.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Име на поле</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>Полетата за профил са актуализирани успешно!</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>Името на полето не може да съдържа следното: точка (.), запетая (,)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Въведете име на поле.</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>Всички нови потребители ще бъдат помолени да предоставят тази информация при записването. Изтриването или актуализирането на съществуващи полета ще бъде времеемка операция и същото ще се отрази върху профилите на съществуващите потребители.</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>Създаване на собствени потребителски полета</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>Добавете до 15 допълнителни полета, за да помолите своите потребители.</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>Готово за публикуване?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>Въведете "Публикуване", за да знаем, че сте сигурни.</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>Въведете "Публикуване", за да приложите тези промени</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>Няма налични администратори.</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>Към тази група не са добавени администратори на групата.</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>Няма добавени потребители към тази група. Добавете потребители към тази група, за да изпращате съобщения, да присвоявате ${0} и да преглеждате анализ.</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>Изберете ${0} съдържание</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>Анализ</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>дни</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>месеци</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>седмици</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>години</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>Преглед на анализа</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>Нищо не е открито тук!</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>Производителност на &lt;i&gt;&lt;/i&gt; в &lt;i&gt;{0}&lt;/i&gt; {1}</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>AverageAssessmentScore</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CertificatesReceived</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>CourseCompletionPercentage</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesRegistered</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>Изтриване на група</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>Редактиране на данни за групата</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>Име на портала</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>Това е името, което ще се показва на всички места.</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>На вашите потребители ще бъдат показани тези условия за поверителност, за да използват платформата.</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>Ограничен потребителски достъп</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>Ако опцията е разрешена, само потребителите, които сте добавили, ще имат право да се записват и да имат достъп до вашия портал.</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>Ограничен достъп</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>Показване на условия за поверителност</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>Брандиране </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Получени сертификати</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>Регистрации на курсове</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Общи</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>Завършване на курс.</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>Резултат от оценяването</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesCompleted</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>Всички потребители</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>Информация за контакт</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>% ${0} напредък</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>Изтегляне на списък</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>Изтегляне на карта на отчета</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>потребителят не е регистриран в нито едно{0} $.</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>Премахване на потребители</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Състояние</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>Моите групи</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>Картата за отчет на учащия не е налична.</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>Минали съобщения</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Изпрати</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>Изпращане на обявление</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>Не са намерени потребители</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>Предложения за етикети</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>Съобщението е изпратено успешно.</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>Възникна грешка при изпращане на обявлението.</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>Възникна грешка при извличане на обявления.</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>Полетата "Списък с податели" и "Съобщение" не трябва да са празни.</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>Въведете име за портала.</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Потребител</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>Изберете файл.</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>Няма налични съобщения</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>Не може да се публикува, докато качването на видеоклип все още е в ход</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Показване на още</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt;средната процентна оценка от ${0} завършване от курсист&lt;/b&gt;&lt;span&gt;Изчислена като (Общ брой завършени ${1}/Общ брой регистрирани ${2})*100&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;средна оценка във всички оценки, завършени от обучавания.&lt;/b&gt;&lt;span&gt;Изчислена като (Сума на оценките във всички завършени оценки/Общ брой завършени оценки)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>Дата на завършване</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>Дата на завършване на курс.</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;брой сертификати, получени от обучавания&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt;Общ брой {0}, към които е регистриран учащ&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>Съдържание</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>Добавяне на съобщение за изпращане до участниците в групата</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>Следното съобщение ще бъде изпратено до </value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Добавени сте към нов курс </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Добавени сте от администратор към курса </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>Възникна грешка при кодирането на видеото. Проверете вашия AuthClientId и/или CourseId</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>група</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>Възникна грешка при записване на информацията за ${0}.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Не е налично</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>Премахване на администратор</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>Администратор на организация</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>Наистина ли искате да премахнете привилегиите на администратор на организацията от този потребител администратор:</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>Разрешаваме максимален размер за качване от 100 МБ за word и powerpoint и 5 МБ за файлове на Excel. В случай че искате да качите по-голям файл, конвертирайте същия в PDF формат.</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>Добавяне на етикети</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>Изтегляне на списък</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>Въведете стойност, по-голяма от 0.</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>Максимален брой позволени опити</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>Възникна грешка при зареждане на анализа.</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>Възникна грешка при зареждане на учащия.</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>Въведеното от потребителя търсене трябва да има минимална дължина от 3 знака.</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>Препоръчителен размер: 960 x 540 пиксела</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>Препоръчителен размер: 320 x 180 пиксела</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Търсене</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>Препоръчителен размер: 150 x 60 пиксела</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>Цветът ще се приложи към горната лента за учащия.</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>Разрешете обучението за тази група, за да видите потребителите и да присвоите съдържание на тази група</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>Започнете с обучение</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Напускането премина успешно</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>Неуспешно</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>Всеки низ, който не е празен</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>Добавяне на администратор на организация</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>Въвеждане на телефонен номер</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Увеличаване</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Намаляване</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>Проверката е успешна. Актуализирането на съдържанието може да отнеме няколко минути.</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>Правилата са актуализирани успешно за групата. Добавяне на потребители.</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Преглед</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>Опитай отново</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>Качете файл с разширение .${0}</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>Плъзнете и пуснете файл ${0} или щракнете върху "Преглед"</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>Опа! файлът не е качен</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>Качване на ${0} файл, съдържащ вашия ${1}</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>Групово качване ${0}</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>за изтегляне на извадка ${0}</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>Групови курсове за качване</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>Групови уроци за качване</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>бутон</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>Емблема на изображение</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Информация</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>Резултат</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>Заглавие на банера</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>Още цветове</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>Заглавие на долен колонтитул</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>Текст на долен колонтитул</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>Превключване на списъка с разрешени</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>Условия за поверителност</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>Превключване на условията за поверителност</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>Описание на курса</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Модули</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>Оценка на урока</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>Добавяне на правило</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>Превключване на свиване</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>Заглавка на панела</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>Присвояване на съдържание в група</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>Отваряне на нов потребител</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>Отваряне на групово качване на потребители</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Пропусни</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>Синхронизиране на потребители</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>квадратче за отметка</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>Добавяне на оценено оценяване</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>Добавяне на неоценено оценяване</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>Ново оценяване</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>ЗАВЪРШЕНИ КУРСОВЕ</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>Регистрирани курсове</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>Име на курса</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>Кодът на страната липсва или е неправилен.</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Грешка при четене или анализиране на данни. Проверете дали данните са в правилния формат.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Грешка при проверка на данните в редове</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Една или повече заглавки са неправилни/липсват.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>липсва за един или повече потребители. Импортирането е неуспешно.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Стойността на</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>Задължителните заглавки, които не са указани за доставчика на самоличност.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>Грешка: Една или повече заглавки в CSV файла липсват или са неправилни.</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>Идентификационни данни на потребител</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>Заместване на иконата на курса</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>Емблема на вашата програма за обучение</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Ново</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>Качване на файл с миниатюра на курса</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>Този списък е ограничен до 1000 учащи. За да видите всички учащи, изтеглете списъка.</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>Импортиране на потребителски данни</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>Експортиране на данни на потребителя</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>Ограничаване на подреждането на уроци</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>Настройки на курса</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>Учащите могат да използват само ${0} в последователност. Пропускането на ${0} няма да бъде разрешено</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>Добавяне на подзаглавие</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>Субтитри</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>Текстовият запис на ${0} е добавен успешно.</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>Текстовият запис на ${0} е премахнат успешно.</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>Току-що</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>Последна актуализация</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>Ширината на емблемата не трябва да бъде повече от ${0}пиксела</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>Име на учащия</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>Проверете отново след известно време.</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>Няма достатъчно данни за показване на този отчет.</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>Брой курсовете</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>Общ брой на учащите, които са се регистрирали за този курс</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>Линейна диаграма, показваща броя на регистрациите и завършванията на курсовете от {0} до {1}</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>Линейна диаграма, показваща броя на регистрациите от {0} до {1}</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} учащи завършиха курса {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>{0} учащи, регистрирани за курса {1}</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>Разрешаваме максимален размер на качване от 1 МБ за изображения с въпроси.</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>Разширението на файла не се поддържа! В момента поддържаме качването на следните файлови разширения като изображения на въпроси - jpeg, jpg, png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>Учащият може да избере една или повече от добавените опции</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>Учащите могат да изберат само една от добавените опции</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>Текстово поле</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>Въведете текст от ${0} или добавете изображение.</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>Размерът на изображението е твърде голям. Размерът не трябва да надвишава</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>Добавяне на изображение</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>Вмъкване на изображение за ${0}</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>Изтриване на изображение от ${0}</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>Заместване на изображение за ${0}</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>Този тип файл не се поддържа. Качете валиден файл с изображение.</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>Всички езици</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>Езици</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>Вашите потребители могат да изберат да видят интерфейса на платформата на един от избраните езици.</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>Избрани езици</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(По подразбиране)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>Английски (по подразбиране)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>Премахване от групата</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>Наистина ли искате да премахнете избрания потребител от тази група?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>Шаблонът ще бъде приложен към всички бъдещи сертификати на учащи</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>Шаблони за сертификати</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>Изтегляне на шаблон на PowerPoint</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>Изтеглете шаблона на PowerPoint за персонализиране. Когато сте готови, запишете като PDF файл и го качете.</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>Плъзнете и пуснете персонализиран PDF шаблон или щракнете върху бутона за заместване, за да качите шаблона.</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>Качване на персонализиран PDF шаблон</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>Размерът на шаблона надвишава 1 МБ.</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>Невалиден тип документ.</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>Възникна грешка при генериране на сертификата за визуализация.</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>Визуализация</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>Изтриване на качения шаблон</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>Модален преглед на сертификат</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>Изберете поне един език</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>Изберете поне един език.</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>Маркиране като редактируемо</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>Потребителите няма да виждат това поле</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>Скриване на полето</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>Маркирайте като задължително</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>Потребителите няма да могат да редактират това поле</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>Маркиране като нередактируемо</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>Маркиране като незадължително</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>Показване на полето</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>Скрито</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>Задължително</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>Не може да се редактира</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>TotalCourseItems</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>CourseItemsCompleted</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>Стойности на полета</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>Невалиден език на съдържанието.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>Невалиден ИД на родителски курс.</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>Изображение на поле</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>Няма повече стойности за това поле</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>Добавяне на текст</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>Съобщение за грешка</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>Ограничен достъп до присвояване на курс</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>Ако е разрешено, ще бъдат разрешени само курсовете, които маркирате като подходящи, за присвояване към потребителска група.</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>Превключване на RestrictedGroup</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>Шаблонът за сертификат не съществува.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>Автоматично записаните курсове не могат да имат езиков превод.</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>Изберете език</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>Въведете име на сертификата</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>Заместване на шаблон за сертификат</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>Готови ли сте да запишете?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>Плъзгане и пускане на файл</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>Наистина ли искате да изтриете?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>Този шаблон, ако вече се използва, ще бъде заместен от шаблона по подразбиране на системата. Изтритият шаблон НЯМА да бъде достъпен по-късно от портала за управление.</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>Всички курсове ще имат опция да използват този PDF файл като шаблон за сертификат. Редакциите на шаблона по-късно НЯМА да се отразяват на вече издадените сертификати.</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>Въведете уникално име за шаблона.</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>Успешно е създаден шаблонът за сертификат</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>Успешно е изтрит шаблонът за сертификат</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>Успешно актуализиране на шаблона за сертификат</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>Щракнете върху "Нов шаблон", за да добавите персонализирани шаблони за сертификати.</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>Добавяне на категории</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>Курсове</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>Изтриване на пътя на обучение</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>Наистина ли искате да изтриете този колектор на път на обучение?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>Редактиране на път за обучение</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>Грешка при добавяне на път за обучение</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>Този курс е част от присвоен път на обучение</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>Грешка при извличане на пътеки за обучение за групата</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>Грешка при търсене в потребителя за този път на обучение</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>Грешка при зареждане на пътищата за обучение</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>Въведете име на пътя на обучение</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>Грешка при извличане на курсове за този път на обучение</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>Грешка при извличане на администраторите на пътя на обучение</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>Грешка при извличане на курсове, добавени към този път на обучение</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>Грешка при извличане на списък с потребители за път на обучение</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>Грешка при актуализиране на пътя на обучение</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>Пътища за обучение</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>Изберете курсове, които да добавите към този път на обучение</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>Започнете да добавяте курсове към пътя на обучение</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>Нова пътека за обучение</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>Не е присвоен курс към тази група.</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>Създайте нов път на обучение и след това започнете да добавяте курсове към пътя на обучение.</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>Няма курсове за показване</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>На тази група не е присвоен път на обучение.</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>Няма регистрирани потребители за тази пътека на обучение</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>Администраторът на пътя на обучение е изтрит успешно</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>Присвояването на пътя за обучение е успешно. Може да отнеме няколко минути, за да се присвои съдържание на потребителите.</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>Имате незаписани промени, запишете промените си, преди да преминете към раздела "Присвояване на път за обучение".</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>Имате незаписани промени, запишете промените си, преди да преминете към раздела "Присвояване на курс".</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>Категории</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>Използвайте опцията по-долу, за да създадете нова категория</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>Използвайте опцията по-долу, за да създадете нов път за обучение</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>Пътят на обучение е актуализиран успешно!</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>Действия за организация</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>Действия за администратора на организацията</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>Добавяне на организация</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>Изтриване на организация</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>Изтриване на администратор на организация</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>Организация</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>Добавяне на администратор на организация</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>Описание на организацията</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>Изберете организации за администратор.</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>Име на организация</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>Дефиниране на организация за свързване с администратори</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>Организации</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>Редактиране на организация</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>Редактиране на администратор на организация</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>Няма администратори на организацията за показване</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>Щракнете върху "Добавяне на администратор", за да създадете администратор на организацията</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>Започнете, като създадете нова организация и след това я присвоите на администратор</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>Управление на организации</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>Нова организация</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>Администраторът на организацията е добавен успешно.</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>Организацията е добавена успешно.</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>Администраторът на организацията е добавен успешно.</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>Организацията е изтрита успешно.</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>Администраторът на организацията е актуализиран успешно.</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>Организацията е актуализирана успешно.</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>Глобални администратори</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>Избор на организация</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>Изтриването на тази организация ще маркира всички свързани с нея обекти в организацията по подразбиране, достъпни за глобалните администратори и съответното съдържание и администраторите на потребители.</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>Глобален администратор</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>Поддържаните формати включват видео, аудио, pdf, документ, ppt, xls, epub и html.</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>Изберете опция</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Редактиране на профил</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>Промяната на профила за този потребител ще отразява в цялата платформа както в порталите за учащи, така и в порталите за управление.</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>Потребителският профил е записан успешно</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>Задължително поле</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>Готови ли сте да запишете?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>Добавяне на потребител</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Разрешаване</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>Присвояване на съдържание</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>Автоматични записвания</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>Потребителите се добавят автоматично към тази група, когато</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>Среден процент на завършване на курса</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>Групово качване на потребители</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>Избор на език</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Деактивирано</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>Редактиране на курс</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>Разрешаване на курсове</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Активирано</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>Оценено оценяване</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>Изображение за тип файл</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>Грешка при получаване на групови правила</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>е</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>Описание на пътя на обучение</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>Име на пътя на обучение</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>Настройки на пътя на обучение</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>Нов курс</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>Процент на предаване</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>Производителност на ${0} в ${1}</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>Неоценено оценяване</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Регистрирано</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>Ограничаване на поръчването</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>Приложени правила</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>Изберете съдържание, което да присвоите на тази група.</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>Изберете курсове, подходящи за тази група.</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>Избиране</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>Избор на файл със субтитри</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>Разбъркване на въпросите</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>Не виждате екип, който притежавате?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>Нерегистрирани</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>Подравняване в центъра</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>Подравняване отляво</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>Подравняване отдясно</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>Визуализация на сертификат</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Потвърди</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>Потвърждаване на диалоговия прозорец</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Връзка с нас</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>Каченото файлово разширение не се поддържа.</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}Щракнете, за да последвате връзката\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>Помощ</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>Вмъкване на връзка</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>Вмъкване на връзка</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>Нов шаблон</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>Търсене на категории или курсове</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>Поддръжка</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>До</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>Url адрес</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Всички курсове</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>назад</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>Изображение на банер</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Изображението на страницата не може да се зареди</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Изображение на курса</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>Изтриване</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>Изтегляне на съдържание на категория</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>Изтегляне на съдържанието на курса</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Разгъване</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>Тип файл</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>Скрито изображение на поле за профил с множествен избор</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>Скрито изображение на поле за профил с единичен избор</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>Изображение на скрито текстово поле в профил</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>Изображение за ${0}</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>Миниатюра на пътя на обучение</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>Задължително изображение на поле за профил с множествен избор</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>Задължително изображение на поле за профил с единичен избор</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>Изображение на задължително текстово поле в профил</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>Маркиране по подразбиране</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>Изображение на поле за профил с множествен избор</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>Няколко избора</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Няма съдържание</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>Няма курсове</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>Нередактируемо изображение на поле за профил с множествен избор</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>Нередактируемо изображение на поле за профил с единичен избор</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>Нередактируемо изображение на поле за текстов профил</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>Наслагване на изображение</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>Изпълнение на URL адрес</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>Миниатюра на неоценено оценяване</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>Изображение на поле за профил с единичен избор</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>Цвят на марката</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>Единичен избор</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>URL адрес на миниатюра</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>Изображение на текстово поле в профил</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>КБ</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>качено изображение</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>Размерът на изображението на банера не трябва да надвишава ${0}МБ.</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>Размерът на изображението на емблема не трябва да надвишава ${0}МБ.</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>Искането за изтриване е подадено успешно. Изтриване на потребители от групата– това може да отнеме няколко секунди.</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>Описание на курса</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>Име на курса</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>Няма създадени категории</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>Няма създадени пътеки за обучение</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>Въведете URL адрес на формуляр</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>Позволява на учащите да предоставят обратна връзка за този курс.</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>Разрешаване на формуляр за обратна връзка</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>За да попълните стойностите предварително във формуляра, следвайте структурата на URL адреса от </value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>тази статия.</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Плъзнете, за да регулирате снимката в рамката</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>Добавяне на курс на друг език</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>Език на курса</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>Добавяне на превод на курс</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>Избор на език на курса</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>За съжаление, изглежда, че възникна грешка.</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Опитайте да обновите страницата или опитайте след известно време.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Обновяване</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>Сигурни ли сте, че искате да изтриете този превод на курс?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>Изтриване на превод на курс</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>Изтриването на този курс ще изтрие и всички негови преводи на курса. Наистина ли искате да продължите?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>Присвояването на курса е успешно.</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>Присвояването на пътя на обучение е успешно.</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>Потребителят е изтрит успешно</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>Персонализиране на текста на сертификата</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>Редактирайте полетата в HTML, за да персонализирате сертификата според вашето изискване.</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>Вижте инструкциите за персонализиране</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>Заглавие на оценено оценяване</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>Въведете заглавие на оценяването с оценки</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>Курсът е изтрит успешно.</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>Искането за изтриване е подадено успешно – това може да отнеме няколко минути.</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>Ами сега! Възникна грешка.</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>Завършено На</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Зареждане...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>Курс с езикови преводи не може да бъде маркиран като автоматично записан.</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>Преводите на курса вече съществуват за всички разрешени езици.</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>Преводите на езици не се поддържат за курсове за автоматично записване.</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>Поне два езика трябва да бъдат разрешени, за да се добавят преводи на курсове.</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>В момента нямате достъп до никоя от категориите. Обърнете се към своя глобален администратор за достъп.</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>Трябва да изберете най-малко едно правило.</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Това ще промени присвояването на курс за всички потребители на групата. Искате ли да продължите?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Това ще промени присвояването на път за обучение за всички потребители на групата. Искате ли да продължите?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>Това ще промени присвояването на потребителя на групата. Искате ли да продължите?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>ИД на конференция: {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>Копиране</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>Неуспешно копиране</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>Събранието е създадено</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>Научете повече за Teams</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>Присъединяване към събрание на Microsoft Teams</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>Създаване на връзка за събрание</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>Затваряне на инструмента за избор на дата</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>Отидете на днес</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>Към следващия месец</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>Към следващата година</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>Към предишния месец</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>Към предишната година</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>Графика за грешки</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>Опа! Вашето събрание не е създадено успешно.</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>Опитайте отново. Ако проблемът продължава, се консултирайте с вашия ИТ администратор, за да се уверите, че имате правилните разрешения.</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>Опитайте отново</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>Излизане</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>Емблема на програма за стартиране</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>Отказ</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>Създаване</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{days} д</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{hours} ч</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{minutes} мин</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>Ново събрание</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>Невалидна тема</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>Добавяне на заглавие</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>Създаване на събрания в Teams за вашия курс.</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>Започнете в Teams, като създадете събрание, което можете да споделите с хората във вашия курс.</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>Влизане</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>Добре дошли в събранията на Microsoft Teams</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>Емблема за влизане</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>Съберете преподаватели и учащи заедно с онлайн събрания в Teams.</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>Влезте в Microsoft Teams, като използвате учебния си акаунт, за да започнете.</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>Добавяне на задължителни посетители</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>Актуализиране</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>Редактиране на събрание</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>Няма избрани потребители</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>Изберете потребители, които да добавите към събранието</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>Връзката е копирана успешно</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>Може да се появи изскачащ прозорец с цел удостоверяване</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>Добавяне към списъка със събрания</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>Копирай линка</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>Подкана за указване на успешно копиране</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>Копирайте връзката, за да я споделите с потребители и учащи</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>Изображение, което показва, че събранието е създадено успешно</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>Заглавие</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>Създаване на събрание</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>Групи</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>Не може да се създаде събрание за ${0} по-голямо от ${1} потребители</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>Всички потребители на</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>Въведете подробни данни за това събрание</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>Въведете валидно име на група.</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>Въведете валидно име на организация.</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>Пътят на обучение е създаден успешно!</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>Записани курсове</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>Записани групи</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>ЗАПИСАНИ ГРУПИ</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>ЗАПИСАНИ ПЪТИЩА ЗА ОБУЧЕНИЕ</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>Потребителските групи са недостъпни.</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>Пътищата за обучение са недостъпни.</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>Преглед на профила</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>Подробни данни за профила</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Преглед като учащ</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>Управлението на потребители не се поддържа за курсове за автоматично записване.</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>Този потребител не е записан в нито една група.</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>Този потребител не е записан в нито един път за обучение.</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>Този курс не е присвоен към никоя група.</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>Този път на обучение не е присвоен на никоя група.</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>Добавяне на глобален администратор</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>Добавяне на администратор на група</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>Добавяне на администратор на организация</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>Въведете валиден контакт.</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Категории</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Категория</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Курсове</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>Категорията е създадена успешно!</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>Категорията е актуализирана успешно</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>Курсът е създаден успешно!</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>Курсът е актуализиран успешно!</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>Мобилно приложение</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>Цветът ще се приложи към първоначалния екран на мобилното приложение.</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>Фонов цвят на приложението</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>Име на мобилно приложение</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>Текстът ще бъде приложен към мобилния телефон.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>Текстът ще се появи на първоначалния екран на мобилното приложение.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>Текстът ще се появи с иконата на мобилната област на приложението.</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>Кратко име на мобилното приложение</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>Емблема на приложение (512 пиксела на 512 пиксела)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>Задължителен размер: 512px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 знака</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 знака</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>Вижте този документ, за да създадете AAB файлове за мобилното приложение</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>Ръководство за създаване на мобилни приложения</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>Добавяне на нов курс</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>Добавяне или импортиране на нов курс</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>Обратно към пазара за съдържание</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>Преглед и качване на Zip файл</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>Групово качване</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>Пазар на съдържание</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>Доставчици на съдържание</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>Импортиране на курс</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>Какво бихте искали да направите?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>Качване на съдържание от вашия компютър/устройство или импортиране на съдържание от пазара</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>Пазар</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>Преглед и импортиране на съдържание от пазара</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>Импортиране</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>Качване на съдържание от вашия компютър или диск офлайн</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>Нов курс</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>Преглед на още подробни данни</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>Курсът не може да бъде импортиран, опитайте отново по-късно.</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>Курсът е импортиран успешно в ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>Брой потребители</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>Общо потребители</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>Общ брой потребители на платформата</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Обратно към курса</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Изберете категория</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>Изберете категорията за импортиране на курса:</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>часове</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>час</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>минути</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>мин</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>Четене на по-малко</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Прочетете повече</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>Вижте подробности за курса, както биха били показани на учащия</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>Показване на отговорите на учащия</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>Добавяне на обяснение за отговор</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>Добавяне на обяснение</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>Това е въпрос с няколко правилни отговора</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>Търсене на пътеки за обучение</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>Търсене на групи</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>Въведете име на категория</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>Промяната на опцията между единични/няколко отговора ще изчисти текущия избор от отговори. Наистина ли искате да продължите?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>Добавяне на друг език</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>Редактиране на полета за добавяне на поле ${0} на няколко езика</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>Създаване на регулярен израз</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>Език по подразбиране</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>Редактиране на полета</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>Въведете съобщение за грешка</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>Това съобщение ще бъде показано на потребителите, ако се отклонят от критериите за проверка.</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>Попълнете всички полета</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>Заглавие</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Език</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>В момента е локализиран само на един език.</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>Цифри</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>Цифри (0–9) само</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>Регулярен израз</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>Въведете регулярен израз, който описва модел на въвеждане</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>Задаване на критерии за проверка</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>Задаване на проверки за</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>Критериите за проверка и съобщението за грешка, зададени тук, ще бъдат показвани на потребителите при актуализиране на стойностите за полетата на профила.</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>Това ще се покаже на потребителите в полето за въвеждане на текстово поле в панела за профили</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>Съобщение за грешка</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>Добавяне на още езици</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Не</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>Превод</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>Промените в правилото за проверка ще изтрият всички съществуващи стойности на учащите за полето на профила.</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>Записване на промените в проверката</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>Маркирайте една опция като правилен отговор.</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>Ако</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>Търсене на валидна стойност на поле за профил</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>TenantId е невалиден</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>Проверка на TenantId</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>TenantId е валиден</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>Посетете ${0} за подробности</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>Невалидно потребителско име/парола. Потребителското име трябва да има поне 2 знака. Паролата трябва да има поне 6 знака, по един за главна буква, малка буква, буквено-идентификационен знак и специален знак.</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>Избирането на организация като „Common“ ще направи съдържанието налично във всички организации</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>Актуализиране на паролата</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>Няма да можете да прочетете по-старата/текущата парола. Въведете нова, за да актуализирате.</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>Ръчно създаване</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Въведете парола</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>Парола на обучавания</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>Задаване на парола</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>Генерирана от системата</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>Генерирана от системата парола</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Потребителско име</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>Въведете поне три знака</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>Въведете потребителско име</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Паролата трябва да съдържа най-малко четири знака</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>Разбъркване на опциите за отговор</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>Заглавие</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>Вид на въпроса:</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>Избор на тип въпрос</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- Единични верни отговори</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ – Няколко правилни отговора</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>Попълнете празните места</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>Вярно и Грешно</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>Празно поле № ${0}</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>Вярно</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>Грешно</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>Точно съвпадение</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>Съдържа</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>Липсват верния(те) отговор(и) на въпроса. Въведете го и опитайте повторно.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>Посочете поне едно празно място и опитайте повторно.</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>Използвайте иконата за кошче, за да премахнете празното поле.</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>Общо съдържание</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>Добавяне на съдържание</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>Прикачени файлове</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>Копирайте и поставете връзка към файла.</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>Заместване на файл</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>Това е файл SCORM.zip</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>Качване от компютър</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>Качването на SCORM файлове изисква .zip формат.</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>Качете файл от поддържаните формати.</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>Отговорът на обучаемия се отбелязва като верен, ако отговаря на някоя от стойностите, предоставени от администратора. Няколко стойности в текста на отговора могат да бъдат посочени като " Котка;Котката;котки" и т.н.</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>За да добавите ново празно поле, добавете чрез бутона „Добавяне на празно поле“.</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>Използвайте групово качване, за да добавите още опции</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>Изтеглете съществуващия CSV файл и го качете след опциите за актуализиране. Качването на всеки друг CSV файл ще доведе до загуба на съществуващи опции за полето за профил</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>Въведете име на курса</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>Няма налични категории</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>Няма налични курсове</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>Входните данни от търсенето трябва да имат минимална дължина от 3 знака</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>Намерен е ${0} ключова дума за търсене, съответстваща на потребителя</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>Отговорът от учащия е маркиран като правилен, ако съответства на някоя от стойностите, предоставени от Администратора. Много стойности в текста на отговора могат да бъдат предоставени като \"Котка; Котката; котките\" и т.н.</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>Това приема само 1 стойност и оценката на отговора различава главните и малките букви.</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>Изберете критерий за съвпадение</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>Добавяне към организацията</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>Промяната на организацията ще доведе до промяна на полета и може да доведе до загуба на данни</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>Потребителят вече съществува в друга организация. Искате ли да актуализирате организацията?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>Потребителят не е част от организация</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>Записване на потребител</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>Записване на потребител</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>Промяна на организацията</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>Организацията е актуализирана успешно</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>Продължаване</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>Потребителят вече съществува в същата организация. Искате ли да продължите?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>Всички организации</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>Групово записване</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>Добавяне на зависимост</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>Тази операция не може да бъде изпълнена, тъй като е свързана с друго поле</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Това поле е свързано с поле ${0}</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>Избор на зависимост</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>Промяната на асоциации към съществуващи полета ще доведе до загуба на данни. Искате ли да продължите?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>Добавяне на друг език</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>В момента е локализирано на език:</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>Изтриване на този език</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>Редактиране на езици</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>Избор на нов език</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>Добавяне/редактиране на още езици</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>Редактиране на класирани полета за добавяне/въвеждане на заглавие на поле на повече от един език</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>Редактиране на полета</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>Глобални настройки</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>Качете файла (.csv) с опции чрез групово качване.</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>Това поле е свързано с друго поле</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>Добавянето на съществуващ потребител, който е част от друга организация, ще доведе до промяна на организацията за потребителя. Искате ли да продължите?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>Настройки на организацията</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>Не можете да премахнете себе си като администратор</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>Настройки на курса. Учащите могат да получат достъп до този урок офлайн</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>Редактиране на правила</value>
+  </data>
+</root>

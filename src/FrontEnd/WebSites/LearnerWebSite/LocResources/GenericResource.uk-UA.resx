@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>кнопка</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>ГОТОВО</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Електронна пошта</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>Не вдалося зареєструвати. Переконайтеся, що ви ввійшли і що час сеансу входу не вичерпано. Якщо ця помилка не зникне, зверніться до адміністраторів сайту.</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Ім’я</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Стать</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Домашня сторінка</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Прізвище</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Телефон</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>Не вдалось оновити профіль! Надайте припустиме зображення (BMP, JPE, JPG, JPEG, PNG) для зображення профілю.</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>Ви не ввійшли або час сеансу входу вичерпано. Увійдіть і спробуйте знову.</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Опублікувати</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>дописи</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Профіль</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>Не вдалось оновити профіль! Введіть припустимі дані в усіх полях.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>Профіль успішно оновлено!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Запитання</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>останні</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Зареєструватися</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>Зареєструйтеся, щоб переглянути вміст уроку.</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>відповісти</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Зберегти зміни</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>Увійдіть і зареєструйтеся, щоб переглянути вміст уроку.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Надіслати</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>Розкажіть нам про себе</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Заголовок</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>голоси</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>Що ви бажаєте вивчати?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>Неприпустимий формат для заголовка авторизації</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>посилання</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>Користувач не існує</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>Під час отримання відомостей про курс сталася помилка.</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>Що включає курс?</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>Назва коледжу</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>Технічний/Нетехнічний</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>Основна адреса електронної пошти</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>Заповніть усі необхідні поля, позначені зіркою. Введіть "Відхилити" або "Не застосовувати", якщо необхідно.</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>Неприпустимий запит</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>Не вдалося надіслати відповіді на запитання оцінювання</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>Відповіді на запитання оцінювання успішно надіслано</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>Azure AD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>Додати коментар</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>Надіслати коментар</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Урок</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>Уроки знайдено</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Пошуковий запит "{0}" не збігається з жодним курсом або уроком.</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>Почато</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Немає вмісту</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>Немає вмісту відео</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>курсів знайдено</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>Пошук</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>Мої курси</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>Ідентифікатор реєстрації ЗАВДАННЯ</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>Рік складання</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Більше</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>Щоб продовжити, виберіть принаймні одну категорію.</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Вибрати</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>Бібліотека курсів</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> Завершено</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>ПОЧАТИ курс</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>Цей сайт розроблено лише для демонстраційних цілей</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>ОСНОВИ</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>Мій профіль</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>УВІЙТИ</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>Вийти</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>Вкладений текст</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;У вас немає курсів&lt;/h4&gt; &lt;span&gt;Щоб додати курси, перейдіть до&lt;/span&gt; &lt;a href="/Home/Library"&gt;бібліотеки курсів&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Користувачі</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Недиференційоване оцінювання</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>Вітаємо!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Зведення</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>Ваш профіль</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>Зареєструйте свій профіль</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Розмір зображення профілю не має перевищувати {{0}} МБ.</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>Розмір зображення профілю не має перевищувати ${0} МБ.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>Зображення профілю</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>Адреса електронної пошти</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>Завантаження форуму</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>інформація про курс</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>Тест</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>Далі</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Назад</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>Без відповіді!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>Неправильно</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Допис надіслано. Зауважте, адміністратор може видалити цей допис, якщо він не відповідає умовам публікації або не має відношення до вмісту.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Додайте відповідь сюди…</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Введіть коментар, перш ніж натиснути "Надіслати".</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Неприпустимий запис.</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>клацніть, щоб надіслати відповідь</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>клацніть, щоб надіслати коментар</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>Схоже, ви відповіли не на всі запитання. Справді надіслати оцінювання?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>з</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>Схоже, ваші концепції не чіткі</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>Можна краще</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>Браво!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>Ваша відповідь</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Правильно</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>Пропущено</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>Зачекайте</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>Увійдіть, щоб переглядати недиференційоване оцінювання для курсу.</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>Оцінювання завантажується</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>Щоб переглядати це недиференційоване оцінювання, потрібно зареєструватися.</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>Щоб зареєструватися, перейдіть до</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>домашня сторінка</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>знайдіть свій курс і зареєструйтеся.</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>Увійдіть, щоб прокоментувати допис…</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>Увійдіть, щоб відповісти на допис…</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>Немає дописів для цієї розмови! Щоб почати обговорення, введіть коментарі нижче</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>Відповісти на цю розмову</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>Позначення цьоговмісту</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>Введіть причину позначення цього вмісту нижче. Електронний лист буде надіслано адміністратору, і ми розглянемо проблему</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>введіть причину для позначення вмісту тут…</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>Вилучення цього допису</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>Введіть причину видалення цього допису</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>введіть причину видалення цього допису</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>Цю дію не можна скасувати. Якщо допис, яке ви видаляєте, має відповіді, їх теж буде видалено!</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>Форум усього курсу</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>Почати нову розмову</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>Ще немає розмовдля цієї теми! Клацніть вище, щоб додати розмову</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>СОРТУВАТИ ВІДПОВІДІ ЗА</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>відповісти на розмову</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>Ще немає розмовдля для цієї теми! Клацніть ліворуч, щоб додати розмову</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>введіть назву запитання тут…</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>введіть запитання тут…</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>Контакт</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>Розклад</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>Додаткова інформація</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>подобається</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>відповіді</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>Не має права на сертифікат</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>Неповний курс!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>Завершіть курс, щоб розблокувати сертифікат</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Розширення цього файлу не підтримується. Зараз можна передавати як ескізи файл з такими розширеннями: JPEG, JPG, JPE, PNG, ICO, BMP.</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--вибрати--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>Адреса електронної пошти</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>Номер телефону</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>Контакт</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>ЗНАЙДІТЬ&lt;br/&gt; БІЛЬШЕ курсів</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>Знайти курси</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>Здобудьмо нові вміння сьогодні!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>Шукаєте інші курси?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Усі курси</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Конфіденційність</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>Натискаючи кнопку "Зберегти зміни", ви приймаєте ці</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>Умови та положення</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>OK, зрозуміло</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Повідомлення</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Коментар</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>одну секунду тому</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> с тому</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>хвилину тому</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> хв. тому</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> год. тому</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>учора</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> дн. тому</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>один місяць тому</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> міс. тому</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>один рік тому</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> р. тому</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>Дошка повідомлень</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Новий курс</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Принаймні один заголовок неправильний або відсутній.</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>У CSV-файлі бракує значення постачальника ідентичностей.</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>Принаймні одне спеціальне поле профілю містить неприпустиме значення для принаймні одного користувача.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> бракує принаймні одного користувача. Помилка імпорту.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Значення </value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>курс знайдено</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>курсів завершено</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Курс</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Курси</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Вас додали до нового курсу </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Адміністратор додав вас до курсу </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>Використовуйте припустиму назву курсу для пошуку</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>Сертифікат</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>Пройдіть усі попередні уроки та недиференційовані оцінювання, щоб отримати доступ до диференційованого оцінювання. Сертифікат буде видано за результатами проходження таких оцінювань.</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>Диференційоване оцінювання заблоковано</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>Натискаючи "Почати", ви приймаєте умову не користуватися зовнішньою допомогою під час диференційованого оцінювання. Упродовж цього оцінювання вас можуть перевіряти.</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>сертифікат завершення курсу після захисту</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% і більше.</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>Це диференційоване оцінювання призначене перевірити загальний рівень знань, засвоєних під час навчання за курсом.</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>Почати диференційоване оцінювання</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>Переглянути сертифікат</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>Ви отримаєте</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>Вам дозволено лише </value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>На проходження цього диференційованого оцінювання є стільки спроб:</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>Недиференційоване оцінювання не існує</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>Переглянути як адміністратор</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Переглянути як учень</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>Для вас немає сповіщень</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>Назад до моїх курсів</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>Завершені курси</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>Немає сповіщень</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Сповіщення</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(Необов’язково)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>Не вдалося завантажити урок</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>Обчислення оцінки...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>Готові пройти диференційоване оцінювання?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>Перевірте свої знання й отримайте сертифікат після успішного завершення тесту.</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Результати</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>Ви набрали</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Пошук курсів або уроків</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Результати пошуку</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>Почати тест</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>Готові до недиференційованого оцінювання?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>Оновіть знання, які ви щойно отримали.</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>Вітаємо в</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>Диференційоване оцінювання</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>Практика</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>Не вдалось оновити профіль!</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>Не вдалось оновити</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>Успішно оновлено</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>Залишити коментар</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>Залиште перший коментар.</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>Курс не знайдено</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>Зареєструватися на курси від</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>Немає результатів пошуку</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>Не вдалося знайти те, що ви шукали. Спробуйте ввести інше ключове слово.</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>Бібліотека курсів пуста. Щоб дізнатися більше, зверніться до адміністратора.</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>Заповніть свій профіль</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>Для вас немає оголошень</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>Немає оголошень</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>Натискаючи кнопку "Готово", ви приймаєте ці</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>ОСНОВИ</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>Запитань: {{0}}</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;Результат цього оцінювання враховуватиметься в сертифікаті про проходження курсу, якщо він становить щонайменше {{0}}%.&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>Ви спробували пройти диференційоване оцінювання максимальну кількість разів.</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Коментарі</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>Сталася неочікувана помилка</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>Оновіть сторінку або спробуйте знову через деякий час.</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>Обов’язкове поле</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>Не вдалося знайти вказаний курс. Спробуйте пошукати його в </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>Щоб почати, укажіть для параметра заощадження даних браузера значення "Високе"</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Помилка пошуку</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>Натискаючи кнопку "Почати", ви приймаєте ці</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Збільшити</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>Повернутися й оновити сторінку</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>Клацніть піктограму Opera Mini</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>Панель вкладок</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>Режим збереження даних</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>головний</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Зменшити</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Уроки</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>Результат</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>Пройдіть усі попередні уроки та недиференційовані оцінювання, щоб отримати доступ до диференційованого оцінювання.</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>Ви впевнені?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Сталася помилка під час читання або аналізу даних. Переконайтеся, що дані є в рядку і що вони в правильному форматі.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Помилка під час перевірки даних у рядках</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>Ви не надано доступ до цього веб-сайту. Зверніться до адміністратора, щоб отримати доступ.</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>Ваша найвища оцінка – {{0}}%.</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>Ваша найвища оцінка – {{0}}%. Прохідний бал для диференційованого оцінювання – {{1}}%.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>Вас додали до нового курсу {{0}}. </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>Адміністратор додав вас до курсу {{0}}. </value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;Це диференційоване оцінювання зараховується, якщо результат становить щонайменше {{0}}%.&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>Перевірте свої знання.</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>Код країни або регіону</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>Завершіть усі попередні уроки, щоб розблокувати цей урок</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>Цей урок заблоковано</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>Це недиференційоване оцінювання заблоковано</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Схоже, щось пішло не так.</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Оновіть сторінку або спробуйте ще раз пізніше.</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Оновити</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>Перегляньте урок і поверніться сюди, коли завершите</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>Цей урок відкриється на новій сторінці</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>Переглянути урок</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>Цей урок не можна пропустити</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>Повернути</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>Цей сертифікат про успішне завершення курсу {1}, який запропоновано {2} на {3}, видано користувачу {0}</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>Цей сертифікат про успішне завершення курсу {1} з оцінкою {4} %, який запропоновано {2} на {3}, видано користувачу {0}.</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>Усі оновлення успішно збережено.</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>немає даних</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Отримані сертифікати</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>Пройдені курси</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>Курси, пройдені сьогодні</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>Погляньмо, чому можна навчитися сьогодні</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>Мій прогрес</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>Курс</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>Навчальний шлях</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>Навчальні шляхи</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>Необов’язково</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>Рекомендовано</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>Обов’язково</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>Відвідайте {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Змінити мову</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>Розкривний список мовних параметрів</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>Надіслати відгук про курс</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Перетягуйте фото, щоб коригувати його розташування в кадрі</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>Закрити та вийти</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>На жаль, ви не пройшли диференційоване оцінювання.</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>Мінімальний прохідний бал – {{0}}%</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>Чудово! Ви пройшли диференційоване оцінювання</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>Завантажити сертифікат</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Назад до курсу</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>Пройти курс знову</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>Готово</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>Електронна пошта: {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>Номер телефона: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>Цей сертифікат про успішне завершення навчального шляху {1}, який запропоновано {2} на {3}, видано користувачеві {0}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Завантажити</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>Сертифікат навчального шляху</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>Перегляньте та/або завантажте сертифікат.</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>Після завершення курсів ви можете переглядати та завантажувати сертифікати.</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>Немає підключення до Інтернету</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>Ви не в мережі. Схоже, немає підключення до Інтернету. Давайте виправимо це.</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>перевірити мережеві кабелі, модем і маршрутизатори</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>заново підключитися до безпровідної мережі</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>Спробуйте:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Оновити</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>Контакт</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>Пояснення до відповіді</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>Запитання з кількома варіантами відповіді</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>Виберіть правильні відповіді</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>Виберіть правильну відповідь</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>Запитання з одним варіантом відповіді</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>годину тому</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>Не вдалось оновити сторінку</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>Спробуйте оновити сторінку згодом.</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>Доступна оновлена версія програми.</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Підтвердити</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Пошук</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>Сертифікат за курсом</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>Сертифікати за курсом ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>Сертифікати за навчальним шляхом ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>Мої сертифікати</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>Переглянути сертифікати</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>Зачекайте, поки створюється сертифікат. Якщо процес триває довго, документ можна завантажити згодом у розділі сертифікатів.</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>Сертифікат створюється</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>Немає доступних сертифікатів</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Докладно</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Помилка завантаження</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>Розмір файлу уроку перевищує максимальний розмір, доступний для завантаження</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>Не вдається завантажити запитаний файл</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>Завантажено</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>Урок завантажено для перегляду в автономному режимі</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>Курс успішно завантажено для перегляду в автономному режимі</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>Завантажити PDF</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>OfflineUniqueId</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Пароль</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>Увійти в повноекранний режим</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>Вийти з повноекранного режиму</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>Зберегти для роботи в автономному режимі</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>Видалено кілька завантажених елементів вмісту.</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>Завантажений вміст видалено</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>Інший користувач видалив частину завантаженого вмісту для використання простору. Перегляньте видалені елементи в розділі \"Нещодавно видалені\" в \"Завантаження\".</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>Відхилити</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>Завантажений вміст видалено</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>Завантаження</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>Більше немає завантаженого вмісту</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>Це кінець завантаженого розділу. Більше немає курсів, які можна було б побачити далі.</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>Перейти до завантажень</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>Стільки уроків ще не завантажено: {{0}} з {{1}}</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>Нещодавно видалені</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>Нагадати пізніше</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>Переглянути</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>Створити</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>Облікові дані локального облікового запису</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>Далі</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>Немає облікового запису</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>Увійти</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>Увійдіть на платформу Microsoft Community Training за допомогою облікових даних для входу в локальний обліковий запис</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>Створити обліковий запис</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Ім’я користувача</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Введіть пароль</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Не пам’ятаю пароль</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>Створити пароль</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>Введіть пароль, який ви хочете використовувати з обліковим записом.</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Не показувати знову</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>Показати пароль</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>Не виходити?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>Не виходьте із системи, щоб потім знову не входити.</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Підтвердити пароль</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>Заблоковано</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>Цей обліковий запис заблоковано. Спробуйте ще раз пізніше.</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>Введіть припустимі облікові дані</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>Введені паролі не збігаються</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>Інший користувач видалив урок {{0}} з курсу {{1}} для використання простору.</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>Заповнити пусті поля</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>Так чи ні</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>Введіть відповідь у відповідних текстових полях.</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>Введіть свою відповідь тут</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Змінити пароль</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>Змініть пароль, наданий адміністратором, на власний розсуд і відповідно до своїх потреб</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>Заповніть обов’язкові поля</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Новий пароль</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>Старий пароль</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>Скинути пароль</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Пароль має містити щонайменше чотири символи</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>Далі</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>У вас немає курсів</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>Щоб додати курси, перейдіть до</value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>На весь екран</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>Згорнуто</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Зображення курсу</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>Розгорнуто</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>Відгук</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>Заблокувати</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>Пройдено стільки курсів: {{0}} з {{1}}</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>Іспит заблоковано</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>Виправлення неполадок, пов’язаних зі списком мережевих підключень</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>Зображення профілю {{0}}</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>Варіант тесту</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Масштаб</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>Оцінювання</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Пошкоджене зображення</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>Емблема сертифіката</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Пройдено</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>Елемент {{0}} з {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>Список правил на картці початку іспиту</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Це поле пов'язане з полем профілю {{0}}</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>Увійдіть за допомогою облікових даних для входу в локальний обліковий запис</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>Зараз задано</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>мову</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>Зараз для програми задано</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>Щоб змінити її на потрібну мову, виберіть один із наведених нижче елементів</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>Зверніться до служби підтримки клієнтів</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>Помилка конфігурації постачальника ідентичностей</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>Схоже, виникла проблема з конфігурацією постачальника ідентичностей. Зверніться до системного адміністратора.</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>Повернутися на домашню сторінку</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>Укажіть принаймні одне залежне значення для всіх нових полів</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>Цей атрибут можна змінити лише на рівні {{0}}.</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

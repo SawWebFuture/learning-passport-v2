@@ -1,0 +1,89 @@
+.sangam-tootltip-base {
+  display: flex;
+  flex: 1;
+  max-width: 100%;
+}
+
+.tooltip-overflow-base {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ms-Callout-main {
+  line-height: 21px;
+}
+
+input[type=text]:disabled {
+  color: rgb(96, 94, 93);
+}
+
+@media only screen and (min-width: 481px){
+  .margin-bottom-mid {
+    margin-bottom: 32px;
+  }
+  .course-description { 
+    width: 190px;
+  }
+}
+
+@media only screen and (min-width: 481px) and (orientation: portrait){
+  .course-description { 
+    width: auto;
+  }
+}
+
+@media only screen and (max-width: 480px){
+  .margin-bottom-mid {
+    margin-bottom: 16px;
+  }
+  .course-description {
+    width: 240px;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+    .course-description {
+        width: 150px;
+    }
+}
+
+.RequiredPriorityBGColor{
+  background-color: #610000;
+}
+
+.RecommendedPriorityBGColor{
+  background-color: #E60000;
+}
+
+.OptionalPriorityBGColor{
+  background-color: #BC5000;
+}
+
+#audio-poster {
+  height: calc(100% - 45px) !important;
+}
+
+@keyframes shake {
+  10%, 90% {
+    transform: translate3d(-1px, 0, 0);
+  }
+  20%, 80% {
+    transform: translate3d(2px, 0, 0);
+  }
+
+  30%, 50%, 70% {
+    transform: translate3d(-2px, 0, 0);
+  }
+  40%, 60% {
+    transform: translate3d(2px, 0, 0);
+  }
+}
+
+.course-description {
+  white-space: nowrap; 
+  overflow: hidden;
+  text-overflow: ellipsis; 
+  padding-top: 3px;
+  padding-right: 3px;
+}

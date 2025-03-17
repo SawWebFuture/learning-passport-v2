@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>knapp</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Stäng</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>Klart</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-post</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>Det gick inte att registrera. Kontrollera att du är inloggad och att tidsgränsen för inloggningen inte har uppnåtts. Kontakta webbplatsadministratörerna om felet kvarstår.</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Förnamn</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Kön</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Startsida</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Efternamn</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Telefon</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>Det gick inte att uppdatera profilen! Ange en giltig bild (bmp, jpe, jpg, jpeg, png) för din profilbild.</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>Du är inte inloggad eller så har tidsgränsen för den här sessionen gått ut. Logga in och försök igen.</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Inlägg</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>inlägg</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>Det gick inte att uppdatera profilen! Ange giltiga indata för alla fält.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>Profilen har uppdaterats!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Fråga</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>senaste</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Registrera dig</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>Registrera dig för att visa lektionens innehåll.</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>svara</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Spara ändringarna</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>Logga in och registrera dig om du vill visa lektionsinnehåll.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Skicka in</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>Berätta om dig själv</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Rubrik</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>röster</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>Vad vill du lära dig?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>Ogiltigt format för auktoriseringsrubriken</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>länk</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>Användaren finns inte</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>Det uppstod ett fel när kursinformationen skulle hämtas.</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>Vad kommer att tas upp?</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>Namn på högskola</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>Teknisk/icke-teknisk</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>Primär e-postadress</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>Fyll i alla obligatoriska fält markerade med en stjärna. Ange Avböj eller Inte tillämpligt vid behov.</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>Begäran är ogiltig</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>Det gick inte att skicka in svaren på utvärderingen</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>Svaren på utvärderingen har skickats in</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>Lägg till en kommentar</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>Skicka kommentar</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Lektion</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>Lektioner hittades</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Din sökning – {0} – matchade inte några kurser eller lektioner.</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>Startad</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Inget innehåll</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>Inget videoinnehåll</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>hittade kurser</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>Mina kurser</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>Registrerings-ID för uppgiften</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>År slutförd</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Visa fler</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>Välj minst en kategori för att fortsätta.</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Välj</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>Kursbibliotek</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> Slutför</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>Starta kursen</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>Den här webbplatsen har endast utvecklats i demonstrationssyfte</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>Kom igång</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>Min profil</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>Logga in</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>Logga ut</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>Undertext</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;Du har inga kurser&lt;/h4&gt; &lt;span&gt;Lägg till kurser genom att gå till&lt;/span&gt; &lt;a href="/Home/Library"&gt;kursbiblioteket&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Användare</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Icke-betygsatt utvärdering</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>Hej!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Sammanfattning</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>Din profil</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>Registrera din profil</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Profilbildens storlek får inte överstiga {{0}} MB.</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>Profilbildens storlek får inte överstiga ${0} MB.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>Profilbild</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>E-postadress</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>Läser in forum</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>kursinformation</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>Test</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>Nästa</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Föregående</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>Obesvarat!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>Fel</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Ditt inlägg har skickats in. Observera att ett inlägg kan tas bort av en administratör om det inte uppfyller inläggskriterierna eller inte är relevant för innehållet.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Lägg till ditt svar här...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Ange en kommentar innan du klickar på skicka in.</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Ogiltigt inlägg!</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>klicka för att skicka in ditt svar</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>klicka för att skicka in din kommentar</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>Det verkar som att du inte har besvarat alla frågor. Är du säker på att du vill skicka in utvärderingen?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>av</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>Det verkar som om dina koncept inte är tydliga</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>Bättre kan du</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>Bra gjort!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>Ditt svar</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Korrekt</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>Ignorerat</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>Vänta</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>Logga in om du vill visa en icke-betygsatt utvärdering för en kurs!</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>Läser in utvärdering</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>Du måste registrera dig för att visa den här icke-betygsatta utvärderingen.</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>Registrera dig genom att gå till</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>startsida</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>hitta din kurs och registrera dig.</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>Logga in om du vill kommentera inlägget...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>Logga in för att svara på inlägget...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>Inga inlägg ännu för den här tråden! Starta diskussionen genom att ange dina kommentarer nedan</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>Svara på den här tråden</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>Flaggar följande innehåll</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>Ange varför du flaggar det här innehållet nedan – ett e-postmeddelande skickas till din administratör och vi undersöker problemet</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>skriv in orsaken att du flaggar innehåll här...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>Tar bort följande inlägg</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>Ange varför du vill ta bort det här inlägget</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>skriv in varför du vill ta bort det här inlägget</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>Den här åtgärden kan inte ångras. Om inlägget du tar bort har några svar så tas även de bort!</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>kursövergripande forum</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>Starta en ny tråd</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>Det finns inga trådar om det här ämnet än! Klicka ovan för att lägga till en tråd</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>Sortera svaren efter</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>svara på tråden</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>Inga trådar än för det här ämnet! Klicka till vänster för att lägga till en tråd</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>skriv in rubriken för din fråga här...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>skriv din fråga här...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>Kontakt</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>Schema</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>Ytterligare information</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>gillamarkeringar</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>svar</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>Inte berättigat för certifikat</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>Ej slutförd kurs!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>Slutför kursen för att låsa upp certifikatet</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Det här filtillägget stöds inte! Vi stöder för tillfället uppladdning av följande filtillägg som miniatyrer: jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--välj--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>E-postadress</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>Telefonnummer</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>Kontakt</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>Utforska&lt;br/&gt; fler kurser</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>Hitta kurser</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>Dags att inhämta lite kunskaper!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>Letar du efter fler kurser?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Alla kurser</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Sekretess</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>Genom att klicka på Spara ändringar godkänner du följande</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>Villkor</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>Ok, uppfattat</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Meddelande</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Kommentar</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>en sekund sedan</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> sekunder sedan</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>en minut sedan</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> minuter sedan.</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> timmar sedan</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>igår</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> dagar sedan</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>en månad sedan</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> månader sedan</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>ett år sedan</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> år sedan</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>Anslagstavla</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Ny kurs</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>En eller flera rubriker är felaktiga/saknas.</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>Värdet för identitetsprovider saknas i CSV</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>Värdena för ett eller flera anpassade profilfält är ogiltiga för en eller flera användare.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> saknas för en eller flera användare. Importen misslyckades.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Värdet på</value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>kursen hittades</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>slutförda kurser</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Kurs</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Kurser</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Du har lagts till i en ny kurs </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Du har lagts till av admin till kursen </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>Sök efter ett giltigt kursnamn</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>Certifikat</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>Slutför alla tidigare lektioner och icke-betygsatta utvärderingar för att låsa upp den betygsatta utvärderingen. Certifikatet tilldelas när de betygsatta utvärderingarna har godkänts.</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>Den betygsatta utvärderingen är låst</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>Genom att klicka på Start godkänner du att du inte använder någon extern hjälp under den betygsatta utvärderingen. Du kan komma att granskas under den betygsatta utvärderingen.</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>certifikat om kursgenomförande när du klarat av</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% och över.</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>Den här betygssatta utvärderingen testar din övergripande kunskap från kursen.</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>Starta betygsatt utvärdering</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>Visa certifikat</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>Du får ett</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>Du får bara </value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>försök för den här betygsatta uppgiften.</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>En icke-betygsatt utvärdering finns inte</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>Visa som administratör</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Visa som en elev</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>Det finns inga meddelanden för dig</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>Tillbaka till Mina kurser</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>Slutförda kurser</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>Inga meddelanden</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Meddelanden</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(Valfritt)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>Det gick inte att läsa in lektionen</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>Beräknar poäng...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>Är du redo för betygsatt utvärdering?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>Testa vad du lärt dig och få ett certifikat efter genomförande.</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Resultat</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>Du fick</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Sök efter kurser eller lektioner</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Sökresultat</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>Starta testet</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>Är du redo för en icke-betygsatt utvärdering?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>Fräscha upp din kunskap om vad du just lärt dig.</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>Välkommen till</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>Betygsatt utvärdering</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>Träning</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>Profiluppdateringen misslyckades!</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>Uppdateringen misslyckades</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>Uppdaterades</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>Lämna en kommentar</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>Bli först att lämna en kommentar.</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>Kursen hittades inte</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>Registrera dig för kurser från</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>Inga sökresultat</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>Det gick inte att hitta det du letade efter. Testa med ett annat nyckelord?</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>Kursbiblioteket är tomt. Kontakta administratören om du vill ha mer information.</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>Slutför din profil</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>Det finns inga meddelanden för dig</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>Inga meddelanden</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>Genom att klicka på klart godkänner du följande</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>Kom igång</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>{{0}} frågor</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;Den här utvärderingen bidrar till certifikatet för kursgenomförande genom att få {{0}} % eller högre.&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>Du har uppnått det maximala antalet tillåtna försök för den betygsatta utvärderingen</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Kommentarer</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>Ett oväntat fel har uppstått</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>Uppdatera sidan eller försök igen om en stund.</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>Obligatoriskt fält</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>Vi kunde inte hitta den kurs som du letar efter. Försök att leta i </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>Kom igång genom att ställa in webbläsarens inställning för datasparande på hög</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Sökningen misslyckades</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>Genom att klicka på Kom igång godkänner du följande</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Zooma in</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>Gå tillbaka och uppdatera sidan</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>Klicka på Opera mini-ikonen</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>tabpanel</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>Datasparläge</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>huvud</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Zooma ut</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Lektioner</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>Resultat</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>Slutför alla tidigare lektioner och icke-betygsatta utvärderingar för att låsa upp den betygsatta utvärderingen.</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>Är du säker?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Fel vid läsning/parsning av data. Kontrollera att data är i sträng/korrekt format.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Fel vid validering av data i rader</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>Du har inte behörighet att komma åt den här webbplatsen. Kontakta administratören för åtkomst.</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>Din högsta poäng är: {{0}} %.</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>Ditt högsta resultat är: {{0}} %. Godkända kriterier för den betygsatta utvärderingen är {{1}} %.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>Du har lagts till i en ny kurs {{0}}. </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>Administratören har lagt till dig i en kurs {{0}}. </value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;Du blir godkänd i den här betygssatta utvärderingen genom att få {{0}} % eller högre.&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>Testa den övergripande inlärningen.</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>Landskod</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>Slutför alla tidigare lektioner för att låsa upp den här lektionen</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>Den här lektionen är låst</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>Den icke-betygsatta utvärderingen är låst</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Det verkar som om något gick fel.</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Testa att uppdatera sidan eller försök om en stund.</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Uppdatera</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>Visa lektionen och kom tillbaka hit när du är klar</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>Den här lektionen öppnas på en ny sida</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>Visa lektionen</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>Den här lektionen kan inte hoppas över</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>Rotera</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>Det här intygar att {0} har slutfört kursen {1} som erbjuds av {2} {3}</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>Det här intygar att {0} har slutfört kursen {1} som erbjuds av {2} på {3} med en poäng på {4} %.</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>Alla uppdateringar har sparats.</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>ej tillämpligt</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Mottagna certifikat</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>Slutförda kurser</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>Kurser som slutförts i dag</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>Dags att inhämta lite kunskaper</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>Mina framsteg</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>Kurs</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>Utbildningsväg</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>Utbildningsvägar</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>Valfritt</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>Rekommenderas</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>Obligatoriskt</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>Gå till {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Ändra språk</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>Listruta med språkalternativ</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>Ge kursfeedback</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Dra för att justera fotot i ramen</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>Spara och avsluta</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>Du har tyvärr inte blivit godkänd i den betygsatta utvärderingen.</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>Minimikravet för godkänt är {{0}}%</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>Bra jobbat, du har blivit godkänd i den betygsatta utvärderingen</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>Ladda ned certifikat</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Tillbaka till kursen</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>Gå kursen igen</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>Klart</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>E-post: {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>Telefonnummer: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>Det här intygar att {0} har slutfört utbildningsvägen {1} som erbjuds av {2} via {3}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Ladda ner</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>Certifikat för utbildningsväg</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>Visa och/eller ladda ned ditt certifikat.</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>Du kan visa/ladda ned certifikat när du har slutfört alla dina kurser.</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>Ingen Internetanslutning</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>Du är inte ansluten. Det verkar som om det inte finns någon Internetanslutning. Låt oss hjälpa dig att komma tillbaka online!</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>Kontrollera nätverkskablar, modem och routrar</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>Återansluter till ditt trådlösa nätverk</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>Testa:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Uppdatera</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>Kontakt</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>Förklaring av svar</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>Fråga med flera svarsalternativ</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>Välj rätt svar</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>Välj rätt svar</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>Fråga med ett svarsalternativ</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>en timme sedan</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>Uppdateringen av sidan misslyckades</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>Försök att uppdatera sidan igen efter en stund.</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>En uppdaterad version av rapporten är tillgänglig.</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Bekräfta</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>Kurscertifikat</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>Kurscertifikat ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>Certifikat för utbildningsväg ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>Mina certifikat</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>Visa certifikat</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>Vänta medan certifikatet skapas. Om det tar lång tid kan du ladda ned det från certifikatavsnittet senare.</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>Ditt certifikat genereras</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>Inga certifikat är tillgängliga</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Läs mer</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Det gick inte att ladda ned</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>Lektionsfilens storlek överskrider den maximala nedladdningsbara gränsen</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>Det gick inte att ladda ned den begärda filen</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>Nedladdningen är klar</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>Lektionen har laddats ned och kan visas offline</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>Kursen har laddats ned och kan visas offline</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>Ladda ned PDF</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>OfflineUniqueId</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Lösenord</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>Gå in i helskärmsläge</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>Avsluta helskärmsläge</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>Spara för offline</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>Visst nedladdat innehåll har tagits bort.</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>Laddat innehåll borttaget</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>En del av det nedladdade innehållet har tagits bort av en annan användare för att frigöra utrymme. Granska det innehåll som har tagits bort i avsnittet \Nyligen borttaget\ i Nedladdningar.</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>Avfärda</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>Laddat innehåll borttaget</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>Nedladdningar</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>Inget mer nedladdat innehåll</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>Det här är slutet på det nedladdade avsnittet. Det finns inga fler kurser att se längre.</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>Gå till nedladdningar</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>{{0}} av {{1}} lektioner har ännu inte laddats ned</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>Nyligen borttagna</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>Påminn mig senare</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>Granska</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>Skapa ett</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>Autentiseringsuppgifter för lokalt konto</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>Nästa</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>Inget konto</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>Logga in</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>Använd inloggningsuppgifterna för ditt lokala konto för att logga in på Microsoft Community Training</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>Skapa konto</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Användarnamn</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Ange lösenord</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Glömt lösenordet</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>Skapa ett lösenord</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>Ange det lösenord du vill använda med ditt konto.</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Visa inte det här igen</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>Visa lösenord</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>Vill du fortsätta vara inloggad?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>Håll dig inloggad, så att du inte behöver logga in igen nästa gång.</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Bekräfta lösenord</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>Utelåst</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>Det här kontot har låsts. Försök igen senare</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>Ange giltiga autentiseringsuppgifter</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>De angivna lösenorden matchade inte</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>Lektionen {{0}} i kursen {{1}} har tagits bort av en annan användare för att frigöra utrymme.</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>Fyll i luckorna</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>Sant och falskt</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>Skriv svaret i motsvarande textfält.</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>Skriv ditt svar här</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Ändra lösenord</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>Ändra lösenordet som tillhandahålls av administratören enligt dina önskemål och krav</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>Fyll i de obligatoriska fälten</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Nytt lösenord</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>Gammalt lösenord</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>Återställ lösenord</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Lösenordet måste innehålla minst fyra tecken</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>Nästa</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>Du har inga kurser</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>Om du vill lägga till kurser går du till</value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>Helskärm</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Tillbaka</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>Dold</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Kursbild</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>Utökad</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>Feedback</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>Lås</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>{{0}} av {{1}} kurser har slutförts</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>Provet är låst</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>Felsök listan över nätverksanslutningar</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>{{0}} profilbild</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>Frågesportsalternativ</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Zoom</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>Utvärdering</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Skadad bild</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>Certifikatlogotyp</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Slutfört</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>Objekt {{0}} av {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>Lista över regler för provstartkort</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Det här fältet är kopplat till annat fält {{0}}</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>Använd inloggningsuppgifterna för ditt lokala konto när du ska logga in</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>För närvarande inställd på</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>språk</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>Appen är för närvarande inställd på</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>Välj ett av objekten nedan om du vill ändra det till det språk du föredrar</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>Anslut till vår kundsupport</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>Fel vid konfigurering av identitetsprovider</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>Det verkar vara problem med konfigurationen av identitetsprovidern. Kontakta systemadministratören.</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>Gå tillbaka till startsidan</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>Ange minst ett beroendevärde för alla nya fält</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>Det här attributet kan bara ändras på nivån {{0}}.</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

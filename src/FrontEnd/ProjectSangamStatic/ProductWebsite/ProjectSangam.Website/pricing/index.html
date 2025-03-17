@@ -1,0 +1,416 @@
+﻿<!doctype html>
+<html class="no-js" lang="en" dir="ltr" xmlns:og="http://ogp.me/ns#">
+
+<head>
+    <title>Community Training</title>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Enable learning for everyone, everywhere.">
+    <meta name="keywords" content="Community Training, Microsoft, Community Learning, Trainings, Sangam">
+    <meta name="author" content="Microsoft Corporation">
+    <link rel="stylesheet"
+          href="/css/mwf-main.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="image_src" href="/images/logo.png">
+    <script type="text/javascript" src="/js/mobile-nav.js"></script>
+
+    <meta property="og:title" content="Community Training" />
+    <meta property="og:image" content="/images/Banner.png" />
+    <meta property="og:description"
+          content="A cloud hosted platform that leverages Microsoft Azure services to enable community learning at scale." />
+    <meta property="og:url" content="https://microsoftcommunitytraining.com" />
+
+    <script type="text/javascript">
+        var sdkInstance = "appInsightsSDK"; window[sdkInstance] = "appInsights"; var aiName = window[sdkInstance], aisdk = window[aiName] || function (e) {
+            function n(e) { t[e] = function () { var n = arguments; t.queue.push(function () { t[e].apply(t, n) }) } } var t = { config: e }; t.initialize = !0; var i = document, a = window; setTimeout(function () { var n = i.createElement("script"); n.src = e.url || "https://az416426.vo.msecnd.net/next/ai.2.min.js", i.getElementsByTagName("script")[0].parentNode.appendChild(n) }); try { t.cookie = i.cookie } catch (e) { } t.queue = [], t.version = 2; for (var r = ["Event", "PageView", "Exception", "Trace", "DependencyData", "Metric", "PageViewPerformance"]; r.length;)n("track" + r.pop()); n("startTrackPage"), n("stopTrackPage"); var s = "Track" + r[0]; if (n("start" + s), n("stop" + s), n("setAuthenticatedUserContext"), n("clearAuthenticatedUserContext"), n("flush"), !(!0 === e.disableExceptionTracking || e.extensionConfig && e.extensionConfig.ApplicationInsightsAnalytics && !0 === e.extensionConfig.ApplicationInsightsAnalytics.disableExceptionTracking)) { n("_" + (r = "onerror")); var o = a[r]; a[r] = function (e, n, i, a, s) { var c = o && o(e, n, i, a, s); return !0 !== c && t["_" + r]({ message: e, url: n, lineNumber: i, columnNumber: a, error: s }), c }, e.autoExceptionInstrumented = !0 } return t
+        }({
+            instrumentationKey: "81873f7b-7b8c-4356-92d2-1d8c84a90eaa"
+        });
+
+        window[aiName] = aisdk, aisdk.queue && 0 === aisdk.queue.length && aisdk.trackPageView({});
+    </script>
+    <!--[if lt IE 9]>
+      <script src="bower_components/html5shiv/dist/html5shiv.js"></script>
+    <![endif]-->
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div id="header" class="sticky-header"></div>
+    <!-- Header -->
+    <!--Banner  -->
+    <section class="f-background-purple theme-primary section-main pricing-banner padding-top60">
+        <div class="container">
+            <div class="clearfix">
+                <div class="m-feature f-align-left m-item">
+                    <picture>
+                        <img srcset="/images/Pricing-illustration.svg" src="/images/Pricing-illustration.svg"
+                             alt="Pricing Illustration" class="pricing-img">
+                    </picture>
+                    <div class="pricing-banner-content">
+                        <h1 class="c-heading main-caption">Pricing details</h1>
+                        <p class="c-price main-para x-p-v-2x">
+                            The cost of running this product is a combination of the selected SKU (Non-profit or Commercial) plus the Azure infrastructure costs.
+                        </p>
+                        <header class="x-p-t-1x">
+                            <h4 class="c-heading">Select the SKU for your organization.</h4>
+                        </header>
+                        <div id="priceSlider" class="c-slider x-m-v-5x price-slider">
+                            <input type="range" name="exampleSlider" value="10000" aria-label="Horizontal" min="10" max="500000"
+                                   step="10">
+                        </div>
+                        <div class="pricing-tabs">
+                            <button id="notProfit-tier" onclick="selectNotProfitTier()" class="active-pricing-tier">Non Profit</button>
+                            <button id="commercial-tier" onclick="selectCommercialTier()" class="inactive-pricing-tier">Commercial</button>
+                        </div>
+                        <p class="x-p-v-3x instance-price"> $<span>400</span> / month per instance </p>
+                        <p class = "eligibility-link"> 
+                            For the non-profit eligibility criteria, refer to the 
+                            <a target="_blank" href="https://www.microsoft.com/en-us/nonprofits/eligibility?SilentAuth=1&wa=wsignin1.0&activetab=pivot1:primaryr4">link.</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Banner  -->
+    <!-- Section -->
+    <section class="f-background-white f-section clear section-main pricing-section">
+        <div class="container">
+            <div class="c-subheading-1 x-p-h-2x x-p-b-8x pricing-section-title">
+                Pricing calculator for Azure infrastructure cost 
+            </div>
+            <!-- <div class="c-subheading-4 x-p-h-2x x-p-b-8x pricing-section-subtitle">
+                Get same features irrespective of configuration and only pay for the difference in performance based on your needs.
+            </div> -->
+            <section data-grid="col-12 stack-2">
+                <div data-grid="col-3">
+                    <div id="standardPriceCard" class="price-card x-type-center x-m-h-2x x-m-b-3x">
+                        <div class="price-card-top theme-primary">
+                            <h2 class="c-heading x-weight-light x-p-t-0x x-p-b-2x">Standard</h2>
+                            <p class="c-paragraph-4 x-weight-light x-p-t-1x price-card-subtext">
+                                Use this configuration for lower traffic requirements & limited content
+                            </p>
+                        </div>
+                        <div class="price-card-bottom">
+                            <h4 class="c-heading x-p-t-0x">Estimated </h4>
+                            <h2 class="c-heading x-p-t-0x total_per_year_standard">$<span>1,105</span><text class="price-star">*</text></h2>
+                            <h4 class="c-heading x-p-t-0x">per month</h4>
+                            <p class="c-caption-2 x-p-t-1x total_per_user_standard">~$<span>0.05</span> per user</p>
+                            <button name="button" data-tier="Standard" data-tab="#standardTab" data-tabpanel="#standardPriceTabPanel"
+                                    class="c-button know-more-button">
+                                Know more
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div data-grid="col-3">
+                    <div id="premiumPriceCard" class="price-card x-type-center x-m-h-2x x-m-b-3x">
+                        <div class="price-card-top theme-primary">
+                            <h2 class="c-heading x-weight-light x-p-t-0x x-p-b-2x">Premium</h2>
+                            <p class="c-paragraph-4 x-weight-light x-p-t-1x price-card-subtext">
+                                Use this to scale for higher traffic requirements
+                            </p>
+                        </div>
+                        <div class="price-card-bottom">
+                            <h4 class="c-heading x-p-t-0x">Estimated </h4>
+                            <h2 class="c-heading x-p-t-0x total_per_year_premium">$<span>3,470</span><text class="price-star">*</text></h2>
+                            <h4 class="c-heading x-p-t-0x">per month</h4>
+                            <p class="c-caption-2 x-p-t-1x total_per_user_premium">~$<span>0.07</span> per user</p>
+                            <button name="button" data-tier="Premium" data-tab="#premiumTab" data-tabpanel="#premiumPriceTabPanel"
+                                    class="c-button know-more-button">
+                                Know more
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div data-grid="col-12" class="c-paragraph-2 x-m-h-2x x-m-t-10x pricing-section-note">
+                <p>*Prices are estimates only and are not intended as actual price quotes. Actual pricing may vary depending on the configuration, user engagement and content on the platform.</p>
+            </div>
+            <!-- Price Dailog starts -->
+            <div id="priceDialog" class="c-dialog f-lightbox pricing-dialog" id="default-lightbox-preview" aria-hidden="true">
+                <div role="presentation" tabindex="-1"></div>
+                <button class="c-glyph glyph-cancel close-button" data-js-dialog-hide="" aria-label="Close dialog"
+                        tabindex="0"></button>
+                <div role="dialog" aria-modal="true" aria-label="Lightbox" tabindex="-1">
+                    <div role="document">
+                        <div class="pricing-box">
+                            <div class="loading-spinner hidden">
+                                <svg class="spinner" viewBox="0 0 50 50">
+                                    <circle class="path" cx="25" cy="25" r="20" fill="none" stroke-width="5"></circle>
+                                </svg>
+                            </div>
+                            <div class="pricing-box-top theme-primary pricing-form x-p-b-0x" id="pricingForm">
+                                <h2 class="c-heading">Know more about pricing</h2>
+                                <div class="pricing-box-input-field x-p-t-3x">
+                                    <div class="d-center mobile-input">
+                                        <input id="totalUsersInput" step="10" class="c-text-field f-small total-users-input" type="number"
+                                        name="totalUsersInput" />
+                                        <span class="x-p-h-2x" >learner(s) at</span>
+                                    </div>
+                                    <div class="d-center mobile-input">
+                                        <input id="monthlyUsersInput" class="c-text-field f-small monthly-users-input" type="number"
+                                            name="monthlyUsersInput" min="0" max="100" />
+                                        <span class="x-p-h-2x" >% monthly active users with</span>
+                                    </div>
+                                    <div class="d-center mobile-input">
+                                        <input id="totalVideosInput" class="c-text-field f-small total-videos-input" type="number"
+                                            name="totalVideosInput" />
+                                        <span class="x-p-h-2x" >videos</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pricing-box-top theme-primary pricing-form">
+                                <h2 class="c-heading x-m-b-1x">Pricing tier</h2>
+                                <table class="pricing-table">
+                                    <tr>
+                                        <td class="pricing-input-cell">
+                                            <p>Pricing tier</p>
+                                            <div class = "tooltip-content x-m-l-1x x-p-l-1x">
+                                                <img class="info-svg x-m-t-2x" srcset="/images/info.svg" src="/images/info.svg" alt="info-icon"></img>
+                                                <p class="x-p-l-1x d-flow">If you are expecting 100,000+ learners, our recommendation for you is to opt for premium tier which provides better performance and experience.</p>
+                                            </div>
+                                            <img class="pricing-tier-tooltip info-svg" srcset="/images/info.svg" src="/images/info.svg" alt="info-icon"></img>
+                                        </td>
+                                        <td class="pricing-input-cell">
+                                            <select name="pricingTier" id="pricingTier" class="pricing-select">
+                                                <option value="Standard">Standard</option>
+                                                <option value="Premium">Premium</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="pricing-input-cell">
+                                            <p>Zonal Redundancy</p>
+                                            <div class = "tooltip-content x-m-l-1x x-p-l-1x">
+                                                <img class="info-svg x-m-t-2x" srcset="/images/info.svg" src="/images/info.svg" alt="info-icon"></img>
+                                                <p class="x-p-l-1x d-flow">
+                                                    <a target="_blank" href="https://learn.microsoft.com/en-us/azure/industry/training-services/microsoft-community-training/infrastructure-management/monitor-your-platform-infrastructure/reliability-in-community-training?WT.mc_id=Portal-Microsoft_Azure_CommunityTraining">Redundancy</a> 
+                                                    ensures that your storage account meets its availability and durability targets even in the face of failures.</p>
+                                            </div>
+                                            <img class="zonal-redundancy-tooltip info-svg" srcset="/images/info.svg" src="/images/info.svg" alt="info-icon"></img>
+                                        </td>
+                                        <td class="pricing-input-cell">
+                                            <select name="Standard" id="zonalRedundancy" class="pricing-select">
+                                                <option active value="LRS">Local Redundant</option>
+                                                <option value="ZRS">Zone Redundant</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="pricing-input-cell">
+                                            <p>Disaster Recovery</p>
+                                            <div class = "tooltip-content x-m-l-1x x-p-l-1x">
+                                                <img class="info-svg x-m-t-2x" srcset="/images/info.svg" src="/images/info.svg" alt="info-icon"></img>
+                                                <p class="x-p-l-1x d-flow">
+                                                    <a target="_blank" href="https://learn.microsoft.com/en-us/azure/reliability/disaster-recovery-overview?WT.mc_id=Portal-Microsoft_Azure_CommunityTraining">Disaster recovery</a> 
+                                                    is about recovering from high-impact events, such as natural disasters or failed deployments, that result in downtime and data loss.
+                                                </p>
+                                            </div>
+                                            <img class="disaster-recovery-tooltip info-svg" srcset="/images/info.svg" src="/images/info.svg" alt="info-icon"></img>
+                                        </td>
+                                        <td class="pricing-input-cell d-center">
+                                            <label class="disaster-recovery-switch">
+                                                <input id="disasterRecovery" type="checkbox">
+                                                <span class="disaster-recovery-slider"></span>
+                                            </label>
+                                            <span class="disaster-recovery-value">No</span>
+                                        </td>
+                                    </tr>
+                                </table>
+                                <div class="price-dialog-bottom">
+                                    <button name="button" class="c-button calculate-button" id="calculateButton">Calculate</button>
+                                </div>
+                            </div>
+                            <div class="pricing-box-bottom">
+                                <div class="price-list-tabs" id="priceListTabs">
+                                    <div class="price-list-tabs-buttons" id="priceListTabsButtons">
+                                        <div>
+                                            <p data-tier="Premium" class="recommended-chip">Recommended</p>
+                                            <button class="c-button premium-tab" data-tier="Premium" id="premiumTab"
+                                                    data-target="#premiumPriceTabPanel">
+                                                PREMIUM
+                                            </button>
+                                        </div>
+                                        <div>
+                                            <p data-tier="Standard" class="recommended-chip">Recommended</p>
+                                            <button class="c-button standard-tab active" data-tier="Standard" id="standardTab"
+                                                    data-target="#standardPriceTabPanel">
+                                                STANDARD
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <section class="pricing-tab-panel active" id="standardPriceTabPanel">
+                                        <div class="c-table f-divided" data-f-loc-ascending="Sorted by {0} - ascending"
+                                             data-f-loc-descending="Sorted by {0} - descending">
+                                            <table class="price-table" id="StandardTable">
+                                                <thead class="no-border">
+                                                    <tr>
+                                                        <th scope="col" class="f-sortable f-numerical" colspan="1" aria-sort="none">
+                                                            <button aria-label="Sort by Width">
+                                                                Overall Cost (in
+                                                                US$)
+                                                            </button>
+                                                        </th>
+                                                        <th scope="col" class="f-sortable f-numerical" colspan="1" aria-sort="none">
+                                                            <button aria-label="Sort by Price">Per Month</button>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr class="no-border">
+                                                        <td class="f-numerical f-sub-categorical font-weight-100">
+                                                            For Platform Hosting
+                                                        </td>
+                                                        <td class="f-numerical platform_hosting font-weight-100">
+                                                            <span itemprop="price">426</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical font-weight-100">
+                                                            For Video Streaming
+                                                        </td>
+                                                        <td class="f-numerical video_streaming font-weight-100">
+                                                            <span itemprop="price">930</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical">
+                                                            Total
+                                                            (in US$)
+                                                        </td>
+                                                        <td class="f-numerical total_per_month">
+                                                            <span itemprop="price">1356</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical">
+                                                            Cost per user (in
+                                                            US$)
+                                                        </td>
+                                                        <td class="f-numerical cost_per_year">
+                                                            <span itemprop="price">0.03</span>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </section>
+                                    <section class="pricing-tab-panel" id="premiumPriceTabPanel">
+                                        <div class="c-table f-divided" data-f-loc-ascending="Sorted by {0} - ascending"
+                                             data-f-loc-descending="Sorted by {0} - descending">
+                                            <table class="price-table" id="PremiumTable">
+                                                <thead>
+                                                    <tr>
+                                                        <th scope="col" class="f-sortable f-numerical" colspan="1" aria-sort="none">
+                                                            <button aria-label="Sort by Width">
+                                                                Overall Cost (in
+                                                                US$)
+                                                            </button>
+                                                        </th>
+                                                        <th scope="col" class="f-sortable f-numerical" colspan="1" aria-sort="none">
+                                                            <button aria-label="Sort by Price">Per Month</button>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical font-weight-100">
+                                                            For Platform Hosting
+                                                        </td>
+                                                        <td class="f-numerical platform_hosting font-weight-100">
+                                                            <span itemprop="price">426</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical font-weight-100">
+                                                            For Video Streaming
+                                                        </td>
+                                                        <td class="f-numerical video_streaming font-weight-100">
+                                                            <span itemprop="price">930</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical">
+                                                            Total
+                                                            (in US$)
+                                                        </td>
+                                                        <td class="f-numerical total_per_month">
+                                                            <span itemprop="price">1356</span>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td class="f-numerical f-sub-categorical">
+                                                            Cost per user (in
+                                                            US$)
+                                                        </td>
+                                                        <td class="f-numerical cost_per_year">
+                                                            <span itemprop="price">0.03</span>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </section>
+                                </div>
+                            </div>
+                            <div class="price-dialog-bottom">
+                                <button class="c-button buynow-button" type="button" onclick="navigateToMarketplace()">Get It Now</button>
+                                <button class="c-button cancel-button" type="button" data-js-dialog-hide=""
+                                        aria-label="Close dialog">
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- Price Dailog ends -->
+        </div>
+    </section>
+    <!-- Section -->
+    <!--Info  -->
+    <!--<section id="contactus" class="f-background-white f-section clear section-main">
+        <div class="container">
+            <div class="x-p-v-10x x-p-l-2x">
+                <h2>Need more information?</h2>
+                <a href="/contact" role="button" class="c-button f-primary">CONTACT US</a>
+            </div>
+        </div>
+    </section>-->
+    <!--Info  -->
+    <!-- Footer -->
+    <div id="footer"></div>
+    <!-- Footer -->
+
+    <script defer src="/js/modernizr.min.js"></script>
+    <script defer src="/js/picturefill.min.js"></script>
+    <script async type="text/javascript" src="/js/mwf-auto-init-main.var.min.js"></script>
+    <script defer src="/js/jquery-3.4.1.min.js"></script>
+    <script defer src="/js/constants.js"></script>
+    <script defer src="/js/pricingCalculator.js"></script>
+
+    <script>
+        function load(url, element) {
+            req = new XMLHttpRequest();
+            req.open("GET", url, false);
+            req.send(null);
+
+            element.innerHTML = req.responseText;
+        }
+
+        if (window.location.search != '?src=mc4n') {
+            load("../header.html", document.getElementById("header"));
+        }
+        else {
+            load("../headerShort.html", document.getElementById("header"));
+        }
+        load("../footer.html", document.getElementById("footer"));
+    </script>
+
+</body>
+
+
+</html>

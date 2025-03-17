@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        margin: 0px;
+        padding: 0px;
+        background-color: white;
+        text-align: center;
+      }
+
+      .header {
+        background-color: rgb(73, 54, 108);
+        border: none;
+        height: 75px;
+        margin: 0px;
+        padding: 8px 30px;
+        position: fixed;
+        top: 0px;
+        -webkit-box-align: center;
+        align-items: center;
+        -webkit-box-pack: justify;
+        justify-content: space-between;
+        width: 100%;
+        z-index: 999;
+      }
+
+      .loader-container {
+        transform: translate(0%, 40vh);
+      }
+
+      .loading-text {
+        margin-top: 4px;
+        color: black;
+        font-family: Segoe UI;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 700;
+      }
+
+      .loader {
+        width: 48px;
+        height: 48px;
+        border: 5px solid rgb(73, 54, 108);
+        border-bottom-color: transparent;
+        border-radius: 50%;
+        display: inline-block;
+        box-sizing: border-box;
+        animation: rotation 1s linear infinite;
+      }
+
+      @keyframes rotation {
+        0% {
+          transform: rotate(0deg);
+        }
+
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header"></header>
+    <div class="loader-container">
+      <span class="loader"></span>
+      <p class="loading-text">Your Community Training application is loading. Try refreshing in sometime.</p>
+      <p></p>
+    </div>
+  </body>
+</html>

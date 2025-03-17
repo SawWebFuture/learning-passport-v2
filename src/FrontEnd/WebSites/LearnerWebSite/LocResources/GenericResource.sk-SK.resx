@@ -1,0 +1,1390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>tlačidlo</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Zrušiť</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zavrieť</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>Vytvorte si svoj profil</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>DOKONČENÉ</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Emailová adresa</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>Registrácia zlyhala. Skontrolujte, či ste prihlásení a či uplynula platnosť aktuálnej relácie. Ak sa správa o zlyhaní registrácie zobrazí znova, kontaktujte administrátora platformy.</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Meno</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Pohlavie</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Inštitúcia</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>V rokoch</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Priezvisko</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NASLEDUJÚCI</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>NIE</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Iné</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Telefónne číslo</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Vyplňte všetky povinné polia označené hviezdičkou. V prípade potreby zadajte „Zahodiť“ alebo „Neuplatňuje sa“</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>Nepodarilo sa aktualizovať profil! Musíte priložiť svoju profilovú fotografiu v príslušnom formáte (bmp, jpe, jpg, jpeg, png).</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>Nie ste prihlásený alebo relácia vypršala. Prihláste sa znova.</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Uverejniť</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>uverejniť</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>Nepodarilo sa aktualizovať profil! Zadajte správne informácie pre všetky polia.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>Profil bol úspešne aktualizovaný!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Otázka</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>nedávno</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Registrácia</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>Ak chcete pozrieť obsah, prihláste sa. </value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>odpoveď</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Uloženie zmien</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>Ak chcete pozrieť obsah, prihláste sa a zaregistrujte sa.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Zručnosti</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Pošli</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technické zručnosti</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>Povedzte nám niečo o sebe</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Povedzte nám o svojich skúsenostiach</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Názov</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>hlasov</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Áno</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>Čo sa chcete naučiť?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>Invalid format for Authorization header</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>odkaz</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>Používateľ neexistuje</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Podporované spoločnosťou Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>Pri hľadaní obsahu, ktorý hľadáte, sa vyskytla chyba.</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>Budete skúmať</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>Názov inštitúcie</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>Engineering/Non-Engineering</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>Primárna e-mailová adresa</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>Vyplňte všetky povinné polia označené hviezdičkou. V prípade potreby zadajte „Zahodiť“ alebo „Neuplatňuje sa“</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>Žiadosť je neplatná</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>Odpoveď sa nepodarilo odoslať</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>Odpovede boli úspešne odoslané</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>Zadajte komentár</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>Pošlite komentár</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Obsah</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>Nájdený obsah</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Vášmu vyhľadávaniu nezodpovedá žiadny obsah ani odborné materiály - „{0}“.</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>Spustené</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Žiadny obsah</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>Žiadny videoobsah</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>Nájdený obsah</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>Vyhľadávanie</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>Môj obsah</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>ID registrácie úlohy</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>Year of passing</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Zobraziť viac</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>Ak chcete pokračovať, vyberte aspoň jednu kategóriu.</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Vyberte</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>Katalóg obsahu</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value>Skončiť</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>Začnite študovať obsah / odborný materiál</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>Táto webová stránka bola vytvorená iba ako testovacia stránka</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>ŠTART</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>Môj profil</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>PRIHLÁSIŤ SE</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>Odhlásiť sa</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>Podtext</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod1
+tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim2
+veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea3
+commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit4
+esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat5
+non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;Nemáte vybraný žiadny obsah&lt;/h4&gt; &lt;span&gt;Ak chcete pridať obsah, prejdite na&lt;/span&gt; &lt;a href="/Home/Library"&gt;Katalóg obsahu&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Používatelia</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Otestujte si svoje vedomosti</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>Ahoj!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Zhrnutie</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Vitajte!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>Váš profil</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>Zaregistrujte si svoj profil</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Veľkosť profilového obrázka nesmie presiahnuť ${0} kB.</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>Veľkosť profilového obrázka nesmie presiahnuť ${0} kB.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>Profilový obrázok</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>Emailová adresa</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>Načítavajú sa fóra</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>Informácie o obsahu</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>Test</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>Nasledujúce</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Predchádzajúce</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>Neodpovedané!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>Nesprávne</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Váš príspevok bol odoslaný. Ak nespĺňa kritériá pre odoslanie príspevku alebo ak nie je relevantný pre daný obsah, môže byť váš príspevok administrátorom odstránený.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Sem zadajte svoju odpoveď ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Pred stlačením možnosti odoslať zadajte komentár.</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Neplatné!</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>kliknutím odošlete odpoveď</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>kliknutím pridáte komentár</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>Zdá sa, že ste neodpovedali na všetky otázky. Naozaj chcete poslať správu bez všetkých odpovedí?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>od</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>Zdá sa, že je potrebné obsah znova preskúmať.</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>Môžeš to robiť lepšie</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>Výborné</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>Vaša odpoveď</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>To je správne</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>Preskočené</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>Prosím čakajte</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>Prihláste sa, aby ste videli obsah, aby ste videli aj vy úlohy!</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>Načítavajú sa otázky</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>Na prezeranie týchto otázok je potrebné sa zaregistrovať.</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>Ak sa chcete zaregistrovať, prejdite na</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>Domovská stránka</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>Nájdite požadovaný obsah a zaregistrujte sa.</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>Ak chcete uverejniť svoj komentár k príspevku, prihláste sa ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>Ak chcete na príspevok odpovedať, prihláste sa.</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>K tejto téme zatiaľ nie sú žiadne príspevky! Začnite diskusiu zadaním komentára v pokračovaní</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>Odpovedať na komentár</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>Zvýraznite nasledujúci obsah</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>V pokračovaní zadajte dôvod nahlásenia tohto obsahu - správcovi bude zaslaný e-mail s cieľom problém prešetriť</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>sem zadajte dôvod označenia obsahu ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>Odstráňte nasledujúci príspevok</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>Zadajte dôvod odstránenia tohto príspevku</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>zadajte dôvod odstránenia tohto príspevku</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>Táto akcia je nezvratná. Ak odstránite príspevok, automaticky sa odstránia aj všetky ďalšie súvisiace odpovede.</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>Fórum pre všeobecné otázky o obsahu</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>Začnite novú diskusiu</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>O tejto téme zatiaľ nie je žiadna diskusia! Kliknutím hore pridáte novú diskusiu</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>KLASIFIKUJTE ODPOVEDE</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>odpovede v rámci diskusie</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>O tejto téme zatiaľ nie je žiadna diskusia! Kliknutím ľavým tlačidlom spustíte diskusiu</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>sem zadajte názov svojej otázky ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>tu zadajte svoju otázku ...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>Kontakt</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>Rozvrh</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>Ďalšie informácie</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>má rád</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>Odpovede</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>je pridelený</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>za úspešné absolvovanie školenia {0} organizovaného {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certifikát o zvládnutom školení</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>Nemáte nárok na certifikát</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>Neúplné školenie!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>Absolvujte školenie a získajte certifikát</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Prípona súboru je nesprávna! Momentálne podporujeme prenos nasledujúcich prípon súborov ako obrázkov - jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--vyber--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>Emailová adresa</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>Telefónne číslo</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>Kontakt</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>OBJAVTE&lt;br/&gt; VIAC obsahu</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>Nájdite obsah</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>Poďme sa dnes zdokonaliť v našich schopnostiach!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>Hľadáte ďalší obsah?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Všetky obsahy</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Ochrana údajov</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>Kliknutím na „Uložiť zmeny“ vyjadrujete súhlas s nasledujúcim</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>Podmienky</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>Dobre, chápem</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Správa</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Komentár</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>pred jednou sekundou</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value>pred chvíľou</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>Pred minútou</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value>Pred pár minútami</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value>pred pár hodinami</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>včera</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value>pred pár dňami</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>pred mesiacom</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value>pred niekoľkými mesiacmi</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>pred rokom</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value>Pred niekoľkými rokmi</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>nástenka</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Nový obsah</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Jedna alebo viac hlavičiek je nesprávnych / chýba.</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>Hodnoty identity poskytovateľa chýbajú vo formáte CSV.</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>Informácie zadané do jedného alebo viacerých používateľských polí nie sú vhodné pre jedného alebo viacerých používateľov.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>chýba pre jedného alebo viacerých používateľov. Nahrávanie zlyhalo.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Hodnota</value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>Nájdený obsah</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>Absolvované školenia a odborné materiály</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Odborný materiál / školenie</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Odborný materiál / školenie</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>za úspešné absolvovanie školenia {0} realizovaného {1} s výsledkom {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Ste prihlásený na nové školenie</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Správca vás prihlásil na tento obsahu</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>Zadajte platný názov obsahu do vyhľadávania</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>Certifikát</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>Absolvujte toto školenie, aby ste si otvorili príležitosť absolvovať test. Po absolvovaní testu bude vydaný certifikát.</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>Test je uzamknutý</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>Kliknutím na začiatok súhlasíte s tým, že počas testu nebudete používať pomoc.</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>certifikát o absolvovanom školení, ktorý ste získali</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% a viac.</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>Týmto testom preveríte všetky svoje vedomosti získané počas školenia:</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>Štart testu</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>Pozri sa na certifikát</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>Dostanete</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>Máte iba povolenie</value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>pokus (y) o tento test.</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>Neexistuje žiadny vedomostný test</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>usporiadané {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>dňa {0} s výsledkom {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>dňa {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>Pozrite ako správca</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Pozrite ako školiaci</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>Nemáte žiadne nové upozornenia</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>Späť na môj obsah</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>Dokončený obsah / školenia</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>Žiadne oznámenia</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Oznámenia</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(Voliteľné)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>Nahrávanie obsahu / školenia zlyhalo</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>Výpočet výsledkov ...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>Ste pripravení vyskúšať si svoje vedomosti?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>Otestujte si svoje vedomosti a získajte certifikát o úspešnom absolvovaní.</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Výsledky</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>Dosiahli ste výsledok</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Vyhľadajte obsah a školenie</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Výsledky vyhľadávania</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>Spustiť test</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>Ste pripravení vyskúšať si svoje vedomosti?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>Obnovte si vedomosti o tom, čo ste sa práve dozvedeli.</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>Vitajte v</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>Test</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>Cvičenie</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>Aktualizácia profilu zlyhala</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>Aktualizacia neuspešná</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>Úspešne aktualizované</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>Zadajte komentár</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>Pridajte komentár ako prvý.</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>Nie ste prihlásený k žiadnemu obsahu</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>Prihláste sa do obsahu z</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>Žiadne výsledky vyhľadávania</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>Nenašli sme, čo ste hľadali. Skúste zadať nové kľúčové slovo?</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>Katalóg obsahu je prázdny. Ďalšie informácie získate od svojho správcu.</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>Vyplňte všetky polia svojho profilu</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>Nie sú pre vás žiadne oznámenia</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>Žiadne oznámenia</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>Kliknutím na Hotovo súhlasíte s nasledujúcim</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>ŠTART</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>${0} otázky</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;Certifikát o absolvovanom školení získate, ak uvediete ${0}% alebo viac.&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>Dosiahli ste maximálny povolený počet pokusov o test.</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Pripomienky</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>vyskytla sa neočakávaná chyba</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>Znova načítajte stránku alebo to po chvíli skúste znova.</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>Požadované pole</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>Nepodarilo sa nám nájsť obsah, ktorý hľadáte. Skúste nájsť v</value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>Ak chcete začať, vo svojom internetovom prehliadači nastavte možnosť „Ukladanie údajov“ vysoko</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Vyhľadávanie zlyhalo</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>Kliknutím na „Štart“ prijímate nasledujúce</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Priblížiť</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>Vráťte sa späť a znovu načítajte stránku</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>Kliknite na ikonu Opera Mini</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>tabpanel</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>Režim ukladania údajov</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>Hlavné</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Znížiť</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Obsah</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>Výsledok</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>Skontrolujte všetok obsah, aby ste mohli test absolvovať.</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>Ste si istý</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Chyba pri načítaní / spracovaní údajov. Skontrolujte, či sú údaje v správnom formáte reťazca.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Chyba pri kontrole údajov v riadkoch</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>Nemáte oprávnenie na prístup na tento web. Požiadajte o prístup svojho správcu.</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>Vaše najvyššie skóre je: ${0}%.</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>Vaše najvyššie skóre (výsledok) je: ${0}%. Na úspešné absolvovanie testu je potrebné mať ${1}%.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>Prihlásený ste na nové školenie ${0}.</value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>Správca vás zaregistroval na školenie ${0}.</value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;Tento test môžete absolvovať, ak urobíte ${0}% alebo viac ako&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>Otestujte si svoje vedomosti.</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>Kód krajiny</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>Dokončite všetok predchádzajúci obsah aby ste odomkli aj tento obsah</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>Tento obsah je uzamknutý</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>Tento test vedomostí je uzamknutý</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Ľutujeme, vyskytla sa chyba.</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Skúste stránku načítať znova alebo to skúste znova neskôr.</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Obnoviť</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>Prezrite si obsah a vráťte sa sem</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>Obsah sa otvorí na novej stránke</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>Pozri obsah</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>Tento obsah nemožno preskočiť</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>Otočiť</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>Potvrdenie, že {0} úspešne absolvoval/la školenie {1}, ktoré organizoval {2} v deň {3}</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>Potvrdenie, že {0} dňa {3} úspešne absolvoval školenie {1} s mierou úspešnosti {4}%, organizované spoločnosťou {2}</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>Všetky zmeny sa úspešne uložili.</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>n/a</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Vydané certifikáty</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>Obsah bol skontrolovaný</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>Obsah dnes skontrolovaný</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>Poďme si dnes zdokonaliť svoje schopnosti</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>Môj pokrok</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>Obsah</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>Dráha učenia</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>Dráha učenia</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>Voliteľné</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>Odporúčané</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>Povinné</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>Visit ${0}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Zmena jazyka</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>Možnosti rozbaľovacieho jazyka</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>Poskytnite spätnú väzbu na kurz</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Potiahnutím upravte fotografiu v rámčeku</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>Zavrieť</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>Prepáčte, neprešli ste odstupňované hodnotenie.</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>Minimálne kritériá prechodu sú ${0}%</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>Dobrá práca, prešli ste odstupňovaných hodnotením</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>Stiahnutie certifikátu</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Späť k obsahu</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>Urobte kurz znova</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>DOKONČENÉ</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>Emailová adresa: ${0}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>Telefónne číslo: ${0}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>To je potvrdiť, že {0} úspešne dokončila vzdelávaciu cestu {1} ponúka {2} na {3}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Stiahnuť</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>Dráha učenia certifikáty</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>Zobrazenie a/alebo stiahnutie certifikátu.</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>Certifikát si môžete prezerať/ sťahovať po dokončení všetkých kurzov.</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>Žiadne pripojenie na internet</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>Nie ste pripojení. Zdá sa, že neexistuje pripojenie na internet. Vráťme sa späť do režimu online!</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>Kontrola sieťových káblov, modemu a smerovačov</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>Opätovné pripojenie k bezdrôtovej sieti</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>Skúsiť:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Aktualizácia</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>Kontakt</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>Vysvetlenie odpovede</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>Otázka s viacerými možnosťami</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>Výber jednej alebo viacerých správnych odpovedí</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>Vyberte správnu odpoveď</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>Otázka s jedinou voľbou</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>pred hodinou</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>Obnovenie stránky zlyhalo</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>Skúste stránku po určitom čase znova obnoviť.</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>K dispozícii je aktualizovaná verzia aplikácie.</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Potvrdiť</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Vyhľadávanie</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>Moje certifikáty</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>Pozri certifikáty</value>
+  </data>
+</root>

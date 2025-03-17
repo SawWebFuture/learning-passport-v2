@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	<TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Microsoft.Learning.Mlx.SAL</RootNamespace>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>..\MlxSigningKey.snk</AssemblyOriginatorKeyFile>
+    <CodeAnalysisRuleSet>..\stylecop.ruleset</CodeAnalysisRuleSet>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+	<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="..\stylecop.json" Link="stylecop.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" Version="1.13.2" />
+    <PackageReference Include="Azure.Messaging.EventGrid" Version="4.8.1" />
+	  <PackageReference Include="Microsoft.DeepDev.TokenizerLib" Version="1.3.2" />
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.20.0" />
+    <PackageReference Include="Microsoft.Azure.Devices.Client" Version="1.28.0" />
+    <PackageReference Include="CsvHelper" Version="30.0.1" />
+    <PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="16.7.56" />
+    <PackageReference Include="StyleCop.Analyzers" Version="1.1.118">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="System.Data.OleDb" Version="4.6.0" />
+    <PackageReference Include="System.Drawing.Common" Version="6.0.0" />
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+    <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="7.22.3" />
+    <PackageReference Include="Microsoft.CookieCompliance" Version="3.1.4" />
+    <PackageReference Include="Microsoft.SqlServer.DACFx" Version="162.5.57" />
+    <PackageReference Include="Quartz.AspNetCore" Version="3.3.3" />
+	<PackageReference Include="MimeMapping" Version="2.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Commons\Commons.csproj" />
+    <ProjectReference Include="..\Mlx.DataAccess\Mlx.DataAccess.csproj" />
+    <ProjectReference Include="..\Diagnostics\Diagnostics.csproj" />
+    <ProjectReference Include="..\Models\Models.csproj" />
+    <ProjectReference Include="..\LocResources\LocResources.csproj" />
+    <ProjectReference Include="..\SearchAbstractionLayer\SearchAbstractionLayer.csproj" />
+    <ProjectReference Include="..\StorageAbstractionLayer\StorageAbstractionLayer.csproj" />
+    <ProjectReference Include="..\DataAbstractionLayer\DataAbstractionLayer.csproj" />
+    <ProjectReference Include="..\MCTMediaServices\MCTMediaServices.csproj" />
+    <ProjectReference Include="..\MCTEventFramework\MCTEventFramework.csproj" />
+    <ProjectReference Include="..\MlxAuthentication\MlxAuthentication.csproj" />	  
+  </ItemGroup>
+
+</Project>

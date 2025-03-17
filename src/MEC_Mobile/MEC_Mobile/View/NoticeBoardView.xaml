@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                       xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                       xmlns:htmlLabel="clr-namespace:LabelHtml.Forms.Plugin.Abstractions;assembly=HtmlLabel.Forms.Plugin"
+                       x:Class="MEC_Mobile.View.NoticeBoardView"
+                       Title="{resources:Translate NoticeBoard}">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:RemoveBoldForActionPerformedNotifications x:Key="actionPerformed" />
+            <ValueConverters:ShowDotForUnreadNotifications x:Key="unreadState" />
+            <ValueConverters:RelativeDateTimeConvertor x:Key="convertDate" />
+            <ValueConverters:GetActionTypeMessage x:Key="getActionMessage" />
+            <ValueConverters:ExpandNotificationMessage x:Key="expandMessage" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Grid HorizontalOptions="FillAndExpand"
+              VerticalOptions="FillAndExpand"
+              BackgroundColor="{StaticResource AppBackgroundColor}"
+              x:Name="ParentGrid"
+              RowSpacing="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <StackLayout Grid.Row="0"
+                         Grid.Column="0"
+                         HorizontalOptions="FillAndExpand"
+                         VerticalOptions="Center"
+                         BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}">
+                <Label x:Name="NoticeBoardTitle"
+                       HorizontalOptions="StartAndExpand"
+                       Margin="20,0,20,20"
+                       FontSize="Medium"
+                       Text="{resources:Translate NoticeBoard}"
+                       VerticalOptions="Center"
+                       TextColor="{StaticResource AppHeaderTextColor}" />
+            </StackLayout>
+            <ListView Grid.Row="1"
+                      Grid.Column="0"
+                      x:Name="NoticeBoardList"
+                      VerticalOptions="FillAndExpand"
+                      ItemsSource="{Binding NoticeBoardAnnouncements}"
+                      ItemTapped="AnnouncementClicked"
+                      HorizontalOptions="FillAndExpand"
+                      HasUnevenRows="True"
+                      CachingStrategy="RecycleElement"
+                      SeparatorVisibility="None"
+                      Margin="0,7"
+                      BackgroundColor="{StaticResource AppBackgroundColor}"
+                      RefreshCommand="{Binding OnRefreshCommand}"
+                      IsRefreshing="{Binding IsRefreshing}"
+                      RefreshControlColor="{x:Static common:ColorConstants.AppHeaderColor}"                      
+                      IsPullToRefreshEnabled="True">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <Grid Margin="15,7"
+                                  BackgroundColor="{StaticResource WhiteColor}"
+                                  x:Name="cellGrid"
+                                  RowSpacing="0">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <ffimageloadingsvg:SvgCachedImage Grid.Row="0"
+                                                                      Grid.Column="0"
+                                                                      Grid.RowSpan="2"
+                                                                      Margin="5,10,0,0"
+                                                                      DownsampleUseDipUnits="True"
+                                                                      DownsampleHeight="45"
+                                                                      HeightRequest="45"
+                                                                      WidthRequest="45"
+                                                                      HorizontalOptions="Center"
+                                                                      VerticalOptions="Start"
+                                                                      Aspect="AspectFill"
+                                                                      DownsampleToViewSize="true"
+                                                                      LoadingPlaceholder="{x:Static common:IconConstantsHelper.ForumsUserFallbackIcon}"
+                                                                      Source="{Binding Details.ProfilePicture}">
+                                    <ffimageloading:CachedImage.Transformations>
+                                        <fftransformations:CircleTransformation />
+                                    </ffimageloading:CachedImage.Transformations>
+                                </ffimageloadingsvg:SvgCachedImage>
+                                <StackLayout Padding="0,15,10,0"
+                                             Grid.Row="0"
+                                             Grid.Column="1"
+                                             Orientation="Horizontal"
+                                             Spacing="2"
+                                             HorizontalOptions="FillAndExpand"
+                                             VerticalOptions="StartAndExpand">
+                                    <Label Text="{Binding Details.Username}"
+                                           FontSize="Micro"
+                                           HorizontalOptions="Start"
+                                           VerticalOptions="Start"
+                                           LineBreakMode="WordWrap"
+                                           TextColor="{StaticResource BlackColor}"
+                                           HorizontalTextAlignment="Start"
+                                           VerticalTextAlignment="Center"></Label>
+                                    <Label Text="{Binding Action, Converter={StaticResource getActionMessage}}"
+                                           FontSize="Micro"
+                                           HorizontalOptions="Start"
+                                           TextColor="{StaticResource CourseCategoryTextColor}"
+                                           VerticalOptions="Start"></Label>
+                                    <Label Text="{Binding CreateDateTime, Converter={StaticResource convertDate}}"
+                                           FontSize="Micro"
+                                           TextColor="{StaticResource CourseCategoryTextColor}"
+                                           HorizontalOptions="EndAndExpand"
+                                           VerticalOptions="Start"></Label>
+                                </StackLayout>
+                                <StackLayout Grid.Row="1"
+                                             Grid.Column="1"
+                                             Padding="0,5,10,15"
+                                             HorizontalOptions="FillAndExpand"
+                                             VerticalOptions="StartAndExpand">
+                                    <htmlLabel:HtmlLabel Text="{Binding Message}"
+                                                         FontSize="Small"
+                                                         FontAttributes="{Binding Status, Converter={StaticResource actionPerformed}}"
+                                                         TextColor="{StaticResource BlackColor}"
+                                                         LineBreakMode="{Binding IsHighlightSelectedItem, Converter={StaticResource expandMessage}}"
+                                                         HorizontalOptions="StartAndExpand"
+                                                         VerticalOptions="StartAndExpand" />
+                                    <ffimageloading:CachedImage DownsampleToViewSize="true"
+                                                                HorizontalOptions="End"
+                                                                VerticalOptions="CenterAndExpand"
+                                                                Aspect="AspectFill"
+                                                                IsVisible="{Binding Status, Converter={StaticResource unreadState}}"
+                                                                Source="{Static common:IconConstantsHelper.NotificationUnreadIcon}">
+                                        <ffimageloading:CachedImage.Transformations>
+                                            <fftransformations:CircleTransformation />
+                                        </ffimageloading:CachedImage.Transformations>
+                                    </ffimageloading:CachedImage>
+                                </StackLayout>
+                            </Grid>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <Label Grid.Row="0"
+                       Grid.Column="0"
+                       Grid.RowSpan="2"
+                       IsVisible="{Binding ErrorMessageVisible}"
+                       Text="{Binding ErrorMessage}"
+                       TextColor="{StaticResource CourseCategoryTextColor}"
+                       HorizontalTextAlignment="Center"
+                       FontSize="Medium"
+                       VerticalOptions="CenterAndExpand"
+                       HorizontalOptions="Center" />
+            <ActivityIndicator Grid.Row="0"
+                               Grid.Column="0"
+                               Grid.RowSpan="2"
+                               x:Name="Loader"
+                               IsRunning="{Binding IsLoading}"
+                               IsVisible="{Binding IsLoading}"
+                               Color="{x:Static common:ColorConstants.AppHeaderColor}"
+                               Style="{StaticResource activityIndicatorStyle}" />
+        </Grid>
+    </ContentPage.Content>
+</pages:BaseContentView>

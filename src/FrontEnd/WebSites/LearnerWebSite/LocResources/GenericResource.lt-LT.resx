@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>mygtukas</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Atšaukti</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Uždaryti</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>ATLIKTA</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>El. pašto adresas</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>Nepavyko užsiregistruoti. Įsitikinkite, kad prisijungėte ir prisijungimo skirtasis laikas nepasibaigė. Jei ši klaida vis dar išlieka, kreipkitės į svetainės administratorių.</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Vardas</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Lytis</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Pagrindinis puslapis</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Pavardė</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>Telefonas</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>Nepavyko atnaujinti profilio! Kaip savo profilio paveikslėlį pateikite tinkamą vaizdą (BMP, JPE, JPG, JPEG, PNG).</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>Nesate prisijungę arba baigėsi seanso skirtasis laikas. Prisijunkite ir bandykite dar kartą.</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Skelbti</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>skelbia</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profilis</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>Nepavyko atnaujinti profilio! Pateikite tinkamas visų laukų įvestis.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>Profilis atnaujintas sėkmingai!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Klausimas</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>naujas</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Užsiregistruoti</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>Užsiregistruokite, kad galėtumėte peržiūrėti pamokų turinį.</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>atsakyti</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Įrašyti keitimus</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>Prisijunkite ir užsiregistruokite, kad galėtumėte peržiūrėti pamokos turinį.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Pateikti</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>Papasakokite apie save</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Pavadinimas</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>balsai</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>Ko norite išmokti?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>Netinkamas autorizavimo antraštės formatas</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>saitas</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>Vartotojo nėra</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>Gaunant informaciją apie kursą, įvyko klaida.</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>Apie ką bus mokymas</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>Universiteto pavadinimas</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>Inžinerija / ne inžinerija</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>Pirminis el. pašto adresas</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>Užpildykite visus būtinus laukus, pažymėtus žvaigždute. Jei reikia, įveskite „Atmesti“ arba „Netaikoma“.</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>Užklausa netinkama</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>Nepavyksta pateikti įvertinimo atsakymų</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>Įvertinimo atsakymai sėkmingai pateikti</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>„AzureAD“</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>Įtraukite komentarą</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>Siųsti komentarą</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Pamoka</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>Rasta (-os) pamoka (-os)</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>Jūsų ieška – {0} – neatitiko jokių kursų ar pamokų.</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>Inicijuota</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Turinio nėra</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>Vaizdo įrašo turinio nėra</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>rasti kursai</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>Ieškoti</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>Mano kursai</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>UŽDUOTIES registracijos ID</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>Išlaikymo metai</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Rodyti daugiau</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>Norėdami tęsti, pasirinkite bent vieną kategoriją.</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Pasirinkti</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>Kursų biblioteka</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> Užbaigti</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>PRADĖTI kursą</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>Ši svetainė sukurta tik demonstravimo tikslais</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>PRADĖTI</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>Mano profilis</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>PRISIJUNGTI</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>Atsijungti</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>Papildomas tekstas</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;Neturite kursų&lt;/h4&gt; &lt;span&gt;Norėdami įtraukti kursus, eikite į&lt;/span&gt; &lt;a href="/Home/Library"&gt;kursų biblioteką&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Vartotojai</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Įvertinimas be balo</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>Sveiki!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>Suvestinė</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>Jūsų profilis</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>Užregistruokite savo profilį</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>Profilio vaizdo dydis neturi viršyti {{0}} MB.</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>Profilio vaizdo dydis neturi viršyti ${0} MB.</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>Profilio paveikslėlis</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>El. pašto adresas</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>Įkeliamas forumas</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>informacija apie kursą</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>Tikrinimas</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>Pirmyn</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Atgal</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>Neatsakyta!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>Neteisinga</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>Jūsų įrašas pateiktas. Atkreipkite dėmesį, kad administratorius gali pašalinti įrašą, jei jis neatitinka skelbimo kriterijų arba nėra susijęs su turiniu.</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Savo atsakymą įtraukite čia...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>Prieš paspausdami Pateikti, įveskite komentarą.</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Netinkamas įrašas!</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>spustelėkite, jei norite pateikti atsakymą</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>spustelėkite, jei norite pateikti komentarą</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>Atrodo, kad neatsakėte į visus klausimus. Ar tikrai norite pateikti įvertinimą?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>iš</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>Atrodo, kad jūsų sąvokos nėra aiškios</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>Galite geriau</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>Puiku!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>Jūsų atsakymas</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>Teisinga</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>Praleista</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>Palaukite</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>Norėdami peržiūrėti kurso įvertinimą be balo, prisijunkite!</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>Įvertinimas įkeliamas</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>Norint peržiūrėti šį įvertinimą be balo, būtina užsiregistruoti.</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>Norėdami užsiregistruoti, eikite į</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>pagrindinį puslapį</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>raskite kursą ir užsiregistruokite.</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>Prisijunkite, kad galėtumėte komentuoti įrašą...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>Prisijunkite, kad galėtumėte atsakyti į įrašą...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>Šioje gijoje dar nėra įrašų! Pradėkite diskusiją įvesdami savo komentarus toliau</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>Atsakyti į šią giją</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>Žymimas toliau nurodytas turinys</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>Toliau įveskite šio turinio žymėjimo priežastį. Jūsų administratoriui bus išsiųstas el. laiškas ir mes ištirsime problemą</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>įveskite turinio žymėjimo priežastį čia...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>Šalinamas toliau nurodytas įrašas</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>Įveskite šio įrašo pašalinimo priežastį</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>įveskite šio įrašo pašalinimo priežastį</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>Šio veiksmo atšaukti negalima. Jei jūsų naikinamame įraše yra atsakymų, jie irgi bus panaikinti!</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>Viso kurso forumas</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>Pradėti naują giją</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>Šioje temoje gijų dar nėra! Spustelėkite aukščiau pateiktą mygtuką, jei norite įtraukti giją</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>RIKIUOTI ATSAKYMUS PAGAL</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>atsakyti į giją</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>Šioje temoje gijų dar nėra! Spustelėkite kairėje pateiktą mygtuką, jei norite įtraukti giją</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>įveskite klausimo pavadinimą čia...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>įveskite klausimą čia...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>Kontaktas</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>Grafikas</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>Papildoma informacija</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>patinka</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>atsakymai</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>Negali gauti sertifikato</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>Neužbaigtas kursas!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>Užbaikite kursą, kad galėtumėte atrakinti sertifikatą</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>Šis failo plėtinys nepalaikomas! Šiuo metu palaikome toliau nurodytų failų plėtinių kaip miniatiūrų nusiuntimą: JPEG, JPG, JPE, PNG, ICO, BMP.</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--pasirinkti--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>El. pašto adresas</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>Telefono numeris</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>Kontaktas</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>ATRASKITE&lt;br/&gt; DAUGIAU kursų</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>Rasti kursus</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>Šiandien įgykime įgūdžių!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>Ieškote daugiau kursų?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Visi kursai</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Privatumas</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>Spustelėdami Įrašyti keitimus, sutinkate su šiomis</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>Sąlygos</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>Gerai, aišku</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Pranešimas</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Komentaras</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>prieš sekundę</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> sek. prieš</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>prieš minutę</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> min. prieš</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> val. prieš</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>vakar</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> d. prieš</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>prieš mėnesį</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> mėn. prieš</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>prieš metus</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> m. prieš</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>Pranešimų lenta</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Naujas kursas</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Viena arba kelios antraštės yra netinkamos / jos (-ų) nėra.</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>CSV trūksta tapatybės teikėjo reikšmės</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>Vieno arba kelių vartotojų vieno arba daugiau pasirinktinių profilio laukų reikšmės yra netinkamos.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> trūksta vieno arba kelių vartotojų. Importuoti nepavyko.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>Reikšmė </value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>kursas rastas</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>baigti kursai</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Kursas</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Kursai</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Esate įtrauktas (-a) į naują kursą </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Administratorius įtraukė jus į kursą</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>Ieškokite tinkamo kurso pavadinimo</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>Sertifikatas</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>Užbaikite visas ankstesnes pamokas ir įvertinimus be balo, kad atrakintumėte įvertinimą su balu. Sertifikatas bus išduotas išlaikius įvertinimus su balais.</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>Įvertinimas su balu užrakintas</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>Spustelėdami Pradėti, įvertinimo su balu metu sutinkate nesinaudoti jokia išorine pagalba. Įvertinimo su balu metu galite būti patikrinti.</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>kurso baigimo sertifikatą, jei jūsų rezultatas bus</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% ir daugiau.</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>Šiuo įvertinimu su balu bus patikrintos bendrosios jūsų kurso metu įgytos žinios.</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>Pradėti įvertinimą su balu</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>Peržiūrėti sertifikatą</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>Gausite</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>Turėsite tik </value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>šio įvertinimo su balu bandymai (-ų).</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>Įvertinimo be balo nėra</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>Rodyti kaip administratoriui</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Rodyti kaip besimokančiam asmeniui</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>Jums skirtų pranešimų nėra</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>Grįžti į Mano kursai</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>Baigti kursai</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>Pranešimų nėra</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Pranešimai</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(Pasirenkama)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>Pamokos įkelti nepavyko</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>Skaičiuojamas rezultatas...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>Pasirengę atlikti įvertinimą su balu?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>Patikrinkite išmoktas žinias ir sėkmingai išlaikę egzaminą gaukite sertifikatą.</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Rezultatai</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>Surinkote</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Ieškoti kursų arba pamokų</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Ieškos rezultatai</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>Pradėti tikrinimą</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>Pasirengę įvertinimui be balo?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>Prisiminkite, ko ką tik išmokote.</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>Sveiki atvykę, čia</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>Įvertinimas su balu</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>Mokomasis</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>Profilio atnaujinti nepavyko!</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>Nepavyko atnaujinti</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>Sėkmingai atnaujinta</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>Rašyti komentarą</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>Būkite pirmas asmuo, parašęs komentarą.</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>Kursas nerastas</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>Užsiregistruokite kursams iš</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>Ieškos rezultatų nėra</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>Nepavyko rasti to, ko ieškojote. Pabandykite įvesti kitą raktažodį?</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>Kursų biblioteka tuščia. Norėdami gauti daugiau informacijos, kreipkitės į administratorių.</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>Užbaikite savo profilį</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>Jums skirtų skelbimų nėra</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>Skelbimų nėra</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>Spustelėdami Atlikta sutinkate su šiomis</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>PRADĖTI</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>Klausimų: {{0}}</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;Šis įvertinimas padės gauti kurso baigimo sertifikatą, surinkus {{0}} % arba daugiau.&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>Pasiekėte didžiausią leistinų įvertinimo su balu bandymų skaičių</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Komentarai</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>Įvyko netikėta klaida</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>Atnaujinkite puslapį arba po kurio laiko bandykite dar kartą.</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>Būtinas laukas</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>Nepavyko rasti ieškomo kurso. Bandykite jo ieškoti </value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>Norėdami pradėti, nustatykite savo naršyklės duomenų taupymo parametrą į „Aukštas“</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Ieškoti nepavyko</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>Spustelėdami Pradėti sutinkate su šiomis</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Artinti</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>Grįžti ir atnaujinti puslapį</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>Spustelėkite mažą „Opera“ piktogramą</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>tabpanel</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>Duomenų įrašymo režimas</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>pagrindinis</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Tolinti</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Pamokos</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>Rezultatas</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>Užbaikite visas ankstesnes pamokas ir įvertinimus be balo, kad atrakintumėte įvertinimą su balu.</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>Tikrai?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Klaida skaitant / analizuojant duomenis. Patikrinkite, ar duomenys yra eilutės / teisingo formato.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Klaida patvirtinant duomenis eilutėse</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>Neturite teisės pasiekti šios svetainės. Kreipkitės į administratorių, kad gautumėte prieigą.</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>Jūsų aukščiausias įvertinimas yra {{0}} %.</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>Jūsų aukščiausias įvertinimas yra {{0}} %. Įvertinimo su balu išlaikymo kriterijus yra {{1}} %.</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>Buvote įtraukti į naują kursą {{0}}. </value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>Administratorius įtraukė jus į kursą {{0}}. </value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;Šį įvertinimą su balu galite išlaikyti surinkę {{0}} % arba daugiau.&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>Patikrinkite išmoktas žinias.</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>Šalies kodas</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>Užbaikite visas ankstesnes pamokas, kad galėtumėte atrakinti šią pamoką</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>Ši pamoka yra užrakinta</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>Šis įvertinimas be balo užrakintas</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Deja, atrodo, kad įvyko klaida.</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Bandykite atnaujinti puslapį arba bandykite vėliau.</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Atnaujinti</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>Peržiūrėkite pamoką ir, kai baigsite, grįžkite čia</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>Ši pamoka bus atidaryta naujame puslapyje</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>Peržiūrėti pamoką</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>Šios pamokos praleisti negalima</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>Pasukti</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>Patvirtinama, kad {0} sėkmingai baigė kursą {1}, pasiūlytą {2} {3}</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>Patvirtinama, kad {0} sėkmingai baigė kursą {1}, pasiūlytą {2} {3}, rezultatu {4} %.</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>Visi naujinimai sėkmingai įrašyti.</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>netaikoma</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Gauti sertifikatai</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>Baigti kursai</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>Šiandien baigti kursai</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>Šiandien įgykime įgūdžių</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>Mano pažanga</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>Kursas</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>Mokomoji medžiaga</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>Mokomosios medžiagos</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>Pasirinktinis</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>Rekomenduojama</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>Būtina</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>Apsilankyti {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>Keisti kalbą</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>Išplečiamojo sąrašo kalbos parinktys</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>Pateikti kurso atsiliepimą</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Vilkite norėdami koreguoti nuotrauką rėmelyje</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>Uždaryti ir išeiti</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>Deja, įvertinimo su balu neišlaikėte.</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>Minimalus išlaikymo kriterijus yra {{0}} %</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>Puiku, išlaikėte įvertinimą su balu</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>Atsisiųsti sertifikatą</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Grįžti prie kurso</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>Pakartoti kursą</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>Atlikta</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>El. paštas: {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>Telefono numeris: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>Patvirtinama, kad {0} sėkmingai baigė mokymosi kelią {1}, kurį pasiūlė {2} {3}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Atsisiųsti</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>Mokomosios medžiagos sertifikatas</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>Peržiūrėkite ir (arba) atsisiųskite sertifikatą.</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>Galite peržiūrėti / atsisiųsti sertifikatą, kai užbaigiate visus savo kursus.</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>Nėra interneto ryšio</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>Nesate prisijungę. Atrodo, kad nėra interneto ryšio. Vėl prisijunkite prie interneto!</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>Tikrinami tinklo kabeliai, modemas ir kelvedžiai</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>Pakartotinai prisijungiama prie belaidžio tinklo</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>Bandykite:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Naujinti</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>Kontaktas</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>Atsakymo paaiškinimas</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>Kelių pasirinkimų klausimas</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>Pasirinkite teisingą (-us) atsakymą (-us)</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>Pasirinkite teisingą atsakymą</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>Vieno pasirinkimo klausimas</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>prieš valandą</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>Nepavyko atnaujinti puslapio</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>Pabandykite vėl atnaujinti puslapį po kurio laiko.</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>Pasiekiama atnaujinta programos versija.</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Patvirtinti</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Ieškoti</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>Kurso sertifikatas</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>Kurso sertifikatai ({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>Mokomosios medžiagos sertifikatai ({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>Mano sertifikatai</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>Peržiūrėti sertifikatus</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>Palaukite, kol sertifikatas bus sugeneruotas. Jei tai trunka ilgiau, vėliau galėsite atsisiųsti jį iš sertifikatų dalies.</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>Jūsų sertifikatas generuojamas</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>Sertifikatų nėra</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>Skaityti daugiau</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Atsisiųsti nepavyko</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>Pamokos failo dydis viršija maksimalų atsisiuntimo limitą</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>Nepavyksta atsisiųsti prašomo failo</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>Atsisiųsta sėkmingai</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>Pamoka sėkmingai atsisiųsta peržiūrėti neprisijungus</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>Kursas sėkmingai atsisiųstas, kad būtų galima peržiūrėti neprisijungus</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>Atsisiųsti PDF</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>OfflineUniqueId</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Slaptažodis</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>Įjungti viso ekrano režimą</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>Išeiti iš viso ekrano režimo</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>Įrašyti naudojimui neprisijungus</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>Panaikinta keletas atsisiųsto turinio.</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>Atsisiųstas turinys panaikintas</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>Kai kurį atsisiųstą turinį dėl vietos naudojimo panaikino kitas vartotojas. Peržiūrėkite failus, kurie buvo panaikinti atsisiuntimų dalyje \"Neseniai panaikinta\".</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>Išjungti</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>Atsisiųstas turinys panaikintas</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>Atsisiuntimai</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>Daugiau atsisiųsto turinio nėra</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>Tai yra atsisiųsto skyriaus pabaiga. Daugiau nebematysite kursų, kuriuos būtų galima pamatyti.</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>Eiti į atsisiuntimus</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>{{0}} iš {{1}} pamokų dar neatsisiųsta</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>Neseniai panaikinta</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>Priminti vėliau</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>Peržiūrėti</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>Sukurti</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>Vietinės paskyros kredencialai</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>Pirmyn</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>Paskyros nėra</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>Prisijungti</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>Norėdami prisijungti prie „Microsoft“ bendruomenės mokymo, naudokite savo vietinės paskyros prisijungimo kredencialus</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>Kurti paskyrą</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Vartotojo vardas</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Įveskite slaptažodį</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Pamiršau slaptažodį</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>Slaptažodžio kūrimas</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>Įveskite slaptažodį, kurį norite naudoti savo paskyrai.</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>Daugiau nerodyti</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>Rodyti slaptažodį</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>Likti prisijungus?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>Likite prisijungę, kad kitą kartą nebereikėtų vėl prisijungti.</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Patvirtinti slaptažodį</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>Užrakinta</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>Ši paskyra užrakinta, vėliau bandykite dar kartą</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>Įveskite tinkamus kredencialus</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>Įvesti slaptažodžiai nesutampa</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>Pamoka {{0}} iš kurso {{1}} buvo panaikinta kito vartotojo, kad būtų galima panaudoti vietą.</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>Užpildykite tuščius laukus</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>Teisinga ir neteisinga</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>Į atitinkamą (-us) teksto lauką (-us) įveskite atsakymą.</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>Įveskite savo atsakymą čia</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Keisti slaptažodį</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>Pakeiskite administratoriaus pateiktą slaptažodį į pageidaujamą ir reikalaujamą</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>Užpildykite būtinus laukus</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Naujas slaptažodis</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>Senas slaptažodis</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>Nustatyti slaptažodį iš naujo</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>Slaptažodį turi sudaryti bent keturi simboliai</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>Toliau</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>Neturite kursų</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>Norėdami įtraukti kursų, eikite į</value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>Visas ekranas</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Atgal</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>Sutraukta</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Kurso vaizdas</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>Išplėsta</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>Atsiliepimai</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>Užraktas</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>Užbaigta kursų: {{0}} iš {{1}}</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>Egzaminas užrakintas</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>Šalinti tinklo jungiamumo sąrašo triktis</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>{{0}} profilio vaizdas</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>Testo parinktis</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>Mastelis</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>Įvertinimas</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Sugadintas vaizdas</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>Sertifikato logotipas</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Baigta</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>{{0}} elementas iš {{1}} {{2}} {{3}} {{4}}</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>Egzamino pradžios kortelės taisyklių sąrašas</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Šis laukas susietas su profilio lauku {{0}}</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>Norėdami prisijungti, naudokite vietinės paskyros prisijungimo kredencialus</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>Šiuo metu nustatyta kaip</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>kalba</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>Programa šiuo metu nustatyta kaip</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>Norėdami pakeisti į pageidaujamą kalbą, pasirinkite vieną iš toliau pateiktų elementų</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>Gerai</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>Prisijunkite prie mūsų klientų aptarnavimo tarnybos</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>Tapatybės teikėjo konfigūracijos klaida</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>Atrodo, kad kilo problemų dėl tapatybės teikėjo konfigūracijos. Kreipkitės į sistemos administratorių.</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>Grįžti į pagrindinį puslapį</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>Pateikite bent vieną priklausomą visų naujų laukų reikšmę</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>Šį atributą galima keisti tik {{0}} lygyje.</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

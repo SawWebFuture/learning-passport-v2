@@ -1,0 +1,51 @@
+﻿{
+  "DisplayOrder": 6,
+  "Editable": true,
+  "Hidden": false,
+  "Mandatory": false,
+  "MappingId": 1,
+  "Name": [
+    {
+      "LanguageCode": "en-US",
+      "Value": "Hello",
+      "IsDefault": true
+    },
+    {
+      "LanguageCode": "hi-IN",
+      "Value": "नमस्ते",
+      "IsDefault": false
+    },
+    {
+      "LanguageCode": "ja",
+      "Value": "こんにちは",
+      "IsDefault": false
+    },
+    {
+      "LanguageCode": "ar-SA",
+      "Value": "أهلا",
+      "IsDefault": false
+    }
+  ],
+  "Type": "TextfieldType",
+  "ValidationLogic": {
+    "Regex": null,
+    "ErrorMessage": [
+      {
+        "LanguageCode": "en-US",
+        "Description": "Say Hello!"
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Description": "हैलो कहें!"
+      },
+      {
+        "LanguageCode": "ja",
+        "Description": "こんにちはと言う！"
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Description": "قل مرحبا!"
+      }
+    ]
+  }
+}

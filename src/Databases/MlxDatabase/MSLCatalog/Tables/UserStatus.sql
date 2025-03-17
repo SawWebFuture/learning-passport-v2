@@ -1,0 +1,7 @@
+﻿CREATE TABLE [MSLCatalog].[UserStatus]
+(
+	[UserId]	INT			NOT NULL PRIMARY KEY, 
+    [Status]	TINYINT		NOT NULL,
+	[TenantId]  NVARCHAR (256) NULL,
+	CONSTRAINT [FK1_UserStatus_MLXUser] FOREIGN KEY ([UserId]) REFERENCES [MSLCatalog].[MLXUser] ([UserId]) ON DELETE CASCADE
+)

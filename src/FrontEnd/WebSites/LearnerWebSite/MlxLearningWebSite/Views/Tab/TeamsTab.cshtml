@@ -1,0 +1,41 @@
+﻿@{
+    ViewBag.Title = "Training";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        .container {
+            height: 100%;
+            width: 100%;
+            display: -webkit-flex;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-image {
+            width: 240px;
+            margin-bottom: 16px;
+        }
+    </style>
+
+    <script src="/Content/js/MicrosoftTeams.min.js" onload="microsoftTeams.initialize()"></script>
+
+    <script type="text/javascript">
+        microsoftTeams.initialize();
+        microsoftTeams.settings.setValidityState(true);
+        microsoftTeams.settings.setSettings({
+            contentUrl: window.location.origin + "/Home/Teams",
+            websiteUrl: window.location.origin + "/Home/Teams"
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <img src="/Content/images/no_module.png" class="hero-image" />
+    </div>
+</body>
+</html>

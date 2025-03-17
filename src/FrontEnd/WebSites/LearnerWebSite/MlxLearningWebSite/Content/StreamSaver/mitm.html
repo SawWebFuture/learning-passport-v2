@@ -1,0 +1,165 @@
+<!-- saved from url=(0069)https://jimmywarting.github.io/StreamSaver.js/mitm.html?version=2.0.0 -->
+<html dir="ltr">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <style data-merge-styles="true"></style>
+  <script>
+    // This will prevent the sw from restarting
+    let keepAlive = () => {
+      keepAlive = () => { }
+      var ping = location.href.substr(0, location.href.lastIndexOf('/')) + '/ping'
+      var interval = setInterval(() => {
+        if (sw) {
+          sw.postMessage('ping')
+        } else {
+          fetch(ping).then(res => res.text(!res.ok && clearInterval(interval)))
+        }
+      }, 10000)
+    }
+
+    // message event is the first thing we need to setup a listner for
+    // don't want the opener to do a random timeout - instead they can listen for
+    // the ready event
+    // but since we need to wait for the Service Worker registration, we store the
+    // message for later
+    let messages = []
+    window.onmessage = evt => messages.push(evt)
+
+    let sw = null
+    let scope = ''
+
+    function registerWorker() {
+      return navigator.serviceWorker.register('sw.js', { scope: './' }).then(swReg => {
+        const swRegTmp = swReg.installing || swReg.waiting
+
+        scope = swReg.scope
+
+        return (sw = swReg.active) || new Promise(resolve => {
+          swRegTmp.addEventListener('statechange', fn = () => {
+            if (swRegTmp.state === 'activated') {
+              swRegTmp.removeEventListener('statechange', fn)
+              sw = swReg.active
+              resolve()
+            }
+          })
+        })
+      })
+    }
+
+    // Now that we have the Service Worker registered we can process messages
+    function onMessage(event) {
+      let { data, ports, origin } = event
+
+      // It's important to have a messageChannel, don't want to interfere
+      // with other simultaneous downloads
+      if (!ports || !ports.length) {
+        throw new TypeError("[StreamSaver] You didn't send a messageChannel")
+      }
+
+      if (typeof data !== 'object') {
+        throw new TypeError("[StreamSaver] You didn't send a object")
+      }
+
+      // the default public service worker for StreamSaver is shared among others.
+      // so all download links needs to be prefixed to avoid any other conflict
+      data.origin = origin
+
+      // if we ever (in some feature versoin of streamsaver) would like to
+      // redirect back to the page of who initiated a http request
+      data.referrer = data.referrer || document.referrer || origin
+
+      // pass along version for possible backwards compatibility in sw.js
+      data.streamSaverVersion = new URLSearchParams(location.search).get('version')
+
+      if (data.streamSaverVersion === '1.2.0') {
+        console.warn('[StreamSaver] please update streamsaver')
+      }
+
+      /** @since v2.0.0 */
+      if (!data.headers) {
+        console.warn("[StreamSaver] pass `data.headers` that you would like to pass along to the service worker\nit should be a 2D array or a key/val object that fetch's Headers api accepts")
+      } else {
+        // test if it's correct
+        // should thorw a typeError if not
+        new Headers(data.headers)
+      }
+
+      /** @since v2.0.0 */
+      if (typeof data.filename === 'string') {
+        console.warn("[StreamSaver] You shouldn't send `data.filename` anymore. It should be included in the Content-Disposition header option")
+        // Do what File constructor do with fileNames
+        data.filename = data.filename.replace(/\//g, ':')
+      }
+
+      /** @since v2.0.0 */
+      if (data.size) {
+        console.warn("[StreamSaver] You shouldn't send `data.size` anymore. It should be included in the content-length header option")
+      }
+
+      /** @since v2.0.0 */
+      if (data.readableStream) {
+        console.warn("[StreamSaver] You should send the readableStream in the messageChannel, not throught mitm")
+      }
+
+      /** @since v2.0.0 */
+      if (!data.pathname) {
+        console.warn("[StreamSaver] Please send `data.pathname` (eg: /pictures/summer.jpg)")
+        data.pathname = Math.random().toString().slice(-6) + '/' + data.filename
+      }
+
+      // remove all leading slashes
+      data.pathname = data.pathname.replace(/^\/+/g, '')
+
+      // remove protocol
+      let org = origin.replace(/(^\w+:|^)\/\//, '')
+
+      // set the absolute pathname to the download url.
+      data.url = new URL(`${scope + org}/${data.pathname}`).toString()
+
+      if (!data.url.startsWith(`${scope + org}/`)) {
+        throw new TypeError('[StreamSaver] bad `data.pathname`')
+      }
+
+      // This sends the message data as well as transferring
+      // messageChannel.port2 to the service worker. The service worker can
+      // then use the transferred port to reply via postMessage(), which
+      // will in turn trigger the onmessage handler on messageChannel.port1.
+
+      const transferable = data.readableStream
+        ? [ports[0], data.readableStream]
+        : [ports[0]]
+
+      if (!(data.readableStream || data.transferringReadable)) {
+        keepAlive()
+      }
+
+      return sw.postMessage(data, transferable)
+    }
+
+    if (window.opener) {
+      // The opener can't listen to onload event, so we need to help em out!
+      // (telling them that we are ready to accept postMessage's)
+      window.opener.postMessage('StreamSaver::loadedPopup', '*')
+    }
+
+    if (navigator.serviceWorker) {
+      registerWorker().then(() => {
+        window.onmessage = onMessage
+        messages.forEach(window.onmessage)
+      })
+    } else {
+      // FF can ping sw with fetch from a secure hidden iframe
+      // shouldn't really be possible?
+      keepAlive()
+    }
+
+  </script>
+</head>
+
+<body></body>
+<editor-card
+  style="animation: initial; transition: initial; color: initial; font: initial; font-feature-settings: initial; font-kerning: initial; font-optical-sizing: initial; font-variation-settings: initial; text-orientation: initial; text-rendering: initial; -webkit-font-smoothing: initial; -webkit-locale: initial; -webkit-text-orientation: initial; -webkit-writing-mode: initial; writing-mode: initial; zoom: initial; place-content: initial; place-items: initial; place-self: initial; alignment-baseline: initial; backdrop-filter: initial; backface-visibility: initial; background: initial; background-blend-mode: initial; baseline-shift: initial; block-size: initial; border-block-end: initial; border-block-start: initial; border: initial; border-radius: initial; border-collapse: initial; border-inline-end: initial; border-inline-start: initial; bottom: initial; box-shadow: initial; box-sizing: initial; break-after: initial; break-before: initial; break-inside: initial; buffered-rendering: initial; caption-side: initial; caret-color: initial; clear: initial; clip: initial; clip-path: initial; clip-rule: initial; color-interpolation: initial; color-interpolation-filters: initial; color-rendering: initial; columns: initial; column-fill: initial; gap: initial; column-rule: initial; column-span: initial; contain: initial; content: initial; counter-increment: initial; counter-reset: initial; cursor: initial; cx: initial; cy: initial; d: initial; display: initial; dominant-baseline: initial; empty-cells: initial; fill: initial; fill-opacity: initial; fill-rule: initial; filter: initial; flex: initial; flex-flow: initial; float: initial; flood-color: initial; flood-opacity: initial; grid: initial; grid-area: initial; height: initial; hyphens: initial; image-rendering: initial; inline-size: initial; isolation: initial; left: 0px; letter-spacing: initial; lighting-color: initial; line-break: initial; list-style: initial; margin-block-end: initial; margin-block-start: initial; margin: initial; margin-inline-end: initial; margin-inline-start: initial; marker: initial; mask: initial; mask-type: initial; max-block-size: initial; max-height: initial; max-inline-size: initial; max-width: initial; min-block-size: initial; min-height: initial; min-inline-size: initial; min-width: initial; mix-blend-mode: initial; object-fit: initial; object-position: initial; offset: initial; opacity: initial; order: initial; orphans: initial; outline: initial; outline-offset: initial; overflow-anchor: initial; overflow-wrap: initial; overflow: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; overscroll-behavior: initial; padding-block-end: initial; padding-block-start: initial; padding: initial; padding-inline-end: initial; padding-inline-start: initial; page: initial; paint-order: initial; perspective: initial; perspective-origin: initial; pointer-events: initial; position: absolute; quotes: initial; r: initial; resize: initial; right: initial; rx: initial; ry: initial; scroll-behavior: initial; scroll-margin-block: initial; scroll-margin: initial; scroll-margin-inline: initial; scroll-padding-block: initial; scroll-padding: initial; scroll-padding-inline: initial; scroll-snap-align: initial; scroll-snap-stop: initial; scroll-snap-type: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; shape-rendering: initial; size: initial; speak: initial; stop-color: initial; stop-opacity: initial; stroke: initial; stroke-dasharray: initial; stroke-dashoffset: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-width: initial; tab-size: initial; table-layout: initial; text-align: initial; text-align-last: initial; text-anchor: initial; text-combine-upright: initial; text-decoration: initial; text-decoration-skip-ink: initial; text-indent: initial; text-overflow: initial; text-shadow: initial; text-size-adjust: initial; text-transform: initial; text-underline-position: initial; top: 0px; touch-action: initial; transform: initial; transform-box: initial; transform-origin: initial; transform-style: initial; user-select: initial; vector-effect: initial; vertical-align: initial; visibility: initial; -webkit-app-region: initial; -webkit-appearance: initial; border-spacing: initial; -webkit-border-image: initial; -webkit-box-align: initial; -webkit-box-decoration-break: initial; -webkit-box-direction: initial; -webkit-box-flex: initial; -webkit-box-ordinal-group: initial; -webkit-box-orient: initial; -webkit-box-pack: initial; -webkit-box-reflect: initial; -webkit-font-size-delta: initial; -webkit-highlight: initial; -webkit-hyphenate-character: initial; -webkit-line-break: initial; -webkit-line-clamp: initial; -webkit-margin-collapse: initial; -webkit-margin-bottom-collapse: initial; -webkit-margin-top-collapse: initial; -webkit-mask-box-image: initial; -webkit-mask: initial; -webkit-mask-composite: initial; -webkit-perspective-origin-x: initial; -webkit-perspective-origin-y: initial; -webkit-print-color-adjust: initial; -webkit-rtl-ordering: initial; -webkit-ruby-position: initial; -webkit-tap-highlight-color: initial; -webkit-text-combine: initial; -webkit-text-decorations-in-effect: initial; -webkit-text-emphasis: initial; -webkit-text-emphasis-position: initial; -webkit-text-fill-color: initial; -webkit-text-security: initial; -webkit-text-stroke: initial; -webkit-transform-origin-x: initial; -webkit-transform-origin-y: initial; -webkit-transform-origin-z: initial; -webkit-user-drag: initial; -webkit-user-modify: initial; white-space: initial; widows: initial; width: initial; will-change: initial; word-break: initial; word-spacing: initial; x: initial; y: initial; z-index: auto;">
+</editor-card>
+
+</html>

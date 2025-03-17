@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>జోడించు</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>దయచేసి ప్రతిస్పందనను ఎంచుకోండి, తర్వాత సమాధానాన్ని తనిఖీ చేయండి బటన్‌పై క్లిక్ చేయండి</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>సమర్పించు</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>ప్రశ్నలు</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>ఫలితాలను వీక్షించండి</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>ప్రారంభించు</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>పరిచయం</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>%% మొత్తం%%లో %%సూచిక%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%%ప్రయత్నాలు%%/%%మొత్తం%% ప్రయత్నాలు</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>మీరు ఈ పరీక్ష కోసం అందుబాటులో ఉన్న అన్ని ప్రయత్నాలను ఉపయోగించారు.</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>అభినందనలు</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>అభినందనలు, మీ స్కోరు %%శాతం%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>మళ్లీ ప్రయత్నించు</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>స్కోరు పరీక్ష</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>పరీక్షకు తిరిగి వెళ్లు</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>ఫలితాల సారాంశం</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>మీ స్కోరు %%సరైన%%/%%%మొత్తం%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>మీ స్కోరు %%శాతం%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>సమాధానం ఇవ్వని మొదటి ప్రశ్నకు తిరిగి నావిగేట్ చేయండి</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>మీ ప్రతిస్పందనలను స్వయంచాలకంగా గ్రేడ్ చేయడానికి స్కోరు టెస్ట్ బటన్ మీద క్లిక్ చేయండి</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>%%సంఖ్య%% ప్రశ్న(లు) మిగిలి ఉన్నాయి</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>ప్రశ్న %%సంఖ్య%%ను చూపించు</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ను తిరిగి ప్రయత్నించండి</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>చూపించు</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>ఫీడ్ బ్యాక్ నివేదిక</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>పూర్తయింది</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>విఫలం</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>అసంపూర్ణం</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>తప్పు సమాధానం</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>పాస్</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>ఫీడ్ బ్యాక్</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>ప్రశ్న</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>పాఠం వీడియోకు వెళ్లండి</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>బ్యాక్‌గ్రౌండ్‌లో రిమైండర్ సృష్టించబడుతోంది. మీరు కోరుకుంటే ఇప్పుడు పాపప్‌ని మూసివేయవచ్చు</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>ఇమెయిల్ చిరునామాలను వేరు చేయడానికి సెమీ కోలన్ ఉపయోగించండి</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>ఎంట్రీలు కనుగొనబడలేదు</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>రద్దు చేయి</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>రద్దు చేయి</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>మూసివేయి</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>మూసివేయి</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>వ్యాఖ్య</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>సూచనలు (ఐచ్ఛికం)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>కోర్సు</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>Outlook క్యాలెండర్‌ని పొందడంలో దోషం</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>ఇమెయిల్‌లను పొందడంలో దోషం</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>తొలగించు</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ఇమెయిల్</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>ఇమెయిల్ చిరునామా</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>గమనికలు విజయవంతంగా Microsoft OneDriveలో సేవ్ చేయబడ్డాయి</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>అయ్యో! Microsoft OneDriveకు గమనికలను సేవ్ చేసేటప్పుడు ఏదో తప్పు జరిగింది!</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>ఫిల్టర్</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>మీ ప్రత్యుత్తరాన్ని ఇక్కడ జోడించండి...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>కొత్త థ్రెడ్‌ని జోడించడానికి క్లిక్ చేయండి</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>సమర్పించుపై నొక్కడానికి ముందు దయచేసి దిగువ వ్యాఖ్యను నమోదు చేయండి.</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>సమర్పించడానికి ముందు దయచేసి మీ ప్రశ్నను నమోదు చేయండి.</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>దయచేసి థ్రెడ్ శీర్షికను నమోదు చేయండి, తద్వారా ఈ థ్రెడ్ ఏమిటో వ్యక్తులకు తెలుస్తుంది.</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>పోస్ట్‌ను తొలగించేటప్పుడు దోషం ఏర్పడింది! దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>ఈ కంటెంట్‌ను అనుచితమైనదిగా ఫ్లాగ్ చేయండి</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>వినియోగదారు ఫోరమ్ పోస్ట్ id=ని ఫ్లాగ్ చేశారు</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>దిగువ గమనికతో, అనుచితమైనది:</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>ఫ్లాగ్ చేసిన పోస్ట్‌ను చూడటానికి కింది లింక్ మీద క్లిక్ చేయండి:</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>నమోదు చెల్లదు!</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>ఫోరమ్‌లలో పాల్గొనడానికి మీరు తప్పనిసరిగా లాగిన్ అయి ఉండాలి - దయచేసి కొనసాగించడానికి పైన లాగిన్ అవ్వండి.</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>మీ థ్రెడ్ సమర్పించబడినప్పుడు దయచేసి వేచి ఉండండి</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>సమర్పించుపై నొక్కడానికి ముందు దయచేసి ఫ్లాగ్ చేయడానికి గల మీ కారణాన్ని కింద నమోదు చేయండి.</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>కింది పోస్ట్‌ను తొలగించడానికి దయచేసి మీ కారణాన్ని నమోదు చేయండి</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>ఈ కంటెంట్‌ని తొలగించు/దాచు</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>వినియోగదారు id=తో ఫోరమ్‌ పోస్ట్‌ని తొలగించారు</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>దిగువ గమనికతో, అనుచితమైనది:</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>ఈ పోస్ట్‌ని దుర్వినియోగంగా తొలగించండి</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>ఫోరంలో పాల్గొనేందుకు సైన్ ఇన్ చేయండి</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>మీ వ్యాఖ్యను సమర్పించడానికి క్లిక్ చేయండి</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>మీ ప్రత్యుత్తరాన్ని సమర్పించడానికి క్లిక్ చేయండి</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>సమర్పిస్తోంది...</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>ఉపయోగకరమైన కంటెంట్‌కు సమర్ధిస్తున్నట్లుగా ఓటు వేయండి</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>ఉపయోగకరమైన కంటెంట్‌కు సమర్ధిస్తున్నట్లుగా ఓటు వేయండి</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>కళాశాల చిత్రం లోగోను జోడించండి లేదా మార్చండి</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>కొత్త పాఠం మాడ్యూల్‌ని జోడించండి</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>కొత్త ఐచ్ఛికాన్ని జోడించండి</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>ప్రశ్నను జోడించండి</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>బ్యాంక్‌‌కు ప్రశ్నను జోడించండి</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌కు జోడించండి</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>మీరు అదనపు రిఫరెన్స్ కోసం ఐచ్ఛికంగా 5 ఫైల్‌ల వరకు జోడించవచ్చు.</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>రచయిత వివరాలు</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>ఈ ${0}ని ప్రచురించడం ద్వారా, ఈ ${1}కి చేసిన అన్ని మార్పులు బహిరంగం చేయబడతాయి. కొనసాగాలా?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>ఈ ప్రశ్నను ప్రశ్న బ్యాంకు నుంచి తప్పిపోయినట్లుగా వీక్షించలేరు.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>{0} సమాచారాన్ని సవరించడానికి ఇక్కడ క్లిక్ చేయండి. ఈ సమాచారం విద్యార్థులకు ప్రదర్శించబడుతుంది.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>ఈ మాడ్యూల్‌ని సవరించడానికి ఇక్కడ క్లిక్ చేయండి</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>CSV ఫైల్‌ని అప్‌లోడ్ చేయడానికి కింది బ్రౌజ్ బటన్‌ మీద క్లిక్ చేయండి</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>{0} వివరాలు</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>{0} చిత్రం</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>ఈ మాడ్యూల్‌ని తొలగించు</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>ప్రశ్నను తొలగించు</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>{0}ని సవరించడం</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>విద్యార్థి రిజిస్టర్ చేసుకోవడానికి అవసరమైతే కోడ్ నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>ఐచ్ఛికం: {0} ముగింపు సమాచారాన్ని నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>ఐచ్ఛికం: {0} ప్రారంభ సమాచారాన్ని నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>అసెస్‌మెంట్ షెడ్యూల్, సర్టిఫికేట్ ప్రమాణాలు మొదలైన ఇతర వివరాలను నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>కఠినమైన {1} సిలబస్/విషయాలతో {0} అర్హతను నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>ఐచ్ఛికం: IM ద్వారా విద్యార్థులతో కనెక్ట్ కావడానికి రచయిత lync IDని నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>పేరును ఇక్కడ నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>అవసరం: స్థాయిని కామాతో వేరు చేసి రచయిత పేర్లను నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>ఐచ్ఛికం: కాల్/IM ద్వారా విద్యార్థులతో కనెక్ట్ కావడానికి రచయిత skype IDని నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>urlని నమోదు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>ఇప్పటికే ఉన్న ఫైల్ కోసం వెబ్ urlని నమోదు చేయండి.</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>ప్రశ్నలను ఫిల్టర్ చేయండి</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>ఈ పేజీ {0}ని సవరించడానికి మిమ్మల్ని అనుమతిస్తుంది. &lt;br/&gt;{1}కి పాఠాలు మరియు అసెస్‌మెంట్‌లను జోడించడానికి ఎడమ వైపున ఉన్న జోడించు బటన్‌పై క్లిక్ చేయండి. &lt;br/&gt; దాని కంటెంట్‌ను సవరించడానికి పాఠం పేరు లేదా అసెస్‌మెంట్ పేరుపై క్లిక్ చేయండి. &lt;br/&gt; {3} సమాచారాన్ని సవరించడానికి ఎగువ ఎడమ మూలలో ఉన్న {2} సమాచారం బటన్‌పై క్లిక్ చేయండి. &lt;br/&gt; {4}ని సవరించిన తరువాత, కంటెంట్‌ను ప్రచురించడానికి ప్రచురణపై క్లిక్ చేయండి. మీరు మీ {5}ని నిర్మించడానికి మరియు చాలా రోజుల పనిని ఒకే షాట్‌లో ప్రచురించడానికి మీ సమయాన్ని కేటాయించవచ్చు.</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>CSV ఫైల్ నుంచి ప్రశ్నలను దిగుమతి చేయండి</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>ప్రశ్నలను దిగుమతి చేయి</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>ఇన్-వీడియో అసెస్‌మెంట్</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>ఈ అంశం బేస్ {0}లో భాగం మరియు ఇక్కడ సవరించబడదు. ఈ అంశాన్ని సవరించడానికి బేస్ {1}ని సవరించండి</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>పాఠం కంటెంట్</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>పాఠం వివరణ</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>పాఠం శీర్షిక</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>Lync Id</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>ఈ ప్రశ్నను ప్రైవేట్‌గా చేయండి</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>${0}ని సరైన సమాధానంగా గుర్తించండి</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>ఎంచుకున్న విధంగా గుర్తించండి</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>దీనిని ఉప-పాఠంగా గుర్తు చేయండి</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>మరిన్ని వివరాలు</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>ఆఫ్‌సెట్</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>ఐచ్ఛికం</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>గోప్యత</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>రక్షిత కంటెంట్</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>ఈ కంటెంట్ డౌన్‌లోడ్ కాకుండా రక్షించండి. Azure మీడియా సేవల నుంచి మాత్రమే ప్రసారం చేయడానికి అనుమతించండి.</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>{0}ని ప్రచురించు</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>ప్రశ్న బ్యాంక్</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>ప్రశ్న ఎడిటర్</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>అసెస్‌మెంట్ గుణాలు</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>రిఫరెన్స్ మెటీరియల్స్</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>రిజిస్ట్రేషన్ కోడ్</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>ఫిల్టర్‌ని తొలగించండి</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>ఈ ఐచ్ఛికాన్ని తొలగించండి</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>ఈ అసెస్‌మెంట్ నుంచి ప్రశ్నను తొలగించండి</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>పాఠాన్ని సేవ్ చేయండి</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ని సేవ్ చేయి</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>షెడ్యూల్ చేయి</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>ట్యాగ్‌లను శోధించు</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>ప్రతి వినియోగదారు కోసం ఎంపికలను షఫుల్ చేయండి</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>ఈ పేజీని ప్రాప్యత చేయడానికి సైన్ ఇన్ అవసరం. దయచేసి మొదట సైన్ ఇన్ చేయండి.</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>Skype ID</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>అసెస్‌మెంట్ ప్రారంభ తేదీ - విద్యార్థులు ఈ తేదీ తర్వాత అసెస్‌మెంట్ చూడవచ్చు మరియు తీసుకోవచ్చు</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>సమయం</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>వీడియోకు ప్రశ్నలు జోడించడానికి, పై వీడియో పరిదృశ్యంలో కావలసిన స్థానానికి వెళ్లండి&lt;br /&gt; మరియు దిగువ 'ప్రశ్నను జోడించు' బటన్‌పై క్లిక్ చేయండి.</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>ఈ అసెస్‌మెంట్ కోసం మొత్తం స్కోరు - 10 లేదా 100 వంటి 1 కంటే ఎక్కువకు సెట్ చేయండి.</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>ఈ {0}లో ప్రచురించని మార్పులు ఉన్నాయి.&lt;br /&gt;మార్పులు అమల్లోకి రావడానికి {1}ని ప్రచురించండి.</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>అప్‌లోడ్ చేస్తోంది...</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>మీ కంప్యూటర్ నుంచి పాఠం వీడియో లేదా పత్రాన్ని ఎంచుకోండి మరియు అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>కొత్తది అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>రచయితలు</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>${0}ని ప్రచురించడంలో విఫలమైంది. దయచేసి తర్వాత మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>ప్రచురణ విజయవంతంగా పూర్తయింది.</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>ప్రస్తుత స్క్రీన్ పరిమాణాన్ని ఉపయోగించి మీరు {0}ని సవరించలేరు.</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>{0} సమాచారం</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>పాఠాన్ని డౌన్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>మీకు ఏవైనా ప్రశ్నలు ఉంటే mecfeedback [at] microsoft.comని సంప్రదించండి.</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>మార్పులను సేవ్ చేయి</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>పేజీని రీఫ్రెష్ చేసి, అన్ని ప్రశ్నలను వీక్షించడానికి దయచేసి సరే మీద క్లిక్ చేయండి.</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>CSVని దిగుమతి చేయడంలో దోషం: దయచేసి అప్‌లోడ్ చేసిన CSV ఫైల్ యొక్క పరిమాణం 50MB కన్నా ఎక్కువ కాదని నిర్ధారించుకోండి</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>దయచేసి .csv పొడిగింపుతో ఫైల్‌ని అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>ఇది చెల్లుబాటు అయ్యే ఇన్‌పుట్ కాదు. దయచేసి శ్రేణులు ధనాత్మక పూర్ణాంకాలు మరియు/లేదా ప్రారంభ విలువ, ముగింపు విలువ కంటే తక్కువగా ఉందని నిర్ధారించుకోండి</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>దయచేసి అసెస్‌మెంట్‌ని సేవ్ చేయడానికి ముందు ‌దానికి ప్రశ్నలను జోడించండి.</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>దయచేసి మొత్తం స్కోరు, ప్రారంభ తేదీ మరియు ముగింపు తేదీని తనిఖీ చేయండి.</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>మార్పులను సేవ్ చేయకుండా మీరు ఖచ్చితంగా మూసివేయాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>దయచేసి కనీసం ఒక సమాధానం ఐచ్ఛికాన్ని సృష్టించండి.</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>మీరు ఖచ్చితంగా ఈ ప్రశ్నను తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>దయచేసి ప్రశ్న టెక్స్ట్‌ని నమోదు చేయండి.</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే స్కోరును నమోదు చేయండి.</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>ప్రశ్నలను లోడ్ చేయడంలో దోషం. దయచేసి పేజీని రిఫ్రెష్ చేయడానికి ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్ వివరాలను లోడ్ చేయడంలో దోషం. దయచేసి మళ్లీ ప్రయత్నించండి!</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>దోషం నివేదించబడలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>ప్రశ్న నవీకరణ సమయంలో దోషం ఏర్పడింది. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>ప్రశ్నను సేవ్ చేయడంలో దోషం. దయచేసి మళ్లీ ప్రయత్నించండి!</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్ సమాచారాన్ని సేవ్ చేయడంలో దోషం. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>శోధన సమయంలో ఒక దోషం ఎదురైంది. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>దయచేసి ఒక ఐచ్ఛికాన్ని సరైన సమాధానంగా గుర్తించండి.</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>ప్రశ్నను తప్పుగా గుర్తించడానికి దయచేసి దోషం వివరణను అందించండి.</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>ప్రశ్న నిష్క్రియాత్మకంగా గుర్తు చేయబడలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>ప్రశ్న అప్‌డేట్ చేయబడలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>ఈ ప్రశ్న తప్పుగా నివేదించబడింది.</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>దోషాన్ని నివేదించు</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే ప్రారంభ మరియు ముగింపు తేదీలను ఎంచుకోండి. ముగింపు తేదీ తప్పక ప్రారంభ తేదీ తర్వాత ఉండాలి.</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయడంలో దోషం ఏర్పడింది. పొందడం: %%పేరు%%%. దోషం కోడ్: %%దోషం కోడ్%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయడంలో దోషం ఏర్పడింది - GetValue(%%పేరు%%)లో జావా స్క్రిప్ట్ దోషం ఉంది</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయడంలో దోషం ఏర్పడింది - GetValue(%%పేరు%%)లో API అడాప్టర్‌ని కనుగొనలేకపోయింది</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయడంలో దోషం ఏర్పడింది. సెట్టింగ్: %%విలువ%%కు %%పేరు%%</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయడంలో దోషం ఏర్పడింది - SetValue(%%పేరు%%,%%విలువ%%)లో జావా స్క్రిప్ట్ దోషం</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయడంలో దోషం ఏర్పడింది - SetValue(%%పేరు%%)లో API అడాప్టర్‌ని కనుగొనలేకపోయింది</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>అయ్యో, మీరు ఒక దోషానికి చేరుకున్నారు!</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>మీ ఇన్‌బాక్స్‌లో మీకు ఇమెయిల్ సందేశాలు లేవు.</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Outlook సేవలు ఆపరేషన్‌ని చేయలేకపోయాయి. ఒకవేళ ఇది సృష్టి లేదా సవరణ ఆపరేషన్ అయితే, ఈ దోషానికి అత్యంత సాధారణ కారణాలలో ఒకటి, ఒకటి లేదా అంతకంటే ఎక్కువ ఫీల్డ్‌లలో చెల్లని విలువలు ఉన్నాయి.</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>దయచేసి మళ్లీ ప్రయత్నించండి మరియు మీరు నమోదు చేసే విలువలు చెల్లుబాటు అయ్యేలా చూసుకోండి.</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>నన్ను తిరిగి జాబితాకు తీసుకెళ్లు</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>మరిన్ని వీక్షించండి</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>ఇమెయిల్‌లు కనుగొనబడలేదు</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>సందేశం</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>పేరు</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>వినియోగదారుని జోడించు</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>ఏక వినియోగదారుని జోడించండి</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>నోటిఫికేషన్</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>ఐచ్ఛికం</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>ఐచ్చికాలు</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>లేదా</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>పోస్ట్ చేయి</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>పోస్ట్‌లు</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>ప్రశ్న</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>ప్రశ్నలు</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>ఇటీవలివి</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>పేరు మార్చు</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>సేవ్ చేయి</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>సేవ్ చేయి</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>కొత్త సమూహాన్ని జోడించండి</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>వినియోగదారులను మానవీయంగా జోడించండి</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>వినియోగదారులను స్వయంచాలకంగా జోడించండి</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>వినియోగదారులను జోడించు డైలాగ్‌ని మూసివేయి</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>స్కోర్</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>LMSతో కమ్యూనికేట్ చేయలేరు</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>మిమ్మల్ని మీరు తొలగించలేరు.</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>మీరు ఇప్పటికే మరో కళాశాల ద్వారా అదే {0}కి రిజిస్టర్ చేసుకున్నారు. ఈ సమయంలో ప్రతి {0}కి ఒక రిజిస్టర్ మాత్రమే అనుమతించబడుతుంది.</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>ఈ {0}లో నమోదు చేయడానికి మీ ఇమెయిల్ డొమైన్ ఆమోదించబడలేదు. ఇమెయిల్ డొమైన్ పరిమితుల కోసం దయచేసి {0} నిర్వాహకుడిని సంప్రదించండి.</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>సిస్టమ్‌లో కనీసం ఒక సంస్థ నిర్వాహకుడు అవసరం. సిస్టమ్‌లో ఇది మాత్రమే సూపర్ నిర్వాహకులు, అందువల్ల తొలగించబడదు. మరొక నిర్వాహకుడిని జోడించి, తర్వాత ఈ నిర్వాహకుడిని తొలగించండి.</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>ఈ {0}లో నమోదు చేయడానికి రిజిస్ట్రేషన్ కోడ్ అవసరం. మీ రిజిస్ట్రేషన్ కోడ్ సరిపోలలేదు. దయచేసి సరైన రిజిస్ట్రేషన్ కోడ్‌ను నమోదు చేసి, మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>మేము మీ క్యాలెండర్ ఈవెంట్‌ని సృష్టించలేకపోయాము: </value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>CSV ఫైల్‌లో కంటెంట్‌లు లేవు లేదా చదవలేనివి ఉన్నాయి. దయచేసి csv ఫైల్‌ని తెరిచి తనిఖీ చేయండి మరియు మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>CSV ఫైల్‌ని అన్వయించేటప్పుడు దోషం ఏర్పడింది</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>ప్రాప్యత నిరాకరించబడింది.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\nరచయితలు ఖాళీగా ఉండకూడదు.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>\n{0} పేరు ఖాళీగా ఉండకూడదు.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>దోషం: CSV ఫైల్‌లో ఒకటి లేదా అంతకంటే ఎక్కువ శీర్షికలు ఉండవు</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>దోషం: CSV ఫైల్ చెల్లుబాటు కాని ఒకటి లేదా అంతకంటే ఎక్కువ నమోదులను కలిగి ఉంది. ఉదాహరణ - విలువ:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>సేవ్‌ చేయడంలో దోషాలు:\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>పాఠాలు</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌లు</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>దిగుమతి ఆపరేషన్ విఫలమైంది. ఒకవేళ CSV ఫైల్ మరొక అప్లికేషన్‌లో తెరిచి ఉంటే, దయచేసి అప్లికేషన్‌ని మూసివేసి, మళ్ళీ ప్రయత్నించండి. లేకపోతే, దయచేసి ఈ దోష సందేశంతో సిస్టమ్ నిర్వాహకుడిని సంప్రదించండి:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>ఆపరేషన్ విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి లేదా సిస్టమ్ నిర్వాహకుడిని సంప్రదించండి.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>విజయవంతంగా దిగుమతి చేయబడింది </value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value> నుంచి ప్రశ్నలు </value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>సమాధానాలను సమర్పించడానికి సైన్ ఇన్ అవసరం. మీరు సైన్ ఇన్ అయ్యారని మరియు సమయం ముగియలేదని నిర్ధారించుకోండి.</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>ట్యుటోరియల్‌ని విజయవంతంగా పూర్తి చేశారు</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>దోషం: CSV ఫైల్ చెల్లని ఫార్మాట్‌లో ఒకటి లేదా అంతకంటే ఎక్కువ ఇమెయిల్ IDలను కలిగి ఉంది. ఉదాహరణ:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>వరుస సంఖ్య వద్ద:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>దిగుమతి ఆపరేషన్ విఫలమైంది. దయచేసి CSV ఫైల్ ఏ అప్లికేషన్‌లలోనూ తెరవలేదని నిర్ధారించుకోండి మరియు మళ్లీ ప్రయత్నించండి. ఇప్పటికీ విఫలమైతే, తరువాత ప్రయత్నించండి లేదా సిస్టమ్ నిర్వాహకుడిని సంప్రదించండి.</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>ఇమెయిల్ చిరునామా ఫార్మాట్ చెల్లదు. దయచేసి ఇమెయిల్ చిరునామాను ధృవీకరించండి:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>ఇమెయిల్ డొమైన్ ఫార్మాట్ చెల్లనిది. దయచేసి ఇమెయిల్ డొమైన్‌ను ధృవీకరించండి: </value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>కోర్సు, ఇమెయిల్ చిరునామా, పేరు, పూర్తయిన పాఠాలు, పూర్తయిన అసెస్‌మెంట్‌లు, స్కోరు,</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>మిమ్మల్ని మీరు రిఫర్ చేసుకోలేరు. మీ రిఫరెల్ ఇమెయిల్ చిరునామాను నమోదు చేయండి లేదా రిఫరెల్ ఫీల్డ్‌ని ఖాళీగా ఉంచండి.</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>రిజిస్ట్రేషన్ విఫలమైంది.</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>పిల్లలు</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>చెల్లని ఇన్‌పుట్ ఫార్మాట్</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>GetAllSelectedకు పారామీటర్‌లు చెల్లవు</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>కర్త పేరు {0} కోసం ఏ సర్టిఫికేట్ కనుగొనబడలేదు</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>తల్లిదండ్రులు</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>ఉత్పత్తులు</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>కర్త పేరు</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>కర్త పేరు శూన్యం లేదా ఖాళీగా ఉండరాదు</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>${0}ని జోడించండి</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>విజయవంతంగా జోడించబడింది.</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>{0} చిత్రాన్ని అప్‌లోడ్ చేయలేకపోయింది. \nఫైల్ చెల్లుబాటు అయ్యే చిత్రం అవునో కాదో తనిఖీ చేయండి.\n సేవ్ విఫలమైంది. దయచేసి మళ్ళీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>${0} వివరణ</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>${0} పేరు</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>డిఫాల్ట్: బేస్</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>పూర్తి కోర్సు పేరును నమోదు చేయండి</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>{0} వివరణను నమోదు చేయండి</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>జోడించడంలో దోషం.</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>అంశాలను లోడ్ చేయడంలో దోషం.</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>సూక్ష్మచిత్రం URL</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>దయచేసి పేరు నమోదు చేయండి.</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>మీ కంప్యూటర్ నుంచి ఒక సూక్ష్మచిత్రాన్ని ఎంచుకుని, అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>ముగింపు తేదీ</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>మీ వ్యాఖ్యలను ఇక్కడ నమోదు చేయండి...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>ప్రశ్నను ఇక్కడ నమోదు చేయండి</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>తదుపరి పేజీ</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>మునుపటి పేజీ</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>నా ప్రశ్నలను మాత్రమే చూపించు</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>ప్రారంభ తేదీ</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>మొత్తం స్కోరు</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>మీ వ్యాఖ్య లేదా ప్రశ్నను ఇక్కడ టైప్ చేయండి...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>దయచేసి సిస్టం నిర్వాహకుడు లేదా మద్దతుని సంప్రదించండి.</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>ఊహించని దోషం ఏర్పడింది!</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>మాడ్యూల్ పేరు</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>స్థితి/స్కోరు</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>వర్గం</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>సమస్య</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>ఇష్టం</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>ప్రశ్న</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>సూచన</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>పూర్తయింది</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>లాక్ చేయబడింది</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>ప్రాధాన్యత</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>అవసరం</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>సిఫార్సు చేయబడింది</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>ఐచ్ఛికం</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>డిఫాల్ట్</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>అభ్యాసకుని ప్రాప్యత కోర్సుకు పరిమితం చేయబడింది.</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>లాక్ చేయబడింది</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>అన్‌లాక్ చేయబడింది</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>పాఠం పేరు</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>పాఠాలు</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>అసెస్‌మెంట్ పేరు</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>స్కోర్లు</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>ఈ పేజీని ప్రాప్యత చేయడానికి సైన్ ఇన్ అవసరం. దయచేసి మొదట సైన్ ఇన్ చేయండి.</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>సమర్పించు</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>ట్యాగ్‌లు</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>ప్రాప్యత తిరస్కరించబడింది</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>ఈ {0} కోసం మీరు ప్రస్తుతం రిజిస్టర్ చేసుకోలేదు. దయచేసి</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>మీ కళాశాలతో క్రెడిట్‌లను సంపాదించడానికి.</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>ఈ అంశాన్ని వీక్షించడానికి ప్రాప్యత నిరాకరించబడింది. ఒకవేళ ఇది ఊహించనిది అయితే, దయచేసి సిస్టమ్ నిర్వాహకుడిని సంప్రదించండి.</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>మీకు ఏ విశ్వవిద్యాలయాలకు నిర్వహణ ప్రాప్యత లేదు.</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>మీరు సైన్ ఇన్ చేయలేదు! పాయింట్‌లను సంపాదించడానికి మరియు మీ పురోగతిని ట్రాక్ చేయడానికి దయచేసి సైన్ ఇన్ చేయండి.</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>మీరు సైన్ ఇన్ చేయలేదు లేదా సెషన్ గడువు ముగిసింది. దయచేసి సైన్ ఇన్ చేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>ID కార్డ్ చిత్రాన్ని అప్‌డేట్ చేయడం సాధ్యపడలేదు! దయచేసి మీ ID కార్డ్ కోసం చెల్లుబాటయ్యే చిత్రాలు (jpg,jpeg,tiff,png,gif) అందజేయండి.</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>చిత్రం చాలా పెద్దది! దయచేసి 500 KB కంటే తక్కువ పరిమాణం ఉన్న చిత్రాలను అప్‌లోడ్ చేయండి!</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>పాఠం విజయవంతంగా సేవ్ చేయబడింది. మార్పులు అమల్లోకి రావడానికి దయచేసి {0}ని ప్రచురించండి.</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>ప్రొఫైల్‌ని అప్‌డేట్ చేయడం సాధ్యపడలేదు! అన్ని ఫీల్డ్‌లలో చెల్లుబాటయ్యే ఇన్‌పుట్‌లను అందించండి.</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>ప్రొఫైల్‌ని అప్‌డేట్ చేయడం సాధ్యపడలేదు! దయచేసి మీ ప్రొఫైల్ చిత్రాల కోసం చెల్లుబాటయ్యే చిత్రాలను (jpg,jpeg,tiff,png,gif) అందించండి.</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>ప్రొఫైల్ విజయవంతంగా అప్‌డేట్ చేయబడింది!</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>మీరు సైన్ ఇన్ చేయలేదు! {0} కోసం రిజిస్టర్ చేసుకోవడానికి మరియు మీ పురోగతిని ట్రాక్ చేయడానికి దయచేసి సైన్ ఇన్ చేయండి.</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>పాఠం కంటెంట్‌ను వీక్షించడానికి దయచేసి సైన్-ఇన్ చేయండి.</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>విశ్వవిద్యాలయాలు, విశ్వవిద్యాలయం, కళాశాలలు, కళాశాల, ఉప కళాశాలలు, ఉప కళాశాల, కోర్సులు, కోర్సు</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>అవును</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>దోషం: CSV ఫైల్ చెల్లని ఫార్మాట్‌లో ఒకటి లేదా అంతకంటే ఎక్కువ ఫోన్ నంబర్లను కలిగి ఉంది. ఉదాహరణ:</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>అసెట్ ID:</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>దీనికి కొంత సమయం పట్టవచ్చు. ఎప్పుడైనా తిరిగి తనిఖీ చేయండి.</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>అప్‌లోడ్ పూర్తయింది. ఫైల్‌ను ధ్రువీకరిస్తోంది...</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>ఫైల్ స్థానం :</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>మీరు తొలగించాలనుకుంటున్న ఒకటి లేదా అంతకంటే ఎక్కువ ప్రశ్న (లు) ఇప్పటికే ఉన్న ఒకటి లేదా అంతకంటే ఎక్కువ అసెస్‌మెంట్‌లకు జోడించబడ్డాయి. దయచేసి ఏ అసెస్‌మెంట్‌ని తొలగించడానికి ప్రయత్నించే ముందు ప్రశ్నలు ఏవీ జోడించబడలేదని నిర్ధారించుకోండి.</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>ఎంచుకున్న ప్రశ్న(లు) విజయవంతంగా తొలగించబడ్డాయి.</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>ప్రశ్నలను తొలగించు</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>ప్రశ్నలో కనీసం ఒక ఎంపిక ఐచ్ఛికం ఆశించబడుతోంది: </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>ఈ ఫైల్ పొడిగింపునకు మద్దతు లేదు!</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>ఫైల్ పొడిగింపుకు మద్దతు లేదు! మేము ప్రస్తుతం ఈ క్రింది ఫైల్ పొడిగింపులను సూక్ష్మచిత్రాలుగా అప్‌లోడ్ చేయడానికి మద్దతును అందిస్తున్నాము - jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>ఈ పాఠం కోసం చివరిగా అప్‌లోడ్ చేయబడిన కంటెంట్ ఒక దోషానికి దారితీసింది. దయచేసి కంటెంట్‌ను మళ్లీ అప్‌లోడ్ చేయడానికి ప్రయత్నించండి.</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>కంటెంట్0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value> ప్రచురించడానికి ముందు.</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>ఒకటి లేదా అంతకంటే ఎక్కువ అసెస్‌మెంట్(లు)లో ఏ ప్రశ్న లేదు. దయచేసి అసెస్‌మెంట్(లు)కు ప్రశ్నలను జోడించండి : </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>ఒకటి లేదా అంతకంటే ఎక్కువ పాఠం(లు)లో ఏ కంటెంట్ లేదు. దయచేసి పాఠం(లు)కు కంటెంట్ జోడించండి : </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>ఏ కంటెంట్ లేకుండా మీరు {0}ని ప్రచురించలేరు. ప్రచురించడానికి ముందు దయచేసి ఒక పాఠాన్ని జోడించండి.</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>ఒకటి లేదా అంతకంటే ఎక్కువ పాఠం(లు) మరియు అసెస్‌మెంట్(లు)లో ఏ కంటెంట్ లేదు. దయచేసి పాఠం(లు)కు కంటెంట్ జోడించండి : </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>  మరియు అసెస్‌మెంట్‌(లు)కు :  </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>ఏ కంటెంట్ లేకుండా మీరు ${0}ని ప్రచురించలేరు. ప్రచురించడానికి ముందు దయచేసి ఒక పాఠం లేదా అసెస్‌మెంట్‌ని జోడించండి.</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>ప్రయత్నాల సంఖ్య</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>సగటు అసెస్‌మెంట్ స్కోరు %</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>${0} పూర్తి</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>పాఠం పేరు</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>పాఠం పూర్తి చేయడం</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>అసెస్‌మెంట్ కష్టం</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>అసెస్‌మెంట్ పేరు</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>ప్రశ్నల సంఖ్య</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>అభ్యాసకుడి ఇమెయిల్</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>పాఠాన్ని జోడించండి</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>అభ్యాసకుల రిజిస్ట్రేషన్ రకాన్ని ఎంచుకోండి.</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>అభ్యాసకుల రిజిస్ట్రేషన్‌</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>${0} పేరు</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>${0} పేరు</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>&lt;span class='text-capitalize'&gt;{0}&lt;/span&gt; సంఖ్య</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>అభ్యాసకుడి ID</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>పాఠాల సంఖ్య</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>మాడ్యూల్ పేరు</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ల సంఖ్య</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>పూర్తయింది</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>సరిగ్గా సమాధానం ఇవ్వబడింది</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>ప్రశ్న టెక్స్ట్</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>ప్రశ్న వెయిటేజీ</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>మమ్మల్ని క్షమించండి, మీ టెనెంట్ ఉనికిలో లేరు.</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>డేటాబేస్‌లోని టెనెంట్ నిర్మితీకరణ తప్పు.</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>పాస్ అయిన టెనెంట్ కోసం UI నిర్మితీకరణలు విజయవంతంగా లోడ్ చేయలేకపోయింది. దయచేసి పాస్ అయిన టెనెంట్‌ని తనిఖీ చేయండి.</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>మీ పోస్ట్ సమర్పించబడింది. పోస్ట్ పోస్టింగ్ ప్రమాణాలకు అనుగుణంగా లేదా కంటెంట్‌కి సంబంధితంగా లేకపోతే దానిని నిర్వాహకులు తీసివేయవచ్చని దయచేసి గుర్తుంచుకోండి.</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>సమర్పించు నొక్కడానికి ముందు దయచేసి వ్యాఖ్యను నమోదు చేయండి.</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>నమోదు చెల్లదు!</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>ప్రొఫైల్ చిత్రం పరిమాణం {0}MBని మించకూడదు.</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>పరిచయం</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>ఫోన్ నంబర్</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>ఇమెయిల్ చిరునామా</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>ఆధారాలు</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే {0}అందించండి.</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>వినియోగదారుని కోర్సుకు జోడించడం విఫలమైంది.</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value> నమూనా CSVని డౌన్‌లోడ్ చేయడానికి.</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే మొదటి పేరుని అందించండి.</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే చివరి పేరుని అందించండి.</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>వినియోగదారుని విజయవంతంగా జోడించారు.</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>సగటు అసెస్‌మెంట్ స్కోరు %</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>సగటు అసెస్‌మెంట్ స్కోరు</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>రిజిస్టర్ చేయబడిన మాడ్యూల్‌లు</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>న నమోదు చేయబడ్డారు</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>% కోర్సు పురోగతి</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>పూర్తయిన మాడ్యూల్‌లు</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>రిజిస్టర్ చేయబడిన మాడ్యూల్‌లు</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌లు పూర్తయ్యాయి</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే సురక్షిత (https) వెబ్ urlని నమోదు చేయండి.</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>ఒక urlని ఎంచుకోవడం ఉప ఆప్టిమల్ అనుభవానికి దారి తీస్తుంది, అక్కడ మీరు అప్‌లోడ్ చేసిన వీడియో లేదా పత్రంతో అందుబాటులో ఉన్న అన్ని సామర్థ్యాలను పొందలేరు. మీరు ఖచ్చితంగా కొనసాగాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>కొత్త ${0}</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>సృష్టించు</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>కేటగిరీలను లోడ్ చేయడంలో దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>కొత్త ${0}</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>నిర్వాహకులను నిర్వహించండి</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>${0} వివరాలను సవరించండి</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>${0}ని తొలగించు</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>వినియోగదారులను నిర్వహించు</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>${0} వివరాలను సవరించండి</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>${0}ని తొలగించు</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>అప్‌డేట్ చేయి</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>${0} సూక్ష్మచిత్రం</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>${0} సూక్ష్మచిత్రం</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>కోర్సును జోడించండి</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>మరిన్ని</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>కోర్సు చిత్రాన్ని అప్‌లోడ్ చేయడం కుదరలేదు.\nఫైల్ చెల్లుబాటు అయ్యే చిత్రం కాదా అని తనిఖీ చేయండి.\nసేవ్ విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>ఈ అంశాన్ని అప్‌డేట్ చేయడం సాధ్యం కాలేదు.</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>ఈ అంశాన్ని తొలగించడం సాధ్యం కాలేదు.</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>దయచేసి ${0} పేరుని నమోదు చేయండి.</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>దయచేసి ${0} పేరుని నమోదు చేయండి.</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>దయచేసి పాఠం పేరుని నమోదు చేయండి.</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>ఫైల్‌ని లాగి, వదలండి</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>లింక్‌ని అతికించు</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>ఫైల్‌ని అప్‌లోడ్ చేస్తోంది...</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>ప్రాసెస్ చేస్తోంది...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>పాఠాన్ని తొలగించండి</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>పాఠాన్ని సవరించు</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>పాఠాన్ని అప్‌డేట్ చేయండి</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ని సవరించు</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ను తొలగించు</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>పాఠాలు</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌లు</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>సవరించు</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>గమనికను సవరించు</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>భర్తీ చేయి</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>కొత్త పాఠం</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>కొత్త అసెస్‌మెంట్</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ను మానవీయంగా జోడించు</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>% పూర్తయింది</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>ఈ అంశాన్ని మీరు ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>ఫైల్ క్లౌడ్ అప్‌లోడ్ చేయబడలేదు. దయచేసి కొంత సమయం తర్వాత తిరిగి ప్రయత్నించండి.</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>జిప్ ఫైల్ యొక్క మూల సంచికలో index.html లేదా home.html పేజీ కనుగొనబడలేదు.</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>ప్రచురించు</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>దయచేసి ప్రశ్న టెక్స్ట్‌ని నమోదు చేయండి.</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>దయచేసి ${0} టెక్స్ట్‌ని నమోదు చేయండి.</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>దయచేసి కనీసం ఒక సమాధానం ఐచ్ఛికాన్ని సృష్టించండి.</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>దయచేసి ఒక ఐచ్ఛికాన్ని సరైన సమాధానంగా గుర్తించండి.</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>ప్రశ్నను సేవ్ చేయడంలో దోషం. దయచేసి మళ్లీ ప్రయత్నించండి!</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>దయచేసి అసెస్‌మెంట్‌ని సేవ్ చేయడానికి ముందు ‌దానికి ప్రశ్నలను జోడించండి.</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్ సమాచారాన్ని సేవ్ చేయడంలో దోషం. దయచేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>దయచేసి .csv పొడిగింపుతో ఫైల్‌ని అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>CSVని దిగుమతి చేయడంలో దోషం: దయచేసి అప్‌లోడ్ చేసిన CSV ఫైల్ యొక్క పరిమాణం 50MB కన్నా ఎక్కువ కాదని నిర్ధారించుకోండి</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> పేజీని రీఫ్రెష్ చేసి, అన్ని ప్రశ్నలను వీక్షించడానికి దయచేసి సరే మీద క్లిక్ చేయండి.</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>అసెస్‌మెంట్ సేవ్ చేయబడింది.</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>ప్రశ్న శీర్షిక</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>ఐచ్ఛికాన్ని జోడించు</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>ప్రశ్నను జోడించండి</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>ప్రశ్నలను పెద్ద మొత్తంలో అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>దయచేసి అసెస్‌మెంట్ శీర్షికను నమోదు చేయండి.</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>నాన్-గ్రేడెడ్ అసెస్‌మెంట్ శీర్షిక</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>CSVని దిగుమతి చెయ్యి</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ని సేవ్ చేయి</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌ను అప్‌డేట్ చేయండి</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>ఈ అసెస్‌మెంట్‌ని జోడించడానికి మీ ప్రశ్నలతో కూడిన CSVని అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>పూర్తయింది</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>ప్రశ్న</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>ఐచ్ఛికం</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>జోడించు</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>నిర్వాహకుడిని జోడించు</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>వినియోగదారుని జోడించు</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>ఏక వినియోగదారుని జోడించండి</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>వినియోగదారుని జోడించు(CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>నిర్వాహకుడు</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>క్లిక్ చేయండి</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>CSV ఫైల్‌ని లాగి, వదలండి లేదా అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>వినియోగదారులు విజయవంతంగా జోడించబడ్డారు! స్మార్ట్ గ్రూప్‌ల అప్‌డేట్ పురోగతి‌లో ఉంది మరియు కొంత సమయంలో పూర్తవుతుంది.</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>కోర్సు వినియోగదారు</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>సమూహ వినియోగదారు</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>సమూహం పేరు</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>మొత్తం వినియోగదారులు</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>పరిచయం</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>తేదీ జోడించబడింది</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>పూర్తయింది</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>దయచేసి మొదటి పేరును నమోదు చేయండి</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>దయచేసి చివరి పేరును నమోదు చేయండి</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటయ్యే ఇమెయిల్ చిరునామాని నమోదు చేయండి.</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే ఇమెయిల్ చిరునామా లేదా ఫోన్ నంబర్‌ని నమోదు చేయండి</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే ఫోన్ నంబర్‌ని నమోదు చేయండి</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>మొదటి పేరు</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>ఇక్కడ</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>వినియోగదారులను పెద్ద మొత్తంలో అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>చివరి పేరు</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>వినియోగదారుని నిర్వహించు</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>మీరు ఈ వినియోగదారు యొక్క కోర్సు రిజిస్ట్రేషన్‌ని ఖచ్చితంగా తొలగించాలని అనుకుంటున్నారా?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>CSVని దిగుమతి చేయడంలో దోషం: దయచేసి అప్‌లోడ్ చేసిన CSV ఫైల్ యొక్క పరిమాణం 50MB కన్నా ఎక్కువ కాదని నిర్ధారించుకోండి</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>వినియోగదారులు</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>బ్రాండింగ్‌ని అనుకూలీకరించు</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>మార్పులను వర్తింపజేయండి</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>లోగో</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>వెబ్ మరియు మొబైల్ అప్లికేషన్‌కు లోగో వర్తించబడుతుంది</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ స్ప్లాష్ స్క్రీన్ మరియు ట్రే సూక్ష్మచిత్రానికి లోగో వర్తింపజేేయబడుతుంది.</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>వెబ్‌సైట్‌ బ్యానర్ చిత్రం</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>వెబ్‌కు బ్యానర్ వర్తించబడుతుంది. బ్యానర్‌లో టెక్స్ట్‌ని పరిహరించండి.</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>స్వాగత వచనం</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>వెబ్‌కు టెక్స్ట్ వర్తించబడుతుంది.</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 అక్షరాలు</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>పుట పాదుక సందేశం</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>మీరు ఖచ్చితంగా ఈ {0}ని తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>మీరు ఖచ్చితంగా ఈ {0}ని తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>మీరు ఈ నిర్వాహకుడిని ఖచ్చితంగా తొలగించాలని అనుకుంటున్నారా?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>ఈ కోర్సును పూర్తి చేసిన తర్వాత అభ్యాసకుల కోసం సర్టిఫికేట్‌ని అనుమతిస్తుంది</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>సర్టిఫికేట్‌ని అనుమతించు</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>లోగో ఎత్తు ${0}px కంటే ఎక్కువ ఉండకూడదు</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>బ్యానర్ ఎత్తు ${0}px కంటే ఎక్కువ ఉండకూడదు</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>అప్లికేషన్ శీర్షిక</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>పుట పాదుక శీర్షిక</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>మీరు ఖచ్చితంగా ఈ సమూహాన్ని తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>సమూహం</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>${0} పేరు చెల్లదు </value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>సెట్టింగ్‌లు విజయవంతంగా అప్‌డేట్ చేయబడ్డాయి.</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>ప్రశ్నలు విజయవంతంగా దిగుమతి చేయబడ్డాయి.</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>సెట్టింగ్‌ల మార్పులను అప్‌డేట్ చేసేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>సెట్టింగ్‌లను లోడ్ చేసేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>మీరు ఈ సమూహానికి నిర్వాహకుడిని ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>వినియోగదారుని ఈ సమూహం నుంచి ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>మీరు ఈ వినియోగదారుని ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>ఎంపిక చేయబడిన కోర్సులను సమూహానికి మీరు ఖచ్చితంగా జోడించాలని అనుకుంటున్నారా?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>పాఠం</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>అసెస్‌మెంట్</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>ప్రచురించినది</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>కోర్సు ‌కేటాయింపు విజయవంతమైంది. వినియోగదారులకు కంటెంట్‌ను కేటాయించడానికి కొన్ని నిమిషాలు పట్టవచ్చు.</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>% ${0} పూర్తి</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>${0} రిజిస్ట్రేషన్</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>పూర్తయిన పాఠాలు</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>అసెస్‌మెంట్‌లు పూర్తయ్యాయి</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>వర్తించదు</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>ప్రయత్నించలేదు</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0} వినియోగదారుడు నిర్వాహకుడిగా ఉన్న చోట</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>కోర్సు స్థితి, {0} పేరు, {1} పూర్తి చేసిన శాతం, సగటు అసెస్‌మెంట్ స్కోరు శాతం, న నమోదు చేయబడింది, న పూర్తి చేయబడింది, తీసుకున్న అసెస్‌మెంట్‌ల సంఖ్య, ప్రాధాన్యత</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>{0} పేరు, పాఠం పేరు, పూర్తి చేయబడింది, న పూర్తి చేయబడింది</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>{0} పేరు, అసెస్‌మెంట్ పేరు, ప్రశ్న, సరిగ్గా సమాధానం ఇవ్వబడింది</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>{0} పేరు, అసెస్‌మెంట్ పేరు, అసెస్‌మెంట్ స్కోరు, పూర్తి చేయబడింది, న పూర్తి చేయబడింది</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>తెలియని</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>చర్య రకం, చర్య టెక్స్ట్, సందర్భం టెక్స్ట్, ప్రాప్యత నిరాకరించబడింది, దోషం టెక్స్ట్, తేదీ</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>సమూహం పేరు, వివరణ</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>నిర్వాహకుడి ద్వారా సృష్టించబడ్డ సమూహా‌లు</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>పాఠం పేరు, వివరణ</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>నిర్వాహకుడి ద్వారా సృష్టించబడ్డ పాఠా‌లు</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>ప్రశ్న, సమాధానం, సమాధానం ఎంపికలు, వెయిటేజీ</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>నిర్వాహకుడి ద్వారా సృష్టించబడ్డ ప్రశ్న‌లు</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>అసెస్‌మెంట్ పేరు, వివరణ, మొత్తం ప్రశ్నలు, మొత్తం స్కోరు</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>నిర్వాహకుడి ద్వారా సృష్టించబడ్డ అసెస్‌మెంట్‌లు</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>సమూహం పేరు, వినియోగదారుల సంఖ్య</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>నిర్వాహకుడి ద్వారా వినియోగదారులు సమూహానికి జోడించబడ్డారు</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>ఆల్ టైమ్</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>{0} విశ్లేషణలు</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>పూర్తి ద్వారా</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>రిజిస్ట్రేషన్‌ల ద్వారా</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>రిజిస్ట్రేషన్‌లు లేకుండా {0}</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>లో పూర్తి</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>${0} పూర్తి</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>${0} రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>లో ${0} రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} ఎన్నడూ పూర్తి కాలేదు</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0}తో</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>లో రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>అభ్యాసకుల రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>అభ్యాసకుడి పనితీరు</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>అభ్యాసకులు 0% కోర్సు పూర్తి చేశారు</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>పూర్తి కాలేదు</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>రిజిస్ట్రేషన్‌లు లేవు</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>సంక్షిప్త వీక్షణ</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>ఎన్నడూ ప్రయత్నించని అసెస్‌మెంట్‌లు</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>ఈ నెల</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>ఈ వారం</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>అగ్ర ${0}</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>${0} అంతటా పూర్తి</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${1} అంతటా ${0} రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${0}లో రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>${0} రిజిస్ట్రేషన్‌లు మరియు పూర్తయిన సంఖ్య</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>అంశంల ఉనికిలో లేదు.</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>${0}ని సవరించు</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>{0}ని సవరించు</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>తొలగించు</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>మొత్తం {1} అంతటా {0} యొక్క మొత్తం పూర్తి చేసిన వాటి సంఖ్య</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>మొత్తం ${0}లో రిజిస్టర్ చేసుకున్న ప్రత్యేక అభ్యాసకుల మొత్తం సంఖ్య</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>ఈ ${1}లో ${0} యొక్క మొత్తం పూర్తి చేసిన వాటి సంఖ్య &lt;div class='tooltip-subtext'&gt;&lt;span&gt;వలే లెక్కించబడింది:&lt;/span&gt;&lt;span&gt;అభ్యాసకులు ${2} 1+ పూర్తి చేశారు&lt;/span&gt;&lt;span&gt;అభ్యాసకులు ${3} 2... పూర్తి చేశారు&lt;/span&gt;&lt;span&gt;అభ్యాసకులు ${3} 123 పూర్తి చేశారు&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>ఈ ${1}లో ${0} యొక్క మొత్తం సంఖ్య</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>ఈ ${0}లో మొత్తం అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>ఈ ${0}లో రిజిస్టర్ చేసుకున్న మొత్తం ప్రత్యేక అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>ఈ అభ్యాసకుడు పూర్తి చేసిన అన్ని అసెస్‌మెంట్‌లలో సగటు స్కోరు &lt;div class=tooltip-subtext&gt;&lt;span&gt;ఇలా లెక్కించబడింది:&lt;/span&gt;&lt;span&gt;పూర్తి చేసిన అన్ని అసెస్‌మెంట్‌ల నుంచి స్కోర్‌ల మొత్తం / అసెస్‌మెంట్‌ల సంఖ్య&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>ఈ అసెస్‌మెంట్‌ను పూర్తి చేసిన అభ్యాసకులందరి సగటు స్కోరు</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>ఈ ${1}లో ${0} యొక్క మొత్తం పూర్తి చేసిన వాటి సంఖ్య</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>ఈ ${1}లో ${0} అంతటా పూర్తి చేసిన వాటి మొత్తం సంఖ్య &lt;div class='tooltip-subtext'&gt;&lt;span&gt;వలే లెక్కించబడింది:&lt;/span&gt;&lt;span&gt; అభ్యాసకులు ${2} 1+ని పూర్తి చేశారు&lt;/span&gt;&lt;span&gt;అభ్యాసకులు ${3} 2... పూర్తి చేశారు&lt;/span&gt;&lt;span&gt;అభ్యాసకులు ${3} 123 పూర్తి చేశారు&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>అభ్యాసకుల&amp;#39; స్కోర్ల ఆధారంగా అసెస్‌మెంట్ యొక్క కఠినతరం స్థాయి &lt;div class=tooltip-subtext&gt;&lt;span&gt;వలే లెక్కించబడింది:&lt;/span&gt;&lt;span&gt;సులభం: సగటు స్కోరు 66% కన్నా ఎక్కువ ఉంటే&lt;/span&gt;&lt;span&gt;మధ్యస్థం: సగటు స్కోరు 33% - 66% మధ్య ఉంటే&lt;/span&gt;&lt;span&gt;కఠినం: సగటు స్కోరు 33% కన్నా తక్కువ ఉంటే&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>ఈ ${0} కోసం రిజిస్టర్ చేయబడిన మొత్తం అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>ఈ పాఠం ఎన్నిసార్లు పూర్తి చేయబడిందో మొత్తం సంఖ్య</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>ఈ అభ్యాసకుడి ద్వారా పూర్తి చేయబడ్డ మొత్తం పాఠా‌ల సంఖ్య</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>ఈ ${0}లో అభ్యాసకుడి పురోగతి &lt;div class=tooltip-subtext&gt;&lt;span&gt;వలే లెక్కించబడింది:&lt;/span&gt;&lt;span&gt;(పూర్తయిన పాఠాలు &amp; అసెస్‌మెంట్‌ల సంఖ్య) మొత్తం పాఠాలు &amp; అసెస్‌మెంట్‌ల సంఖ్య&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>ఈ అభ్యాసకుడి ద్వారా పూర్తి చేయబడ్డ మొత్తం అసెస్‌మెంట్‌ల సంఖ్య</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>ఈ ${0}ని పూర్తి చేసిన మొత్తం అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>ఈ ${0}లో మొత్తం పాఠాల సంఖ్య</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>ఈ {0} కోసం రిజిస్టర్ చేయబడిన మొత్తం పాఠాల సంఖ్య</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>ఈ అసెస్‌మెంట్‌లోని మొత్తం ప్రయత్నాల సంఖ్య</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>ఈ అసెస్‌మెంట్‌లోని మొత్తం ప్రశ్నల సంఖ్య</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>ఈ ${0}లో ఉన్న మొత్తం అసెస్‌మెంట్‌ల సంఖ్య</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>ఈ ${0}లో రిజిస్టర్ చేసుకున్న మొత్తం ప్రత్యేక అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>ఈ {1}లో అభ్యాసకుడు రిజిస్టర్ చేసుకున్న {0} యొక్క మొత్తం సంఖ్య</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>ఈ {1}లో అభ్యాసకుడు పూర్తి చేసిన {0} యొక్క మొత్తం సంఖ్య</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>ఈ ${0}ని పూర్తి చేసిన మొత్తం అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>నిర్వాహకులు</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>వినియోగదారులను డౌన్‌లోడ్ చేసుకోండి</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>ఏ కోర్సు వినియోగదారులు అందుబాటులో లేరు</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>సరే</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>నిర్వాహకుడిని తొలగించు</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>వినియోగదారుని తొలగించు</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>${0} సూక్ష్మచిత్రాన్ని సవరించండి</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>${0} సమాచారాన్ని సవరించండి</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>దోషం</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>అభ్యాసకునిగా వీక్షించండి</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>కోర్సు చిత్రాన్ని విజయవంతంగా అప్‌డేట్ చేశారు</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>అదనపు ప్రొఫైల్ ఫీల్డ్‌లు</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>సైన్ అప్ అయ్యేటప్పుడు వినియోగదారులు వారి మొదటి పేరు, చివరి పేరు మరియు ప్రొఫైల్ ఫొటో కోసం అడగబడతారు. మీరు గరిష్ఠంగా 15 అదనపు ఫీల్డ్‌లను జోడించవచ్చు.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>ఫీల్డ్ పేరు</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>ప్రొఫైల్ ఫీల్డ్‌లు విజయవంతంగా అప్‌డేట్ చేయబడ్డాయి!</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>ఫీల్డ్ పేరు కింది వాటిని కలిగి ఉండకూడదు : చుక్క (.), కామా (,)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>దయచేసి ఫీల్డ్ పేరుని నమోదు చేయండి.</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>సైన్ అప్ చేసేటప్పుడు కొత్త వినియోగదారులందరూ ఈ సమాచారాన్ని అందించమని అడగబడతారు. ఇప్పటికే ఉన్న ఫీల్డ్‌లను తొలగించడం లేదా అప్‌డేట్ చేయడం సమయం తీసుకునే ఆపరేషన్ అవుతుంది మరియు ఇది ఇప్పటికే ఉన్న వినియోగదారుల ప్రొఫైల్‌లపై ప్రతిబింబిస్తుంది.</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>మీ సొంత వినియోగదారు ఫీల్డ్‌లను సృష్టించండి</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>మీ వినియోగదారులను అడగడానికి గరిష్ఠంగా 15 అదనపు ఫీల్డ్‌లను జోడించండి.</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>ప్రచురించడానికి సిద్ధంగా ఉన్నారా?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>'ప్రచురించు' టైప్ చేయండి, తద్వారా మీరు ఖచ్చితంగా ఉన్నారని మాకు తెలుస్తుంది.</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>ఈ మార్పులను వర్తింపజేయడానికి 'ప్రచురించు' టైప్ చేయండి</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>నిర్వాహకులు ఎవరూ అందుబాటులో లేరు.</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>ఈ సమూహానికి ఏ సమూహ నిర్వాహకులు జోడించబడలేదు.</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>ఈ సమూహానికి వినియోగదారులు ఎవరూ జోడించబడలేదు. ప్రకటనలను పంపడానికి, ${0} ని కేటాయించడానికి మరియు విశ్లేషణలను వీక్షించడానికి వినియోగదారులను ఈ సమూహానికి జోడించండి.</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>దయచేసి ${0} కంటెంట్‌ని ఎంచుకోండి</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>విశ్లేషణలు</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>రోజులు</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>నెలలు</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>వారాలు</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>సంవత్సరాలు</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>విశ్లేషణలను వీక్షించండి</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>ఇక్కడ ఏమీ కనుగొనబడలేదు!</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>&lt;i&gt;{0}&lt;/i&gt; {1}లో &lt;i&gt;&lt;/i&gt; పనితీరు</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>సగటు అసెస్‌మెంట్ స్కోరు</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>అందుకున్న సర్టిఫికేట్‌లు</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>కోర్సు పూర్తి శాతం</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>రిజిస్టర్ చేసుకున్న కోర్సులు</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>సమూహాన్ని తొలగించండి</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>సమూహ వివరాలను సవరించు</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>పోర్టల్ పేరు</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>ఇది అన్ని ప్రదేశాల్లో కనిపించే పేరు.</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>ఫ్లాట్ ఫారమ్‌ని ఉపయోగించడానికి మీ వినియోగదారులకు ఈ గోప్యతా నిబంధనలు చూపబడతాయి.</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>పరిమితం చేయబడ్డ వినియోగదారు ప్రాప్యత</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>ఒకవేళ ప్రారంభించబడినట్లయితే, మీరు జోడించిన వినియోగదారులు మాత్రమే సైన్ అప్ చేయడానికి మరియు మీ పోర్టల్‌ని ప్రాప్యత చేసుకోవడానికి అనుమతించబడతారు.</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>పరిమితం చేయబడిన ప్రాప్యత</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>గోప్యతా నిబంధనలను చూపించు</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>బ్రాండింగ్ </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>స్వీకరించిన సర్టిఫికేట్‌లు</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>కోర్సు రిజిస్ట్రేషన్‌లు</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>సాధారణ</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>కోర్సు పూర్తి</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>అసెస్‌మెంట్ స్కోరు</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>పూర్తి చేసిన కోర్సులు</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>మొత్తం వినియోగదారులు</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>సంప్రదింపు సమాచారం</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>% ${0} పురోగతి</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>జాబితాను డౌన్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>నివేదిక కార్డ్‌ని డౌన్‌లోడ్ చేయి</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>వినియోగదారు ఏ ${0}లో నమోదు కాలేదు.</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>వినియోగదారులను తొలగించు</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>స్థితి</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>నా సమూహాలు</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>అభ్యాసకుల నివేదిక కార్డ్ అందుబాటులో లేదు.</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>గత ప్రకటనలు</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>పంపించు</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>ప్రకటనను పంపండి</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>వినియోగదారులు ఎవరూ కనుగొనబడలేదు</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>సూచించిన ట్యాగ్‌లు</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>ప్రకటన విజయవంతంగా పంపబడింది.</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>ప్రకటనను పంపేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>ప్రకటనలను తిరిగి పొందేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>పంపినవారి జాబితా మరియు సందేశ ఫీల్డ్‌లు తప్పనిసరిగా ఖాళీగా ఉండకూడదు.</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>దయచేసి పోర్టల్ కోసం పేరును నమోదు చేయండి.</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>వినియోగదారు</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>దయచేసి ఫైల్‌ని ఎంచుకోండి</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>ఏ ప్రకటనలు అందుబాటులో లేవు</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>వీడియో అప్‌లోడ్ ఇంకా పురోగతిలో ఉన్నప్పుడు ప్రచురించలేకపోయింది</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>మరిన్ని చూపించు</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt;ట్రైనీ ద్వారా పూర్తయిన ${0} యొక్క సగటు శాతం స్కోరు&lt;/b&gt;&lt;span&gt;(పూర్తయిన ${1} యొక్క మొత్తం సంఖ్య/ రిజిస్టర్ చేయబడిన ${2} యొక్క మొత్తం సంఖ్య)*100 గా లెక్కించబడుతుంది&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;ట్రైనీ పూర్తి చేసిన అన్ని అసెస్‌మెంట్‌లలో సగటు స్కోరు.&lt;/b&gt;&lt;span&gt;(పూర్తి చేసిన అన్ని అసెస్‌మెంట్‌ల స్కోర్‌ల మొత్తం / పూర్తి చేసిన అసెస్‌మెంట్‌ల సంఖ్య)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>పూర్తి చేసిన తేదీ</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>కోర్సు పూర్తి చేసిన తేదీ.</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;ట్రైనీ ద్వారా అందుకున్న సర్టిఫికేట్‌ల సంఖ్య&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt; ట్రైనీ రిజిస్టర్ చేసుకున్న మొత్తం {0} సంఖ్య&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>కంటెంట్</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>సమూహంలో పాల్గొనేవారికి పంపడానికి సందేశాన్ని జోడించండి</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>దిగువ సందేశం వీరికి పంపబడుతుంది </value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>మీరు కొత్త కోర్సుకి జోడించబడ్డారు </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>మీరు నిర్వాహకునిచే కోర్సుకి జోడించబడ్డారు </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>వీడియోను సంకేతీకరణం చేయడంలో దోషం ఉంది. దయచేసి మీ AuthClientId మరియు / లేదా courseIdని సరిచూసుకోండి</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>సమూహం</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>${0} సమాచారాన్ని సేవ్ చేసేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>అందుబాటులో లేదు</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>నిర్వాహకుడిని తొలగించు</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడు</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>ఈ నిర్వాహక వినియోగదారు నుండి సంస్థ నిర్వాహక అధికారాన్ని తొలగించాలని మీరు ఖచ్చితంగా అనుకుంటున్నారా:</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>మేము Word మరియు Powerpoint కోసం గరిష్ఠంగా 100MB మరియు Excel ఫైల్‌ల కోసం 5mb అప్‌లోడ్ పరిమాణాన్ని అనుమతిస్తాము. ఒకవేళ మీరు పెద్ద ఫైల్‌ను అప్‌లోడ్ చేయాలనుకుంటే, దయచేసి దానిని PDF ఫార్మాట్‌కు మార్చండి.</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>ట్యాగ్‌లను జోడించు</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>డౌన్‌లోడ్ జాబితా</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>దయచేసి 0 కన్నా పెద్ద విలువను నమోదు చేయండి.</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>గరిష్ఠంగా అనుమతించబడిన ప్రయత్నాలు</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>విశ్లేషణలను లోడ్ చేయడంలో దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>అభ్యాసకుడిని లోడ్ చేసేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>వినియోగదారు శోధన ఇన్‌పుట్ తప్పనిసరిగా కనీసం 3 అక్షరాల పొడవు ఉండాలి.</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>సిఫారసు చేసిన పరిమాణం: 960 x 540 px</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>సిఫారసు చేసిన పరిమాణం: 320 x 180 px</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>శోధించు</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>సిఫారసు చేసిన పరిమాణం: 150 x 60 px</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>అభ్యాసకుల కోసం టాప్ బార్‌కు రంగు వర్తించబడుతుంది.</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>వినియోగదారులను వీక్షించడానికి మరియు ఈ సమూహానికి కంటెంట్‌ను కేటాయించడానికి ఈ సమూహానికి శిక్షణను ప్రారంభించండి</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>శిక్షణతో ప్రారంభించండి</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>విజయవంతం</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>విజయవంతం కాలేదు</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>ఏదైనా శూన్యం కాని అక్షరసరం</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడు</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>ఫోన్ నంబర్‌ని నమోదు చేయండి</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>దగ్గరికి జూమ్ చేయి</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>దూరంగా జూమ్ చేయి</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>ధ్రువీకరణ విజయవంతమైంది. కంటెంట్ అప్‌డేట్‌కు కొన్ని నిమిషాలు పట్టవచ్చు.</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>సమూహం కోసం నియమాలు విజయవంతంగా అప్‌డేట్ చేయబడ్డాయి. వినియోగదారులను జోడిస్తోంది.</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>బ్రౌజ్</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>మళ్లీ ప్రయత్నించు</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>దయచేసి .${0} పొడిగింపుతో ఫైల్‌ని అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>${0} ఫైల్‌ని లాగి, వదలండి లేదా బ్రౌజ్ మీద క్లిక్ చేయండి</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>అయ్యో! ఫైలు అప్‌లోడ్ చేయబడలేదు</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>మీ ${1}ని కలిగి ఉన్న ${0}ఫైల్‌ని అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>${0}ని పెద్ద మొత్తంలో అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>నమూనా ${0}ని డౌన్‌లోడ్ చేయడానికి</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>కోర్సులను పెద్ద మొత్తంలో అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>పెద్ద మొత్తంలో అప్‌లోడ్ చేసిన పాఠాలు</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>బటన్</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>చిత్రం లోగో</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>సమాచారం</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>అవుట్‌పుట్</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>బ్యానర్ శీర్షిక</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>మరిన్ని రంగులు</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>పుట పాదుక శీర్షిక</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>పుట పాదుక టెక్స్ట్</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>వైట్‌లిస్ట్‌ని టోగుల్ చేయండి</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>గోప్యతా నిబంధనలు</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>గోప్యతా నిబంధనలను టోగుల్ చేయండి</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>కోర్సు వివరణ</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>మాడ్యూల్‌లు</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>పాఠం అసెస్‌మెంట్</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>నియమాన్ని జోడించు</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>టోగుల్ కుదించబడింది</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>ప్యానెల్ శీర్షిక</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>సమూహంలో కంటెంట్‌ని కేటాయించు</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>కొత్త వినియోగదారుని తెరవండి</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>పెద్ద మొత్తంలో అప్‌లోడ్ చేసిన వినియోగదారులను తెరవండి</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>వెనుకకు</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>దాటవేయి</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>వినియోగదారులను సమకాలీకరించండి</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>చెక్‌బాక్స్</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>గ్రేడ్ చేసే అసెస్‌మెంట్‌ను జోడించండి</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>నాన్-గ్రేడెడ్ అసెస్‌మెంట్‌ను జోడించండి</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>కొత్త అసెస్‌మెంట్</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>పూర్తయిన కోర్సులు</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>రిజిస్టర్ చేయబడిన కోర్సులు</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>కోర్సు పేరు</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>దేశం కోడ్ మిస్ అయింది లేదా తప్పు.</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>డేటాను చదవడం లేదా అన్వయించడంలో దోషం. ఆ డేటా సరైన ఫార్మాట్‌లో ఉందో లేదో అని దయచేసి తనిఖీ చేయండి.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>అడ్డు వరుసలలో డేటాను ధృవీకరించడంలో లోపం</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>ఒకటి లేదా అంతకంటే ఎక్కువ శీర్షికలు సరైనవి కావు/ లేవు.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>ఒకరు లేదా అంతకన్నా ఎక్కువ వినియోగదారు(ల) కోసం లేదు. దిగుమతి విఫలమైంది.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>దీని విలువ</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>గుర్తింపు ప్రదాత కోసం అవసరమైన శీర్షికలు పేర్కొనబడలేదు.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>దోషం: CSVలో ఒకటి లేదా అంతకంటే ఎక్కువ శీర్షికలు లేవు లేదా తప్పు.</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>వినియోగదారు ఆధారాలు</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>కోర్సు సూక్ష్మచిత్రాన్ని భర్తీ చేయండి</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>మీ శిక్షణా కార్యక్రమం యొక్క లోగో</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>కొత్తది</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>కోర్సు సూక్ష్మచిత్రం ఫైల్‌ని అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>ఈ జాబితా 1000 మంది అభ్యాసకులకు పరిమితం చేయబడింది. అభ్యాసకులందరినీ వీక్షించడానికి, జాబితాను డౌన్‌లోడ్ చేసుకోండి.</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>వినియోగదారు డేటాను దిగుమతి చేయి</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>వినియోగదారు డేటాను ఎగుమతి చేయి</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>పాఠం క్రమాన్ని పరిమితం చేయి</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>కోర్సు సెట్టింగ్‌లు</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>అభ్యాసకులు క్రమంలో ${0} మాత్రమే వినియోగించగలరు. ${0}ని దాటవేయడం అనుమతించబడదు</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>ఉపశీర్షికను జోడించు</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>ఉపశీర్షికలు</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>${0} టెక్ట్స్ ట్రాక్ విజయవంతంగా జోడించబడింది.</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>${0} టెక్ట్స్ ట్రాక్ విజయవంతంగా తొలగించబడింది.</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>ఇప్పుడే</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>చివరిగా అప్‌డేట్ చేయబడింది</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>లోగో వెడల్పు ${0}px కంటే ఎక్కువ ఉండకూడదు</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>తేదీ</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>అభ్యాసకుడి పేరు</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>దయచేసి ఎప్పుడైనా తిరిగి తనిఖీ చేయండి.</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>ఈ నివేదికను చూపించడానికి తగినంత డేటా లేదు.</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>కోర్సుల సంఖ్య</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>ఈ కోర్సు కోసం రిజిస్టర్ చేసుకున్న మొత్తం అభ్యాసకుల సంఖ్య</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>{0} నుంచి {1} వరకు కోర్సు రిజిస్ట్రేషన్‌లు మరియు పూర్తి చేసిన సంఖ్యను చూపించే లైన్ చార్ట్</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>{0} నుంచి {1} వరకు రిజిస్ట్రేషన్‌ల సంఖ్యను చూపించే లైన్ చార్ట్</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} అభ్యాసకులు కోర్సును పూర్తి చేశారు {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>కోర్సు {1} కోసం {0} అభ్యాసకులు రిజిస్టర్ చేసుకున్నారు</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>ప్రశ్న చిత్రాల కోసం 1mb గరిష్ఠ అప్‌లోడ్ పరిమాణాన్ని మేము అనుమతిస్తాము.</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>ఫైల్ పొడిగింపునకు మద్దతు లేదు! మేము ప్రస్తుతం కింది ఫైల్ పొడిగింపులను ప్రశ్న చిత్రాలుగా అప్‌లోడ్ చేయడానికి మద్దతు ఇస్తున్నాము- jpeg, jpg, png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>అభ్యాసకులు జోడించిన ఎంపికల్లో ఒకటి లేదా అంతకంటే ఎక్కువ ఎంచుకోవచ్చు</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>అభ్యాసకులు జోడించిన ఎంపికల్లో ఒకదానిని మాత్రమే ఎంచుకోవచ్చు</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>టెక్స్ట్ ఫీల్డ్</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>దయచేసి ${0} టెక్స్ట్‌ని నమోదు చేయండి లేదా చిత్రాన్ని జోడించండి.</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>చిత్రం పరిమాణం చాలా పెద్దది. పరిమాణం మించరాదు</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>చిత్రాన్ని జోడించు</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>${0} కోసం చిత్రాన్ని చొప్పించండి</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>${0} నుంచి చిత్రాన్ని తొలగించండి</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>${0} కోసం చిత్రాన్ని మార్చండి</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>ఈ ఫైల్ రకానికి మద్దతు లేదు. దయచేసి చెల్లుబాటు అయ్యే చిత్రం ఫైల్‌ను అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>అన్ని భాషలు</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>భాషలు</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>ఎంచుకున్న భాషల్లో ఒకదానిలో ఫ్లాట్ ఫారం యొక్క ఇంటర్‌ఫేస్‌ని వీక్షించడానికి మీ వినియోగదారులు ఎంచుకోవచ్చు.</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>ఎంచుకున్న భాషలు</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(డిఫాల్ట్)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>ఇంగ్లీష్ (డిఫాల్ట్)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>సమూహం నుంచి తొలగించండి</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>ఎంచుకున్న వినియోగదారుని ఈ సమూహం నుంచి మీరు ఖచ్చితంగా తొలగించాలని అనుకుంటున్నారా?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>అన్ని భవిష్యత్తు అభ్యాస సర్టిఫికేట్‌లకు టెంప్లేట్‌ వర్తించబడుతుంది</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెంప్లేట్‌లు</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>PowerPoint టెంప్లేట్‌ని డౌన్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>అనుకూలీకరించడానికి PowerPoint టెంప్లేట్‌ని డౌన్‌లోడ్ చేయండి. మీరు సిద్ధంగా ఉన్నప్పుడు, PDF మాదిరి సేవ్ చేసి, అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>అనుకూలీకరించిన PDF టెంప్లేట్‌ని లాగి, వదలండి లేదా టెంప్లేట్‌ని అప్‌లోడ్ చేయడానికి రీప్లేస్ బటన్‌పై క్లిక్ చేయండి.</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>అనుకూల PDF టెంప్లేట్‌ని అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>టెంప్లేట్ పరిమాణం 1 MBని మించిపోయింది.</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>చెల్లని పత్రం రకం.</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>పరిదృశ్యం సర్టిఫికేట్‌ని జనరేట్ చేసేటప్పుడు దోషం ఏర్పడింది.</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>పరిదృశ్యం</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>అప్‌లోడ్ చేసిన టెంప్లేట్‌ని తొలగించు</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>సర్టిఫికేట్ పరిదృశ్యం మోడల్</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>కనీసం ఒక భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>దయచేసి కనీసం ఒక భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>సవరించదగినదిగా గుర్తించు</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>వినియోగదారులు ఈ ఫీల్డ్‌ని చూడలేరు</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>ఫీల్డ్‌ని దాచు</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>తప్పనిసరిగా గుర్తించండి</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>వినియోగదారులు ఈ ఫీల్డ్‌ని సవరించలేరు</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>సవరించలేనివిగా గుర్తు పెట్టు</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>ఐచ్ఛికంగా గుర్తు చేయి</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>ఫీల్డ్‌ని చూపించు</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>దాచబడింది</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>తప్పనిసరి</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>సవరించలేని</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>మొత్తం కోర్సు అంశాలు</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>కోర్సు అంశాలు పూర్తి చేయబడ్డాయి</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>ఫీల్డ్ విలువలు</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>చెల్లని కంటెంట్ భాష.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>చెల్లని పేరెంట్ కోర్సు ID.</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>ఈ ఫీల్డ్ కోసం ఇక విలువలు లేవు</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>టెక్స్ట్‌ను జోడించండి</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>దోషం సందేశం</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>పరిమితం చేయబడిన కోర్సు కేటాయింపు ప్రాప్యత</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>ఒకవేళ ప్రారంభించబడినట్లయితే, వినియోగదారు సమూహానికి కేటాయించడానికి మీరు సంబంధితంగా గుర్తు పెట్టే కోర్సులు మాత్రమే ప్రారంభించబడతాయి.</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>టోగుల్ పరిమితం చేయబడిన సమూహం</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెంప్లేట్ ఉనికిలో లేదు.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>స్వీయ నమోదు కోర్సులకు భాషా అనువాదం ఉండదు.</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>సర్టిఫికేట్ పేరు నమోదు చేయండి</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెంప్లేట్‌ని మార్చండి</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>సేవ్ చేయడానికి సిద్ధంగా ఉన్నారా?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>ఫైల్‌ని లాగి, వదలండి</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>మీరు ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>ఈ టెంప్లేట్, ఇప్పటికే ఉపయోగంలో ఉంటే, సిస్టమ్ డిఫాల్ట్ టెంప్లేట్ ద్వారా భర్తీ చేయబడుతుంది. నిర్వహణ పోర్టల్ నుంచి తొలగించబడిన టెంప్లేట్ తరువాత ప్రాప్యత చేయబడదు.</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>అన్ని కోర్సులకు ఈ PDF‌ను సర్టిఫికెట్ టెంప్లేట్‌గా ఉపయోగించుకునే అవకాశం ఉంటుంది. టెంప్లేట్‌కు తర్వాత చేసిన సవరణలు ఇప్పటికే జారీ చేసిన సర్టిఫికేట్‌లపై ప్రతిబింబించవు.</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>దయచేసి టెంప్లేట్ కోసం ఒక ప్రత్యేక పేరుని నమోదు చేయండి.</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెంప్లేట్‌ని విజయవంతంగా సృష్టించారు</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెంప్లేట్‌ని విజయవంతంగా తొలగించారు</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెంప్లేట్ విజయవంతంగా అప్‌డేట్ చేయబడింది</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>అనుకూలీకరించిన సర్టిఫికేట్ టెంప్లేట్‌లను జోడించడానికి ‘కొత్త టెంప్లేట్’పై క్లిక్ చేయండి.</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>కేటగిరీలను జోడించండి</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>కోర్సులు</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>అభ్యసన మార్గాన్ని తొలగించు</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>మీరు ఈ అభ్యాస మార్గాన్ని ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>అభ్యసన మార్గాన్ని సవరించు</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>అభ్యసన మార్గాన్ని జోడించడంలో దోషం</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>ఈ కోర్సు కేటాయించిన అభ్యసన మార్గంలో భాగం</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>సమూహం కోసం అభ్యసన మార్గాలను తిరిగి పొందడంలో దోషం</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>ఈ అభ్యసన మార్గం కోసం వినియోగదారుని వెతకడంలో దోషం</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>అభ్యసన మార్గాలను లోడ్ చేయడంలో దోషం</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>అభ్యసన మార్గం పేరును నమోదు చేయండి</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>ఈ అభ్యసన మార్గం కోసం కోర్సులను తిరిగి పొందడంలో దోషం</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>అభ్యసన మార్గం నిర్వాహకులను తిరిగి పొందడంలో దోషం</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>ఈ అభ్యసన మార్గానికి జోడించబడిన కోర్సులను తిరిగి పొందడంలో దోషం</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>అభ్యసన మార్గం కోసం వినియోగదారుల జాబితాను తిరిగి పొందడంలో దోషం</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>అభ్యసన మార్గాన్ని అప్‌డేట్ చేయడంలో దోషం</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>అభ్యాస మార్గాలు</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>ఈ అభ్యాస మార్గానికి జోడించడానికి కోర్సులను ఎంచుకోండి</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>అభ్యాస మార్గానికి కోర్సులను జోడించడం ప్రారంభించండి</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>కొత్త అభ్యాస మార్గం</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>ఈ సమూహానికి ఏ కోర్సు కేటాయించబడలేదు.</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>కొత్త అభ్యాస మార్గాన్ని సృష్టించండి మరియు తర్వాత అభ్యాస మార్గానికి కోర్సులను జోడించడం ప్రారంభించండి.</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>చూపించడానికి కోర్సులు లేవు</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>ఈ సమూహానికి ఏ అభ్యాస మార్గం కేటాయించబడలేదు.</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>ఈ అభ్యాస మార్గం కోసం వినియోగదారులు ఎవరూ రిజిస్టర్ కాలేదు</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>అభ్యాస మార్గ నిర్వాహకుడు విజయవంతంగా తొలగించబడ్డారు</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>అభ్యసన మార్గం కేటాయింపు విజయవంతమైంది. వినియోగదారులకు కంటెంట్‌ని కేటాయించడానికి కొన్ని నిమిషాలు పట్టవచ్చు.</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>మీకు సేవ్ చేయని మార్పులు ఉన్నాయి, అభ్యాస మార్గం కేటాయింపు ట్యాబ్‌కు వెళ్లడానికి ముందు దయచేసి మీ మార్పులను సేవ్ చేయండి.</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>మీరు సేవ్ చేయని మార్పులు ఉన్నాయి, కోర్సు కేటాయింపు ట్యాబ్‌కు వెళ్లడానికి ముందు దయచేసి మీ మార్పులను సేవ్ చేయండి.</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>వర్గాలు</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>కొత్త కేటగిరీని సృష్టించడానికి దయచేసి దిగువ ఐచ్ఛికాన్ని ఉపయోగించండి</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>కొత్త అభ్యాస మార్గాన్ని సృష్టించడానికి దయచేసి దిగువ ఐచ్ఛికాన్ని ఉపయోగించండి</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>అభ్యాస మార్గం విజయవంతంగా అప్‌డేట్ చేయబడింది!</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>సంస్థ కోసం చర్యలు</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడి కోసం చర్యలు</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>సంస్థను జోడించు</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>సంస్థను తొలగించు</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడిని తొలగించు</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>వివరణ</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>సంస్థ</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకులు</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>సంస్థ వివరణ</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>నిర్వాహకుడి కోసం సంస్థలను ఎంచుకోండి.</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>సంస్థ పేరు</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>నిర్వాహకులతో లింక్ చేయడానికి సంస్థను నిర్వచించండి</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>సంస్థలు</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>సంస్థను సవరించు</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడిని సవరించు</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>చూపించడానికి సంస్థ నిర్వాహకులు లేరు</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడిని సృష్టించడానికి ‘నిర్వాహకుడిని జోడించు’పై క్లిక్ చేయండి</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>కొత్త సంస్థను సృష్టించి, తర్వాత దానిని నిర్వాహకుడికి కేటాయించడం ద్వారా ప్రారంభించండి</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>సంస్థలను నిర్వహించు</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>కొత్త సంస్థ</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడు విజయవంతంగా జోడించబడ్డారు.</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>సంస్థ విజయవంతంగా జోడించబడింది.</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడు విజయవంతంగా తొలగించబడ్డారు.</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>సంస్థ విజయవంతంగా తొలగించబడింది.</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడు విజయవంతంగా అప్‌డేట్ చేయబడ్డారు.</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>సంస్థ విజయవంతంగా అప్‌డేట్ చేయబడింది.</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>అంతర్జాతీయ నిర్వాహకులు</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>సంస్థను ఎంచుకోండి</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>ఈ సంస్థను తొలగించడం వల్ల అంతర్జాతీయ నిర్వాహకులు మరియు సంబంధిత కంటెంట్, వినియోగదారు నిర్వాహకులు ప్రాప్యత చేయగల డిఫాల్ట్ సంస్థకు సంబంధించిన అన్ని ఎంటిటీలను సూచిస్తుంది.</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>అంతర్జాతీయ నిర్వాహకులు</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>మద్దతు ఇవ్వబడ్డ ఫార్మెట్‌లలో వీడియో, ఆడియో, pdf, doc, ppt, xls, epub మరియు html ఉంటాయి.</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>ఒక ఎంపికను ఎంచుకోండి</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>ప్రొఫైల్‌ను సవరించు</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>ఈ వినియోగదారు కోసం ప్రొఫైల్ మార్పు అభ్యాసకుడు మరియు నిర్వహణ పోర్టల్‌లు రెండింటిలోనూ ప్లాట్‌ఫారమ్‌ అంతటా ప్రతిబింబిస్తుంది.</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>వినియోగదారు ప్రొఫైల్ విజయవంతంగా సేవ్ చేయబడింది</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>అవసరమైన ఫీల్డ్</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>సేవ్ చేయడానికి సిద్ధంగా ఉన్నారా?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>వినియోగదారుని జోడించు</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>అనుమతించు</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>కంటెంట్‌ను కేటాయించు</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>స్వయంచాలక నమోదులు</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>అప్పుడు వినియోగదారులు ఈ సమూహానికి స్వయంచాలకంగా జోడించబడతారు</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>సగటు కోర్సు పూర్తి శాతం</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>పెద్ద మొత్తంలో అప్‌లోడ్ చేసిన వినియోగదారులు</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>నిలిపివేయబడింది</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>కోర్సుని సవరించు</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>కోర్సులను ప్రారంభించు</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>ప్రారంభించబడింది</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>గ్రేడెడ్ అసెస్‌మెంట్</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>ఫైల్ రకం చిత్రం</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>సమూహ నియమాలను పొందేటప్పుడు దోషం</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>అనేది</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>అభ్యసన మార్గం వివరణ</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>అభ్యసన మార్గం పేరు</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>అభ్యాస మార్గం సెట్టింగ్‌లు</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>కొత్త కోర్సు</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>ఉత్తీర్ణత శాతం</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>${1}లో ${0} యొక్క పనితీరు</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>నాన్-గ్రేడెడ్ అసెస్‌మెంట్</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>రిజిస్టర్ చేయబడింది</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>క్రమబద్ధీకరించడాన్ని పరిమితం చేయండి</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>వర్తించబడ్డ నియమాలు</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>ఈ సమూహానికి కేటాయించడానికి కంటెంట్‌ని ఎంచుకోండి.</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>ఈ సమూహానికి సంబంధించిన కోర్సులను ఎంచుకోండి.</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>ఎంచుకోండి</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>ఉపశీర్షిక ఫైల్‌ని ఎంచుకోండి</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>ప్రశ్నలను షఫుల్ చేయండి</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>మీ సొంత జట్టును చూడలేదా?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>నమోదు కాని</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>మధ్యలోకి సమలేఖనం చెయ్యి</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>ఎడమ వైపునకు సమలేఖనం చెయ్యి</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>కుడి వైపునకు సమలేఖనం చెయ్యి</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>సర్టిఫికేట్ పరిదృశ్యం</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>ధృవీకరించు</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>డైలాగ్‌ను ధృవీకరించు</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>మమ్మల్ని సంప్రదించండి</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>అప్‌లోడ్ చేయబడిన ఫైల్ పొడిగింపునకు మద్దతు లేదు.</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}లింక్‌ని అనుసరించడానికి క్లిక్ చేయండి\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>సహాయం</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>లింక్‌ని చొప్పించండి</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>లింక్‌ని చొప్పించండి</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>కొత్త టెంప్లేట్</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>కేటగిరీలు లేదా కోర్సుల కోసం వెతకండి</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>సెట్టింగ్‌లు</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>మద్దతు</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>కు</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>Url</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>అన్ని కోర్సులు</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>వెనుకకు</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>బ్యానర్ చిత్రం</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>పేజీ చిత్రాన్ని లోడ్ చేయడం సాధ్యం కాలేదు</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>కోర్స్ చిత్రం</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>తొలగించు</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>కేటగిరీ కంటెంట్‌ని డౌన్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>కోర్సు కంటెంట్‌ని డౌన్‌లోడ్ చేసుకోండి</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>విస్తరించు</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>ఫైల్ రకం</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>దాచిన బహుళ ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>దాచిన ఏక ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>దాచిన టెక్స్ట్ ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>${0} కోసం చిత్రం</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>అభ్యాస మార్గం సూక్ష్మచిత్రం</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>తప్పనిసరి బహుళ ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>తప్పనిసరి ఏక ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>తప్పనిసరి టెక్స్ట్ ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>డిఫాల్ట్‌గా గుర్తించు</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>బహుళ ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>బహుళ ఎంపిక</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>కంటెంట్ లేదు</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>కోర్సులు ఏవీ లేవు</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>సవరించలేని బహుళ ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>సవరించలేని ఏక ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>సవరించలేని టెక్స్ట్ ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>ఓవర్‌లే చిత్రం</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>urlని ప్లే చెయ్యి</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>నాన్-గ్రేడెడ్ అసెస్‌మెంట్ సూక్ష్మచిత్రం</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>ఏక ఎంపిక ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>బ్రాండ్ రంగు</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>ఏక ఎంపిక</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>సూక్ష్మచిత్రం Url</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>టెక్స్ట్ ప్రొఫైల్ ఫీల్డ్ చిత్రం</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>అప్‌లోడ్ చేయబడిన చిత్రం</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>బ్యానర్‌ చిత్రం పరిమాణం ${0}MBని మించకూడదు.</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>లోగో చిత్రం పరిమాణం ${0}MBని మించకూడదు.</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>తొలగింపు అభ్యర్థన విజయవంతంగా సమర్పించబడింది. సమూహం నుంచి వినియోగదారులను తొలగిస్తోంది, దీని కొన్ని సెకన్లు పట్టవచ్చు.</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>కోర్సు వివరణ</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>కోర్సు పేరు</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>ఏ కేటగిరీలు సృష్టించబడలేదు</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>ఏ అభ్యాస మార్గాలు సృష్టించబడలేదు</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>ఫారమ్ URLని నమోదు చేయండి</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>ఈ కోర్సు కోసం ఫీడ్ బ్యాక్ అందించడానికి అభ్యాసకుల కోసం లింక్‌ను ప్రారంభిస్తుంది.</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>ఫీడ్ బ్యాక్ ఫారమ్‌ని ప్రారంభించు</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>ఫారమ్‌లో విలువలను ముందస్తుగా పూరించడానికి, దయచేసి నుంచి URL నిర్మాణాన్ని అనుసరించండి </value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>ఈ కథనం.</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>ఫోటోను ఫ్రేమ్‌లో సర్దుబాటు చేసేందుకు లాగండి</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>వేరే భాషలో కోర్సును జోడించండి</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>కోర్సు భాష</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>కోర్సు అనువాదాన్ని జోడించు</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>కోర్సు భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>క్షమించండి, ఏదో తప్పు జరిగినట్లు కనిపిస్తోంది.</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>పేజీని రిఫ్రెష్ చేయడానికి ప్రయత్నించండి లేదా కొంతకాలం తర్వాత ప్రయత్నించండి.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>రీఫ్రెష్ చేయి</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>ఈ కోర్సు అనువాదాన్ని మీరు ఖచ్చితంగా తొలగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>కోర్సు అనువాదాన్ని తొలగించు</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>ఈ కోర్సును తొలగిస్తే దాని యొక్క అన్ని కోర్సు అనువాదాలు కూడా తొలగించబడతాయి. మీరు ఖచ్చితంగా కొనసాగాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>కోర్సు కేటాయింపు విజయవంతమైంది.</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>అభ్యసన మార్గం కేటాయింపు విజయవంతమైంది.</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>వినియోగదారు విజయవంతంగా తొలగించబడ్డారు.</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>సర్టిఫికేట్ టెక్స్ట్‌ను అనుకూలీకరించు</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>సర్టిఫికేట్‌ని మీ అవసరానికి తగినట్లు అనుకూలీకరించడానికి HTMLలో ఫీల్డ్‌లను సవరించండి.</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>అనుకూలీకరించడానికి సూచనలను చూడండి</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>గ్రేడెడ్ అసెస్‌మెంట్ శీర్షిక</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>దయచేసి గ్రేడెడ్ అసెస్‌మెంట్ శీర్షికను నమోదు చేయండి</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>కోర్సు విజయవంతంగా తొలగించబడింది.</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>తొలగింపు అభ్యర్థన విజయవంతంగా సమర్పించబడింది, దీనికి కొన్ని నిమిషాలు పట్టవచ్చు.</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>అయ్యో! ఏదో సమస్య ఏర్పడింది.</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>న పూర్తయింది</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>లోడ్ అవుతోంది...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>భాషా అనువాదాలతో కూడిన కోర్సును స్వీయ నమోదు చేసినట్లుగా గుర్తించలేము.</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>అన్ని అనుమతించిన భాషలకు కోర్సు అనువాదాలు ఇప్పటికే ఉన్నాయి.</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>స్వీయ-నమోదు కోర్సులకు భాషల అనువాదాలకు మద్దతు లేదు.</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>కోర్సు అనువాదాలను జోడించడానికి తప్పనిసరిగా కనీసం రెండు భాషలను ప్రారంభించాలి.</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>మీకు ప్రస్తుతం ఏ కేటగిరీలకు ప్రాప్యత లేదు, దయచేసి ప్రాప్యత కోసం మీ అంతర్జాతీయ నిర్వాహకుడిని సంప్రదించండి.</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>మీరు తప్పనిసరిగా కనీసం ఒక నియమాన్ని ఎంచుకోవాలి.</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>ఇది సమూహంలోని వినియోగదారులందరికీ అభ్యాస మార్గం ‌కేటాయింపు‌ను మారుస్తుంది. మీరు కొనసాగాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>ఇది సమూహంలోని వినియోగదారులందరికీ అభ్యాస మార్గం అసైన్‌మెంట్‌ను మారుస్తుంది. మీరు కొనసాగాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>ఇది సమూహం యొక్క వినియోగదారు కేటాయింపుని మారుస్తుంది. మీరు కొనసాగాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>సమావేశ ID: {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>కాపీ</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>కాపీ చేయడం విఫలమైంది</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>సమావేశం సృష్టించబడింది</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>Teams గురించి మరింత తెలుసుకోండి</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>Microsoft Teams సమావేశంలో చేరండి</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>సమావేశ లింక్‌ని సృష్టించండి</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>తేదీ పిక్కర్‌ని మూసివేయండి</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>ఈ రోజుకు వెళ్లండి</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>వచ్చే నెల కు వెళ్లండి</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>వచ్చే ఏడాది కి వెళ్లండి</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>గత నెలకు వెళ్లండి</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>గత సంవత్సరానికి వెళ్లండి</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>గ్రాఫిక్ దోషం</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>వెనుకకు</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>అయ్యో! మీ సమావేశం విజయవంతంగా సృష్టించబడలేదు.</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>దయచేసి మళ్లీ ప్రయత్నించండి. ఒకవేళ సమస్య కొనసాగినట్లయితే, మీకు సరైన అనుమతులు ఉన్నాయని ధ్రువీకరించుకోవడం కోసం మీ ఐటీ నిర్వాహకుడిని సంప్రదించండి.</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>మళ్లీ ప్రయత్నించండి</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>సైన్ అవుట్ చేయి</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>లాంచర్ లోగో</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>రద్దు చేయి</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>సృష్టించు</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{రోజులు}రో</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{గంటలు}గం</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{నిమిషాలు}ని</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>కొత్త సమావేశం</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>చెల్లని విషయం</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>శీర్షికను జోడించు</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>మీ కోర్సు కోసం Teams సమావేశాలను సృష్టించండి.</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>మీ కోర్సులోని వ్యక్తులతో మీరు పంచుకోగల సమావేశాన్ని సృష్టించడం ద్వారా Teamsలో ప్రారంభించండి.</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>సైన్ ఇన్ చేయండి</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>Microsoft Teams సమావేశాలకు స్వాగతం</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>సైన్ ఇన్ లోగో</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>Teamsలోని ఆన్‌లైన్ సమావేశాలతో విద్యావేత్తలు మరియు విద్యార్థులలను ఒకచోట చేర్చండి.</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>ప్రారంభించడానికి మీ పాఠశాల ఖాతాను ఉపయోగించి Microsoft Teamsకు సైన్ ఇన్ చేయండి.</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>అవసరమైన హాజరీలను జోడించండి</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>అప్‌డేట్ చేయి</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>సమావేశాన్ని సవరించండి</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>వినియోగదారులు ఎవరూ ఎంచుకోబడలేదు</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>సమావేశానికి జోడించడానికి వినియోగదారులను ఎంచుకోండి</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>లింక్ విజయవంతంగా కాపీ చేయబడింది</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>ప్రామాణీకరణ ప్రయోజనాల కోసం పాప్ అప్ కనిపించవచ్చు</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>సమావేశ జాబితాకు జోడించండి</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>లింక్‌ను కాపీ చేయి</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>విజయవంతమైన కాపీని సూచించే ప్రాంప్ట్</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>వినియోగదారులు మరియు అభ్యాసకులతో భాగస్వామ్యం చేయడానికి లింక్‌ను కాపీ చేయండి</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>సమావేశం విజయవంతంగా సృష్టించబడిందని సూచించే చిత్రం</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>శీర్షిక</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>సమావేశాన్ని సృష్టించండి</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>సమూహాలు</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>${1} కంటే ఎక్కువ వినియోగదారులు {0} కోసం సమావేశాన్ని సృష్టించలేరు</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>యొక్క మొత్తం వినియోగదారులు</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>ఈ సమావేశం కోసం వివరాలను టైప్ చేయండి</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే గ్రూప్ పేరును నమోదు చేయండి.</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే సంస్థ పేరును నమోదు చేయండి.</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>అభ్యసన మార్గం విజయవంతంగా సృష్టించబడింది!</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>నమోదు చేసుకున్న కోర్సులు</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>నమోదు అయిన సమూహాలు</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>నమోదు అయిన సమూహాలు</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>నమోదు చేసుకున్న శిక్షణ మార్గాలు</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>వినియోగదారు సమూహాలు అందుబాటులో లేవు.</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>అభ్యసన మార్గాలు అందుబాటులో లేవు.</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>ప్రొఫైల్‌ను వీక్షించండి</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>ప్రొఫైల్ వివరాలు</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>అభ్యాసకునిగా వీక్షించండి</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>స్వీయ నమోదు కోర్సులకు వినియోగదారులను నిర్వహించండికి మద్దతు లేదు.</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>ఈ వినియోగదారు ఏ సమూహంలోకి నమోదు చేయబడలేదు.</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>ఈ వినియోగదారు ఏ శిక్షణ మార్గంలో నమోదు చేయబడలేదు.</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>ఈ కోర్సు ఏ సమూహానికి కేటాయించబడలేదు.</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>ఈ శిక్షణ మార్గం ఏ సమూహానికి కేటాయించబడలేదు.</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>అంతర్జాతీయ నిర్వాహకుడిని జోడించండి</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>సమూహ నిర్వాహకుడిని జోడించండి</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>సంస్థ నిర్వాహకుడిని జోడించండి</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>దయచేసి చెల్లుబాటు అయ్యే పరిచయాన్ని నమోదు చేయండి.</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>కేటగిరీలు</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>క్యాటగిరీ</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>కోర్సులు</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>క్యాటగిరీ విజయవంతంగా సృష్టించబడింది!</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>క్యాటగిరీ విజయవంతంగా అప్‌డేట్ చేయబడింది!</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>కోర్సు విజయవంతంగా సృష్టించబడింది!</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>కోర్సు విజయవంతంగా అప్‌డేట్ చేయబడింది!</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ స్ప్లాష్ స్క్రీన్‌కు రంగు వర్తింపజేేయబడుతుంది.</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>అప్లికేషన్ నేపథ్య వర్ణం</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ పేరు</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>మొబైల్‌కు టెక్స్ట్ వర్తించబడుతుంది.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ స్ప్లాష్ స్క్రీన్‌లో టెక్స్ట్ కనిపిస్తుంది.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ ట్రే సూక్ష్మచిత్రంతో టెక్ట్స్ కనిపిస్తుంది.</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ చిన్న పేరు</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>అప్లికేషన్ లోగో (512 px by 512 px)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>అవసరమైన సైజు: 512px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 అక్షరాలు</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 అక్షరాలు</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ కోసం AAB ఫైల్‌లను రూపొందించడానికి దయచేసి ఈ పత్రాన్ని చూడండి</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>మొబైల్ అప్లికేషన్ సృష్టి గైడ్</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>కొత్త కోర్సును జోడించండి</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>కొత్త కోర్సును జోడించండి లేదా దిగుమతి చేయండి</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>కంటెంట్ మార్కెట్ స్థలానికి తిరిగి వెళ్లు</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>జిప్ ఫైల్‌ని బ్రౌజ్ చేయండి మరియు అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>పెద్ద మొత్తంలో అప్‌లోడ్</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>కంటెంట్ మార్కెట్ స్థలం</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>కంటెంట్ ప్రొవైడర్లు</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>కోర్సుని దిగుమతి చేయండి</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>మీరు ఏమి చేయాలనుకుంటున్నారు?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>మీ కంప్యూటర్ / డ్రైవ్ నుంచి కంటెంట్‌ను అప్‌లోడ్ చేయండి లేదా మార్కెట్‌ స్థలం నుంచి కంటెంట్‌ను దిగుమతి చేయండి</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>మార్కెట్ స్థలం</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>మార్కెట్ స్థలం నుంచి కంటెంట్‌ని అన్వేషించండి మరియు దిగుమతి చేయండి</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>దిగుమతి చెయ్యి</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>మీ కంప్యూటర్ లేదా డిస్క్ నుంచి కంటెంట్‌ను ఆఫ్‌లైన్‌లో అప్‌లోడ్ చేయండి</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>కొత్త కోర్సు</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>మరిన్ని వివరాలు చూడండి</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>కోర్సును దిగుమతి చేయడం సాధ్యం కాదు, దయచేసి తరువాత మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>కోర్సు విజయవంతంగా దిగుమతి చేయబడింది ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>వినియోగదారుల సంఖ్య</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>మొత్తం వినియోగదారులు</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>ప్లాట్‌ఫారమ్‌లోని మొత్తం వినియోగదారులు</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>కోర్సుకు తిరిగి వెళ్లు</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>క్యాటగిరీని ఎంచుకోండి</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>కోర్సును దిగుమతి చేసుకోవడానికి క్యాటగిరీని ఎంచుకోండి:</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>గంటలు</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>గంట</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>నిమిషాలు</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>నిమిషం</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>తక్కువ చదవండి</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>ఇంకా చదవండి</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>అభ్యాసకుడికి చూపిన విధంగా కోర్సు వివరాలను చూడండి</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>అభ్యాసకులకు సమాధానాలు చూపించు</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>సమాధానం వివరణ జోడించండి</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>వివరణ జోడించండి</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>ఇది బహుళ సరైన సమాధానాలతో కూడిన ప్రశ్న</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>అభ్యసన మార్గాల కోసం వెతకండి</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>సమూహాల కోసం వెతకండి</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>క్యాటగిరీ పేరును టైప్ చేయండి</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>సరే</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>ఏక/బహుళ సమాధానాల మధ్య ఐచ్ఛికాన్ని మార్చడం వల్ల ప్రస్తుత సమాధాన ఎంపిక క్లియర్ చేయబడుతుంది. మీరు ఖచ్చితంగా కొనసాగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>మరొక భాషలో జోడించండి</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>బహుళ భాషల్లో ${0}ఫీల్డ్‌ని జోడించడానికి ఫీల్డ్‌లను సవరించండి</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>సాధారణ సూత్రీకరణను సృష్టించండి</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>తేదీ</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>డిఫాల్ట్ భాష</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>ఫీల్డ్‌లను సవరించు</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>దయచేసి దోష సందేశాన్ని నమోదు చేయండి</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>వినియోగదారులు ధృవీకరణ ప్రమాణాల నుండి వైదొలగితే ఈ సందేశం వారికి చూపబడుతుంది.</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>దయచేసి అన్ని ఫీల్డ్‌లను పూరించండి</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>శీర్షిక</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>భాష</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>ప్రస్తుతం ఒక భాషకు మాత్రమే స్థానికీకరించబడింది.</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>సంఖ్యలు</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>సంఖ్యలు (0-9) మాత్రమే</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>రెగ్యులర్ సూత్రీకరణ</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>దయచేసి ఇన్‌పుట్ నమూనాను వివరించే సాధారణ సూత్రీకరణను నమోదు చేయండి</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>ప్రమాణీకరణ ప్రమాణాలను సెట్ చేయండి</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>కోసం ధ్రువీకరణలను సెట్ చేయండి</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>ఇక్కడ సెట్ చేయబడిన ధ్రువీకరణ ప్రమాణాలు మరియు దోష సందేశం, ప్రొఫైల్ ఫీల్డ్‌ల కోసం విలువలను నవీకరిస్తున్నప్పుడు వినియోగదారులకు చూపబడుతుంది.</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>ఇది ప్రొఫైల్ ప్యానెల్‌లోని టెక్స్ట్ ఫీల్డ్ ఇన్‌పుట్ బాక్స్‌లో వినియోగదారులకు చూపబడుతుంది</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>దోష సందేశం</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>మరిన్ని భాషల్లో జోడించండి</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>లేదు</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>అనువాదం</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>ధ్రువీకరణ నియమంలో మార్పులు ప్రొఫైల్ ఫీల్డ్ కోసం ఇప్పటికే ఉన్న అన్ని అభ్యాసకుల విలువలను తొలగిస్తాయి.</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>మార్పులను ధ్రువీకరణకు సేవ్ చేయండి</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>దయచేసి కనీసం ఒక ఐచ్ఛికాన్ని సరైన సమాధానంగా గుర్తించండి.</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>ఒకవేళ</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>చెల్లుబాటు అయ్యే ప్రొఫైల్ ఫీల్డ్ విలువ కొరకు శోధించండి</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>TenantId చెల్లుబాటు అవదు</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>TenantIdని ధృవీకరించండి</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>TenantId చెల్లుబాటు అవుతుంది</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>వివరాల కొరకు దయచేసి ${0}ను సందర్శించండి</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>చెల్లని వినియోగదారు పేరు/పాస్వర్డ్. వినియోగదారు పేరులో కనీసం 2 అక్షరాలు ఉండాలి. పాస్వర్డ్‌లో కనీసం 6 అక్షరాలు, ఒక పెద్ద అక్షరం, చిన్న అక్షరం, అక్షర సంఖ్య మరియు ప్రత్యేక అక్షరం ఉండాలి.</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>సంస్థను "కామన్"గా ఎంచుకోవడం వలన అన్ని సంస్థలలో విషయం అందుబాటులో ఉంటుంది</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>పాస్వర్డ్‌ను నవీకరించండి</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>మీరు మునుపటి/ప్రస్తుత పాస్వర్డ్‌ని చదవలేరు. నవీకరించడానికి కొత్త అని టైప్ చేయండి.</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>మానవీయంగా సృష్టించండి</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>పాస్వర్డ్‌‌ను నమోదు చేయండి</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>అభ్యాసకుడి పాస్వర్డ్</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>పాస్వర్డ్‌ను సెట్ చేయండి</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>సిస్టమ్ జనరేట్ చేయబడింది</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>సిస్టమ్ జనరేట్ చేసిన పాస్వర్డ్</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>వినియోగదారు పేరు</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>దయచేసి కనీసం మూడు అక్షరాలను ఎంటర్ చేయండి</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>దయచేసి వినియోగదారు పేరును నమోదు చేయండి.</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>పాస్‌వర్డ్‌లో తప్పక కనీసం నాలుగు అక్షరాలు ఉండాలి</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>సమాధాన ఐచ్ఛికాలను కలపండి</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>శీర్షిక</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>ప్రశ్న రకం:</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>ప్రశ్న రకాన్ని ఎంచుకోండి</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- ఒకే ఒక సరైన సమాధానాలు</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ- బహుళ సరైన సమాధానాలు</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>ఖాళీలను పూరించండి</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>True మరియు false</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>బ్లాంక్ ఫీల్డ్ నెం. ${0}</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>ఒప్పు</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>తప్పు</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>ఖచ్చితమైన మ్యాచ్</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>కలిగి ఉన్నవి</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>ప్రశ్నకు సరైన సమాధానం(లు) లోపించాయి. దయచేసి అందించండి మరియు తిరిగి ప్రయత్నించండి.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>దయచేసి కనీసం ఒక ఖాళీని అందించండి మరియు తిరిగి ప్రయత్నించండి.</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>ఖాళీని తొలగించడం కొరకు బిన్ సూక్ష్మచిత్రం ఉపయోగించండి.</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>సాధారణ విషయం</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>విషయాన్ని జోడించు</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>జోడించిన ఫైల్‌లు</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>ఫైల్ కోసం లింక్‌ను కాపీ చేసి అతికించండి.</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>ఫైలును భర్తీ చేయి</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>ఇది ఒక SCORM.zip ఫైలు</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>కంప్యూటర్ నుంచి అప్‌లోడ్ చేయి</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>SCORM ఫైల్‌లను అప్‌లోడ్ చేయడానికి .zip ఫార్మాట్ అవసరం అవుతుంది.</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>మద్దతు ఉన్న ఆకృతుల నుండి ఒక ఫైలును అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>నిర్వాహకుడు అందించిన ఏదైనా విలువ(ల)తో సరిపోలితే అభ్యాసకుడి నుండి సమాధానం సరైనదిగా గుర్తించబడుతుంది. జవాబు వచనంలో బహుళ విలువలు "పిల్లి; పిల్లి; పిల్లులు" మొదలైనవిగా అందించబడతాయి.</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>కొత్త ఖాళీని జోడించడానికి, 'ఖాళీ ఫీల్డ్ జోడించు' బటన్ ద్వారా జోడించండి</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>దయచేసి మరిన్ని ఎంపికలను జోడించడానికి బల్క్ అప్‌లోడ్‌ని ఉపయోగించండి</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>దయచేసి ఇప్పటికే ఉన్న CSVని డౌన్‌లోడ్ చేసి, ఎంపిక‌లను అప్‌డేట్ చేసిన తర్వాత అప్‌లోడ్ చేయండి. ఏదైనా ఇతర CSVని అప్‌లోడ్ చేయడం వలన ప్రొఫైల్ ఫీల్డ్ కోసం ఇప్పటికే ఉన్న ఎంపికలను కోల్పోతారు</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>కోర్సు పేరు టైప్ చేయండి</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>ఎలాంటి వర్గాలు లభ్యం కావడం లేదు</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>ఎలాంటి కోర్సులు లభ్యం కావడం లేదు</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>శోధన ఇన్‌పుట్ తప్పనిసరిగా కనీసం 3 అక్షరాల పొడవు ఉండాలి</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>${0} వినియోగదారును సరిపోలే శోధన పదం కనుగొనబడింది</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>నిర్వాహకుడు అందించిన ఏదైనా విలువ(ల)తో సరిపోలితే అభ్యాసకుడి నుండి సమాధానం సరైనదిగా గుర్తించబడుతుంది. జవాబు వచనంలో బహుళ విలువలు 'పిల్లి;పిల్లి;పిల్లులు' మొదలైనవిగా అందించబడతాయి.</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>ఇది 1 విలువను మాత్రమే అంగీకరిస్తుంది మరియు సమాధానం మూల్యాంకనం కేస్-సెన్సిటివ్.</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>సరిపోలిక ప్రమాణాన్ని ఎంచుకోండి</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>సంస్థకు జోడించండి</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>సంస్థను మార్చడం వలన ఫీల్డ్‌లు మారవచ్చు మరియు డేటా నష్టానికి దారి తీయవచ్చు</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>వినియోగదారు ఇప్పటికే వేరే సంస్థలో ఉన్నారు. మీరు సంస్థను అప్‌డేట్ చేయాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>వినియోగదారు సంస్థలో భాగం కాదు</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>వినియోగదారును నమోదు చేయండి</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>వినియోగదారుని నమోదు చేయండి</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>సంస్థ మార్పు</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>సంస్థ విజయవంతంగా అప్‌డేట్ చేయబడింది</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>కొనసాగించండి</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>వినియోగదారు ఇప్పటికే అదే సంస్థలో ఉన్నారు. మీరు కొనసాగదలిచారా?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>సంస్థ అంతా</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>బల్క్ నమోదు</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>డిపెండెన్సీని జోడించు</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>ఇది మరొక ఫీల్డ్‌తో అనుబంధించబడినందున ఈ ఆపరేషన్ చేయడం సాధ్యపడదు</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>ఈ ఫీల్డ్ ${0} ఫీల్డ్‌తో అనుబంధించబడింది</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>డిపెండెన్సీని ఎంచుకోండి</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>ఇప్పటికే ఉన్న ఫీల్డ్‌లకు అనుబంధాలను మార్చడం వలన డేటా నష్టపోతుంది. మీరు కొనసాగించాలనుకుంటున్నారా?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>మరొక భాషలో జోడించండి</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>ప్రస్తుతం ఒక భాషకు స్థానికీకరించబడింది:</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>ఈ భాషను తొలగించండి</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>భాషలను సవరించండి</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>కొత్త భాషను ఎంచుకోండి</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>మరిన్ని భాషల్లో జోడించండి/సవరించండి</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>ఒకటి కంటే ఎక్కువ భాషల్లో ఫీల్డ్ ముఖ్యశీర్షిక జోడించడం/టైప్ చేయడం కోసం ఫైల్‌లు సవరించండి</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>ఫీల్డ్‌లను సవరించండి</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>ప్రపంచ సెట్టింగ్‌లు</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>దయచేసి బల్క్ అప్‌లోడ్‌ని ఉపయోగించి ఆప్షన్‌లు(.csv) ఫైల్‌ను అప్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>ఈ ఫీల్డ్ మరొక ఫీల్డ్‌తో అనుబంధించబడింది</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>మరొక సంస్థలో భాగంగా ఉన్న ప్రస్తుత వినియోగదారుని జోడించడం వలన వినియోగదారు కోసం సంస్థ మార్పనకు దారితీస్తుంది. మీరు కొనసాగాలని అనుకుంటున్నారా?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>సంస్థ సెట్టింగ్‌లు</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>మీరు మిమ్మల్ని నిర్వాహకునిగా తొలగించలేరు</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>కోర్సు సెట్టింగ్‌లు. అభ్యాసకులు ఈ పాఠాన్ని ఆఫ్‌లైన్‌లో ప్రాప్తి చేయవచ్చు</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>నియమాలను సవరించండి</value>
+  </data>
+</root>

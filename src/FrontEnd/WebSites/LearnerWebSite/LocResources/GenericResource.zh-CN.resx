@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Button" xml:space="preserve">
+    <value>按钮</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+    <comment>button text</comment>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CreateProfile" xml:space="preserve">
+    <value>CreateProfile</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DONE" xml:space="preserve">
+    <value>完成</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="EgSkills" xml:space="preserve">
+    <value>Example: typing, accounting etc.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>电子邮件</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="FailedtoRegister" xml:space="preserve">
+    <value>无法注册。请确保你已登录，且登录未超时。如果此错误仍然存在，请与网站管理员联系。</value>
+    <comment>Error message in course register page</comment>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>名字</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>性别</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>主页</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="HomeState" xml:space="preserve">
+    <value>Home State</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="HomeTown" xml:space="preserve">
+    <value>Home Town</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Institution" xml:space="preserve">
+    <value>Institution</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="IntermediateOrPlus2" xml:space="preserve">
+    <value>Intermediate/&lt;br /&gt;Plus 2</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Inyears" xml:space="preserve">
+    <value>In years</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>姓氏</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="NEXT" xml:space="preserve">
+    <value>NEXT</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Pastpositiondetails" xml:space="preserve">
+    <value>Past position details</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Phone" xml:space="preserve">
+    <value>电话</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="please_enter_all_required_fields" xml:space="preserve">
+    <value>Please fill all required fields marked with star. Enter 'Decline' or 'Not applicable' if needed.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Please_provde_valid_image" xml:space="preserve">
+    <value>无法更新个人资料! 请为你的个人资料图片提供有效的图像(bmp、jpe、jpg、jpeg、png)。</value>
+    <comment>Error message on uplading the image</comment>
+  </data>
+  <data name="Please_SignIn_to_Create_Profile" xml:space="preserve">
+    <value>你还没有登录，或会话已超时。请登录，然后重试。</value>
+    <comment>Error message</comment>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>发布</value>
+    <comment>Message in Forums</comment>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>帖子</value>
+    <comment>Title text in course page</comment>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>个人资料</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Profile_could_not_be_updated" xml:space="preserve">
+    <value>无法更新个人资料! 请为所有字段提供有效输入。</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Profile_updated_successfully" xml:space="preserve">
+    <value>已成功更新个人资料!</value>
+    <comment>Success message in profile page</comment>
+  </data>
+  <data name="Qualification" xml:space="preserve">
+    <value>Qualification</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>问题</value>
+    <comment>Header text in quiz</comment>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>最近</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>注册</value>
+    <comment>Button text </comment>
+  </data>
+  <data name="Registertoviewlessoncontent" xml:space="preserve">
+    <value>请注册以查看课内容。</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>回复</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>保存更改</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="SignInandRegister" xml:space="preserve">
+    <value>请登录并注册以查看课内容。</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Skills" xml:space="preserve">
+    <value>Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>提交</value>
+    <comment>Submit button text</comment>
+  </data>
+  <data name="TechnicalSkills" xml:space="preserve">
+    <value>Technical Skills</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Tell_us_about_yourself" xml:space="preserve">
+    <value>告诉我们你的基本情况</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Tell_us_about_your_experience" xml:space="preserve">
+    <value>Tell us about your experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>标题</value>
+    <comment>Title Text</comment>
+  </data>
+  <data name="Totalworkexperience" xml:space="preserve">
+    <value>Total work experience</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="votes" xml:space="preserve">
+    <value>投票</value>
+    <comment>Link text for Votes</comment>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="DomainSelection_AlmostDone" xml:space="preserve">
+    <value>你想学习什么课程?</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="InvalidAuthorizationHeader" xml:space="preserve">
+    <value>授权标头的格式无效</value>
+    <comment>Error message on quiz</comment>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>链接</value>
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value>用户不存在</value>
+    <comment>Error Message</comment>
+  </data>
+  <data name="Copyright_Message" xml:space="preserve">
+    <value>Powered by Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CourseError" xml:space="preserve">
+    <value>获取课程详细信息时出错。</value>
+  </data>
+  <data name="Whatwillbecovered" xml:space="preserve">
+    <value>涵盖哪些内容?</value>
+    <comment>Title for a course</comment>
+  </data>
+  <data name="Task_College_name" xml:space="preserve">
+    <value>大学的名字</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Engineering_Non_Engineering" xml:space="preserve">
+    <value>工程/非工程</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Task_Primary_email_address" xml:space="preserve">
+    <value>主电子邮件地址</value>
+    <comment>Label text for input field in profile page</comment>
+  </data>
+  <data name="Pleasefillallrequired" xml:space="preserve">
+    <value>请填写标有星号的所有必填字段。视情况输入“拒绝”或“不适用”。</value>
+    <comment>Message in profile page</comment>
+  </data>
+  <data name="InvalidRequest" xml:space="preserve">
+    <value>请求无效</value>
+    <comment>Error message for invalid requests</comment>
+  </data>
+  <data name="SubmitAnswersError" xml:space="preserve">
+    <value>无法提交评估答案</value>
+    <comment>Error message on submiting the quiz</comment>
+  </data>
+  <data name="SubmitAnswersSuccess" xml:space="preserve">
+    <value>已成功提交评估答案</value>
+    <comment>Message on quiz</comment>
+  </data>
+  <data name="AzureAD" xml:space="preserve">
+    <value>AzureAD</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="AddaComment" xml:space="preserve">
+    <value>添加评论</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="SendComment" xml:space="preserve">
+    <value>发送评论</value>
+    <comment>Header text in forums</comment>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>课</value>
+    <comment>Message on search for lessons</comment>
+  </data>
+  <data name="LessonsFound" xml:space="preserve">
+    <value>发现的课</value>
+    <comment>Message in search page</comment>
+  </data>
+  <data name="NoSearchResults" xml:space="preserve">
+    <value>你的搜索“{0}”未匹配任何课程或课。</value>
+  </data>
+  <data name="MediaProcessingInitiated" xml:space="preserve">
+    <value>已启动</value>
+    <comment>Message on Lesson status</comment>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>没有内容</value>
+    <comment>Error Message on course</comment>
+  </data>
+  <data name="NoVideoContent" xml:space="preserve">
+    <value>无视频内容</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="CoursesFound" xml:space="preserve">
+    <value>找到的课程</value>
+  </data>
+  <data name="Search_for_Module_Lesson" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="MyCourses" xml:space="preserve">
+    <value>我的课程</value>
+  </data>
+  <data name="TaskRegistrationID" xml:space="preserve">
+    <value>任务注册 ID</value>
+    <comment>Label text for cusomt field in profile page</comment>
+  </data>
+  <data name="Task_YearofPassing" xml:space="preserve">
+    <value>通过年份</value>
+    <comment>Label text for input in profile page</comment>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>显示更多</value>
+    <comment>Link name which shows more modules on click</comment>
+  </data>
+  <data name="DomainSelection_SelectCategory" xml:space="preserve">
+    <value>请至少选择一个类别，然后继续。</value>
+    <comment>Message in domain page</comment>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>选择</value>
+    <comment>Label text</comment>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>课程库</value>
+    <comment>Link text in course page</comment>
+  </data>
+  <data name="ModuleComplete" xml:space="preserve">
+    <value> 完成</value>
+  </data>
+  <data name="StartCourse" xml:space="preserve">
+    <value>开始学习课程</value>
+  </data>
+  <data name="Generic_Copyright" xml:space="preserve">
+    <value>© 2017 Microsoft</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_Demo_Purpose" xml:space="preserve">
+    <value>本网站仅用于演示目的</value>
+    <comment>Message in home page</comment>
+  </data>
+  <data name="Generic_Get_Started" xml:space="preserve">
+    <value>开始使用</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Profile" xml:space="preserve">
+    <value>我的个人资料</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_SignIn" xml:space="preserve">
+    <value>登录</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sign_Out" xml:space="preserve">
+    <value>注销</value>
+    <comment>Link text in signin page</comment>
+  </data>
+  <data name="Generic_Sub_Text" xml:space="preserve">
+    <value>子文本</value>
+    <comment>Header in home page</comment>
+  </data>
+  <data name="Generic_Sub_Text_Content" xml:space="preserve">
+    <value>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod&lt;br /&gt;
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim&lt;br /&gt;
+                    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea&lt;br /&gt;
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit&lt;br /&gt;
+                    esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat&lt;br /&gt;
+                    non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>&lt;h4&gt;你没有任何课程&lt;/h4&gt; &lt;span&gt;若要添加课程，请转到&lt;/span&gt; &lt;a href="/Home/Library"&gt;课程库&lt;/a&gt;</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>用户</value>
+    <comment>Link text to display all users details</comment>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>非分级评估</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Greeting_User" xml:space="preserve">
+    <value>你好!</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>摘要</value>
+    <comment>Summary of a course</comment>
+  </data>
+  <data name="WelcomeNote" xml:space="preserve">
+    <value>Welcome!</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Home_Profile_YourProf" xml:space="preserve">
+    <value>你的个人资料</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="Home_Profile_Register" xml:space="preserve">
+    <value>注册个人资料</value>
+    <comment>Header text in profile page</comment>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>个人资料图像大小不得超过 {{0}}MB。</value>
+  </data>
+  <data name="ProfileImageSizeMessageAdmin" xml:space="preserve">
+    <value>个人资料图像大小不得超过 ${0}MB。</value>
+    <comment>Error message in profile page</comment>
+  </data>
+  <data name="Home_Profile_ProfPic" xml:space="preserve">
+    <value>个人资料图片</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>电子邮件地址</value>
+    <comment>Label text in profile page</comment>
+  </data>
+  <data name="Home_CPlayer_LoadForum" xml:space="preserve">
+    <value>正在加载论坛</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>课程信息</value>
+  </data>
+  <data name="Test" xml:space="preserve">
+    <value>测试</value>
+    <comment>Title course page</comment>
+  </data>
+  <data name="Assessment_Buttons_NextQuestion_Text" xml:space="preserve">
+    <value>下一个</value>
+    <comment>Button text</comment>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>上一个</value>
+    <comment>Button text in quiz</comment>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>未回答!</value>
+    <comment>Message on Quiz</comment>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>不正确</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>你的帖子已提交。请注意，如果帖子不符合发布条件或与内容无关，管理员可将其删除。</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>在此处添加回复...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>请输入评论，然后点击“提交”。</value>
+    <comment>Error message on forums</comment>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>无效项!</value>
+    <comment>Error message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>单击以提交回复</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>单击以提交评论</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Assessment_KCSubmitAlert" xml:space="preserve">
+    <value>你似乎还没有回答所有的问题。是否确定要提交评估?</value>
+    <comment>Error message in course page</comment>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>/</value>
+    <comment>Message in quiz page</comment>
+  </data>
+  <data name="Assessment_ConceptsNotClear" xml:space="preserve">
+    <value>你的概念似乎不清楚</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YouCanDobetter" xml:space="preserve">
+    <value>你可以做得更好</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_Welldone" xml:space="preserve">
+    <value>表现不错!</value>
+    <comment>Message on quiz completion</comment>
+  </data>
+  <data name="Assessment_YourAnswer" xml:space="preserve">
+    <value>你的答案</value>
+    <comment>Text shown to specify user's choice in quiz summary</comment>
+  </data>
+  <data name="Correct" xml:space="preserve">
+    <value>正确</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Assessment_Skipped" xml:space="preserve">
+    <value>已跳过</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Common_PleaseWait" xml:space="preserve">
+    <value>请稍候</value>
+    <comment>Message in course page</comment>
+  </data>
+  <data name="Home_CPlayer_PlsSignIn" xml:space="preserve">
+    <value>请登录以查看课程的非分级评估!</value>
+  </data>
+  <data name="Home_CPlayer_LoadQuiz" xml:space="preserve">
+    <value>正在加载评估</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq" xml:space="preserve">
+    <value>需要注册才能查看此非分级评估。</value>
+    <comment>Message in quiz</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq1" xml:space="preserve">
+    <value>若要注册，请转到</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq2" xml:space="preserve">
+    <value>主页</value>
+    <comment>Message in course player</comment>
+  </data>
+  <data name="Home_CPlayer_RegIsReq3" xml:space="preserve">
+    <value>查找课程并注册。</value>
+  </data>
+  <data name="Forum_Thread_SignToComment" xml:space="preserve">
+    <value>登录以对帖子发表评论...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_SignToReply" xml:space="preserve">
+    <value>登录以回复帖子...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Noposts" xml:space="preserve">
+    <value>此会话尚无讨论帖! 在下面输入评论开始讨论</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Reply" xml:space="preserve">
+    <value>回复此会话</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Flagging" xml:space="preserve">
+    <value>标记以下内容</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonFlag" xml:space="preserve">
+    <value>请在下面输入你标记此内容的原因 - 此操作将向管理员发送一封电子邮件，我们将对此问题进行调查</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_FlagPlaceHolder" xml:space="preserve">
+    <value>在此处键入标记内容的原因...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_Removing" xml:space="preserve">
+    <value>正在删除以下帖子</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ReasonRemove" xml:space="preserve">
+    <value>输入你删除此帖子的原因</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_RemovePlaceHolder" xml:space="preserve">
+    <value>键入你删除此帖子的原因</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Thread_ActionIr" xml:space="preserve">
+    <value>此操作是不可逆的。如果要删除的帖子有回复，那么回复也会被一并删除!</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Coursewide" xml:space="preserve">
+    <value>课程范围论坛</value>
+  </data>
+  <data name="Forum_Index_NewThr" xml:space="preserve">
+    <value>开始新会话</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Nothreads" xml:space="preserve">
+    <value>此主题尚无会话! 单击上方可以添加会话</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Sortrep" xml:space="preserve">
+    <value>回复排序依据</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_Reply" xml:space="preserve">
+    <value>回复会话</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_AddThr" xml:space="preserve">
+    <value>此主题尚无会话! 单击左侧可以添加会话</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQsTitle" xml:space="preserve">
+    <value>在此处键入问题标题...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Forum_Index_TypeQs" xml:space="preserve">
+    <value>在此处键入你的问题...</value>
+    <comment>Message in forums</comment>
+  </data>
+  <data name="Home_CourseDetails_Contact" xml:space="preserve">
+    <value>联系人</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_Schedule" xml:space="preserve">
+    <value>计划</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="Home_CourseDetails_AddInfo" xml:space="preserve">
+    <value>其他信息</value>
+    <comment>Header text in course page</comment>
+  </data>
+  <data name="likes" xml:space="preserve">
+    <value>赞</value>
+  </data>
+  <data name="Replies" xml:space="preserve">
+    <value>回复</value>
+    <comment>Message in forums page</comment>
+  </data>
+  <data name="CertificateDescription" xml:space="preserve">
+    <value>has been awarded to </value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDetails" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateOfCompletion" xml:space="preserve">
+    <value>Certificate of Completion</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateEligibilityFailed" xml:space="preserve">
+    <value>没有资格获得证书</value>
+    <comment>User is not eligible for course certificate because he does not meet certificate eligibility criteria</comment>
+  </data>
+  <data name="IncompleteCertificateTitle" xml:space="preserve">
+    <value>未完成课程!</value>
+    <comment>title header</comment>
+  </data>
+  <data name="IncompleteCertificateDesc" xml:space="preserve">
+    <value>请完成课程以解锁证书</value>
+    <comment>header text</comment>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>不支持此文件扩展名! 当前支持上传以下文件扩展名的缩略图 - jpeg、jpg、jpe、png、ico 和 bmp。</value>
+  </data>
+  <data name="SelectOption" xml:space="preserve">
+    <value>--选择--</value>
+  </data>
+  <data name="AzureADUniqueID" xml:space="preserve">
+    <value>电子邮件地址</value>
+    <comment>Unique ID name for Azure AD</comment>
+  </data>
+  <data name="PhoneUniqueID" xml:space="preserve">
+    <value>电话号码</value>
+    <comment>Unique ID name for Phone</comment>
+  </data>
+  <data name="SocialUniqueID" xml:space="preserve">
+    <value>联系人</value>
+    <comment>Unique ID name for Social</comment>
+  </data>
+  <data name="DiscoverMore" xml:space="preserve">
+    <value>发现&lt;br/&gt;更多课程</value>
+  </data>
+  <data name="FindCourses" xml:space="preserve">
+    <value>查找课程</value>
+  </data>
+  <data name="LetBuildSkillsToday" xml:space="preserve">
+    <value>现在就来学习一些技能吧!</value>
+  </data>
+  <data name="LookingMore" xml:space="preserve">
+    <value>要查找更多课程?</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>所有课程</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>隐私</value>
+  </data>
+  <data name="PrivacyTermsSaveChangesProfile" xml:space="preserve">
+    <value>单击“保存更改”即表示你同意以下内容</value>
+    <comment>Statement related to privacy on user profile</comment>
+  </data>
+  <data name="TermsAndConditionsProfile" xml:space="preserve">
+    <value>条款和条件</value>
+    <comment>Terms and Condiutions hyperlink on user profile</comment>
+  </data>
+  <data name="Gotit" xml:space="preserve">
+    <value>好的，知道了</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="OneSecondAgo" xml:space="preserve">
+    <value>1 秒前</value>
+  </data>
+  <data name="SecondsAgo" xml:space="preserve">
+    <value> 秒前</value>
+  </data>
+  <data name="MinuteAgo" xml:space="preserve">
+    <value>1 分钟前</value>
+  </data>
+  <data name="MinutesAgo" xml:space="preserve">
+    <value> 分钟前</value>
+  </data>
+  <data name="HoursAgo" xml:space="preserve">
+    <value> 小时前</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>昨天</value>
+  </data>
+  <data name="DaysAgo" xml:space="preserve">
+    <value> 天前</value>
+  </data>
+  <data name="OneMonthAgo" xml:space="preserve">
+    <value>1 个月前</value>
+  </data>
+  <data name="MonthsAgo" xml:space="preserve">
+    <value> 个月前</value>
+  </data>
+  <data name="OneYearAgo" xml:space="preserve">
+    <value>1 年前</value>
+  </data>
+  <data name="YearsAgo" xml:space="preserve">
+    <value> 年前</value>
+  </data>
+  <data name="NoticeBoard" xml:space="preserve">
+    <value>公告板</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>新课程</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>一个或多个标头不正确/缺失。</value>
+  </data>
+  <data name="IDPValueMissingCSV" xml:space="preserve">
+    <value>CSV 中缺少标识提供程序的值</value>
+  </data>
+  <data name="InvalidCustomProfileValue" xml:space="preserve">
+    <value>一个或多个自定义配置文件字段的值对一个或多个用户无效。</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value> 缺少一个或多个用户。导入失败。</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="CourseFound" xml:space="preserve">
+    <value>找到的课程</value>
+  </data>
+  <data name="CoursesComplete" xml:space="preserve">
+    <value>课程结业</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>课程</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>课程</value>
+  </data>
+  <data name="CertificateDetailsWithScore" xml:space="preserve">
+    <value>for successful completion of the course {0} offered by {1} with a score of {2}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>已将你添加到新课程</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>管理员已将你添加到课程</value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="CourseSearchError" xml:space="preserve">
+    <value>请搜索有效的课程名称</value>
+  </data>
+  <data name="Certificate" xml:space="preserve">
+    <value>证书</value>
+    <comment>Certificate Title shown in navigation bar</comment>
+  </data>
+  <data name="ExamLockDesc" xml:space="preserve">
+    <value>完成之前的所有课程和非分级评估以解锁分级评估。通过分级评估后，将颁发证书。</value>
+  </data>
+  <data name="ExamLocked" xml:space="preserve">
+    <value>分级评估已锁定</value>
+  </data>
+  <data name="AuditedDuringExam" xml:space="preserve">
+    <value>单击“开始”即表示你同意在分级评估期间不借助任何外部帮助。我们在分级评估期间可能会对你进行审核。</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>获得课程结业证书</value>
+  </data>
+  <data name="marksAbove" xml:space="preserve">
+    <value>% 及更高。</value>
+  </data>
+  <data name="OverallLearningCourse" xml:space="preserve">
+    <value>此分级评估将测试你在课程中的总体学习情况。</value>
+  </data>
+  <data name="StartExam" xml:space="preserve">
+    <value>开始分级评估</value>
+  </data>
+  <data name="ViewCertificate" xml:space="preserve">
+    <value>查看证书</value>
+  </data>
+  <data name="YouWillReceive" xml:space="preserve">
+    <value>你将收到</value>
+  </data>
+  <data name="ExamAttemptsAllowedError" xml:space="preserve">
+    <value>仅允许</value>
+  </data>
+  <data name="ExamErrorPopup" xml:space="preserve">
+    <value>此分级作业的尝试。</value>
+  </data>
+  <data name="QuizNotFound" xml:space="preserve">
+    <value>非分级评估不存在</value>
+  </data>
+  <data name="CertificateOfferedText" xml:space="preserve">
+    <value>offered by {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateWithScore" xml:space="preserve">
+    <value>on {0} with a score of {1}%</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="CertificateDate" xml:space="preserve">
+    <value>on {0}</value>
+    <comment>{Locked}</comment>
+  </data>
+  <data name="Generic_View_Admin" xml:space="preserve">
+    <value>以管理员身份查看</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>以学员身份查看</value>
+  </data>
+  <data name="Empty_notification" xml:space="preserve">
+    <value>没有任何通知</value>
+  </data>
+  <data name="BackCourse" xml:space="preserve">
+    <value>返回到“我的课程”</value>
+  </data>
+  <data name="CompletedCourses" xml:space="preserve">
+    <value>已完成的课程</value>
+  </data>
+  <data name="NoNotification" xml:space="preserve">
+    <value>没有通知</value>
+    <comment>No notifications</comment>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>(可选)</value>
+    <comment>Optional placeholder</comment>
+  </data>
+  <data name="PDFLoadFailed" xml:space="preserve">
+    <value>无法加载课</value>
+    <comment>Lesson load failed message</comment>
+  </data>
+  <data name="QuizComputing" xml:space="preserve">
+    <value>正在计算分数...</value>
+    <comment>Quiz score calculation string</comment>
+  </data>
+  <data name="QuizReady" xml:space="preserve">
+    <value>准备好进行分级评估了吗?</value>
+    <comment>Ready for quiz heading</comment>
+  </data>
+  <data name="QuizReadySubheading" xml:space="preserve">
+    <value>测试你的总体学习情况，并在成功结业时获得证书。</value>
+    <comment>Ready for quiz subheading</comment>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="ScoreText" xml:space="preserve">
+    <value>你的得分</value>
+    <comment>Score text</comment>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>搜索课程或课</value>
+    <comment>Search placeholder</comment>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>搜索结果</value>
+    <comment>Search results</comment>
+  </data>
+  <data name="StartTest" xml:space="preserve">
+    <value>开始测试</value>
+    <comment>Start test heading</comment>
+  </data>
+  <data name="PracticeQuizReady" xml:space="preserve">
+    <value>准备好进行非分级评估了吗?</value>
+    <comment>Ready for test</comment>
+  </data>
+  <data name="TestReadySubheading" xml:space="preserve">
+    <value>刷新你刚刚学到的知识。</value>
+    <comment>Test ready sub heading</comment>
+  </data>
+  <data name="WelcomeText" xml:space="preserve">
+    <value>欢迎使用</value>
+    <comment>Welcome string</comment>
+  </data>
+  <data name="Exam" xml:space="preserve">
+    <value>分级评估</value>
+    <comment>Exam</comment>
+  </data>
+  <data name="Practice" xml:space="preserve">
+    <value>练习</value>
+    <comment>Practice test</comment>
+  </data>
+  <data name="Profile_Update_Failed" xml:space="preserve">
+    <value>个人资料更新失败!</value>
+    <comment>Profile update failed</comment>
+  </data>
+  <data name="Update_Failed" xml:space="preserve">
+    <value>更新失败</value>
+    <comment>Update failed</comment>
+  </data>
+  <data name="Update_Success" xml:space="preserve">
+    <value>已成功更新</value>
+    <comment>Update success</comment>
+  </data>
+  <data name="LeaveAComment" xml:space="preserve">
+    <value>发表评论</value>
+    <comment>Empty state header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="LeaveACommentSub" xml:space="preserve">
+    <value>成为第一个留下评论的用户。</value>
+    <comment>Empty state sub header to be shown when there is no comment on a particular lesson.</comment>
+  </data>
+  <data name="NoCoursesHeader" xml:space="preserve">
+    <value>未找到课程</value>
+    <comment>Empty state header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoCoursesSubHeader" xml:space="preserve">
+    <value>从以下位置注册课程</value>
+    <comment>Empty state sub header string to be shown when the user has not registered for any courses in the ReactLearner App.</comment>
+  </data>
+  <data name="NoSearchResultsStr" xml:space="preserve">
+    <value>无搜索结果</value>
+    <comment>Empty state header string to be shown when the user asks for a certain search string in the ReactLeaner App.</comment>
+  </data>
+  <data name="NoSearchResultsSub" xml:space="preserve">
+    <value>找不到你要找的内容。尝试键入其他关键字?</value>
+    <comment>Empty state sub header to be shown when the user asks for a certain search string in the ReactLearner App.</comment>
+  </data>
+  <data name="LibrarySubHeader" xml:space="preserve">
+    <value>课程库为空。有关详细信息，请与管理员联系。</value>
+    <comment>empty state sub header string when course library is empty.</comment>
+  </data>
+  <data name="Home_Profile_Complete" xml:space="preserve">
+    <value>完成个人资料</value>
+    <comment>Header text in profile page indicating completion of profile</comment>
+  </data>
+  <data name="Empty_announcement" xml:space="preserve">
+    <value>没有任何公告</value>
+    <comment>Empty announcement string</comment>
+  </data>
+  <data name="NoAnnouncements" xml:space="preserve">
+    <value>没有公告</value>
+    <comment>No announcement info string</comment>
+  </data>
+  <data name="PrivacyTermsDoneProfile" xml:space="preserve">
+    <value>单击“完成”即表示你同意以下内容</value>
+  </data>
+  <data name="GetStarted" xml:space="preserve">
+    <value>开始使用</value>
+  </data>
+  <data name="QuestionCount" xml:space="preserve">
+    <value>{{0}} 个问题</value>
+  </data>
+  <data name="ExamPassRule" xml:space="preserve">
+    <value>&lt;b&gt;此评估有助于以 {{0}}% 或更高分获得课程结业证书。&lt;/b&gt;</value>
+    <comment>Exam pass rule</comment>
+  </data>
+  <data name="ExamMaxAttemptReachedDesc" xml:space="preserve">
+    <value>你已达到分级评估允许的最大尝试次数。</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>评论</value>
+    <comment>Add a Comment caption name.</comment>
+  </data>
+  <data name="UnexpectedErrorHeading" xml:space="preserve">
+    <value>发生了错误</value>
+    <comment>Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="UnexpectedErrorSubHeading" xml:space="preserve">
+    <value>请刷新页面或稍后重试。</value>
+    <comment>Sub Heading for unexpected error when a file lesson does not load.</comment>
+  </data>
+  <data name="RequiredSingleField" xml:space="preserve">
+    <value>必填字段</value>
+    <comment>Required field error string</comment>
+  </data>
+  <data name="CourseNotAvailable" xml:space="preserve">
+    <value>找不到你要找的课程。请尝试在以下位置查找:</value>
+    <comment>When the wrong course id is given to handle the error response.</comment>
+  </data>
+  <data name="OperaMiniExtremeModeMessage" xml:space="preserve">
+    <value>若要开始，请将浏览器的“数据流量节省”设置设为“高”</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>搜索失败</value>
+    <comment>When the search has more than 200 charecters</comment>
+  </data>
+  <data name="PrivacyTermsGetStartedProfile" xml:space="preserve">
+    <value>单击“开始”即表示你同意以下内容</value>
+    <comment>Terms and condition with the Get Started string.</comment>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="RefreshPage" xml:space="preserve">
+    <value>返回并刷新页面</value>
+  </data>
+  <data name="OperaMiniIcon" xml:space="preserve">
+    <value>单击 Opera 微型图标</value>
+  </data>
+  <data name="Tabpanel" xml:space="preserve">
+    <value>tabPanel</value>
+  </data>
+  <data name="DataSavemode" xml:space="preserve">
+    <value>数据保存模式</value>
+  </data>
+  <data name="MainLandmark" xml:space="preserve">
+    <value>主要</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>课</value>
+    <comment>This is when more than 1 lesson is found in the search result.</comment>
+  </data>
+  <data name="Result" xml:space="preserve">
+    <value>结果</value>
+    <comment>This word will be used in the search page when only 1 is found in either course or lesson.</comment>
+  </data>
+  <data name="ExamUnlock" xml:space="preserve">
+    <value>完成之前的所有课程和非分级评估以解锁分级评估。</value>
+  </data>
+  <data name="AreYouSure" xml:space="preserve">
+    <value>确定吗?</value>
+    <comment>Need this when the user clicks submit without completing the quiz or quiz completely.</comment>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>读取/分析数据时出错。请检查数据是否为字符串/格式是否正确。</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>验证行数据时出错</value>
+  </data>
+  <data name="WhiteListError" xml:space="preserve">
+    <value>你无权访问此网站。请与管理员联系以获得访问权限。</value>
+  </data>
+  <data name="ExamLastScore" xml:space="preserve">
+    <value>你的最高分是: {{0}}%。</value>
+  </data>
+  <data name="ExamLastScoreFail" xml:space="preserve">
+    <value>你的最高分数是: {{0}}%。分级评估的通过标准为 {{1}}%。</value>
+  </data>
+  <data name="AddedToNewCourse" xml:space="preserve">
+    <value>已将你添加到新课程 {{0}}。</value>
+  </data>
+  <data name="AddedToCourseByAdmin" xml:space="preserve">
+    <value>管理员已将你添加到课程 {{0}}。</value>
+  </data>
+  <data name="ExamPassRuleNoCertificate" xml:space="preserve">
+    <value>&lt;b&gt;获得 {{0}}% 或更高分即可通过此分级评估。&lt;/b&gt;</value>
+    <comment>Exam Rule when there is No Certificate.</comment>
+  </data>
+  <data name="QuizReadySubheadingWithoutCert" xml:space="preserve">
+    <value>测试总体学习情况。</value>
+    <comment>Quiz ready subheading when there is no certificate</comment>
+  </data>
+  <data name="CountryCode" xml:space="preserve">
+    <value>国家/地区代码</value>
+  </data>
+  <data name="CompletePreviousLessons" xml:space="preserve">
+    <value>完成前面所有课后才能解锁本课</value>
+  </data>
+  <data name="LessonLocked" xml:space="preserve">
+    <value>本课已锁定</value>
+  </data>
+  <data name="QuizLocked" xml:space="preserve">
+    <value>此非分级评估已锁定</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>抱歉，似乎出现了问题。</value>
+    <comment>Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>请尝试刷新页面或稍后重试。</value>
+    <comment>Sub-Heading for Error Boundary scenario.</comment>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>刷新</value>
+    <comment>For Refresh Button</comment>
+  </data>
+  <data name="GetBackAfterDone" xml:space="preserve">
+    <value>查看课，完成后返回此处</value>
+  </data>
+  <data name="LessonInNewPage" xml:space="preserve">
+    <value>本课将在新页面中打开</value>
+  </data>
+  <data name="ViewLesson" xml:space="preserve">
+    <value>查看课</value>
+  </data>
+  <data name="LessonSkipErrorMessage" xml:space="preserve">
+    <value>无法跳过本课</value>
+  </data>
+  <data name="Rotate" xml:space="preserve">
+    <value>旋转</value>
+  </data>
+  <data name="CertificateTextString" xml:space="preserve">
+    <value>这是为了证明 {0} 已成功完成 {2} 在 {3} 上提供的课程 {1}</value>
+  </data>
+  <data name="CertificateTextWithScoreString" xml:space="preserve">
+    <value>这是为了证明 {0} 已成功完成 {2} 在 {3} 上提供的课程 {1}，分数为 {4}%。</value>
+  </data>
+  <data name="UpdatesSaved" xml:space="preserve">
+    <value>所有更新均已成功保存。</value>
+    <comment>Default/fall back string to display in toast when an API operation is successful.</comment>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>已收到证书</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>已完成课程</value>
+  </data>
+  <data name="CoursesCompletedToday" xml:space="preserve">
+    <value>今天已完成课程</value>
+  </data>
+  <data name="LearnerDashboardSubHeading" xml:space="preserve">
+    <value>今天让我们来学习一些技能</value>
+  </data>
+  <data name="MyProgress" xml:space="preserve">
+    <value>我的进度</value>
+  </data>
+  <data name="CourseEntity" xml:space="preserve">
+    <value>课程</value>
+  </data>
+  <data name="LearningPathEntity" xml:space="preserve">
+    <value>学习路径</value>
+  </data>
+  <data name="LearningPaths" xml:space="preserve">
+    <value>学习路径</value>
+  </data>
+  <data name="OptionalPriority" xml:space="preserve">
+    <value>可选</value>
+  </data>
+  <data name="RecommendedPriority" xml:space="preserve">
+    <value>推荐</value>
+  </data>
+  <data name="RequiredPriority" xml:space="preserve">
+    <value>必填</value>
+  </data>
+  <data name="Visit_External_Website" xml:space="preserve">
+    <value>访问 {{0}}</value>
+  </data>
+  <data name="ChangeLanguage" xml:space="preserve">
+    <value>更改语言</value>
+    <comment>Label for language change dropdown</comment>
+  </data>
+  <data name="DropdownLanguageOptions" xml:space="preserve">
+    <value>语言下拉选项</value>
+    <comment>Aria label for language change dropdown</comment>
+  </data>
+  <data name="ProvideCourseFeedback" xml:space="preserve">
+    <value>提供课程反馈</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>拖动以调整框中的照片</value>
+  </data>
+  <data name="CloseAndExit" xml:space="preserve">
+    <value>关闭并退出</value>
+  </data>
+  <data name="ExamFailed" xml:space="preserve">
+    <value>很抱歉，你未通过分级评估。</value>
+  </data>
+  <data name="MinPassCriteria" xml:space="preserve">
+    <value>最低通过条件为 {{0}}%</value>
+  </data>
+  <data name="WellDoneExamPassed" xml:space="preserve">
+    <value>很棒，你已通过分级评估</value>
+  </data>
+  <data name="DownloadCert" xml:space="preserve">
+    <value>下载证书</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>返回课程</value>
+  </data>
+  <data name="TakeCourseAgain" xml:space="preserve">
+    <value>重新学习课程</value>
+  </data>
+  <data name="DoneButton" xml:space="preserve">
+    <value>完成</value>
+    <comment>Done button name</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>电子邮件: {{0}}</value>
+  </data>
+  <data name="PhoneNumberLabel" xml:space="preserve">
+    <value>电话号码: {{0}}</value>
+  </data>
+  <data name="CertificateTextStringForLearningPath" xml:space="preserve">
+    <value>这是为了证明 {0} 已成功完成 {2} 在 {3} 上提供的学习路径 {1}</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="LearningPathCertificate" xml:space="preserve">
+    <value>学习路径证书</value>
+  </data>
+  <data name="LearningPathCertificateDescription" xml:space="preserve">
+    <value>查看和/或下载证书。</value>
+  </data>
+  <data name="LearningPathCertificateTooltip" xml:space="preserve">
+    <value>完成所有课程后，可以查看/下载证书。</value>
+  </data>
+  <data name="NoInternet" xml:space="preserve">
+    <value>没有 Internet 连接?</value>
+  </data>
+  <data name="NoInternetSubText" xml:space="preserve">
+    <value>你未连接。似乎没有 Internet 连接。请让我们将你重新联机!</value>
+  </data>
+  <data name="NoInternetTroubleshoot1" xml:space="preserve">
+    <value>正在检查网络电缆、调制解调器和路由器</value>
+  </data>
+  <data name="NoInternetTroubleshoot2" xml:space="preserve">
+    <value>正在重新连接到无线网络</value>
+  </data>
+  <data name="NoInternetTry" xml:space="preserve">
+    <value>试用:</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="ContactLabel" xml:space="preserve">
+    <value>联系人</value>
+  </data>
+  <data name="AnswerExplanation" xml:space="preserve">
+    <value>解答说明</value>
+  </data>
+  <data name="MultiChoiceLabel" xml:space="preserve">
+    <value>多选问题</value>
+  </data>
+  <data name="MultiChoiceOptionLabel" xml:space="preserve">
+    <value>选择正确答案</value>
+  </data>
+  <data name="SingleChoiceOptionInfo" xml:space="preserve">
+    <value>选择正确答案</value>
+  </data>
+  <data name="SingleChoiceQuestionInfo" xml:space="preserve">
+    <value>单选问题</value>
+  </data>
+  <data name="AnHourAgo" xml:space="preserve">
+    <value>1 小时前</value>
+  </data>
+  <data name="PageRefreshFailed" xml:space="preserve">
+    <value>页面刷新失败</value>
+  </data>
+  <data name="RefreshPageAfterSometime" xml:space="preserve">
+    <value>请稍后再次尝试刷新页面。</value>
+  </data>
+  <data name="AppUpdateAvailable" xml:space="preserve">
+    <value>应用的更新版本已可用。</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="CourseCertificate" xml:space="preserve">
+    <value>课程证书</value>
+  </data>
+  <data name="CourseCertificates" xml:space="preserve">
+    <value>课程证书({{0}})</value>
+  </data>
+  <data name="LearningPathCertificates" xml:space="preserve">
+    <value>学习路径证书({{0}})</value>
+  </data>
+  <data name="MyCertificates" xml:space="preserve">
+    <value>我的证书</value>
+  </data>
+  <data name="ViewCertificates" xml:space="preserve">
+    <value>查看证书</value>
+  </data>
+  <data name="CertificateGenerationSubText" xml:space="preserve">
+    <value>正在生成证书，请稍候。如果花费的时间较长，你可以稍后从证书部分下载它。</value>
+  </data>
+  <data name="CertificateGenerationText" xml:space="preserve">
+    <value>正在生成你的证书</value>
+  </data>
+  <data name="NoCertificatesText" xml:space="preserve">
+    <value>无可用证书</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>阅读更多</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>下载失败</value>
+  </data>
+  <data name="DownloadFailedBody" xml:space="preserve">
+    <value>课程文件大小超过最大可下载限制</value>
+  </data>
+  <data name="DownloadFailedGenericBody" xml:space="preserve">
+    <value>无法下载请求的文件</value>
+  </data>
+  <data name="DownloadSuccess" xml:space="preserve">
+    <value>下载成功</value>
+  </data>
+  <data name="DownloadSuccessBody" xml:space="preserve">
+    <value>已成功下载课程以脱机查看</value>
+  </data>
+  <data name="CourseDownloadSuccessBody" xml:space="preserve">
+    <value>已成功下载课程以在离线时查看</value>
+  </data>
+  <data name="DownloadPDF" xml:space="preserve">
+    <value>下载 PDF</value>
+  </data>
+  <data name="OfflineUniqueId" xml:space="preserve">
+    <value>OfflineUniqueId</value>
+    <comment>Unique identity for offline</comment>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>密码</value>
+    <comment>Password text</comment>
+  </data>
+  <data name="EnterFullScreen" xml:space="preserve">
+    <value>进入全屏模式</value>
+  </data>
+  <data name="ExitFullScreen" xml:space="preserve">
+    <value>退出全屏模式</value>
+  </data>
+  <data name="SaveForOffline" xml:space="preserve">
+    <value>脱机保存</value>
+  </data>
+  <data name="ContentDeletedNotification" xml:space="preserve">
+    <value>已删除少量下载内容。</value>
+  </data>
+  <data name="DeletedContentHeader" xml:space="preserve">
+    <value>已删除下载内容</value>
+  </data>
+  <data name="DeletedContentNotification" xml:space="preserve">
+    <value>其他用户为提高空间利用率删除了你下载的少量内容。请在“下载项”中的“最近删除”部分中查看已删除的内容。</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="DownloadContentDeleted" xml:space="preserve">
+    <value>已删除下载内容</value>
+  </data>
+  <data name="DownloadedContent" xml:space="preserve">
+    <value>下载项</value>
+  </data>
+  <data name="EndOfDownloadedContent" xml:space="preserve">
+    <value>没有更多的下载内容</value>
+  </data>
+  <data name="EndOfDownloadedContentDescription" xml:space="preserve">
+    <value>这是已下载部分的结尾。没有更多课程可供进一步查看。</value>
+  </data>
+  <data name="GoToDownloads" xml:space="preserve">
+    <value>转到“下载项”</value>
+  </data>
+  <data name="LessonNotYetDownloaded" xml:space="preserve">
+    <value>{{0}} 门课程尚未下载(共 {{1}} 门)</value>
+  </data>
+  <data name="RecentlyDeleted" xml:space="preserve">
+    <value>最近删除的项目</value>
+  </data>
+  <data name="RemindMeLater" xml:space="preserve">
+    <value>稍后提醒我</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>评审</value>
+  </data>
+  <data name="CreateOne" xml:space="preserve">
+    <value>创建一个</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LocalCredentialsPlaceholder" xml:space="preserve">
+    <value>本地帐户凭据</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="LoginNext" xml:space="preserve">
+    <value>下一个</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="NoAccount" xml:space="preserve">
+    <value>没有帐户</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="Signin" xml:space="preserve">
+    <value>登录</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="UseLocalCredentialsText" xml:space="preserve">
+    <value>使用本地帐户登录凭据登录到 Microsoft 社区培训</value>
+    <comment>Offline login page</comment>
+  </data>
+  <data name="CreateAccount" xml:space="preserve">
+    <value>创建帐户</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>输入密码</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>忘记了密码</value>
+  </data>
+  <data name="CreatePassword" xml:space="preserve">
+    <value>创建密码</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="EnterPasswordHelperText" xml:space="preserve">
+    <value>为帐户输入您想要使用的密码。</value>
+    <comment>offline register page</comment>
+  </data>
+  <data name="DontShowAgain" xml:space="preserve">
+    <value>不再显示此对话框</value>
+    <comment>Offline singin page</comment>
+  </data>
+  <data name="ShowPassword" xml:space="preserve">
+    <value>显示密码</value>
+    <comment>Offline signup page</comment>
+  </data>
+  <data name="StaySigned" xml:space="preserve">
+    <value>保持登录状态?</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="StaySignedHelperText" xml:space="preserve">
+    <value>保持登录状态，这样下次就不必重新登录了。</value>
+    <comment>Offline signin page</comment>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>确认密码</value>
+    <comment>Offline Register page</comment>
+  </data>
+  <data name="LockedOut" xml:space="preserve">
+    <value>已锁定</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="LockedTryAgain" xml:space="preserve">
+    <value>此帐户已锁定，请稍后重试。</value>
+    <comment>Offline locked page</comment>
+  </data>
+  <data name="EnterValidDetails" xml:space="preserve">
+    <value>请输入有效的凭据</value>
+    <comment>Offline pages</comment>
+  </data>
+  <data name="PasswordsNotMatch" xml:space="preserve">
+    <value>输入的密码不匹配</value>
+    <comment>Offline register page</comment>
+  </data>
+  <data name="DeletedLesson" xml:space="preserve">
+    <value>为提高空间利用率，其他用户已从课程 {{1}} 中删除了第 {{0}} 课。</value>
+    <comment>Deleted lesson notification</comment>
+  </data>
+  <data name="FillInTheBlankChoice" xml:space="preserve">
+    <value>填充空白</value>
+    <comment>Fill in the blank question choice</comment>
+  </data>
+  <data name="TrueOrFalseChoice" xml:space="preserve">
+    <value>True 和 false</value>
+    <comment>True or false question choice</comment>
+  </data>
+  <data name="FillInTheBlanksQuestionContent" xml:space="preserve">
+    <value>在相应的文本字段中键入答案。</value>
+    <comment>Fill in the blanks question content</comment>
+  </data>
+  <data name="FillBlankTextBoxContent" xml:space="preserve">
+    <value>在此处键入答案</value>
+    <comment>Fill in the blank place holder</comment>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>更改密码</value>
+  </data>
+  <data name="ChangePasswordHelperText" xml:space="preserve">
+    <value>根据你的偏好和要求更改管理员提供的密码</value>
+  </data>
+  <data name="FillRequiredFields" xml:space="preserve">
+    <value>请填写必填字段</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>新密码</value>
+  </data>
+  <data name="OldPassword" xml:space="preserve">
+    <value>旧密码</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>重置密码</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>密码应至少包含四个字符</value>
+  </data>
+  <data name="NextActionLabel" xml:space="preserve">
+    <value>下一个</value>
+  </data>
+  <data name="NoCoursesText" xml:space="preserve">
+    <value>你还没有课程</value>
+  </data>
+  <data name="NoCoursesSubText" xml:space="preserve">
+    <value>若要添加课程，请转到</value>
+  </data>
+  <data name="FullScreen" xml:space="preserve">
+    <value>全屏</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Collapsed" xml:space="preserve">
+    <value>已折叠</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>课程图像</value>
+  </data>
+  <data name="Expanded" xml:space="preserve">
+    <value>已展开</value>
+  </data>
+  <data name="Feedback" xml:space="preserve">
+    <value>反馈</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="CourseCompleteStatus" xml:space="preserve">
+    <value>已完成 {{0}} 门课程(共 {{1}} 门)</value>
+  </data>
+  <data name="ExamIsLocked" xml:space="preserve">
+    <value>考试已锁定</value>
+  </data>
+  <data name="NetworkConnectivityList" xml:space="preserve">
+    <value>网络连接列表疑难解答</value>
+  </data>
+  <data name="ProfilePicImage" xml:space="preserve">
+    <value>{{0}} 个人资料图像</value>
+  </data>
+  <data name="QuizOption" xml:space="preserve">
+    <value>测验选项</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>缩放</value>
+  </data>
+  <data name="Assessment" xml:space="preserve">
+    <value>评估</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>图像损坏</value>
+  </data>
+  <data name="CertificateLogo" xml:space="preserve">
+    <value>证书徽标</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="CourseListStatus" xml:space="preserve">
+    <value>第 {{0}} 项，共 {{1}} {{2}} {{3}} {{4}} 项</value>
+  </data>
+  <data name="ExamStartCardRulesList" xml:space="preserve">
+    <value>考试开始卡规则列表</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>此字段与配置文件字段 {{0}} 关联</value>
+  </data>
+  <data name="OfflineLoginCredentialText" xml:space="preserve">
+    <value>使用本地帐户登录凭据登录</value>
+  </data>
+  <data name="CurrentLanguageLabel" xml:space="preserve">
+    <value>当前设置为</value>
+  </data>
+  <data name="Langauage" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LanguageMenuLablel" xml:space="preserve">
+    <value>应用当前设置为</value>
+  </data>
+  <data name="LanguageModalLablel" xml:space="preserve">
+    <value>要将其更改为首选语言，请选择以下项之一</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="ConnectToCustomerSupport" xml:space="preserve">
+    <value>连接到我们的客户支持</value>
+    <comment>connect to customer support for issues</comment>
+  </data>
+  <data name="IdentityConfigurationError" xml:space="preserve">
+    <value>标识提供者配置错误</value>
+    <comment>hero section title for idp config error</comment>
+  </data>
+  <data name="IdentityConfigurationErrorDescription" xml:space="preserve">
+    <value>标识提供者配置似乎存在一些问题。请与系统管理员联系。</value>
+    <comment>hero section description for idp config error</comment>
+  </data>
+  <data name="ReturnToHomePage" xml:space="preserve">
+    <value>返回到主页</value>
+    <comment>return to / route text</comment>
+  </data>
+  <data name="FillAllFieldsErrorMessage" xml:space="preserve">
+    <value>请为所有新字段提供至少一个依赖值</value>
+  </data>
+  <data name="ProfileFieldToolTipContext" xml:space="preserve">
+    <value>只能在 {{0}} 级别更改此属性。</value>
+    <comment>Tooltip  for childrens in profiled section</comment>
+  </data>
+</root>

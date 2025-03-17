@@ -1,0 +1,481 @@
+﻿body {
+    font-size: 15px;
+    font-family: 'Segoe UI', Verdana, Calibri,Helvetica, Sans-Serif;
+    color: #232323;
+    background-color: #fff;
+}
+
+header, footer, nav, section {
+    display: block;
+}
+
+
+/* Styles for basic forms
+-----------------------------------------------------------*/
+fieldset {
+    border: 1px solid #ddd;
+    padding: 0 1.4em 1.4em 1.4em;
+    margin: 0 0 1.5em 0;
+}
+
+legend {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+textarea {
+    min-height: 75px;
+}
+
+.editor-label {
+    margin: 1em 0 0 0;
+    font-size:0.9em;
+}
+
+.editor-field {
+    margin: 0.5em 0 0 0;
+}
+
+
+/* Styles for validation helpers
+-----------------------------------------------------------*/
+.field-validation-error {
+    color: #f00;
+}
+
+.field-validation-valid {
+    display: none;
+}
+
+.input-validation-error {
+    border: 1px solid #f00;
+    background-color: #fee;
+}
+
+.validation-summary-errors {
+    font-weight: bold;
+    color: #f00;
+}
+
+.validation-summary-valid {
+    display: none;
+}
+
+
+/* Styles for home page
+-----------------------------------------------------------*/
+#signOutControls, #signInControls, #welcomeUser, #signOut, #signIn 
+{
+    text-align: right;
+    margin-right:12px;
+    margin-top: 10px;
+    font-size:1.1em;
+}
+
+#identity-provider-content
+{
+    float:right;
+    margin-right:10px;
+    margin-top: 10px;
+    border: 1px solid blue;
+    text-align:center; 
+    background-color:#99ccff
+}
+
+#identity-providers
+{
+    text-align:center;
+    width:414px;
+}
+
+div.identity-provider
+{
+    /*height:30px;*/
+    text-align:left;
+    padding:5px;
+    margin-left:36px;
+}
+
+a:hover
+{
+    color:green; 
+    text-decoration:underline;
+}
+
+div.identity-provider a
+{
+    font-size:0.9em;
+}
+
+div.identity-provider a:link
+{
+    color:white;
+}
+
+div #divTopTitle
+{
+    display:block;
+}
+
+div #divLanguageSelect
+{
+    float:right;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+/*-----------------------------------------------------------------------------------*/
+
+.courses {
+    margin-left: 50px;
+    margin-right: 50px;
+    border: 1px solid #ddd;
+    overflow: scroll;
+}
+
+.courseName {
+    margin-bottom: 20px;
+}
+
+.courseDesc {
+    margin-bottom: 20px;
+}
+
+.module {
+    margin-left: 30px;
+}
+
+.moduleName {
+    margin-bottom: 20px;
+}
+
+.moduleDesc {
+    margin-bottom: 20px;
+}
+
+/* Styles for course player partial view
+-----------------------------------------------------------*/
+#iframePlayerWrapper {
+    left: 0; 
+    width:100%;  
+    height:100%;
+}
+
+#playerFrame {
+    width: 100%;
+    height:100%;
+    margin-top: 20px;
+    overflow: scroll;
+}
+
+
+/* --------------- Style used for Authtication Popup dialog ------------------------*/
+div #authDialog
+{
+    color:red;
+    font-size:1.0em;
+}
+
+div #idpHeader
+{
+    background-color:#cbe0f5; 
+    height: 60px;
+}
+
+#popupIdps
+{
+    /*margin-left:300px;*/
+    margin-left:260px;
+    margin-top:100px;
+    /*border: 1pt solid black;*/
+    /*width:60%;*/
+    width:800px;
+    height:400px;
+    /*background-color:#99ccff;*/
+}
+
+#authPopupLinkContainer
+{
+    margin-top:60px;
+}
+
+#authPopupLinkContainer a:link
+{
+    text-decoration:none;
+}
+
+#authPopupLinkContainer a:hover
+{
+    text-decoration:underline;
+    color:red;
+}
+
+div.authPopupLinks
+{
+    margin-left:80px;
+    float:left;
+    display:table-cell;
+    font-size:1.3em;
+    font-weight:700;
+    padding:10px;
+    margin-top:5px;
+    margin-right:20px;
+    margin-bottom:40px;
+    vertical-align:central;
+}
+
+div.spAuthDialog
+{
+    color: grey;
+    font-weight: bold;
+    text-align:center;
+    padding: 5px 5px 5px 5px;
+}
+
+
+/*----------------------Styles used for Access Code Redemption Header---------------------*/
+div#headerMsBrandingArea
+{
+    float: left;
+}
+
+img#imgHeaderMsBranding
+{
+    background-image: url('images/MicrosoftMasterLogo.png');
+    width: 92px;
+    height: 20px;
+}
+
+div#headerAuthenticationArea
+{
+    float: right;
+}
+
+div#headerTop
+{
+    margin: 5px 10px 40px 15px;
+}
+
+div#headerBottom
+{
+    margin: 20px 0px 25px 10px;
+}
+
+img#imgHeaderMainHeading 
+{
+    border: none;
+}
+
+a#headerSecondaryHeading
+{
+    font-size: small;
+    text-decoration: none;
+    color: black;
+}
+
+.sprite-HeaderMainHeadingImg-ITA
+{
+    background-image: url('images/logo-header-ita.png');
+    width: 256px;
+    height: 20px;
+}
+
+.sprite-HeaderMainHeadingImg-SA
+{
+    background-image: url('images/msl_logo_header.png');
+    width: 197px;
+    height: 33px;
+}
+
+/*----------------------Styles used for Access Code Redemption----------------------------*/
+fieldset#accessCodeFieldset
+{
+    border-top: 5px solid #ddd;
+    border-bottom: none;
+}
+
+h2#accessCodeTrainingHeading
+{
+    font-weight: normal;
+    color: yellowgreen;
+    margin: 15px 0px 30px 0px; /*top right bottom left*/
+}
+
+div#accessCodeForm
+{
+    width: 35%;
+    float: left;
+}
+
+#lblAccessCode, #lblUserEmail, div#accessCodeInstructions, #lblAcceptEula, div#goToMyLearningDescription
+{
+    font-size: 0.9em;
+}
+
+div#accessCodeInstructions
+{
+    margin-bottom: 12px;
+}
+
+div#accessCodeDivider
+{
+    min-height:  250px;
+    margin-top: 50px;
+    border-left: 1px solid #ddd;
+    float: left;
+}
+
+div#accessCodeNavigationPane
+{
+    float: left;
+    margin-left: 35px;
+}
+
+div#eulaAcceptance
+{
+    margin-top: 20px;
+}
+
+a#linkEula
+{
+    color: mediumblue;
+    text-decoration-line: none;
+    cursor: pointer;
+}
+
+input#submitBtn
+{
+    color: white;
+    border-style: none;
+    background-color: yellowgreen;
+    padding: 5px 15px 5px 15px;
+    margin-top: 20px;
+}
+
+div#validationSummary
+{
+    margin: 10px 0px 0px 12px;
+}
+
+div#goToMyLearningHeading
+{
+    font-size: large;
+    margin-top: 75px;
+}
+
+div#goToMyLearningNav
+{
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+a#linkGoToMyLearning
+{
+    font-size: small;
+    color: mediumblue;
+    top: 0;
+    text-decoration: none;
+}
+
+img#imgGoToMyLearningBtn
+{
+    margin-left: 3px;
+    background-image: url('images/nav_arrow_mylearning.png');
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    border: none;
+}
+
+div#goToMyLearningDescription
+{
+    margin-top: 40px;
+    width: 350px;
+}
+
+/*----------------------Styles for Common Footer partial view ----------------------------*/
+
+div#commonFooter
+{
+    font-family: "Segoe UI", Verdana, Helvetica, Sans-Serif;
+    background-color: lightgray;
+    width: 100%;
+    height: 80px;
+    position:absolute; 
+    bottom:0;
+}
+
+img#imgMicrosoftLogo
+{
+    margin: 5px 15px 5px 0px;
+    background-image: url('images/old_mslogo.png');
+    width: 79px;
+    height: 18px;
+}
+
+div#commonFooterPrint
+{
+    float: left;
+    margin: 5px 20px 0px 10px;
+    cursor: pointer;
+}
+
+img#imgPrintPage
+{
+    background-image: url('images/icon_print.png');
+    width: 32px;
+    height: 32px;
+}
+
+div#commonFooterLinkArea
+{
+    float: right;
+    text-align: right;
+    font-size: x-small;
+}
+
+.commonFooterLinks
+{
+    margin-left: 20px;
+    color: mediumblue;
+    text-decoration: none;
+}
+
+span#msCopyright
+{
+    font-weight: bold;
+    margin: 0px 20px 0px 10px;
+}
+
+/* Custom styles for some form elements that BootPlus may override. 
+    Using !important to avoid a lot of rework. 
+    Be careful while using these styles.*/
+.minheight150 {
+    min-height:150px !important;
+}
+
+.marginTop15 {
+    margin-top: 15px !important;
+}
+
+.marginBottom15 {
+    margin-bottom: 15px !important;
+}
+
+.marginRight15 {
+    margin-right: 15px !important;
+}
+
+.marginLeft15 {
+    margin-left: 15px !important;
+}
+
+
+.subEmphasis
+{
+    color: #9a9a9a !important;
+}
+
+.smallerFont{
+    font-size:0.75em !important;
+    vertical-align:text-top !important;
+}

@@ -1,0 +1,185 @@
+trigger: none
+
+variables:
+  - group: AMS-MigrationTool-BuildVariables
+
+resources:
+  repositories:
+    - repository: templates
+      type: git
+      name: OneBranch.Pipelines/GovernedTemplates
+      ref: refs/heads/main
+
+extends:
+  template: v2/OneBranch.NonOfficial.CrossPlat.yml@templates
+  parameters:
+    featureFlags:
+      runHostSDL: false
+      needExceptionForUbuntuUsage: true
+    globalSdl: # https://aka.ms/obpipelines/sdl
+      codeql:
+        compiled:
+          enabled: true
+      baseline:
+        baselineFile: $(Build.SourcesDirectory)\.gdn\.gdnbaselines
+        suppressionSet: default
+      suppression:
+        suppressionFile: $(Build.SourcesDirectory)\.gdn\.gdnsuppress
+        suppressionSet: default
+    stages:
+      - stage: linux_build
+        jobs:
+          - job: buildServicesJob
+            pool:
+              type: linux
+
+            variables:
+              ob_outputDirectory: "$(Build.SourcesDirectory)/out"
+              ob_sdl_codeSignValidation_excludes: -|**\*.js;-|$(Build.SourcesDirectory)\out\APITests\**;-|$(Build.SourcesDirectory)\out\UITests\**;-|$(Build.SourcesDirectory)\out\LoadTests\**
+
+            steps:
+              - task: UseDotNet@2
+                displayName: Install .net6
+                inputs:
+                  version: "6.x"
+                  packageType: sdk
+                  performMultiLevelLookup: true
+
+              - task: UseDotNet@2
+                displayName: Install .net8
+                inputs:
+                  version: "8.x"
+                  packageType: sdk
+                  performMultiLevelLookup: true
+
+              - task: DotNetCoreCLI@2
+                displayName: Restore MigrationTool sln
+                inputs:
+                  command: restore
+                  projects: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/AMSMigration.sln
+                  feedsToUse: "config"
+                  nugetConfigPath: "$(Build.SourcesDirectory)/NuGet.Config"
+                  includeNuGetOrg: false
+
+              # Build migration tool
+              - task: DotNetCoreCLI@2
+                displayName: Publish MigrationTool
+                inputs:
+                  command: publish
+                  publishWebProjects: false
+                  projects: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/migrationTool/MigrateAsset/MigrateAsset.csproj
+                  arguments: "-c Release -o $(ob_outputDirectory)/migrationtool/migrationtoolapp --no-restore -verbosity:Detailed"
+                  zipAfterPublish: false
+                  modifyOutputPath: false
+
+              # Build migration cron job
+              - task: DotNetCoreCLI@2
+                displayName: Publish MigrationCronJob
+                inputs:
+                  command: publish
+                  publishWebProjects: false
+                  projects: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/MigrationCronJob/MigrationCronJob.csproj
+                  arguments: "-c Release -o $(ob_outputDirectory)/migrationcronjob/migrationcronjobapp --no-restore -verbosity:Detailed"
+                  zipAfterPublish: false
+                  modifyOutputPath: false
+
+              # Build migration api
+              - task: DotNetCoreCLI@2
+                displayName: Publish MigrationAPI
+                inputs:
+                  command: publish
+                  publishWebProjects: false
+                  projects: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/migrationApi/migrationApi.csproj
+                  arguments: "-c Release -o $(ob_outputDirectory)/migrationapi/migrationapiapp --no-restore -verbosity:Detailed"
+                  zipAfterPublish: false
+                  modifyOutputPath: false
+
+              # Copy docker files to output
+              - task: CopyFiles@2
+                displayName: Copy dockerfiles to output directory
+                inputs:
+                  SourceFolder: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/migrationTool
+                  Contents: Dockerfile
+                  TargetFolder: $(Build.SourcesDirectory)/out/migrationtool
+
+              - task: CopyFiles@2
+                displayName: Copy dockerfiles to output directory
+                inputs:
+                  SourceFolder: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/MigrationCronJob
+                  Contents: Dockerfile
+                  TargetFolder: $(Build.SourcesDirectory)/out/migrationcronjob
+
+              - task: CopyFiles@2
+                displayName: Copy dockerfiles to output directory
+                inputs:
+                  SourceFolder: $(Build.SourcesDirectory)/src/Tools/AMSMigrationTool/AMSMigration/migrationApi
+                  Contents: Dockerfile
+                  TargetFolder: $(Build.SourcesDirectory)/out/migrationapi
+
+      - stage: docker
+        dependsOn: linux_build
+        jobs:
+          - job: buildImagesJob
+            variables:
+              ob_git_checkout: false
+              build_stage_artifact_input_path: "$(Build.SourcesDirectory)/dst"
+              build_stage_artifact_output_path: "$(Build.SourcesDirectory)/out"
+              build_stage_artifact_name: drop_linux_build_buildServicesJob
+            pool:
+              type: docker
+              os: linux
+            steps:
+              - task: DownloadPipelineArtifact@2
+                displayName: "Download artifacts in dst relative path as build task consumes from /dst"
+                inputs:
+                  targetPath: $(build_stage_artifact_input_path)
+                  artifact: $(build_stage_artifact_name)
+
+              - task: DownloadPipelineArtifact@2
+                displayName: "Download artifacts in out path as docker job uploads /out path"
+                inputs:
+                  targetPath: $(build_stage_artifact_output_path)
+                  artifact: $(build_stage_artifact_name)
+
+              # Build docker images
+              - task: onebranch.pipeline.imagebuildinfo@1
+                displayName: "Build migration tool image"
+                inputs:
+                  repositoryName: migrationtool
+                  dockerFileRelPath: migrationtool/Dockerfile
+                  dockerFileContextPath: migrationtool
+                  registry: $(ContainerRegistryName).azurecr.io
+                  endpoint: $(DockerRegistryServiceConnection)
+                  saveImageToPath: migrationtool.tar.gz
+                  build_tag: latest
+                  buildkit: 1
+                  enable_network: true
+                  compress: true
+
+              - task: onebranch.pipeline.imagebuildinfo@1
+                displayName: "Build migration cron job image"
+                inputs:
+                  repositoryName: migrationcronjob
+                  dockerFileRelPath: migrationcronjob/Dockerfile
+                  dockerFileContextPath: migrationcronjob
+                  registry: $(ContainerRegistryName).azurecr.io
+                  endpoint: $(DockerRegistryServiceConnection)
+                  saveImageToPath: migrationcronjob.tar.gz
+                  build_tag: latest
+                  buildkit: 1
+                  enable_network: true
+                  compress: true
+
+              - task: onebranch.pipeline.imagebuildinfo@1
+                displayName: "Build migration api image"
+                inputs:
+                  repositoryName: migrationapi
+                  dockerFileRelPath: migrationapi/Dockerfile
+                  dockerFileContextPath: migrationapi
+                  registry: $(ContainerRegistryName).azurecr.io
+                  endpoint: $(DockerRegistryServiceConnection)
+                  saveImageToPath: migrationapi.tar.gz
+                  build_tag: latest
+                  buildkit: 1
+                  enable_network: true
+                  compress: true

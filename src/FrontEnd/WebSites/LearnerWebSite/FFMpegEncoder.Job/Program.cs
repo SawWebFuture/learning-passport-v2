@@ -1,0 +1,134 @@
+﻿// <copyright file="Program.cs" company="Microsoft Corporation">
+// Copyright (c) Microsoft Corporation. All rights reserved.
+// </copyright>
+
+using Azure.Identity;
+using Azure.Messaging.ServiceBus;
+
+using FFMpegEncoder.Job;
+using FFMpegEncoder.Job.Helpers;
+using FFMpegEncoder.Job.Models;
+
+using Microsoft.ApplicationInsights.Extensibility;
+
+using Microsoft.Azure.Storage;
+
+using Microsoft.Learning.Mlx.Commons;
+using Microsoft.Learning.Mlx.DAL;
+using Microsoft.Learning.Mlx.DAL.Contracts.CacheContracts;
+using Microsoft.Learning.Mlx.DAL.Helpers;
+using Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations;
+using Microsoft.Learning.Mlx.DAL.Mapping;
+using Microsoft.Learning.Mlx.StAL;
+
+using Serilog;
+
+var builder = Host.CreateApplicationBuilder(args);
+
+var aiConnectionString = builder.Configuration.GetValue<string>("APPLICATIONINSIGHTS_CONNECTION_STRING");
+
+ArgumentNullException.ThrowIfNullOrWhiteSpace(aiConnectionString);
+
+// configure logging
+Log.Logger = new LoggerConfiguration()
+    .Enrich.FromLogContext()
+    .WriteTo.Console(restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Debug)
+    .WriteTo.ApplicationInsights(
+        new TelemetryConfiguration { ConnectionString = aiConnectionString },
+        TelemetryConverter.Traces,
+        restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Information)
+    .CreateLogger();
+
+builder.Services.AddApplicationInsightsTelemetryWorkerService(options =>
+{
+    options.ConnectionString = aiConnectionString;
+});
+
+builder.Logging.ClearProviders();
+
+builder.Logging.AddSerilog();
+
+builder.Services.AddSingleton(_ =>
+{
+    var appSettings = builder.Configuration.GetSection("Settings").Get<AppSettings>() ?? new AppSettings();
+    return appSettings;
+});
+
+builder.Services.AddSingleton(_ =>
+{
+    return CloudStorageAccount.Parse(Secrets.GetStorageConnectionString());
+});
+
+builder.Services.AddSingleton<CloudStorage>();
+
+builder.Services.AddSingleton<CloudStorageHelper>();
+
+builder.Services.AddSingleton<ICBlobSAS, BlobSASCache>();
+
+builder.Services.AddSingleton<SecureAccessHelper>();
+
+builder.Services.AddAutoMapper(typeof(CourseProfile), typeof(LessonProfile), typeof(KCProfile));
+
+builder.Services.AddSingleton<ConfigHelper>();
+
+builder.Services.AddSingleton<IDataAccessFactory, DataAccessFactory>();
+
+builder.Services.AddSingleton<AzureStorageHelper>();
+
+builder.Services.AddSingleton<AzCopyHelper>();
+
+// register service bus receiver
+builder.Services.AddSingleton(serviceProvider =>
+{
+    var serviceBusClient = default(ServiceBusClient);
+    var serviceBusClientOptions = new ServiceBusClientOptions()
+    {
+        TransportType = ServiceBusTransportType.AmqpWebSockets
+    };
+
+    var appSettings = serviceProvider.GetRequiredService<AppSettings>();
+    var serviceBusNamespace = appSettings.ServiceBusSettings.Namespace;
+
+    if (!string.IsNullOrEmpty(serviceBusNamespace))
+    {
+        string serviceBusFqdn = $"{serviceBusNamespace}.servicebus.windows.net";
+        serviceBusClient = new ServiceBusClient(serviceBusFqdn, new DefaultAzureCredential(), serviceBusClientOptions);
+    }
+    else
+    {
+        throw new ArgumentNullException(serviceBusNamespace);
+    }
+
+    return serviceBusClient.CreateReceiver(appSettings.ServiceBusSettings.Queue, new ServiceBusReceiverOptions()
+    {
+        ReceiveMode = ServiceBusReceiveMode.ReceiveAndDelete
+    });
+});
+
+builder.Services.AddSingleton(serviceProvider =>
+{
+    var appSettings = serviceProvider.GetRequiredService<AppSettings>();
+    return CloudStorageAccount.Parse(appSettings.AzureStorageSettings.ConnectionString);
+});
+
+builder.Services.AddHostedService<EncodingJob>();
+
+// init config helper and secrets
+ConfigHelper.Init(builder.Configuration);
+
+SecretsHelper.PopulateSecrets(builder.Configuration);
+
+var host = builder.Build();
+
+try
+{
+    await host.RunAsync();
+}
+catch (Exception ex)
+{
+    Log.Fatal(ex, "Encoding job worker service terminated unexpectedly");
+}
+finally
+{
+    Log.CloseAndFlush();
+}

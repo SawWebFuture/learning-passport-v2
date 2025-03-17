@@ -1,0 +1,20 @@
+:global {
+    .lean-rooster {
+        padding: 4px;
+        padding-left: 12px;
+        padding-right: 12px;
+
+        img {
+            max-width: 100%;
+            align-self: center; // should be fixed in roosterjs later
+        }
+
+        &.show-placeholder::before {
+            color: rgba(0, 0, 0, 0.55);
+            content: attr(data-placeholder);
+            cursor: text;      
+            font-style: normal;      
+            pointer-events: none;
+        }
+    }
+}

@@ -1,0 +1,11 @@
+import styled from '../../config/styled-components';
+
+export const ResponsiveEmbed = styled.embed`
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+`;

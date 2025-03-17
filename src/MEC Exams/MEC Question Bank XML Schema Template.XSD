@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+targetNamespace="http://www.mecr.org"
+xmlns="http://www.mecr.org"
+elementFormDefault="qualified">
+
+<xs:element name="questionbank">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element name="questionset" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:sequence>
+      <xs:element name="questionid" type="xs:string"/>
+      <xs:element name="questiontext" type="xs:string"/>
+      <xs:element name="questionimageurl" type="xs:string"/>
+      <xs:element name="answertext" type="xs:string" maxOccurs="unbounded"/>
+      <xs:element name="answerkeys" type="xs:string"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+</xs:schema> 

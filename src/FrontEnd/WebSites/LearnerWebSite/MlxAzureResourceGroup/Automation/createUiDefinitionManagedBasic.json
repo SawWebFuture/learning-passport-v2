@@ -1,0 +1,388 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/0.1.2-preview/CreateUIDefinition.MultiVm.json#",
+  "handler": "Microsoft.Azure.CreateUIDef",
+  "version": "0.1.2-preview",
+  "parameters": {
+    "resourceTypes": ["Microsoft.Insights/components", "Microsoft.Web/sites", "Microsoft.Web/serverFarms", "Microsoft.Media/mediaservices", "Microsoft.Cdn/profiles", "Microsoft.KeyVault/vaults", "Microsoft.Sql/servers", "Microsoft.Storage/storageAccounts"],
+    "basics": [],
+    "steps": [
+      {
+        "name": "portalConfig",
+        "label": "Setup your portal",
+        "subLabel": {
+          "preValidation": "Configure portal settings",
+          "postValidation": "Done"
+        },
+        "bladeTitle": "Setup your portal",
+        "elements": [
+          {
+            "name": "webAppAPI",
+            "type": "Microsoft.Solutions.ArmApiControl",
+            "toolTip": "API control for checking availability of provided website name.",
+            "request": {
+              "method": "POST",
+              "path": "[concat(subscription().id, '/providers/Microsoft.Web/checknameavailability?api-version=2019-08-01')]",
+              "body": "[parse(concat('{\"name\":\"', steps('portalConfig').websiteName, '\",\"type\":\"Microsoft.Web/sites\"}'))]"
+            }
+          },
+          {
+            "name": "frontDoorAPI",
+            "type": "Microsoft.Solutions.ArmApiControl",
+            "toolTip": "API control for checking availability of provided front door name.",
+            "request": {
+              "method": "POST",
+              "path": "[concat(subscription().id, '/providers/Microsoft.Network/checkFrontDoorNameAvailability?api-version=2019-05-01')]",
+              "body": "[parse(concat('{\"name\":\"', steps('portalConfig').websiteName, '\",\"type\":\"Microsoft.Network/frontDoors\"}'))]"
+            }
+          },
+          {
+            "name": "websiteName",
+            "type": "Microsoft.Common.TextBox",
+            "label": "Website name",
+            "toolTip": "The Website URL will be of the form \"https://[your-website-name].azurefd.net\".",
+            "constraints": {
+              "required": true,
+              "validations": [
+                {
+                  "regex": "^((?!([mM][iI][cC][rR][oO][sS][oO][fF][tT]|[lL][oO][gG][iI][nN]|[wW][iI][nN][dD][oO][wW][sS]|[xX][bB][oO][xX]))[a-z0-9A-Z-]){1,52}$",
+                  "message": "Only letters and numbers are allowed, and the value must be 1-52 characters long, and cannot contain reserved keywords : 'LOGIN','MICROSOFT','WINDOWS','XBOX'"
+                },
+                {
+                  "isValid": "[not(equals(steps('portalConfig').webAppAPI.nameAvailable, false))]",
+                  "message": "[steps('portalConfig').webAppAPI.message]"
+                },
+                {
+                  "isValid": "[equals(steps('portalConfig').frontDoorAPI.nameAvailability, 'Available')]",
+                  "message": "[steps('portalConfig').frontDoorAPI.message]"
+                }
+              ]
+            }
+          },
+          {
+            "name": "websiteNameInfo",
+            "type": "Microsoft.Common.InfoBox",
+            "options": {
+              "icon": "Info",
+              "text": "You can map the learning portal to a custom domain later. Click here for more details.",
+              "uri": "https://go.microsoft.com/fwlink/?linkid=2108418"
+            }
+          },
+          {
+            "name": "organizationName",
+            "type": "Microsoft.Common.TextBox",
+            "label": "Organization name",
+            "toolTip": "The name of your organization.",
+            "constraints": {
+              "regex": "^[a-zA-Z0-9_ ]+$",
+              "validationMessage": "Only letters, numbers, spaces and underscores are allowed.",
+              "required": true
+            }
+          },
+          {
+            "name": "contactEmailAddresses",
+            "type": "Microsoft.Common.TextBox",
+            "label": "Contact email addresses",
+            "toolTip": "Enter email addresses for us to reach out to you. Separate each email address with a comma.",
+            "constraints": {
+              "regex": "^([\\w+-.%]+@[\\w-.]+\\.[A-Za-z]+)(, ?[\\w+-.%]+@[\\w-.]+\\.[A-Za-z]+)*$",
+              "validationMessage": "Please enter a valid email address. To enter multiple email addresses, separate each email address with a comma.",
+              "required": true
+            }
+          },
+          {
+            "name": "portalHelp",
+            "type": "Microsoft.Common.InfoBox",
+            "options": {
+              "icon": "Info",
+              "text": "Need help? Click here to contact us on our Helpdesk.",
+              "uri": "https://go.microsoft.com/fwlink/?linkid=2108417"
+            }
+          }
+        ]
+      },
+      {
+        "name": "identityConfig",
+        "label": "Setup your login type",
+        "subLabel": {
+          "preValidation": "Configure login settings",
+          "postValidation": "Done"
+        },
+        "bladeTitle": "Setup your login type",
+        "elements": [
+          {
+            "name": "identitytype",
+            "type": "Microsoft.Common.DropDown",
+            "label": "Login type",
+            "defaultValue": "Mobile",
+            "toolTip": "Select a login type for your learning portal.",
+            "constraints": {
+              "allowedValues": [
+                {
+                  "label": "Mobile",
+                  "value": "Phone"
+                },
+                {
+                  "label": "Social Account",
+                  "value": "AzureADB2C"
+                },
+                {
+                  "label": "Work or School Account",
+                  "value": "AzureAD"
+                }
+              ],
+              "required": true
+            },
+            "visible": true
+          },
+          {
+            "name": "sectionAzureADConfiguration",
+            "type": "Microsoft.Common.Section",
+            "label": "",
+            "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+            "elements": [
+              {
+                "name": "infoWorkAccount",
+                "type": "Microsoft.Common.InfoBox",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "options": {
+                  "icon": "Info",
+                  "text": "A Work or School account is an account created by an organization's administrator to enable a member of the organization to access Microsoft cloud services such as Microsoft Azure and Office 365."
+                }
+              },
+              {
+                "name": "webSiteAdminAAD",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Org admin's work account ID",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "toolTip": "Work account email address of the org admin.",
+                "constraints": {
+                  "regex": "^([\\w+-.%]+@[\\w-.]+\\.[A-Za-z]+)$",
+                  "validationMessage": "Please enter a valid email address.",
+                  "required": true
+                }
+              },
+              {
+                "name": "isTeamsIntegrated",
+                "type": "Microsoft.Common.OptionsGroup",
+                "label": "Enable Microsoft Teams?",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "defaultValue": "No",
+                "toolTip": "Select \"Yes\" to enable Microsoft Teams as an endpoint.",
+                "constraints": {
+                  "allowedValues": [
+                    {
+                      "label": "Yes",
+                      "value": "1"
+                    },
+                    {
+                      "label": "No",
+                      "value": "0"
+                    }
+                  ],
+                  "required": true
+                }
+              },
+              {
+                "name": "additionalStepsRequiredAAD",
+                "type": "Microsoft.Common.InfoBox",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "options": {
+                  "icon": "Info",
+                  "text": "Work or school login type requires additional configuration. Click here to learn how to generate the values below.",
+                  "uri": "https://go.microsoft.com/fwlink/?linkid=2108419"
+                }
+              },
+              {
+                "name": "clientIdAAD",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Client ID",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "toolTip": "The client id of your Azure Active Directory application.",
+                "constraints": {
+                  "regex": "^[0-9a-z]{8}[-][0-9a-z]{4}[-][0-9a-z]{4}[-][0-9a-z]{4}[-][0-9a-z]{12}$",
+                  "validationMessage": "Please enter a valid Client ID displayed in 5 groups separated by hyphens, in the form 8-4-4-4-12 for a total of 36 characters (32 alphanumeric characters and 4 hyphens). For example: 123e4567-e89b-12d3-a456-426655440000.",
+                  "required": true
+                }
+              },
+              {
+                "name": "clientSecretAAD",
+                "type": "Microsoft.Common.PasswordBox",
+                "label": {
+                  "password": "Client Secret",
+                  "confirmPassword": "Confirm Client Secret"
+                },
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "toolTip": "The client secret of your Azure Active Directory application.",
+                "constraints": {
+                  "required": true
+                }
+              },
+              {
+                "name": "tenantIdAAD",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Tenant Id",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "toolTip": "The tenant id of your Azure Active Directory tenant.",
+                "constraints": {
+                  "regex": "^[0-9a-z]{8}[-][0-9a-z]{4}[-][0-9a-z]{4}[-][0-9a-z]{4}[-][0-9a-z]{12}$",
+                  "validationMessage": "Please enter a valid Tenant ID displayed in 5 groups separated by hyphens, in the form 8-4-4-4-12 for a total of 36 characters (32 alphanumeric characters and 4 hyphens). For example: 123e4567-e89b-12d3-a456-426655440000.",
+                  "required": true
+                }
+              },
+              {
+                "name": "tenantNameAAD",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Tenant name",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureAD')]",
+                "toolTip": "The name of your Azure Active Directory tenant. For example, if the default domain for your Azure AD tenant is \"contoso.onmicrosoft.com\", then enter \"contoso\".",
+                "constraints": {
+                  "regex": "^[a-zA-Z0-9]+$",
+                  "validationMessage": "Please enter a valid Tenant name. Only letters and numbers are allowed.",
+                  "required": true
+                }
+              }
+            ]
+          },
+          {
+            "name": "sectionAzureADB2CConfiguration",
+            "type": "Microsoft.Common.Section",
+            "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+            "label": "",
+            "elements": [
+              {
+                "name": "infoSocialAccount",
+                "type": "Microsoft.Common.InfoBox",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "options": {
+                  "icon": "Info",
+                  "text": "Social accounts include Google, Facebook and Microsoft personal accounts."
+                }
+              },
+              {
+                "name": "webSiteAdminEmail",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Org admin's social account ID",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "toolTip": "Social account email address of the org admin.",
+                "constraints": {
+                  "regex": "^([\\w+-.%]+@[\\w-.]+\\.[A-Za-z]+)$",
+                  "validationMessage": "Please enter a valid email address.",
+                  "required": true
+                }
+              },
+              {
+                "name": "additionalStepsRequiredEmail",
+                "type": "Microsoft.Common.InfoBox",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "options": {
+                  "icon": "Info",
+                  "text": "Social account login type requires additional configuration. Click here to learn how to generate the values below.",
+                  "uri": "https://go.microsoft.com/fwlink/?linkid=2108320"
+                }
+              },
+              {
+                "name": "clientIdADB2C",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Client ID",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "toolTip": "The client id of your Azure Active Directory B2C application.",
+                "constraints": {
+                  "regex": "^[0-9a-z]{8}[-][0-9a-z]{4}[-][0-9a-z]{4}[-][0-9a-z]{4}[-][0-9a-z]{12}$",
+                  "validationMessage": "Please enter a valid Client ID displayed in 5 groups separated by hyphens, in the form 8-4-4-4-12 for a total of 36 characters (32 alphanumeric characters and 4 hyphens). For example: 123e4567-e89b-12d3-a456-426655440000.",
+                  "required": true
+                }
+              },
+              {
+                "name": "clientSecretADB2C",
+                "type": "Microsoft.Common.PasswordBox",
+                "label": {
+                  "password": "Client Secret",
+                  "confirmPassword": "Confirm Client Secret"
+                },
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "toolTip": "The client secret of your Azure Active Directory B2C application.",
+                "constraints": {
+                  "required": true
+                }
+              },
+              {
+                "name": "tenantNameADB2C",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Tenant name",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "toolTip": "The name of your Azure Active Directory B2C tenant. For example, if the default domain for your Azure AD B2C tenant is \"contoso.onmicrosoft.com\", then enter \"contoso\".",
+                "constraints": {
+                  "regex": "^[a-zA-Z0-9]+$",
+                  "validationMessage": "Please enter a valid Tenant name. Only letters and numbers are allowed.",
+                  "required": true
+                }
+              },
+              {
+                "name": "authPolicyADB2C",
+                "type": "Microsoft.Common.TextBox",
+                "label": "User-flow name",
+                "visible": "[equals(steps('identityConfig').identitytype,'AzureADB2C')]",
+                "toolTip": "The name of the user-flow configured in your Azure Active Directory B2C tenant. For example, \"B2C_1_signupsignin\".",
+                "constraints": {
+                  "regex": "^B2C_1[a-zA-Z0-9_.-]+$",
+                  "validationMessage": "Please enter a valid user-flow name. It must begin with \"B2C_1\", and only letters, numbers, hypens, periods, and underscores are allowed.",
+                  "required": true
+                }
+              }
+            ]
+          },
+          {
+            "name": "sectionPhoneConfiguration",
+            "type": "Microsoft.Common.Section",
+            "visible": "[equals(steps('identityConfig').identitytype,'Phone')]",
+            "label": "",
+            "elements": [
+              {
+                "name": "webSiteAdminPhone",
+                "type": "Microsoft.Common.TextBox",
+                "label": "Org admin's mobile number",
+                "visible": "[equals(steps('identityConfig').identitytype,'Phone')]",
+                "toolTip": "Mobile number of the org admin, in the following format: \"+[Country code][SPACE][Mobile number]\". For example, enter \"+91 92XXXXXXXX\" if your country code is 91.",
+                "constraints": {
+                  "regex": "(^\\+[0-9]+ [0-9]+$)",
+                  "validationMessage": "Please enter a valid mobile number: \"+[Country code][SPACE][Mobile number]\".",
+                  "required": true
+                }
+              }
+            ]
+          },
+          {
+            "name": "identityConfigInfoBox",
+            "type": "Microsoft.Common.InfoBox",
+            "options": {
+              "icon": "Info",
+              "text": "Need help? Click here to contact us on our Helpdesk.",
+              "uri": "https://go.microsoft.com/fwlink/?linkid=2108417"
+            }
+          }
+        ]
+      }
+    ],
+    "outputs": {
+      "webSiteName": "[steps('portalConfig').websiteName]",
+      "organizationName": "[steps('portalConfig').organizationName]",
+      "contactEmailAddresses": "[steps('portalConfig').contactEmailAddresses]",
+      "identityType": "[steps('identityConfig').identitytype]",
+      "webSiteAdmin": "[coalesce(steps('identityConfig').sectionAzureADB2CConfiguration.webSiteAdminEmail, steps('identityConfig').sectionAzureADConfiguration.webSiteAdminAAD, steps('identityConfig').sectionPhoneConfiguration.webSiteAdminPhone)]",
+      "deploymentType": "[coalesce(steps('identityConfig').sectionAzureADConfiguration.isTeamsIntegrated, '0')]",
+      "azureADClientId": "[coalesce(steps('identityConfig').sectionAzureADConfiguration.clientIdAAD, 'NA')]",
+      "azureADClientSecret": "[coalesce(steps('identityConfig').sectionAzureADConfiguration.clientSecretAAD, 'NA')]",
+      "azureADTenantId": "[coalesce(steps('identityConfig').sectionAzureADConfiguration.tenantIdAAD, 'NA')]",
+      "azureADTenantName": "[coalesce(steps('identityConfig').sectionAzureADConfiguration.tenantNameAAD, 'NA')]",
+      "azureADB2CClientId": "[coalesce(steps('identityConfig').sectionAzureADB2CConfiguration.clientIdADB2C, 'NA')]",
+      "azureADB2CClientSecret": "[coalesce(steps('identityConfig').sectionAzureADB2CConfiguration.clientSecretADB2C, 'NA')]",
+      "azureADB2CTenantName": "[coalesce(steps('identityConfig').sectionAzureADB2CConfiguration.tenantNameADB2C, 'NA')]",
+      "azureADB2CAuthPolicy": "[coalesce(steps('identityConfig').sectionAzureADB2CConfiguration.authPolicyADB2C, 'NA')]",
+      "managedInstance": true,
+      "skuName": "S1",
+      "databaseSKU": "S1",
+      "autoScaleEnabled": false,
+      "location": "[location()]"
+    }
+  }
+}

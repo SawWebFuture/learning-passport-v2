@@ -1,0 +1,300 @@
+.main-body-container {
+  margin-left: 362px;
+  min-height: calc(100vh - 150px);
+  overflow: hidden;
+}
+
+.body-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.offline-text {
+  display: inline-block;
+  margin-top: 16px;
+  font-family: Segoe UI;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.device-detail {
+  min-width: 60%;
+}
+
+.main-content {
+  margin-top: 16px;
+  display: flex;
+  max-width: 100%;
+  justify-content: space-between;
+  min-width: 60%;
+  align-items: self-start;
+  overflow: hidden;
+}
+
+.edge-device-container {
+  overflow-y: scroll;
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* Internet Explorer 10+ */
+  height: calc(100vh - 138px);
+  cursor: pointer;
+  min-width: 48%;
+  max-width: 48%;
+  flex-shrink: 0;
+  border-radius: 2px;
+  border-radius: 2px;
+  background: #f9f9f9ba;
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.edge-device-container::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.edge-device-detail-container {
+  margin-left: 362px;
+  min-height: calc(100vh - 150px);
+  overflow: hidden;
+}
+
+.title-container {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.edge-device-details {
+  margin-left: 12px;
+  margin-right: 12px;
+  min-width: 48%;
+  max-width: 48%;
+  flex-shrink: 0;
+  border-radius: 2px;
+  background: #F9F9F9;
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.pending-course-container {
+  background: #E0E0E0;
+  min-width: 40%;
+  min-height: calc(100vh - 76px);
+  overflow: hidden;
+}
+
+.pending-course {
+  overflow-y: scroll;
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* Internet Explorer 10+ */
+  min-width: 98%;
+  margin-left: 12px;
+  margin-right: 12px;
+  margin-top: 16px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  background: #F9F9F9;
+  height: calc(100vh - 138px);
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.pending-course-details {
+  min-width: 100%;
+  margin-top: 8px;
+  min-height: 79px;
+  padding: var(--buttonPaddingVertical, 12px) var(--buttonPaddingVertical, 105px) var(--buttonPaddingVertical, 12px) var(--buttonPaddingVertical, 11px);
+  gap: var(--buttonPaddingVertical, 0px);
+  border-radius: 2px;
+  background: #FFF;
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.pending-courses-text {
+  margin-left: 12px;
+  display: inline-block;
+  margin-top: 24px;
+  font-family: Segoe UI;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.edge-device-list {
+  word-break: break-word;
+  min-height: 43px;
+  margin: auto;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  max-width: 95%;
+  align-items: center;
+  gap: var(--buttonPaddingVertical, 0px);
+  border-radius: 2px;
+  background: #FFF;
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.device-name {
+  padding-left: 8px;
+  color: #666;
+  font-family: Segoe UI;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal
+}
+
+.edge-device-summary {
+  text-wrap: wrap;
+  min-height: 43px;
+  margin: auto;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  max-width: 95%;
+  align-items: center;
+  gap: var(--buttonPaddingVertical, 0px);
+  border-radius: 2px;
+  background: #FFF;
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.device-details-feature {
+  padding-left: 8px;
+  color: #666;
+  font-family: Segoe UI;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal
+}
+
+.device-title {
+  display: inline-block;
+  margin-top: 8px;
+  padding-left: 8px;
+  color: #666;
+  font-family: Segoe UI;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal
+}
+.pending-course-index-container{
+  display: flex;
+}
+.pending-course-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(102, 102, 102, 1);
+  border-radius: 100%;
+  text-align: center;
+  min-width: 19px;
+  min-height: 19px;
+  max-width: 19px;
+  max-height: 19px;
+  margin-top: 2px;
+}
+
+.pending-course-index-text {
+  font-family: Segoe UI;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0em;
+  text-align: center;
+  color: rgba(255, 255, 255, 1);
+}
+
+.pending-course-name {
+  color: #666;
+  font-family: Segoe UI;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.pending-course-feature {
+  color: #666;
+  font-family: Segoe UI;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.offline-title-text {
+  display: inline-block;
+  color: #000;
+  font-family: Segoe UI;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px
+}
+
+.ms-button-yellow {
+  border: 1px solid rgb(138, 136, 134);
+  background-color: #F7B63B;
+  color: #000000;
+}
+
+.ms-button-yellow:hover {
+  border: 1px solid rgb(138, 136, 134);
+  background-color: #F7B63B;
+  color: #000000;
+}
+
+.edge-device-details-offline {
+  border: 4px solid #F9F9F9;
+  margin-left: 12px;
+  margin-right: 12px;
+  margin-top: 24px;
+  min-width: 30%;
+  max-width: 30%;
+  flex-shrink: 0;
+  border-radius: 2px;
+  background: #F9F9F9;
+  box-shadow: 0px 1.6px 3.6px 0px rgba(0, 0, 0, 0.13), 0px 0.3px 0.9px 0px rgba(0, 0, 0, 0.10);
+}
+
+.download-button {
+  color: #000;
+  font-family: Segoe UI;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.pending-course::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.pending-course-feature-container {
+  margin-left: 34px;
+}
+.pending-course-name-container{
+  word-break: break-word;
+  margin-left: 16px;
+}
+.no-record-container {
+  text-align: center;
+  transform: translate(0%, 43vh);
+}
+.no-record-container-offline{
+  text-align: center;
+}
+.device-name-container{
+  word-break: break-word;
+}

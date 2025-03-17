@@ -1,0 +1,13 @@
+﻿<!--URL rewrite rules defined here are similar to the rules defined in web.config.
+Reference: https://docs.microsoft.com/en-us/aspnet/core/fundamentals/url-rewriting?view=aspnetcore-3.1#iis-url-rewrite-module-rules-->
+<rewrite>
+  <rules>
+    <rule name="https" enabled="true" stopProcessing="false">
+      <match url="(.*).js" />
+      <conditions>
+        <add input="{HTTP_URL}" pattern="(.*\/Scripts\/reactLearner\/dist.*)" />
+      </conditions>
+      <action type="Rewrite" url="{R:1}.js.gz" appendQueryString="true" />
+    </rule>
+  </rules>
+</rewrite>

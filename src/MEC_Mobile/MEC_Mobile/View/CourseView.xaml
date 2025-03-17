@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:design="clr-namespace:MEC_Mobile;assembly=MEC_Mobile"
+                       xmlns:contentViews="clr-namespace:MEC_Mobile.View.ContentViews;assembly=MEC_Mobile"
+                       x:Class="MEC_Mobile.View.CourseView"
+                       BindingContext="{x:Static design:CoursesViewModelLocator.CoursesViewModel}"
+                       x:Name="CoursePage" Title="{resources:Translate CoursesTabTitle}">
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Icon="{x:Static common:IconConstantsHelper.SearchIcon}"
+                     Clicked="FindCoursesItem_Activated"
+                     Priority="0" Order="Primary"
+                     AutomationProperties.IsInAccessibleTree="True"
+                     AutomationProperties.HelpText="{resources:AccessibilityTranslate FindMoreCoursesHelpText}"/>
+        <ToolbarItem 
+              AutomationProperties.IsInAccessibleTree="True"
+              AutomationProperties.HelpText="{resources:AccessibilityTranslate NotificationsHelpText}"              
+              Icon="{Binding NotificationsStatusIcon}"
+              Clicked="NotificationsItem_Activated"
+              Priority="1" Order="Primary" />
+    </ContentPage.ToolbarItems>
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ffimageloadingsvg:SvgImageSourceConverter x:Key="SvgImageSourceConverter"></ffimageloadingsvg:SvgImageSourceConverter>
+            <ValueConverters:CategoryItemSelectedBorderColorConverter x:Key="borderColor" />
+            <ValueConverters:CategoryItemSelectionConverter x:Key="bgColor" />
+            <ValueConverters:CategoryTextColorConverter x:Key="selectedTextColor" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Grid BackgroundColor="{StaticResource UnRegisteredCategoryBgColor}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Label FontAttributes="Bold"   
+                   Grid.Row="0"
+                   FontSize="Large"
+                   Margin="20,10,5,5"
+                   IsVisible="{Binding IsEmptyStateVisible,Converter={StaticResource inverse}}"
+                   Text="{resources:Translate CoursesPageTitle}"
+                   TextColor="{StaticResource BlackColor}"/>
+            <Grid Grid.Row="1"
+                  IsVisible="{Binding IsEmptyStateVisible,Converter={StaticResource inverse}}"
+                  x:Name="ParentGrid"
+                  RowSpacing="0">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="{Binding GridRow2Height}" />
+                    <RowDefinition Height="{Binding GridRow3Height}" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <!--START: Courses View on Tablets -->
+                <StackLayout VerticalOptions="StartAndExpand"
+                             Grid.Row="{Binding ScrollViewRow}"
+                             Grid.RowSpan="{Binding ScrollViewRowSpan}" 
+                             AutomationProperties.IsInAccessibleTree="False" 
+                             AutomationProperties.HelpText="{x:Static common:AutomationConstants.CoursesView}">
+                    <StackLayout.IsVisible>
+                        <OnIdiom x:TypeArguments="x:Boolean" Phone="False" Tablet="True" />
+                    </StackLayout.IsVisible>
+                    <Label Text="{Binding ErrorMessage}"
+                                HorizontalTextAlignment="Center"
+                                FontSize="Medium"
+                                VerticalOptions="CenterAndExpand"
+                                HorizontalOptions="Center"
+                                IsVisible="{Binding ErrorMessageVisible}" />
+
+                    <!--START: Courses Stack-->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="0.25*"/>
+                            <ColumnDefinition Width="0.75*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <!--START: Category Filter-->
+                        <ListView Grid.Row="0" 
+                                      Grid.Column="0" 
+                                      Margin="0,10,0,0"
+                                      x:Name="UnRegCatList"
+                                      VerticalOptions="FillAndExpand"
+                                      ItemsSource="{Binding RegisteredCategories}"
+                                      ItemSelected="Category_ItemSelected"
+                                      HorizontalOptions="FillAndExpand"
+                                      HasUnevenRows="True"
+                                      SeparatorVisibility="None"
+                                      CachingStrategy="RecycleElement"
+                                      BackgroundColor="{StaticResource WhiteColor}">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <ViewCell>
+                                        <Button x:Name="CategoryBtn"
+                                                    WidthRequest="150"
+                                                    Margin="5"
+                                                    Padding="5,0"
+                                                    BorderWidth="1"
+                                                    BorderRadius="18"
+                                                    HeightRequest="36"
+                                                    BorderColor="{StaticResource CategoryBorderColor}"
+                                                    BackgroundColor="{Binding CategoryBackgroundColor, Mode=TwoWay}"
+                                                    TextColor="{Binding CategoryTextColor}"
+                                                    FontSize="Small"
+                                                    HorizontalOptions="CenterAndExpand"
+                                                    VerticalOptions="CenterAndExpand"
+                                                    IsEnabled="True" 
+                                                    Command="{Binding Source={x:Reference CoursePage}, Path=BindingContext.CategoryClicked }"
+                                                    Text="{Binding Name}"
+                                                    CommandParameter="{Binding .}"/>
+                                    </ViewCell>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                        <!--END: Category Filter-->
+                        <RefreshView IsRefreshing="{Binding IsRefreshing}"
+                                     Command="{Binding OnRefreshCommand}" 
+                                     Grid.Row="0" 
+                                     Grid.Column="1">
+                            <ScrollView x:Name="CourseScrollView" >
+                                <Grid >
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="*"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
+
+                                    <StackLayout Grid.Row="0">
+                                        <Label Text="{Binding SelectedCategoryName}"                                   
+                                           Margin="10,0,5,0"
+                                           FontAttributes="Bold"
+                                           FontSize="Small"/>
+
+                                        <StackLayout x:Name="CoursesStack" >
+                                        </StackLayout>
+                                    </StackLayout>
+
+                                    <!--START: Find more courses Grid-->
+                                    <Grid Grid.Row="1" BackgroundColor="{StaticResource UnRegisteredBannerBgColor}"
+                                      IsVisible="{Binding IsFindMoreCourseVisible}"
+                                      RowSpacing="0"
+                                      VerticalOptions="End">
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="*" />
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackLayout Grid.Row="0"
+                                                 Grid.Column="0"
+                                                 Spacing="0"
+                                                 Padding="20,20">
+                                            <Label Text="{resources:Translate CoursesLookingfor}"
+                                                      FontSize="Small"
+                                                      Margin="5,0,0,0"
+                                                      HeightRequest="20"
+                                                      TextColor="{StaticResource MoreCoursesTextColor}"
+                                                      HorizontalOptions="StartAndExpand" />
+                                            <Label Text="{resources:Translate CoursesMoreCourses}"
+                                                      FontSize="Small"
+                                                      Margin="5,0,0,10"
+                                                      HeightRequest="20"
+                                                      TextColor="{StaticResource MoreCoursesTextColor}"
+                                                      HorizontalOptions="StartAndExpand" />
+                                            <Button Grid.Row="0"
+                                                      Grid.Column="0"
+                                                      Text="{resources:Translate FindMore}"
+                                                      AutomationProperties.IsInAccessibleTree="True"
+                                                      AutomationProperties.HelpText="{resources:Translate FindMore}"
+                                                      BorderWidth="1"
+                                                      WidthRequest="90"
+                                                      BorderRadius="22"
+                                                      BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                                      HeightRequest="40"
+                                                      Padding="10"
+                                                      TextColor="{StaticResource WhiteColor}"
+                                                      FontSize="Micro"
+                                                      HorizontalOptions="StartAndExpand"
+                                                      VerticalOptions="StartAndExpand"
+                                                      Clicked="LaunchFindMoreCourse"></Button>
+                                        </StackLayout>
+                                    </Grid>
+                                    <!--END: Find more courses Grid-->
+                                </Grid>
+                            </ScrollView>
+                        </RefreshView>
+                    </Grid>
+                    <!--END: Courses Stack-->
+                </StackLayout>
+                <!--END: Courses View on Tablets -->
+
+                <!--START: Courses View on Phones -->
+                <StackLayout Grid.Row="{Binding ScrollViewRow}"
+                         Grid.RowSpan="{Binding ScrollViewRowSpan}"
+                         HorizontalOptions="FillAndExpand"
+                         VerticalOptions="FillAndExpand" >
+                    <StackLayout.IsVisible>
+                        <OnIdiom x:TypeArguments="x:Boolean" Phone="True" Tablet="False" />
+                    </StackLayout.IsVisible>
+                    <!--START: Category Filter-->
+                    <CollectionView  ItemsSource="{Binding RegisteredCategories}" 
+                                 VerticalOptions="Center"   
+                                 HorizontalOptions="Center"                                                                  
+                                 Margin="10,0"
+                                 HeightRequest="40"
+                                 >
+                        <CollectionView.ItemsLayout>
+                            <GridItemsLayout Orientation="Horizontal" 
+                                             Span="1"/>
+                        </CollectionView.ItemsLayout>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+
+                                <contentViews:CategoryItemView 
+                                                      Command="{Binding Source={x:Reference CoursePage}, Path=BindingContext.CategoryClicked}"
+                                                      CommandParameter="{Binding .}">
+                                </contentViews:CategoryItemView>
+
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+
+                    <!--END: Category Filter-->
+                    <ListView x:Name="CourseListView"
+                          CachingStrategy="RecycleElement"
+                          ItemsSource="{Binding SelectedCategoryCourses}"
+                          IsGroupingEnabled="False"
+                          HasUnevenRows="True"
+                          BackgroundColor="{StaticResource LessonListBackgroundColor}"
+                          SeparatorVisibility="None" 
+                          SeparatorColor="DarkGray" 
+                          AutomationProperties.IsInAccessibleTree="False" 
+                          AutomationProperties.HelpText="{x:Static common:AutomationConstants.CoursesView}"
+                          RefreshCommand="{Binding OnRefreshCommand}"
+                          IsRefreshing="{Binding IsRefreshing}"
+                          IsPullToRefreshEnabled="True"
+                          RefreshControlColor="{x:Static common:ColorConstants.AppHeaderColor}">
+
+                        <ListView.Header>
+                            <StackLayout>
+                                <Label Text="{Binding ErrorMessage}"
+                                        HorizontalTextAlignment="Center"
+                                        FontSize="Medium"
+                                        VerticalOptions="CenterAndExpand"
+                                        HorizontalOptions="Center"
+                                        Margin="10,0,10,0"
+                                        IsVisible="{Binding ErrorMessageVisible}" />
+                            </StackLayout>
+                        </ListView.Header>
+
+                        <ListView.Footer>
+                            <!--START: Find more courses Grid-->
+                            <Grid BackgroundColor="{StaticResource UnRegisteredBannerBgColor}"                          
+                              IsVisible="{Binding IsFindMoreCourseVisible}"
+                              RowSpacing="0"
+                              VerticalOptions="End"
+                              Margin="0,10,0,0"
+                              FlowDirection="{x:Static common:StringConstants.FlexDirection}">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="*" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+
+                                <StackLayout Grid.Row="0"
+                                         Grid.Column="0"
+                                         Spacing="0"
+                                         Padding="20,20">
+                                    <Label Text="{resources:Translate CoursesLookingfor}"
+                                       FontSize="Small"
+                                       Margin="5,0,0,0"
+                                       HeightRequest="20"
+                                       TextColor="{StaticResource MoreCoursesTextColor}"
+                                       HorizontalOptions="StartAndExpand" />
+                                    <Label Text="{resources:Translate CoursesMoreCourses}"
+                                       FontSize="Small"
+                                       Margin="5,0,0,10"
+                                       HeightRequest="20"
+                                       TextColor="{StaticResource MoreCoursesTextColor}"
+                                       HorizontalOptions="StartAndExpand" />
+                                    <Button Grid.Row="0"
+                                        Grid.Column="0"
+                                        Text="{resources:Translate FindMore}"
+                                        AutomationProperties.IsInAccessibleTree="True"
+                                        BorderWidth="1"
+                                        WidthRequest="90"
+                                        BorderRadius="22"
+                                        BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                        HeightRequest="40"
+                                        TextColor="{StaticResource WhiteColor}"
+                                        FontSize="Micro"
+                                        HorizontalOptions="StartAndExpand"
+                                        VerticalOptions="StartAndExpand"
+                                        Clicked="LaunchFindMoreCourse"></Button>
+                                </StackLayout>
+                            </Grid>
+                            <!--END: Find more courses Grid-->
+                        </ListView.Footer>
+                    </ListView>
+                </StackLayout>
+                <!--END: Courses View on Phones -->
+
+                <ActivityIndicator Grid.RowSpan="5"                             
+                                   IsVisible="{Binding IsLoading}"
+                                   x:Name="Loader"
+                                   IsRunning="{Binding IsLoading}"
+                                   Color="{x:Static common:ColorConstants.AppHeaderColor}"
+                                   Style="{StaticResource activityIndicatorStyle}"/>
+            </Grid>
+
+            <!--START::Empty state view in case there are no registered courses for user-->
+            <ScrollView Grid.Row="0"
+                        Grid.RowSpan="2"
+                        IsVisible="{Binding IsEmptyStateVisible}">
+                <StackLayout 
+                VerticalOptions="CenterAndExpand" 
+                Spacing="0">
+                    <ffimageloadingsvg:SvgCachedImage
+                               HeightRequest="160"
+                               HorizontalOptions="CenterAndExpand"
+                               VerticalOptions="Center"                               
+                               DownsampleToViewSize="true"
+                               Source="{Binding NoCourseImgSrc, Converter={StaticResource SvgImageSourceConverter}}"
+                               />
+                    <Label FontAttributes="Bold"
+                       HorizontalOptions="CenterAndExpand"
+                       VerticalOptions="Center"
+                       FontSize="Large"
+                       Text="{Binding UserName}"
+                       TextColor="{StaticResource NoCoursesBannerTextColor}"
+                       />
+                    <Label FontAttributes="Bold"
+                       HorizontalOptions="CenterAndExpand"
+                       VerticalOptions="Center"
+                       FontSize="Large"
+                       HorizontalTextAlignment="Center"
+                       Text="{Binding EmptyStateWelcomeText}"                                   
+                       TextColor="{StaticResource NoCoursesBannerTextColor}"
+                       />
+                    <Label
+                     HorizontalOptions="CenterAndExpand"
+                     Margin="0,8,0,0"
+                     VerticalOptions="Center"
+                     FontSize="Medium"
+                     Text="{resources:Translate AddFewCourses}"                                   
+                     TextColor="{StaticResource AddCoursesTextColor}"
+                     />
+                    <Button x:Name="AddCoursesBtn"
+                         Margin="0,20,0,0"
+                        Text="{resources:Translate AddCoursesButtonText}"
+                        FontAttributes="Bold"
+                        BorderWidth="1"                        
+                        HeightRequest="50"
+                        BorderRadius="25"
+                        WidthRequest="200"
+                        BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                        TextColor="White"
+                        FontSize="Small"
+                        HorizontalOptions="CenterAndExpand"
+                        VerticalOptions="Center"
+                        Clicked="LaunchFindMoreCourse">
+                    </Button>
+                </StackLayout>
+            </ScrollView>
+            <!--END::Empty state view -->
+        </Grid>
+
+    </ContentPage.Content>
+</pages:BaseContentView>

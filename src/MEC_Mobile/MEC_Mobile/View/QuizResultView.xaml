@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"                       
+                       x:Class="MEC_Mobile.View.QuizResultView">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ValueConverters:ResultListCellExpandConverter x:Key="resultListCellSource" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Grid x:Name="OverallGrid"
+              ColumnSpacing="0"
+              RowSpacing="0"
+              BackgroundColor="{StaticResource AppBackgroundColor}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="135"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="50"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid x:Name="HeaderStack"
+                  ColumnSpacing="0"
+                  RowSpacing="0"
+                  Grid.Row="0"
+                  Grid.Column="0"
+                  Grid.ColumnSpan="2"
+                  Margin="30,0,30,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="30"></RowDefinition>
+                    <RowDefinition Height="2"></RowDefinition>
+                    <RowDefinition Height="44"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="80"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0"
+                       Grid.Column="0"
+                       Grid.ColumnSpan="2"
+                       FontSize="Large"
+                       VerticalOptions="EndAndExpand"
+                       TextColor="{StaticResource ResultLabelTextColor}"
+                       HorizontalOptions="StartAndExpand"
+                       Text="{Binding ResultStatusString}"></Label>
+                <Label Grid.Row="1"
+                       Grid.Column="0"
+                       TextColor="{StaticResource CourseCategoryTextColor}"
+                       FontSize="Medium"
+                       HorizontalOptions="StartAndExpand"
+                       Text="{Binding CorrectResultCountString}"></Label>
+                <ffimageloadingsvg:SvgCachedImage Grid.Row="1"
+                       Grid.Column="1"
+                       HorizontalOptions="Start"
+                       HeightRequest="20"
+                       WidthRequest="20"
+                       Margin="5,0,0,5"
+                       Source="{x:Static common:IconConstantsHelper.CorrectAnsCircle}"></ffimageloadingsvg:SvgCachedImage>
+                <BoxView Grid.Row="2"
+                         Grid.Column="0"
+                         Grid.ColumnSpan="3"
+                         Color="{StaticResource ResultBoxViewColor}"
+                         HorizontalOptions="FillAndExpand"></BoxView>
+                <Label Grid.Row="3"
+                       Grid.Column="0"
+                       Grid.ColumnSpan="3"
+                       Margin="0,4,0,4"
+                       FontSize="Small"
+                       TextColor="{StaticResource CourseCategoryTextColor}"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Text="{Binding CorrectAnswerString}"></Label>
+                <ffimageloadingsvg:SvgCachedImage Opacity="0.1"
+                       Source="{x:Static common:IconConstantsHelper.LessonNumberBg}"
+                       Grid.Row="0"
+                       Grid.RowSpan="2"
+                       Grid.Column="2"
+                       Margin="0,5,0,5"></ffimageloadingsvg:SvgCachedImage>
+                <Label Grid.Row="0"
+                       AutomationId="{x:Static common:AutomationConstants.QuizResultsPercentage}"
+                       Grid.RowSpan="2"
+                       Grid.Column="2"
+                       HorizontalOptions="Center"
+                       TextColor="{StaticResource ResultLabelTextColor}"
+                       VerticalOptions="Center"
+                       Margin="0,0,0,5"
+                       FontSize="Large"
+                       Text="{Binding PercentageString}"></Label>
+                <Label Grid.Row="0"
+                       Grid.RowSpan="2"
+                       Grid.Column="2"
+                       HorizontalOptions="Center"
+                       TextColor="{StaticResource QuizResultCorrectTextColor}"
+                       VerticalOptions="Center"
+                       FontSize="Micro"
+                       Text="{resources:Translate CorrectString}"
+                       Margin="0,30,0,0"></Label>
+            </Grid>
+            <ScrollView x:Name="ResultListScroll"
+                        Grid.Row="1"
+                        Grid.Column="0"
+                        Grid.ColumnSpan="2"
+                        Margin="30,14,30,0">
+                <StackLayout  x:Name="ResultList"/>
+            </ScrollView>
+            <Button x:Name="RetryButton"
+                    Text="{resources:Translate RetryBtnString}"
+                    Margin="5,5,5,5"
+                    Grid.Row="2"
+                    BorderWidth="2"
+                    Grid.Column="0"
+                    BorderRadius="20"
+                    BorderColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                    BackgroundColor="Transparent"
+                    TextColor="{x:Static common:ColorConstants.AppHeaderColor}"></Button>
+            <Button x:Name="DoneButton"
+                    Text="{resources:Translate DoneButtonTitle}"
+                    Margin="5,5,5,5"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    BorderRadius="20"
+                    BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                    TextColor="White"></Button>
+            <ActivityIndicator Grid.Row="0"
+                               Grid.RowSpan="3"
+                               x:Name="Loader"
+                               IsRunning="{Binding IsLoading}"
+                               IsVisible="{Binding IsLoading}"
+                               Grid.Column="0"
+                               Grid.ColumnSpan="2"
+                               Color="{x:Static common:ColorConstants.AppHeaderColor}"
+                               Style="{StaticResource activityIndicatorStyle}" />
+        </Grid>
+    </ContentPage.Content>
+</pages:BaseContentView>

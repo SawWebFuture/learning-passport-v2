@@ -1,0 +1,23 @@
+﻿@model System.Collections.Generic.List<string>
+    
+    <div class="modal fade model-dialog languageModel" role="dialog" id="divLanguageSelection">
+        <div class="modal-body languageModelBody">
+            <div>
+                <h3 class="alignTextCenter"> @LocResources.GenericResource.WelcomeNote </h3>
+                @foreach (var language in Model)
+                {
+                    <div>
+                        <input type="button" class="languageButton" onclick="javascript: void (0)" value="@language" />
+                    </div>
+                }
+            </div>
+        </div>
+
+    </div>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('#divLanguageSelection').modal('show');
+            $('.languageButton')[0].focus();
+        });
+    </script>
+

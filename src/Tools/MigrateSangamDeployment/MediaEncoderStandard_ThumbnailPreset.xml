@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Preset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="1.0" xmlns="http://www.windowsazure.com/media/encoding/Preset/2014/03">
+  <Encoding>
+    <JpgImage Start="10%" Step="1" Range="1">
+      <JpgLayers>
+        <JpgLayer>
+          <Width>100%</Width>
+          <Height>100%</Height>
+          <Quality>90</Quality>
+        </JpgLayer>
+      </JpgLayers>
+    </JpgImage>
+  </Encoding>
+  <Outputs>
+    <Output FileName="{Basename}_{Index}{Extension}">
+      <JpgFormat />
+    </Output>
+  </Outputs>
+</Preset>
+
+<!--Reference: https://docs.microsoft.com/en-us/azure/media-services/media-services-dotnet-generate-thumbnail-with-mes-->

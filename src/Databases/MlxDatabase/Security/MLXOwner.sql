@@ -1,0 +1,7 @@
+﻿CREATE USER [MLXOwner] WITHOUT LOGIN
+    WITH DEFAULT_SCHEMA = [MSLCatalog];
+
+
+
+
+

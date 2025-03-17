@@ -1,0 +1,13 @@
+{
+  "extends": ["@uifabric/tslint-rules"],
+  "defaultSeverity": "warning",
+  "rules": {
+    "interface-name": false
+  },
+  "linterOptions": {
+    "exclude": [
+      "config/**/*.js",
+      "node_modules/**/*.ts"
+    ]
+  }
+}

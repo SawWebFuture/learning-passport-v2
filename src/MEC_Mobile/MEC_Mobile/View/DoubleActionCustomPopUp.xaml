@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:PopupPage xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:pages="clr-namespace:Rg.Plugins.Popup.Pages;assembly=Rg.Plugins.Popup"
+                 xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                 xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                 x:Class="MEC_Mobile.View.DoubleActionCustomPopUp">
+    <ContentPage.Content>
+        <Frame HasShadow="True"
+                   BorderColor="{StaticResource AppBackgroundColor}"
+                   BackgroundColor="{StaticResource WhiteColor}"
+                   HorizontalOptions="CenterAndExpand"
+                   VerticalOptions="CenterAndExpand"
+                   Padding="15"
+                   Margin="20"
+                   CornerRadius="5">
+            <StackLayout VerticalOptions="StartAndExpand"
+                             HorizontalOptions="FillAndExpand"
+                             Orientation="Vertical">
+                <Label TextColor="Black"
+                           x:Name="popupTitle"
+                           Text="{Binding PopupTitle}"
+                           AutomationProperties.Name="{resources:AccessibilityTranslate PopUpHelptext}"
+                           HorizontalOptions="StartAndExpand"
+                           VerticalOptions="StartAndExpand"
+                           FontSize="Medium"
+                           LineBreakMode="TailTruncation" />
+                <Label TextColor="{StaticResource CourseCategoryTextColor}"
+                           Text="{Binding SecondaryMessage}"
+                           HorizontalOptions="StartAndExpand"
+                           VerticalOptions="StartAndExpand"
+                           FontSize="Small"
+                           Margin="0,5,0,10"
+                           LineBreakMode="WordWrap" />
+                <StackLayout Orientation="Horizontal"
+                                 HorizontalOptions="EndAndExpand">
+                    <Button HorizontalOptions="EndAndExpand"
+                                Margin="0,0,5,0"
+                                TextColor="{StaticResource CourseCategoryTextColor}"
+                                Text="{Binding NegativeBtnLabel}"
+                                BorderColor="White"
+                                BackgroundColor="White"
+                                FontSize="Small"
+                                Command="{Binding NegativeBtnCommand}" />
+                    <Button HorizontalOptions="EndAndExpand"
+                                Margin="0,0,5,0"
+                                TextColor="White"
+                                Text="{Binding PositiveBtnLabel}"
+                                BorderColor="White"
+                                CornerRadius="20"
+                                Padding="20,0"
+                                BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                FontSize="Small"
+                                Command="{Binding PositiveBtnCommand}" />
+                </StackLayout>
+            </StackLayout>
+        </Frame>
+    </ContentPage.Content>
+</pages:PopupPage>

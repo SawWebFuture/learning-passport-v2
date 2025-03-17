@@ -1,0 +1,99 @@
+$buttonHeight: 40px;
+$buttonWidth: 40px;
+$pivotItemCount: 7;
+$paneHorizontalPadding: 1px;
+$paneWidth: $buttonWidth * $pivotItemCount + (2 * $paneHorizontalPadding);
+$rowsOfIcons: 6; // including family bar if shown
+$bottomPaddingForContent: 5px;
+$maxHeightForContent: ($rowsOfIcons * $buttonHeight) + $bottomPaddingForContent;
+
+:global {
+    .rooster-emoji-pane {
+        padding: 1px;
+
+        button {
+            outline: 0;
+            position: relative;
+        }
+
+        .rooster-emoji-selected {
+            background-color: #eaeaea;
+
+            @media screen and (-ms-high-contrast: active) {
+                background-color: Highlight;
+                color: HighlightText;
+                -ms-high-contrast-adjust: none;
+            }
+        }
+    }
+
+    .is-focusVisible {
+        .rooster-emoji-pane {
+            &.quick-picker .rooster-emoji-selected::after,
+            button:focus::after {
+                content: "";
+                position: absolute;
+                left: 0px;
+                top: 0px;
+                bottom: 0px;
+                right: 0px;
+                z-index: 1;
+                border-width: 1px;
+                border-style: solid;
+                border-color: rgb(255, 255, 255);
+                border-image: initial;
+                outline: rgb(102, 102, 102) solid 1px;
+            }
+        }
+    }
+}
+
+.emoji {
+    background: white;
+    font-size: 18px;
+    width: $buttonWidth;
+    height: $buttonHeight;
+    border: 0;
+
+    &::-moz-focus-inner {
+        border: 0;
+    }
+}
+
+.emojiTextInput {
+    padding: 6px;
+}
+
+.fullList {
+    position: relative;
+}
+
+.quickPicker {
+    overflow-y: hidden;
+}
+
+// consistency look by always having a scroll
+.partialList,
+.fullListBody {
+    max-height: $maxHeightForContent;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.fullListBody {
+    height: $maxHeightForContent;
+}
+
+.fullListContentContainer {
+    margin: ($buttonHeight + 3px) 0 1px 0;
+}
+
+.partialListContent,
+.fullListContent {
+    width: $paneWidth;
+    padding: 0 $paneHorizontalPadding;
+}
+
+.tooltip {
+    padding: 8px;
+}

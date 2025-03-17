@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                       xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:local="clr-namespace:MEC_Mobile.View.ContentViews;assembly=MEC_Mobile"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                       x:Class="MEC_Mobile.View.ReplyViewPhone">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:StringToBooleanConverter x:Key="stringtoboolean" />
+            <ValueConverters:AppColorToButtonConverter x:Key="appColorToButtonConverter" />
+            <ffimageloadingsvg:SvgImageSourceConverter x:Key="SvgImageSourceConverter"></ffimageloadingsvg:SvgImageSourceConverter>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Grid RowSpacing="0"
+              BackgroundColor="{StaticResource WhiteColor}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0"
+                  RowSpacing="0"
+                  ColumnSpacing="0"
+                  Margin="15,15,15,15">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="50"></ColumnDefinition>
+                    <ColumnDefinition Width="10"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <ffimageloading:CachedImage VerticalOptions="Start"
+                                            HorizontalOptions="Center"
+                                            Grid.Row="0"
+                                            Grid.RowSpan="3"
+                                            Grid.Column="0"
+                                            Aspect="AspectFit"
+                                            HeightRequest="50"
+                                            WidthRequest="50"
+                                            Source="{Binding CurrentComment.AuthourProfileSource, Converter={StaticResource SvgImageSourceConverter}}"
+                                            DownsampleToViewSize="true">
+                    <ffimageloading:CachedImage.Transformations>
+                        <fftransformations:CircleTransformation />
+                    </ffimageloading:CachedImage.Transformations>
+                </ffimageloading:CachedImage>
+                <Label Grid.Row="0"
+                       Grid.Column="2"
+                       Text="{Binding CurrentComment.AuthorName}"
+                       TextColor="{StaticResource ForumUserTextColor}"
+                       FontSize="Micro"
+                       HorizontalOptions="Start"></Label>
+                <Label Grid.Row="1"
+                       Grid.Column="2"
+                       Text="{Binding CurrentComment.PostMessage}"
+                       FontSize="Medium"
+                       HorizontalOptions="Start"></Label>
+                <StackLayout Grid.Row="2"
+                             Grid.Column="2"
+                             Orientation="Horizontal"
+                             VerticalOptions="StartAndExpand"
+                             HorizontalOptions="StartAndExpand">
+                    <Label Text="{resources:Translate ReplyString}"
+                           x:Name="ReplyLabel"
+                           AutomationId="{x:Static common:AutomationConstants.PostedCommentReplyAutomationID}"
+                           TextColor="{StaticResource ForumUserTextColor}"
+                           FontSize="Small"></Label>
+                    <Label Text="{Binding CurrentComment.DatePosted}"
+                           TextColor="{StaticResource ForumTimeTextColor}"
+                           FontSize="Small"></Label>
+                </StackLayout>
+            </Grid>
+            <ListView Grid.Row="1"
+                      BackgroundColor="White"
+                      ItemsSource="{Binding ReplyList}"
+                      x:Name="replyListView"
+                      VerticalOptions="FillAndExpand"
+                      CachingStrategy="RecycleElement"
+                      HorizontalOptions="FillAndExpand"
+                      AutomationId="{x:Static common:AutomationConstants.ForumReplyCommentAutomationID}"
+                      HasUnevenRows="True">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <local:ForumReplyViewCell></local:ForumReplyViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+            <Frame Grid.Row="2"
+                   HasShadow="True"
+                   CornerRadius="30"
+                   BorderColor="{StaticResource AppBackgroundColor}"
+                   BackgroundColor="{StaticResource WhiteColor}"
+                   HorizontalOptions="FillAndExpand"
+                   VerticalOptions="End"
+                   Padding="0"
+                   Margin="10">
+                <Grid  Padding="10"
+                       HorizontalOptions="FillAndExpand"
+                       VerticalOptions="FillAndExpand">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <ffimageloading:CachedImage Grid.Column="0"
+                                                Aspect="AspectFit"
+                                                HeightRequest="35"
+                                                WidthRequest="35"
+                                                Source="{Binding ProfilePicUrl, Converter={StaticResource SvgImageSourceConverter}}"
+                                                DownsampleToViewSize="true">
+                        <ffimageloading:CachedImage.Transformations>
+                            <fftransformations:CircleTransformation />
+                        </ffimageloading:CachedImage.Transformations>
+                    </ffimageloading:CachedImage>
+                    <Entry Grid.Column="1"
+                           x:Name="CommentEntryBox"
+                           AutomationId="{x:Static common:AutomationConstants.EnterCommentsTextAutomationID}"
+                           Placeholder="{resources:Translate AddReplyString}"></Entry>
+                    <ffimageloadingsvg:SvgCachedImage Grid.Column="2"
+                                                      x:Name="PostReplyCommentIcon"
+                                                      AutomationId="{x:Static common:AutomationConstants.PostCommentAutomationID}"
+                                                      AutomationProperties.IsInAccessibleTree="True"
+                                                      AutomationProperties.HelpText="{resources:AccessibilityTranslate SendCommentButtonHelpText}"
+                                                      IsVisible="{Binding Source={x:Reference CommentEntryBox}, Path=Text,Converter={StaticResource stringtoboolean}}"
+                                                      Source="{Binding Source={x:Static common:IconConstantsHelper.ForumsPostCommentIcon}, Converter={StaticResource SvgImageSourceConverter}}"
+                                                      ReplaceStringMap="{Binding  Source={x:Reference PostReplyCommentIcon}, Path=IsVisible, Converter={StaticResource appColorToButtonConverter}}"
+                                                      HeightRequest="28"
+                                                      WidthRequest="28"
+                                                      HorizontalOptions="End"
+                                                      VerticalOptions="Center"></ffimageloadingsvg:SvgCachedImage>
+                </Grid>
+            </Frame>
+        </Grid>
+    </ContentPage.Content>
+</pages:BaseContentView>

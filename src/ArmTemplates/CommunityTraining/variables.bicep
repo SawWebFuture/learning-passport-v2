@@ -1,0 +1,43 @@
+param portalName string
+
+var storageAccountName = take('${take(toLower(replace(portalName, '-', '')), 16)}st${uniqueString(resourceGroup().id, portalName)}', 24)
+var frontdoorProfileName = '${take(toLower(portalName), 16)}-fdprofile-${uniqueString(resourceGroup().id, portalName)}'
+var sqlServerName = '${take(toLower(portalName), 16)}-sql-${uniqueString(resourceGroup().id, portalName)}'
+var sqlDbName = '${toLower(portalName)}-prod-db'
+var redisCacheName = take('${take(toLower(replace(portalName, '-', '')), 16)}${uniqueString(resourceGroup().id, portalName)}', 24)
+var appServicePlanName = '${take(toLower(portalName), 16)}-asp-${uniqueString(resourceGroup().id, portalName)}'
+var taskFunctionAppName = '${take(toLower(portalName), 16)}-tfa-${uniqueString(resourceGroup().id, portalName)}'
+var keyVaultName = take('${take(toLower(replace(portalName, '-', '')), 16)}-kv-${uniqueString(resourceGroup().id, portalName)}', 24)
+var frontDoorName = toLower(portalName)
+var frontDoorWAFName = take('waf${take(toLower(replace(portalName, '-', '')), 16)}${uniqueString(resourceGroup().id, portalName)}', 24)
+var vnetName = take('${take(toLower(portalName), 16)}-vnet-${uniqueString(resourceGroup().id, portalName)}', 24)
+var networkSecurityGroupName = take('${take(toLower(portalName), 16)}-sg-${uniqueString(resourceGroup().id, portalName)}', 24)
+var userAssignedIdentityName = '${toLower(portalName)}-uami'
+var appServiceName = toLower(portalName)
+var workspaceName = '${take(toLower(portalName), 16)}-lgw-${uniqueString(resourceGroup().id, portalName)}'
+var appInsightsName = '${take(toLower(portalName), 16)}-ai-${uniqueString(resourceGroup().id, portalName)}'
+var serviceBusNamespace = '${take(toLower(portalName), 16)}-sbns-${uniqueString(resourceGroup().id, portalName)}'
+var containerAppEnvName = '${take(toLower(portalName), 16)}-cae-${uniqueString(resourceGroup().id, portalName)}'
+var containerAppJobName = 'encoderjob-${uniqueString(resourceGroup().id, portalName)}'
+
+output storageAccountName string = storageAccountName
+output frontdoorProfileName string = frontdoorProfileName
+output sqlServerName string = sqlServerName
+output sqlDbName string = sqlDbName
+output redisCacheName string = redisCacheName
+output appServicePlanName string = appServicePlanName
+output taskFunctionAppName string = taskFunctionAppName
+output keyVaultName string = keyVaultName
+output frontDoorName string = frontDoorName
+output frontDoorWAFName string = frontDoorWAFName
+output vnetName string = vnetName
+output networkSecurityGroupName string = networkSecurityGroupName
+output userAssignedIdentityName string = userAssignedIdentityName
+output appServiceName string = appServiceName
+output storageAccountSkuValue string = 'Standard_LRS'
+output workspaceName string = workspaceName
+output appInsightsName string = appInsightsName
+output serviceBusNamespace string = serviceBusNamespace
+output containerAppEnvName string = containerAppEnvName
+output containerAppJobName string = containerAppJobName
+output serviceBusEncodingQueueName string = 'ffmpeg-sbq'

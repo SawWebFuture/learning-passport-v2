@@ -1,0 +1,14 @@
+version: v0.1
+testName: MCT_Pipeline_CompleteLearnerFlow_LoadTest
+testPlan: MCT_CompleteLearnerFlow.jmx
+description: Load Test Complete Learner Flow
+engineInstances: 5
+configurationFiles:
+  - testvalues_split_0.csv
+  - testvalues_split_1.csv
+  - testvalues_split_2.csv
+  - testvalues_split_3.csv
+  - testvalues_split_4.csv
+failureCriteria:
+  - percentage(error) > 50
+splitAllCSVs: True

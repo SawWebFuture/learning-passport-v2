@@ -1,0 +1,58 @@
+﻿@using System;
+@using AuthIdentity = Microsoft.Learning.Mlx.Models.AuthenticationIdentity;
+@using Newtonsoft.Json;
+@using Microsoft.Learning.Mlx.FrontEnd
+@using Microsoft.Learning.Mlx.FrontEnd.Security
+@using Microsoft.Learning.Mlx.SAL.Models;
+@using System.Web;
+
+@{
+    Layout = null;
+    AuthIdentity idpType = ViewBag.IdpType;
+    var appTitle = ViewBag.AppTitle;
+    @functions {
+        public string GetSigninURL(AuthIdentity idpType)
+        {
+            if (idpType == AuthIdentity.Email)
+            {
+                return "/home/defaultsignin?whr=uri%3aB2C&referrer=basedomain&iframe=true";
+            }
+            else if (idpType == AuthIdentity.Phone)
+            {
+                return "/home/defaultsignin?whr=uri%3aPhoneAuth&referrer=basedomain&iframe=true";
+            }
+            else if (idpType == AuthIdentity.AzureAD)
+            {
+                return "/home/defaultsignin?whr=uri%3aAzureAD&referrer=basedomain&iframe=true";
+            }
+            return "";
+        }
+    }
+}
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@appTitle</title>
+    <style>
+        body {
+            background: rgb(244, 244, 244);
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    @Html.AntiForgeryToken()
+    <div id="root"></div>
+
+    <!-- Main -->
+    <script defer>
+        var heroString = "@LocResources.GlobalResource.MsTeams_HeroText";
+        var authUrl = window.location.origin + "@GetSigninURL(idpType)"
+    </script>
+    <script defer src="/Scripts/reactTeams/dist/app.bundle.js"></script>
+</body>
+</html>

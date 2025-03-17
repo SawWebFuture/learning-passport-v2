@@ -1,0 +1,58 @@
+﻿{
+  "DisplayOrder": 7,
+  "Editable": true,
+  "Hidden": false,
+  "Mandatory": true,
+  "MappingId": 2,
+  "Name": [
+    {
+      "LanguageCode": "en-US",
+      "Value": "Placeholder",
+      "IsDefault": true
+    },
+    {
+      "LanguageCode": "hi-IN",
+      "Value": "पासवर्ड",
+      "IsDefault": false
+    },
+    {
+      "LanguageCode": "ja",
+      "Value": "パスワード",
+      "IsDefault": false
+    },
+    {
+      "LanguageCode": "ar-SA",
+      "Value": "كلمه السر",
+      "IsDefault": false
+    }
+  ],
+  "Type": "TextfieldType",
+  "ValidationLogic": [
+    {
+      "Regex": null,
+      "ErrorMessage": [
+        {
+          "LanguageCode": "en-US",
+          "Description": "Please enter your password.",
+          "Value": "Password must contains between 6 and 12 characters, and least one number."
+        },
+        {
+          "LanguageCode": "hi-IN",
+          "Description": "अपना पासवर्ड दर्ज करें।",
+          "Value": "पासवर्ड में 6 से 12 वर्ण और कम से कम एक संख्या होनी चाहिए।"
+        },
+        {
+          "LanguageCode": "ja",
+          "Description": "パスワードを入力してください。",
+          "Value": "パスワードには、6〜12文字と、少なくとも1つの数字を含める必要があります。"
+        },
+        {
+          "LanguageCode": "ar-SA",
+          "Description": "من فضلك أدخل رقمك السري.",
+          "Value": "يجب أن تحتوي كلمة المرور على ما بين 6 و 12 حرفًا ورقم واحد على الأقل."
+        }
+      ],
+      "AssociationValue": null
+    }
+  ]
+}

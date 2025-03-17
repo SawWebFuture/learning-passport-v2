@@ -1,0 +1,217 @@
+{
+    "modulesContent": {
+        "$edgeAgent": {
+            "properties.desired": {
+                "modules": {
+                    "blobedge": {
+                        "settings": {
+                            "image": "mcr.microsoft.com/azure-blob-storage:1.4",
+                            "createOptions": "{\"HostConfig\":{\"PortBindings\":{\"11002/tcp\":[{\"HostPort\":\"11002\"}]},\"Mounts\":[{\"Type\":\"volume\",\"Source\":\"blobvolume\",\"Target\":\"/blobroot\"}]}}"
+                        },
+                        "type": "docker",
+                        "version": "1.0",
+                        "env": {
+                            "LOCAL_STORAGE_ACCOUNT_NAME": {
+                                "value": "mctstorage"
+                            },
+                            "LOCAL_STORAGE_ACCOUNT_KEY": {
+                                "value": "<blobedge_LocalStorageAccountKey>"
+                            }
+                        },
+                        "status": "running",
+                        "restartPolicy": "always",
+                        "startupOrder": 0
+                    },
+                    "sqledge": {
+                        "settings": {
+                            "image": "mcr.microsoft.com/azure-sql-edge/premium:1.0.3",
+                            "createOptions": "{\"HostConfig\":{\"CapAdd\":[\"SYS_PTRACE\"],\"Binds\":[\"sqlvolume:/sqlvolume\"],\"PortBindings\":{\"1433/tcp\":[{\"HostPort\":\"1433\"}]},\"Mounts\":[{\"Type\":\"volume\",\"Source\":\"sqlvolume\",\"Target\":\"/var/opt/mssql\"}]},\"Env\":[\"MSSQL_AGENT_ENABLED=TRUE\",\"ClientTransportType=AMQP_TCP_Only\",\"PlanId=asde-premium-on-iot-edge\"]}"
+                        },
+                        "type": "docker",
+                        "version": "1.0",
+                        "env": {
+                            "ACCEPT_EULA": {
+                                "value": "Y"
+                            },
+                            "MSSQL_SA_PASSWORD": {
+                                "value": "<sqledge_Mssql_Sa_Password>"
+                            },
+                            "MSSQL_LCID": {
+                                "value": "1033"
+                            },
+                            "MSSQL_COLLATION": {
+                                "value": "SQL_Latin1_General_CP1_CI_AS"
+                            }
+                        },
+                        "status": "running",
+                        "restartPolicy": "always",
+                        "startupOrder": 0
+                    },
+                    "mctwebsite": {
+                        "settings": {
+                            "image": "mctofflinedev.azurecr.io/<IMAGE_REPO_MCTWEBSITE>:<IMAGE_TAG>",
+                            "createOptions": "{\"HostConfig\":{\"CapAdd\":[\"SYS_PTRACE\"],\"Binds\":[\"/tmp/:/tmp/\"],\"Mounts\":[{\"Type\":\"volume\",\"Source\":\"mctlogsvolume\",\"Target\":\"/usr/share/mctlogs\"}]}}"
+                        },
+                        "type": "docker",
+                        "version": "1.0",
+                        "env": {
+                            "ConnectionStrings:MlxContainer": {
+                                "value": "metadata=res://*/Mlx.csdl|res://*/Mlx.ssdl|res://*/Mlx.msl;provider=System.Data.SqlClient;provider connection string='Data Source=tcp:sqledge;Initial Catalog=mctwebsiteproddb;Persist Security Info=False;User Id=sa;Password=<sqledge_Mssql_Sa_Password>;MultipleActiveResultSets=True;Encrypt=False;TrustServerCertificate=True;Connection Timeout=30;App=EntityFramework'"
+                            },
+                            "ConnectionStrings:IdentityConnectionString": {
+                                "value": "Data Source=tcp:sqledge;Initial Catalog=mctwebsiteproddb;Persist Security Info=False;User Id=sa;Password=<sqledge_Mssql_Sa_Password>;MultipleActiveResultSets=True;Encrypt=False;TrustServerCertificate=True;Connection Timeout=30;App=EntityFramework"
+                            },
+                            "MlxStorageConnectionString": {
+                                "value": "<mctwebsite_MlxStorageConnectionString>"
+                            },
+                            "AlternateIssuerAddress": {
+                                "value": "https://127.0.0.1/signin"
+                            },
+                            "ASPNETCORE_ENVIRONMENT": {
+                                "value": "Production"
+                            },
+                            "AdminEmailAddress": {
+                                "value": "1111111111-000000"
+                            },
+                            "WebsiteAddress": {
+                                "value": "https://127.0.0.1"
+                            },
+                            "SQLAdminUsername": {
+                                "value": "sa"
+                            },
+                            "SQLAdminPassword": {
+                                "value": "<sqledge_Mssql_Sa_Password>"
+                            },
+                            "ContentEndpoint": {
+                                "value": "https://127.0.0.1/storage"
+                            },
+                            "DISPLAY": {
+                                "value": "172.29.192.1:0"
+                            },
+                            "Serilog": {
+                                "value": "{\"MinimumLevel\": {\"Default\": \"Information\",\"Override\": {\"Microsoft\": \"Warning\",\"Microsoft.Hosting.Lifetime\": \"Information\"}}}"
+                            },
+                            "EdgeDeviceAdminUsername": {
+                                "value": "MctModerator"
+                            },
+                            "EdgeDeviceAdminPassword": {
+                                "value": "<mctwebsite_EdgeAdminPwd>"
+                            },
+                            "EdgeDeviceComputeJobSchedule": {
+                                "value": "0 */5 * ? * *"
+                            }
+                        },
+                        "status": "running",
+                        "restartPolicy": "always",
+                        "startupOrder": 1
+                    },
+                    "server": {
+                        "settings": {
+                            "image": "mctofflinedev.azurecr.io/<IMAGE_REPO_SERVER>:<IMAGE_TAG>",
+                            "createOptions": "{\"HostConfig\":{\"Binds\":[\"/home/demouser/certificates/server/:/server/\"],\"PortBindings\":{\"443/tcp\":[{\"HostPort\":\"443\"}]}}}"
+                        },
+                        "type": "docker",
+                        "version": "1.0",
+                        "env": {
+                            "ENABLE_IMDS_AUTH_CERT_SETUP": {
+                                "value": "<enable_IMDSAuth_CertSetup>"
+                            },
+                            "SERVICE_PRINCIPAL_USERNAME": {
+                                "value": "471c59a4-2b2f-4eb1-a847-f32f8d88f8e4"
+                            },
+                            "SERVICE_PRINCIPAL_PASSWORD": {
+                                "value": "<server_ServicePrincipalPassword>"
+                            },
+                            "SERVICE_PRINCIPAL_TENANTID": {
+                                "value": "72f988bf-86f1-41af-91ab-2d7cd011db47"
+                            },
+                            "OFFLINE_CERTIFICATE_NAME": {
+                                "value": "offlineCertTest"
+                            },
+                            "KEYVAULT_NAME": {
+                                "value": "devsangamkeyvault"
+                            },
+                            "CERT_KEY_PASSWORD": {
+                                "value": "<server_CertKeyPwd>"
+                            },
+                            "RESET_CERTIFICATE": {
+                                "value": ""
+                            }
+                        },
+                        "status": "running",
+                        "restartPolicy": "always",
+                        "startupOrder": 2
+                    }
+                },
+                "runtime": {
+                    "settings": {
+                        "minDockerVersion": "v1.25",
+                        "registryCredentials": {
+                            "demoregistry5": {
+                                "address": "demoregistry5.azurecr.io",
+                                "password": "<registryCredentials_demoregistry5_Password>",
+                                "username": "demoregistry5"
+                            },
+                            "mctofflinedev": {
+                                "address": "mctofflinedev.azurecr.io",
+                                "password": "<registryCredentials_mctofflinedev_Password>",
+                                "username": "MCTOfflineDev"
+                            }
+                        }
+                    },
+                    "type": "docker"
+                },
+                "schemaVersion": "1.1",
+                "systemModules": {
+                    "edgeAgent": {
+                        "settings": {
+                            "image": "mcr.microsoft.com/azureiotedge-agent:1.4",
+                            "createOptions": "{}"
+                        },
+                        "type": "docker"
+                    },
+                    "edgeHub": {
+                        "settings": {
+                            "image": "mcr.microsoft.com/azureiotedge-hub:1.4",
+                            "createOptions": "{\"HostConfig\":{\"PortBindings\":{\"5671/tcp\":[{\"HostPort\":\"5671\"}],\"8883/tcp\":[{\"HostPort\":\"8883\"}],\"443/tcp\":[{\"HostPort\":\"444\"}]}}}"
+                        },
+                        "type": "docker",
+                        "status": "running",
+                        "restartPolicy": "always",
+                        "startupOrder": 0
+                    }
+                }
+            }
+        },
+        "$edgeHub": {
+            "properties.desired": {
+                "routes": {
+                    "blobedgeToIoTHub": "FROM /messages/modules/blobedge/outputs/* INTO $upstream",
+                    "sqledgeToIoTHub": "FROM /messages/modules/sqledge/outputs/* INTO $upstream",
+                    "mctwebsiteToIoTHub": "FROM /messages/modules/mctwebsite/outputs/* INTO $upstream",
+                    "serverToIoTHub": "FROM /messages/modules/server/outputs/* INTO $upstream"
+                },
+                "schemaVersion": "1.1",
+                "storeAndForwardConfiguration": {
+                    "timeToLiveSecs": 7200
+                }
+            }
+        },
+        "blobedge": {
+            "properties.desired": {
+                "deviceToCloudUploadProperties": {
+                    "uploadOn": true,
+                    "cloudStorageConnectionString": "<blobedge_CloudStorageConnectionString>",
+                    "storageContainersForUpload": {
+                        "datasyncupload": {
+                            "target": "datasyncupload"
+                        }
+                    }
+                },
+                "deviceAutoDeleteProperties": {
+                    "deleteOn": false
+                }
+            }
+        }
+    }
+}

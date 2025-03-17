@@ -1,0 +1,68 @@
+{
+  "tool": "Credential Scanner",
+  "suppressions": [
+    {
+      "file": "\\src\\FrontEnd\\WebSites\\LearnerWebSite\\MlxLearningWebSite.Tests\\Database\\DatabaseFixture.cs",
+      "_justification": "Local DB password for unit tests. Safe to expose"
+    },
+    {"file": "\\src\\FrontEnd\\WebSites\\LearnerWebSite\\PlaywrightE2ETests\\tests\\Test-Data\\profiledata.json",
+    "_justification": "This is for UI Automation test .Safe to expose "
+    },
+    {
+      "file": "\\src\\FrontEnd\\MEC_Mobile\\MEC_Mobile\\MEC.UWP\\MEC.UWP_TemporaryKey.pfx",
+      "_justification": "This is an auto-generated file by the Xamarin framework. We don't publish any Windows app."
+    },
+    {
+      "file": ["\\src\\Tools\\ApiAutomation\\Sangam.postman_collection.json","src\\FrontEnd\\WebSites\\LearnerWebSite\\MlxLearningWebSite\\Content\\pdfjs\\web\\locale\\csb\\viewer.properties"," src\\MEC_Mobile\\MEC_Mobile.Droid\\Assets\\pdfjs\\web\\locale\\csb\\viewer.properties","\\src\\Tools\\ApiAutomation\\SangamAdminOfflineCloud.postman_collection.json","src\\Tools\\ApiAutomation\\SangamLearner.postman_collection.json"],
+      "_justification": "This is for API tests. Safe to expose"
+    },
+    {
+      "file": "\\src\\Tools\\ApiAutomation\\SangamAdmin.postman_collection.json",
+      "_justification": "This is for API tests. Safe to expose"
+    },
+    {
+      "file": "\\src\\Tools\\ApiAutomation\\SangamAdminOfflineCloud.postman_collection.json",
+      "_justification": "This is for API tests. Safe to expose"
+    },
+    {
+      "file": "\\src\\Tools\\ApiAutomation\\SangamLearner.postman_collection.json",
+      "_justification": "This is for API tests. Safe to expose"
+    },
+    {
+      "file": "\\src\\Tools\\ApiAutomation\\TestSangam.postman_environment.json",
+      "_justification": "This is for API tests. Safe to expose"
+    },
+    {
+      "file": "\\src\\Tools\\ApiAutomation\\Files\\TestSangam.postman_environment.json",
+      "_justification": "This is for API tests. Safe to expose"
+    },
+    {
+      "file": ["GenericResource.af-ZA.json","GenericResource.am-ET.json","GenericResource.ar-SA.json","GenericResource.as-IN.json","GenericResource.bg-BG.json","GenericResource.bn-bd.json","GenericResource.bn-IN.json","GenericResource.cy-GB.json","GenericResource.de-DE.json","GenericResource.es-ES.json","GenericResource.fi-FI.json","GenericResource.fil-PH.json","GenericResource.fr-FR.json","GenericResource.gu-IN.json","GenericResource.he-IL.json","GenericResource.hi-IN.json","GenericResource.hu-HU.json","GenericResource.id-ID.json","GenericResource.it-IT.json","GenericResource.ja-JP.json","GenericResource.json","GenericResource.kk-KZ.json","GenericResource.km-KH.json","GenericResource.kn-IN.json","GenericResource.ku-Arab-IQ.json","GenericResource.ky-KG.json","GenericResource.lo-LA.json","GenericResource.lt-LT.json","GenericResource.ml-IN.json","GenericResource.mr-IN.json","GenericResource.ms-MY.json","GenericResource.my-MM.json","GenericResource.nl-NL.json","GenericResource.or-IN.json","GenericResource.or.json","GenericResource.pa-IN.json","GenericResource.pl-PL.json","GenericResource.pt-BR.json","GenericResource.pt.json","GenericResource.qps-ploc.json","GenericResource.ru-RU.json","GenericResource.rw-RW.json","GenericResource.so-SO.json","GenericResource.sq-AL.json","GenericResource.sr-Cyrl-ME.json","GenericResource.sr-Latn-BA.json","GenericResource.sr-Latn-ME.json","GenericResource.sr-Cyrl-CS.json","GenericResource.sv-SE.json","GenericResource.sw-KE.json","GenericResource.ta-IN.json","GenericResource.te-IN.json","GenericResource.tg-Cyrl-TJ.json","GenericResource.th-TH.json","GenericResource.tl.json","GenericResource.tt-TT.json","GenericResource.uk-UA.json","GenericResource.ur-PK.json","GenericResource.uz-Latn-UZ.json","GenericResource.vi-VN.json","GenericResource.zh-CN.json","GenericResource.zh-Hans.json","GenericResource.zh-Hant.json","GenericResource.zh-TW.json"],
+      "_justification": "This folder contains localization files with translation strings for locales supported by MCT. No secrets are exposed in these files."
+    },
+    {
+      "file": ["GlobalResource.af-ZA.json","GlobalResource.am-ET.json","GlobalResource.ar-SA.json","GlobalResource.as-IN.json","GlobalResource.bg-BG.json","GlobalResource.bn-bd.json","GlobalResource.bn-IN.json","GlobalResource.cy-GB.json","GlobalResource.de-DE.json","GlobalResource.es-ES.json","GlobalResource.fi-FI.json","GlobalResource.fil-PH.json","GlobalResource.fr-FR.json","GlobalResource.gu-IN.json","GlobalResource.he-IL.json","GlobalResource.hi-IN.json","GlobalResource.hu-HU.json","GlobalResource.id-ID.json","GlobalResource.it-IT.json","GlobalResource.ja-JP.json","GlobalResource.json","GlobalResource.kk-KZ.json","GlobalResource.km-KH.json","GlobalResource.kn-IN.json","GlobalResource.ku-Arab-IQ.json","GlobalResource.ky-KG.json","GlobalResource.lo-LA.json","GlobalResource.lt-LT.json","GlobalResource.ml-IN.json","GlobalResource.mr-IN.json","GlobalResource.ms-MY.json","GlobalResource.my-MM.json","GlobalResource.nl-NL.json","GlobalResource.or-IN.json","GlobalResource.or.json","GlobalResource.pa-IN.json","GlobalResource.pl-PL.json","GlobalResource.pt-BR.json","GlobalResource.pt.json","GlobalResource.qps-ploc.json","GlobalResource.ru-RU.json","GlobalResource.rw-RW.json","GlobalResource.so-SO.json","GlobalResource.sq-AL.json","GlobalResource.sr-Cyrl-ME.json","GlobalResource.sr-Latn-BA.json","GlobalResource.sr-Latn-ME.json","GlobalResource.sr-Cyrl-CS.json","GlobalResource.sv-SE.json","GlobalResource.sw-KE.json","GlobalResource.ta-IN.json","GlobalResource.te-IN.json","GlobalResource.tg-Cyrl-TJ.json","GlobalResource.th-TH.json","GlobalResource.tl.json","GlobalResource.tt-TT.json","GlobalResource.uk-UA.json","GlobalResource.ur-PK.json","GlobalResource.uz-Latn-UZ.json","GlobalResource.vi-VN.json","GlobalResource.zh-CN.json","GlobalResource.zh-Hans.json","GlobalResource.zh-Hant.json","GlobalResource.zh-TW.json"],
+      "_justification": "This folder contains localization files with translation strings for locales supported by MCT. No secrets are exposed in these files."
+    },
+    {
+      "file": "\\src\\MEC_Mobile\\MEC_Mobile.Droid\\Assets\\pdfjs\\web\\locale\\csb\\viewer.properties",
+      "_justification": "Safe to expose"
+    },
+    {
+      "file": "src\\FrontEnd\\WebSites\\LearnerWebSite\\MlxLearningWebSite\\Content\\pdfjs\\web\\locale\\csb\\viewer.properties",
+      "_justification": "Safe to expose"
+    },
+    {
+      "file": "src\\FrontEnd\\WebSites\\LearnerWebSite\\MlxLearningWebSite\\Scripts\\reactLearner\\localizedFiles\\resource\\GenericResource.es-ES.json",
+      "_justification": "This is a localization file with translation strings for locales supported by MCT. No secrets are exposed in this file."
+    },
+    {
+      "file": "\\Tools\\Offline\\build\\dockerbuild\\iis\\Web",
+      "_justification": "Password placeholder"
+    },
+    {
+      "file": "\\Tools\\Offline\\build\\dockerbuild\\iis\\appsettings",
+      "_justification": "Password placeholder"
+    }
+  ]
+}

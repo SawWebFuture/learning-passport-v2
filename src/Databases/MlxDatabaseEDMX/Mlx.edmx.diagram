@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="84f4181e158648d6947af6c6475c7937" Name="Diagram1" ZoomLevel="93" >
+        <AssociationConnector Association="Mlx.FK5_Course_Course" />
+        <EntityTypeShape EntityType="Mlx.C__RefactorLog" Width="1.5" PointX="0.75" PointY="4.75" />
+        <EntityTypeShape EntityType="Mlx.AuditLog" Width="1.5" PointX="2.75" PointY="4.75" />
+        <EntityTypeShape EntityType="Mlx.CourseInstructors" Width="1.5" PointX="4.75" PointY="4.75" />
+        <EntityTypeShape EntityType="Mlx.CourseStatus" Width="1.5" PointX="5.75" PointY="0.75" />
+        <EntityTypeShape EntityType="Mlx.CourseUsers" Width="1.5" PointX="3" PointY="41.5" />
+        <EntityTypeShape EntityType="Mlx.ErrorLog" Width="1.5" PointX="6.75" PointY="4.75" />
+        <EntityTypeShape EntityType="Mlx.EventLog" Width="1.5" PointX="7.75" PointY="0.75" />
+        <EntityTypeShape EntityType="Mlx.KCRetake" Width="1.5" PointX="13.75" PointY="12.75" />
+        <EntityTypeShape EntityType="Mlx.KCRetakeAnswer" Width="1.5" PointX="8.75" PointY="4.75" />
+        <EntityTypeShape EntityType="Mlx.LearnerKCAnswers" Width="1.5" PointX="7.75" PointY="8.75" />
+        <EntityTypeShape EntityType="Mlx.LearnerToExamMap" Width="1.5" PointX="9.75" PointY="0.75" />
+        <EntityTypeShape EntityType="Mlx.MLXRole" Width="1.5" PointX="15.75" PointY="12.75" />
+        <EntityTypeShape EntityType="Mlx.Offer" Width="1.5" PointX="6" PointY="28.75" />
+        <EntityTypeShape EntityType="Mlx.OfferAdmins" Width="1.5" PointX="16.75" PointY="9.75" />
+        <EntityTypeShape EntityType="Mlx.Organization" Width="1.5" PointX="3.75" PointY="29.5" />
+        <EntityTypeShape EntityType="Mlx.OrganizationDomains" Width="1.5" PointX="6" PointY="38.75" />
+        <EntityTypeShape EntityType="Mlx.Referral" Width="1.5" PointX="15.75" PointY="16.75" />
+        <EntityTypeShape EntityType="Mlx.ReferralPoints" Width="1.5" PointX="17.75" PointY="12.75" />
+        <EntityTypeShape EntityType="Mlx.RootCourse" Width="1.5" PointX="0.75" PointY="1" />
+        <EntityTypeShape EntityType="Mlx.Tags" Width="1.5" PointX="3" PointY="10.25" />
+        <EntityTypeShape EntityType="Mlx.KCsCreated" Width="1.5" PointX="11.75" PointY="19.125" />
+        <EntityTypeShape EntityType="Mlx.KCsCreatedStats" Width="1.5" PointX="13.75" PointY="19.125" />
+        <EntityTypeShape EntityType="Mlx.LessonsCreated" Width="1.5" PointX="18.75" PointY="2.125" />
+        <EntityTypeShape EntityType="Mlx.NeverLoggedInTeachers" Width="1.5" PointX="18.75" PointY="6.125" />
+        <EntityTypeShape EntityType="Mlx.QuestionsCreated" Width="1.5" PointX="18.75" PointY="14.125" />
+        <EntityTypeShape EntityType="Mlx.QuestionsCreatedStats" Width="1.5" PointX="18.75" PointY="18.125" />
+        <EntityTypeShape EntityType="Mlx.TeachersWithActivity" Width="1.5" PointX="19.75" PointY="9.125" />
+        <AssociationConnector Association="Mlx.FK_OrganizationDomains_Organization" />
+        <EntityTypeShape EntityType="Mlx.SBM_CertificateEligibleUsers" Width="1.5" PointX="5.375" PointY="10.75" />
+        <EntityTypeShape EntityType="Mlx.ActiveMediaJobs" Width="1.5" PointX="11.25" PointY="23.375" />
+        <EntityTypeShape EntityType="Mlx.GroupAdmin" Width="1.5" PointX="8.25" PointY="18.875" />
+        <EntityTypeShape EntityType="Mlx.GroupUser" Width="1.5" PointX="11.25" PointY="27.75" />
+        <EntityTypeShape EntityType="Mlx.Notification" Width="1.5" PointX="6" PointY="47.75" />
+        <EntityTypeShape EntityType="Mlx.NotificationRecipient" Width="1.5" PointX="8.25" PointY="48.375" />
+        <AssociationConnector Association="Mlx.FK1_Notification_OrganizationId" />
+        <AssociationConnector Association="Mlx.FK1_NotificationRecipient_NotificationId" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_CourseUsers_Created_By" />
+        <EntityTypeShape EntityType="Mlx.Taxonomy" Width="1.5" PointX="17.75" PointY="16.75" />
+        <EntityTypeShape EntityType="Mlx.CourseItems" Width="1.5" PointX="0.75" PointY="15.75" />
+        <EntityTypeShape EntityType="Mlx.CourseEnrollmentsCompletionsOverTime" Width="1.5" PointX="18.75" PointY="0.75" />
+        <EntityTypeShape EntityType="Mlx.GroupMapping" Width="1.5" PointX="8.25" PointY="28.5" />
+        <EntityTypeShape EntityType="Mlx.UserStatus" Width="1.5" PointX="3" PointY="18.125" />
+        <AssociationConnector Association="Mlx.FK1_UserStatus_MLXUser" />
+        <EntityTypeShape EntityType="Mlx.RestrictedCourseGroup" Width="1.5" PointX="8.25" PointY="36.375" />
+        <EntityTypeShape EntityType="Mlx.CertificateTemplates" Width="1.5" PointX="6.75" PointY="13.625" />
+        <EntityTypeShape EntityType="Mlx.CourseGroup" Width="1.5" PointX="8.25" PointY="33.5" />
+        <AssociationConnector Association="Mlx.FK_Category_Organization_OrgId" />
+        <EntityTypeShape EntityType="Mlx.Group" Width="1.5" PointX="6" PointY="23" />
+        <AssociationConnector Association="Mlx.FK1_CourseGroup_UserGroupID" />
+        <AssociationConnector Association="Mlx.FK_Group_Organization_OrgId" />
+        <AssociationConnector Association="Mlx.FK1_GroupAdmin_GroupID" />
+        <AssociationConnector Association="Mlx.FK1_GroupMapping_Group" />
+        <AssociationConnector Association="Mlx.FK1_GroupUser_GroupID" />
+        <AssociationConnector Association="Mlx.FK2_RestrictedCourseGroup_GroupID" />
+        <EntityTypeShape EntityType="Mlx.OrganizationAdmins" Width="1.5" PointX="6" PointY="41.5" />
+        <AssociationConnector Association="Mlx.FK_OrganizationAdmins_Organization" />
+        <EntityTypeShape EntityType="Mlx.LearningPathGroupAssignment" Width="1.5" PointX="11.25" PointY="19.75" />
+        <AssociationConnector Association="Mlx.FK_Group_LearningPathGroupMap_CourseID" />
+        <EntityTypeShape EntityType="Mlx.LearningPathCourseMap" Width="1.5" PointX="11.25" PointY="9.875" />
+        <EntityTypeShape EntityType="Mlx.LearningPathAdmin" Width="1.5" PointX="11.25" PointY="31.75" />
+        <EntityTypeShape EntityType="Mlx.KC" Width="1.5" PointX="3" PointY="22.125" />
+        <EntityTypeShape EntityType="Mlx.KCQuestion" Width="1.5" PointX="5.25" PointY="19.875" />
+        <EntityTypeShape EntityType="Mlx.Question" Width="1.5" PointX="3" PointY="12.5" />
+        <EntityTypeShape EntityType="Mlx.QuestionTags" Width="1.5" PointX="5.25" PointY="10" />
+        <AssociationConnector Association="Mlx.FK1_KC_CourseItems" />
+        <AssociationConnector Association="Mlx.FK1_KCQuestion_KCId" />
+        <AssociationConnector Association="Mlx.FK1_KCQuestion_QuestionID" />
+        <AssociationConnector Association="Mlx.FK1_QuestionTags_Question" />
+        <AssociationConnector Association="Mlx.FK1_QuestionTags_Tag" />
+        <EntityTypeShape EntityType="Mlx.LearningPath" Width="1.5" PointX="9" PointY="12.5" />
+        <AssociationConnector Association="Mlx.FK_LearningPath_CertificateTemplate" />
+        <AssociationConnector Association="Mlx.FK_LearningPath_LearningPathAdmin_LearningPathID" />
+        <AssociationConnector Association="Mlx.FK_LearningPath_Organization" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_LearningPathCourseMap_LearningPathID" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_LearningPathGroupMap_LearningPathID" />
+        <EntityTypeShape EntityType="Mlx.LearningPathUserActivity" Width="1.5" PointX="11.25" PointY="13.75" />
+        <AssociationConnector Association="Mlx.FK_LearningPath_LearningPathUserActivity_LearningPathID" />
+        <EntityTypeShape EntityType="Mlx.LearnerAssessmentResponses" Width="1.5" PointX="18.75" PointY="3.75" />
+        <EntityTypeShape EntityType="Mlx.OrganizationConfig" Width="1.5" PointX="6" PointY="44.5" />
+        <EntityTypeShape EntityType="Mlx.OrganizationConfigNew" Width="1.5" PointX="6" PointY="36.5" />
+        <AssociationConnector Association="Mlx.FK_OrganizationConfig_ToOrganization" />
+        <AssociationConnector Association="Mlx.FK_OrganizationConfigNew_ToOrganization" />
+        <EntityTypeShape EntityType="Mlx.LearnerCourseActivity" Width="1.5" PointX="3" PointY="44" />
+        <EntityTypeShape EntityType="Mlx.LearnerModuleProgress" Width="1.5" PointX="3" PointY="49.25" />
+        <EntityTypeShape EntityType="Mlx.MLXUser" Width="1.5" PointX="0.75" PointY="19.25" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_CourseUsers_UserId" />
+        <AssociationConnector Association="Mlx.FK2_Group_CreatedBy" />
+        <AssociationConnector Association="Mlx.FK2_GroupAdmin_AdminId" />
+        <AssociationConnector Association="Mlx.FK2_GroupUser_UserId" />
+        <AssociationConnector Association="Mlx.FK3_GroupUser_CreatedBy" />
+        <AssociationConnector Association="Mlx.FK1_KC_AuthorID" />
+        <AssociationConnector Association="Mlx.FK1_Learner_LearnerCourseActivity" />
+        <AssociationConnector Association="Mlx.FK1_LMP_User" />
+        <EntityTypeShape EntityType="Mlx.Tenant" Width="1.5" PointX="6" PointY="33.375" />
+        <AssociationConnector Association="Mlx.FK_Tenant_Organization_OrgId" />
+        <EntityTypeShape EntityType="Mlx.AspNetRoleClaims" Width="1.5" PointX="14" PointY="9.5" />
+        <EntityTypeShape EntityType="Mlx.AspNetRoles" Width="1.5" PointX="11.75" PointY="5.375" />
+        <EntityTypeShape EntityType="Mlx.AspNetUserClaims" Width="1.5" PointX="16.25" PointY="4.125" />
+        <EntityTypeShape EntityType="Mlx.AspNetUserLogins" Width="1.5" PointX="16.25" PointY="6.75" />
+        <EntityTypeShape EntityType="Mlx.AspNetUsers" Width="1.5" PointX="14" PointY="2.75" />
+        <EntityTypeShape EntityType="Mlx.AspNetUserTokens" Width="1.5" PointX="16.25" PointY="1.375" />
+        <AssociationConnector Association="Mlx.FK_AspNetRoleClaims_AspNetRoles_RoleId" />
+        <AssociationConnector Association="Mlx.FK_AspNetUserClaims_AspNetUsers_UserId" />
+        <AssociationConnector Association="Mlx.FK_AspNetUserLogins_AspNetUsers_UserId" />
+        <AssociationConnector Association="Mlx.FK_AspNetUserTokens_AspNetUsers_UserId" />
+        <AssociationConnector Association="Mlx.AspNetUserRoles" />
+        <EntityTypeShape EntityType="Mlx.Course" Width="1.5" PointX="14" PointY="19.875" />
+        <EntityTypeShape EntityType="Mlx.OfferProduct" Width="1.5" PointX="16.25" PointY="24.5" />
+        <EntityTypeShape EntityType="Mlx.Product" Width="1.5" PointX="19.375" PointY="6.75" />
+        <EntityTypeShape EntityType="Mlx.Subscription" Width="1.5" PointX="18.375" PointY="19.75" />
+        <EntityTypeShape EntityType="Mlx.RootCourseProduct" Width="1.5" PointX="20.375" PointY="10.75" />
+        <AssociationConnector Association="Mlx.FK_Course_CertificateTemplate" />
+        <AssociationConnector Association="Mlx.FK_Course_CourseUsers_CourseId" />
+        <AssociationConnector Association="Mlx.FK_Course_OfferProduct" />
+        <AssociationConnector Association="Mlx.FK_Course_Organization_OrgId" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_Course_Created_By" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_Course_Updated_By" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_LearningPathCourseMap_CourseID" />
+        <AssociationConnector Association="Mlx.FK1_Course_LearnerCourseActivity" />
+        <AssociationConnector Association="Mlx.FK1_CourseItems_Course" />
+        <AssociationConnector Association="Mlx.FK1_CourseStatus_Course" />
+        <AssociationConnector Association="Mlx.FK1_RestrictedCourseGroup_CourseID" />
+        <AssociationConnector Association="Mlx.FK2_CourseGroup_CourseId" />
+        <AssociationConnector Association="Mlx.FK2_CourseInstructors_CourseId" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_Offer_Product_Created_By" />
+        <AssociationConnector Association="Mlx.FK_Offer_OfferProduct" />
+        <EntityTypeShape EntityType="Mlx.EdgeDevice" Width="1.5" PointX="5.375" PointY="7.75" />
+        <EntityTypeShape EntityType="Mlx.Lesson" Width="1.5" PointX="14" PointY="30.625" />
+        <AssociationConnector Association="Mlx.FK_Lesson_Id" />
+        <AssociationConnector Association="Mlx.FK1_Lesson_CourseItems" />
+        <AssociationConnector Association="Mlx.FK1_Lesson_AuthorID" />
+        <EntityTypeShape EntityType="Mlx.AsyncJobProgress" Width="1.5" PointX="20.375" PointY="13.75" />
+        <EntityTypeShape EntityType="Mlx.GlobalConfig" Width="1.5" PointX="20.375" PointY="17.75" />
+        <EntityTypeShape EntityType="Mlx.EdgeDeviceContentSyncState" Width="1.5" PointX="22.625" PointY="21" />
+        <EntityTypeShape EntityType="Mlx.OfflineContent" Width="1.5" PointX="20.375" PointY="21" />
+        <AssociationConnector Association="Mlx.FK_EdgeDeviceContentSyncState_ToOfflineContent_ContentId" />
+        <EntityTypeShape EntityType="Mlx.UserCourseEnrollments" Width="1.5" PointX="19.25" PointY="25.125" />
+        <AssociationConnector Association="Mlx.FK_Course_UserCourseEnrollments_CourseId" />
+        <AssociationConnector Association="Mlx.FK_MLXUser_UserCourseEnrollments_UserId" />
+        <EntityTypeShape EntityType="Mlx.PendingMigrations" Width="1.5" PointX="21.375" PointY="0.75" />
+        <EntityTypeShape EntityType="Mlx.OfflineSyncTrack" Width="1.5" PointX="22.375" PointY="8.75" />
+        <EntityTypeShape EntityType="Mlx.ContactMigrationMapping" Width="1.5" PointX="21.375" PointY="4.75" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

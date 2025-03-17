@@ -1,0 +1,1438 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "Documentation for REST APIs of Project Sangam",
+    "version": "1.0.0",
+    "title": "Sangam REST APIs"
+  },
+  "host": "staffhubsangam.azurewebsites.net",
+  "schemes": [
+    "https"
+  ],
+  "paths": {
+    "/api/v1/Profile/Picture": {
+      "post": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "Updates profile picture",
+        "operationId": "Profile_UpdateProfilePictureV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Profile/Fields": {
+      "get": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "Get profile fields",
+        "operationId": "Profile_GetProfileFields",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "DisplayOrder": {
+                    "type": "integer"
+                  },
+                  "Name": {
+                    "type": "string"
+                  },
+                  "Editable": {
+                    "type": "boolean"
+                  },
+                  "Mandatory": {
+                    "type": "boolean"
+                  },
+                  "PossibleValues": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "ValidationLogic": {
+                    "type": "string"
+                  },
+                  "Type": {
+                    "type": "string"
+                  },
+                  "MappingId": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Profile": {
+      "get": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "Get user's profile details",
+        "operationId": "Profile_GetMyProfile",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "UniqueId": {
+                  "type": "string"
+                },
+                "firstName": {
+                  "type": "string"
+                },
+                "LastName": {
+                  "type": "string"
+                },
+                "PhoneNumber": {
+                  "type": "string"
+                },
+                "ProfilePicUrl": {
+                  "type": "string"
+                },
+                "IsComplete": {
+                  "type": "boolean"
+                },
+                "PrivacyTerms": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "Update user's profile details",
+        "operationId": "Profile_Update",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses/{courseId}/Token": {
+      "get": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Get token to access lesson's content",
+        "operationId": "Courses_GenerateToken",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "courseId",
+            "in": "path",
+            "description": "Course Id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Token": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Search": {
+      "get": {
+        "tags": [
+          "Search"
+        ],
+        "summary": "Gets the courses and lessons for the search term.",
+        "operationId": "Search_GetCoursesAndLessonsV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "searchTerm",
+            "in": "query",
+            "description": "The search term.",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Courses": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "ProductId": {
+                        "type": "integer"
+                      },
+                      "CourseName": {
+                        "type": "string"
+                      },
+                      "CourseDescription": {
+                        "type": "string"
+                      },
+                      "CourseImage": {
+                        "type": "string"
+                      },
+                      "CompletionPercentage": {
+                        "type": "number",
+                        "format": "double"
+                      },
+                      "IsRegistered": {
+                        "type": "boolean"
+                      },
+                      "CourseItemCount": {
+                        "type": "integer"
+                      },
+                      "LastLessonID": {
+                        "type": "integer"
+                      },
+                      "LastLessonUrl": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "Lessons": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "Id": {
+                        "type": "integer"
+                      },
+                      "CourseId": {
+                        "type": "integer"
+                      },
+                      "IsRegistered": {
+                        "type": "boolean"
+                      },
+                      "Url": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses": {
+      "get": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Returns all registered courses for a user",
+        "operationId": "Courses_GetMyCourses",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "registrationStatus",
+            "description": "Registration status",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "CategoryId": {
+                      "type": "integer"
+                    },
+                    "CategoryDescription": {
+                      "type": "string"
+                    },
+                    "CategoryName": {
+                      "type": "string"
+                    },
+                    "CategoryImage": {
+                      "type": "string"
+                    },
+                    "Courses": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "ProductId": {
+                              "type": "integer"
+                            },
+                            "CourseName": {
+                              "type": "string"
+                            },
+                            "CourseDescription": {
+                              "type": "string"
+                            },
+                            "CourseImage": {
+                              "type": "string"
+                            },
+                            "CompletionPercentage": {
+                              "type": "number",
+                              "format": "double"
+                            },
+                            "IsRegistered": {
+                              "type": "boolean"
+                            },
+                            "CourseItemCount": {
+                              "type": "integer"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses/Status": {
+      "put": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Method to update lesson completion status",
+        "operationId": "Courses_UpdateCourseModuleStatusV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "ErrorCode": {
+                      "type": "integer"
+                    },
+                    "ErrorMessage": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses/{courseId}/Lesson": {
+      "get": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Gets the course URLs",
+        "operationId": "Courses_GetCourseLessonUrlsV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "courseId",
+            "in": "path",
+            "description": "The course identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "LessonId": {
+                    "type": "integer"
+                  },
+                  "LessonDownloadURL": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses/{courseId}/Content": {
+      "get": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Gets the content.",
+        "operationId": "Courses_GetContentV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "courseId",
+            "in": "path",
+            "description": "The course identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "DisplayOrder": {
+                  "type": "integer"
+                },
+                "ItemType": {
+                  "type": "string"
+                },
+                "Data": {
+                  "type": "object"
+                },
+                "CompletionPercentage": {
+                  "type": "object"
+                },
+                "IsPublished": {
+                  "type": "boolean"
+                },
+                "VideoProgressDuration": {
+                  "type": "integer"
+                },
+                "CourseItemId": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses/{courseId}/Register": {
+      "post": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Register for course",
+        "operationId": "Courses_RegisterForCourseV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "courseId",
+            "in": "path",
+            "description": "Course ID",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Courses/{courseId}/Certificate": {
+      "get": {
+        "tags": [
+          "Courses"
+        ],
+        "summary": "Generate and get certificate",
+        "operationId": "Courses_GetCertificateV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "courseId",
+            "in": "path",
+            "description": "Course Id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "properties": {
+                "certificateURL": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/lessons/{lessonId}/uploadprogress": {
+      "get": {
+        "tags": [
+          "Lesson"
+        ],
+        "summary": "Gets the status.",
+        "operationId": "Lesson_GetStatusV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "lessonId",
+            "in": "path",
+            "description": "The lesson identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "LessonId": {
+                  "type": "integer"
+                },
+                "ThumbnailStatus": {
+                  "type": "string"
+                },
+                "ThumbnailProgress": {
+                  "type": "object"
+                },
+                "EncodingStatus": {
+                  "type": "string"
+                },
+                "EncodingProgress": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/lessons/{lessonId}/forums": {
+      "get": {
+        "tags": [
+          "Lesson"
+        ],
+        "summary": "Gets the lesson forums.",
+        "operationId": "Lesson_GetForumsV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "lessonId",
+            "in": "path",
+            "description": "The lesson identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "Id": {
+                    "type": "string"
+                  },
+                  "AuthorId": {
+                    "type": "integer"
+                  },
+                  "AuthorName": {
+                    "type": "string"
+                  },
+                  "AuthorProfileImage": {
+                    "type": "string"
+                  },
+                  "DatePosted": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "PostMessage": {
+                    "type": "string"
+                  },
+                  "ParentPost": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Lesson"
+        ],
+        "summary": "Submits the lesson forum post.",
+        "operationId": "Lesson_SubmitForumPostV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "lessonId",
+            "in": "path",
+            "description": "The lesson identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Id": {
+                  "type": "string"
+                },
+                "AuthorId": {
+                  "type": "integer"
+                },
+                "AuthorName": {
+                  "type": "string"
+                },
+                "AuthorProfileImage": {
+                  "type": "string"
+                },
+                "DatePosted": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "PostMessage": {
+                  "type": "string"
+                },
+                "ParentPost": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/lessons/{lessonId}/sasurl": {
+      "post": {
+        "tags": [
+          "Lesson"
+        ],
+        "summary": "API to retrieve valid blob URL given an expired blob URL",
+        "operationId": "Lesson_GetValidBlobUrlV1",
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/x-www-form-urlencoded"
+        ],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "lessonId",
+            "in": "path",
+            "description": "Lesson id for which we need SAS uri",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "blobLink",
+            "in": "body",
+            "description": "Expired Blob link",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/BlobLink"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Notifications": {
+      "get": {
+        "tags": [
+          "Notification"
+        ],
+        "summary": "Fetch all notification for the current user",
+        "operationId": "Notification_MyNotifications",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "createdBefore",
+            "in": "query",
+            "description": "Created Timestamp",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "adminNotificationOnly",
+            "in": "query",
+            "description": "Fetch Admin Only Notifications",
+            "required": false,
+            "type": "boolean"
+          },
+          {
+            "name": "retrieveOnlyAnnouncements",
+            "in": "query",
+            "description": "Fetch Announcements only or all",
+            "required": false,
+            "type": "boolean"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "Notifications": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "ProductId": {
+                          "type": "integer"
+                        },
+                        "CourseName": {
+                          "type": "string"
+                        },
+                        "CourseDescription": {
+                          "type": "string"
+                        },
+                        "CourseImage": {
+                          "type": "string"
+                        },
+                        "CompletionPercentage": {
+                          "type": "number",
+                          "format": "double"
+                        },
+                        "IsRegistered": {
+                          "type": "boolean"
+                        },
+                        "CourseItemCount": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                },
+                "NextPageEntity": {
+                  "type": "object",
+                  "properties": {
+                    "NextPageLink": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "Error": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Notification"
+        ],
+        "summary": "Update the notification status of a particular notification for a user",
+        "operationId": "Notification_UpdateNotificationStatusV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "properties": {
+                  "Id": {
+                    "type": "integer"
+                  },
+                  "Status": {
+                    "type": "boolean"
+                  },
+                  "ErrorMessage": {
+                    "type": "string"
+                  },
+                  "ErrorCode": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/quizzes/{knowledgeCheckID}": {
+      "get": {
+        "tags": [
+          "Quiz"
+        ],
+        "summary": "Gets the course quiz.",
+        "operationId": "Quiz_GetCourseQuizV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "knowledgeCheckID",
+            "in": "path",
+            "description": "The KC identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "item1": {
+                  "type": "object",
+                  "properties": {
+                    "Id": {
+                      "type": "string"
+                    },
+                    "Title": {
+                      "type": "string"
+                    },
+                    "Description": {
+                      "type": "string"
+                    },
+                    "TotalScore": {
+                      "type": "string"
+                    },
+                    "DisplayOrder": {
+                      "type": "integer"
+                    },
+                    "StartTime": {
+                      "type": "string"
+                    },
+                    "EndTime": {
+                      "type": "string"
+                    },
+                    "IsCertificationKc": {
+                      "type": "boolean"
+                    },
+                    "QuestionIds": {
+                      "type": "string"
+                    },
+                    "IsShuffleQuestions": {
+                      "type": "boolean"
+                    },
+                    "MaxQuestionsOnShuffle": {
+                      "type": "integer"
+                    },
+                    "CanRetakeQuiz": {
+                      "type": "boolean"
+                    },
+                    "IsAnswerCorrectnessHidden": {
+                      "type": "boolean"
+                    },
+                    "MessageOnQuizEnd": {
+                      "type": "string"
+                    },
+                    "ReminderBeforeDays": {
+                      "type": "integer"
+                    },
+                    "IsSurvey": {
+                      "type": "boolean"
+                    }
+                  }
+                },
+                "item2": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "Id": {
+                        "type": "string"
+                      },
+                      "IsPrivate": {
+                        "type": "integer"
+                      },
+                      "IsActive": {
+                        "type": "boolean"
+                      },
+                      "QuestionTypeId": {
+                        "type": "integer"
+                      },
+                      "QuestionContent": {
+                        "type": "string"
+                      },
+                      "AnswerOptions": {
+                        "type": "string"
+                      },
+                      "Answer": {
+                        "type": "string"
+                      },
+                      "UserAnswer": {
+                        "type": "string"
+                      },
+                      "UserAnswerExplanation": {
+                        "type": "string"
+                      },
+                      "IsCorrect": {
+                        "type": "boolean"
+                      },
+                      "IsShuffleAnswers": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/quizzes/{quizId}/answer": {
+      "post": {
+        "tags": [
+          "Quiz"
+        ],
+        "summary": "Submits the answers to quiz.",
+        "operationId": "Quiz_SubmitAnswersToQuizV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "quizId",
+            "in": "path",
+            "description": "The quiz identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/quizzes/{quizId}/userImages": {
+      "post": {
+        "tags": [
+          "Quiz"
+        ],
+        "summary": "Uploads User Images for Quiz.",
+        "operationId": "Quiz_SubmitUserImagesV1",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Content-type",
+            "description": "Content type of input",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "header",
+            "name": "Authorization",
+            "description": "Authorization by Bearer Token",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "quizId",
+            "in": "path",
+            "description": "The quiz identifier.",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "BlobLink": {
+      "description": "Blob Link Entity to receive and return response from Valid blob API",
+      "type": "object",
+      "properties": {
+        "BlobUrl": {
+          "description": "Gets or sets the BlobUrl",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

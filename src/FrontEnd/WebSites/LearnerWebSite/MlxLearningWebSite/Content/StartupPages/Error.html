@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Microsoft Community Training</title>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Enable learning for everyone, everywhere.">
+    <meta name="keywords" content="Microsoft Community Training, Microsoft, Community Learning, Trainings, Sangam">
+    <meta name="author" content="Microsoft Corporation">
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            font-size: 16px;
+            font-family: "Segoe UI Web (West European)", "Segoe UI", "-apple-system", "BlinkMacSystemFont", "Roboto", "Helvetica Neue", "sans-serif";
+        }
+
+        .main-container {
+            display: flex;
+            height: 100%;
+            padding-top: 30px;
+        }
+
+        .deployment-progress-page {
+            display: flex;
+            flex-direction: column;
+            padding: 8% 10% 10%;
+        }
+
+        .mct-logo {
+            width: 300px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            color: #41117B;
+            font-size: 30px;
+        }
+
+        p {
+            color: #666;
+        }
+
+        a {
+            color: #001BA0;
+            text-decoration: none;
+        }
+
+        .warning-logo {
+            width: 15%;
+        }
+
+        .horizantal-line {
+            margin-top: 30px;
+            width: 120px;
+            border-top: 1px solid #E5E5E5;
+            margin-right: 100%;
+        }
+
+        .mar-b-sm {
+            margin-bottom: 10px;
+        }
+
+        .refresh-button {
+            width: 120px;
+            min-height: 32px;
+            border-radius: 4px;
+            margin-top: 20px;
+            outline: transparent;
+            padding: 0 12px;
+            background-color: #41117B;
+            color: #FFF;
+            border: 1px solid #41117B;
+            font-family: inherit;
+            font-size: 16px;
+        }
+
+        .refresh-icon {
+            background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjY2NiAwLjM3MTA5NEMxMy43NDY3IDAuNjY0MDYyIDE0LjczNjMgMS4xMjMwNSAxNS42MzQ4IDEuNzQ4MDVDMTYuNTMzMiAyLjM2NjU0IDE3LjMwNDcgMy4xMDIyMSAxNy45NDkyIDMuOTU1MDhDMTguNjAwMyA0LjgwMTQzIDE5LjEwNDggNS43NDIxOSAxOS40NjI5IDYuNzc3MzRDMTkuODIxIDcuODA1OTkgMjAgOC44ODAyMSAyMCAxMEMyMCAxMC45MTggMTkuODc5NiAxMS44MDM0IDE5LjYzODcgMTIuNjU2MkMxOS40MDQzIDEzLjUwOTEgMTkuMDY5IDE0LjMwNjYgMTguNjMyOCAxNS4wNDg4QzE4LjIwMzEgMTUuNzkxIDE3LjY4MjMgMTYuNDY4MSAxNy4wNzAzIDE3LjA4MDFDMTYuNDY0OCAxNy42ODU1IDE1Ljc5MSAxOC4yMDY0IDE1LjA0ODggMTguNjQyNkMxNC4zMDY2IDE5LjA3MjMgMTMuNTA5MSAxOS40MDc2IDEyLjY1NjIgMTkuNjQ4NEMxMS44MDM0IDE5Ljg4MjggMTAuOTE4IDIwIDEwIDIwQzkuMDgyMDMgMjAgOC4xOTY2MSAxOS44ODI4IDcuMzQzNzUgMTkuNjQ4NEM2LjQ5MDg5IDE5LjQwNzYgNS42OTMzNiAxOS4wNzIzIDQuOTUxMTcgMTguNjQyNkM0LjIwODk4IDE4LjIwNjQgMy41MzE5IDE3LjY4NTUgMi45MTk5MiAxNy4wODAxQzIuMzE0NDUgMTYuNDY4MSAxLjc5MzYyIDE1Ljc5MSAxLjM1NzQyIDE1LjA0ODhDMC45Mjc3MzQgMTQuMzA2NiAwLjU5MjQ0OCAxMy41MTI0IDAuMzUxNTYyIDEyLjY2NkMwLjExNzE4OCAxMS44MTMyIDAgMTAuOTI0NSAwIDEwQzAgOS4wODg1NCAwLjEyMDQ0MyA4LjIwMzEyIDAuMzYxMzI4IDcuMzQzNzVDMC42MDIyMTQgNi40ODQzOCAwLjk0NDAxIDUuNjc3MDggMS4zODY3MiA0LjkyMTg4QzEuODM1OTQgNC4xNjAxNiAyLjM3OTU2IDMuNDcwMDUgMy4wMTc1OCAyLjg1MTU2QzMuNjU1NiAyLjIyNjU2IDQuMzc1IDEuNjkyNzEgNS4xNzU3OCAxLjI1SDIuNVYwSDcuNVY1SDYuMjVWMi4wOTk2MUM1LjQ4ODI4IDIuNDY0MTkgNC43OTgxOCAyLjkyMzE4IDQuMTc5NjkgMy40NzY1NkMzLjU2NzcxIDQuMDIzNDQgMy4wNDM2MiA0LjY0MTkzIDIuNjA3NDIgNS4zMzIwM0MyLjE3MTIyIDYuMDE1NjIgMS44MzU5NCA2Ljc1NDU2IDEuNjAxNTYgNy41NDg4M0MxLjM2NzE5IDguMzQzMSAxLjI1IDkuMTYwMTYgMS4yNSAxMEMxLjI1IDEwLjgwMDggMS4zNTQxNyAxMS41NzU1IDEuNTYyNSAxMi4zMjQyQzEuNzcwODMgMTMuMDY2NCAyLjA2MzggMTMuNzYzIDIuNDQxNDEgMTQuNDE0MUMyLjgyNTUyIDE1LjA1ODYgMy4yODQ1MSAxNS42NDc4IDMuODE4MzYgMTYuMTgxNkM0LjM1MjIxIDE2LjcxNTUgNC45NDE0MSAxNy4xNzQ1IDUuNTg1OTQgMTcuNTU4NkM2LjIzNjk4IDE3LjkzNjIgNi45MzM1OSAxOC4yMjkyIDcuNjc1NzggMTguNDM3NUM4LjQxNzk3IDE4LjY0NTggOS4xOTI3MSAxOC43NSAxMCAxOC43NUMxMC44MDA4IDE4Ljc1IDExLjU3MjMgMTguNjQ1OCAxMi4zMTQ1IDE4LjQzNzVDMTMuMDYzMiAxOC4yMjkyIDEzLjc1OTggMTcuOTM2MiAxNC40MDQzIDE3LjU1ODZDMTUuMDU1MyAxNy4xNzQ1IDE1LjY0NzggMTYuNzE1NSAxNi4xODE2IDE2LjE4MTZDMTYuNzE1NSAxNS42NDc4IDE3LjE3MTIgMTUuMDU4NiAxNy41NDg4IDE0LjQxNDFDMTcuOTMyOSAxMy43NjMgMTguMjI5MiAxMy4wNjY0IDE4LjQzNzUgMTIuMzI0MkMxOC42NDU4IDExLjU4MiAxOC43NSAxMC44MDczIDE4Ljc1IDEwQzE4Ljc1IDkuMDIzNDQgMTguNTkwNSA4LjA4MjY4IDE4LjI3MTUgNy4xNzc3M0MxNy45NTkgNi4yNzI3OSAxNy41MTk1IDUuNDQ5MjIgMTYuOTUzMSA0LjcwNzAzQzE2LjM4NjcgMy45NjQ4NCAxNS43MDk2IDMuMzIzNTcgMTQuOTIxOSAyLjc4MzJDMTQuMTQwNiAyLjIzNjMzIDEzLjI3OCAxLjgzMjY4IDEyLjMzNCAxLjU3MjI3TDEyLjY2NiAwLjM3MTA5NFoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=);
+            background-repeat: no-repeat;
+            height: 20px;
+            width: 20px;
+            padding-right: 30px;
+        }
+
+        .delay-text {
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        .progress-text {
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        @media screen and (max-width: 480px) {
+            .mct-logo {
+                width: 250px;
+            }
+        }
+
+        @media screen and (max-width: 1024px) {
+            .deployment-progress-page {
+                padding-top: 20%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="main-container">
+        <div class="deployment-progress-page">
+            <img class="warning-logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTU0IiBoZWlnaHQ9IjEzMyIgdmlld0JveD0iMCAwIDE1NCAxMzMiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+DQo8cGF0aCBkPSJNMjIuNTMzOCAxMzNDMTQuNzYyMSAxMzMgNy41OTQ5MyAxMjguNzYgMy41MzY0IDEyMi4wOTdDLTEuMDQwMjUgMTE0LjU2OSAtMS4wNDAyNSAxMDUuNTY5IDIuNzU5MjMgOTcuNjk0OUw1My4xMDIzIDE1LjE0MzFDNTguODAxNSA2Ljc0OTUxIDY2LjIyNzggMCA3Ny4wMjE3IDBDODcuODE1NyAwIDk1LjI0MiA2Ljc0OTUxIDEwMC45NDEgMTUuMTQzMUwxNTEuMDI1IDk3LjI2MjJDMTU1LjE3IDEwNC45NjQgMTU0Ljk5NyAxMTQuNjU1IDE1MC40MjEgMTIyLjA5N0MxNDYuMzYyIDEyOC43NiAxMzkuMjgxIDEzMyAxMzEuNDIzIDEzM0gyMi41MzM4Wk03Ny4wMjE3IDg5LjkwN0M4MS41OTg0IDg5LjkwNyA4NS4yMjUxIDkzLjYyNzkgODUuMjI1MSA5OC4yMTQxQzg1LjIyNTEgMTAyLjggODEuNTk4NCAxMDYuNDM1IDc3LjAyMTcgMTA2LjQzNUM3Mi40NDUxIDEwNi40MzUgNjguNzMyIDEwMi44IDY4LjczMiA5OC4yMTQxQzY4LjczMiA5My42Mjc5IDcyLjQ0NTEgODkuOTA3IDc3LjAyMTcgODkuOTA3Wk03Ny4wMjE3IDgxLjY4NjRDNzMuOTk5NCA4MS42ODY0IDcxLjg0MDYgNzkuMTc3IDcxLjQ5NTIgNzYuMTQ4M0w2OC43MzIgNTEuMzEzNkM2OC4zMDAyIDQ3LjA3MzUgNzIuNzkwNSA0My4wOTMgNzcuMDIxNyA0My4wOTNDODEuMjUzIDQzLjA5MyA4NS43NDMzIDQ3LjA3MzUgODUuMjI1MSA1MS4zMTM2TDgyLjQ2MTkgNzYuMTQ4M0M4Mi4yMDI4IDc5LjA5MDQgODAuMTMwNCA4MS42ODY0IDc3LjAyMTcgODEuNjg2NFpNMjIuNTMzOCAxMjIuMDFIMTMxLjQyM0MxMzUuNDgyIDEyMi4wMSAxMzguOTM2IDExOS43NjEgMTQxLjA5NSAxMTYuMjk5QzE0My41OTkgMTEyLjE0NiAxNDMuNTEzIDEwNy4xMjcgMTQxLjUyNiAxMDIuOEw5MS43ODc5IDIxLjI4NjlDODguMjQ3NSAxNi4wOTUgODMuODQzNSAxMC45ODk2IDc3LjAyMTcgMTAuOTg5NkM3MC4xOTk5IDEwLjk4OTYgNjUuNzA5NyAxNi4wOTUgNjIuMTY5MiAyMS4yODY5TDEyLjUxNyAxMDIuOEMxMC40NDQ1IDEwNy4yMTMgMTAuMzU4MiAxMTIuMTQ2IDEyLjk0ODcgMTE2LjI5OUMxNS4wMjEyIDExOS43NjEgMTguNDc1MyAxMjIuMDEgMjIuNTMzOCAxMjIuMDFaIiBmaWxsPSIjNDExMTdCIi8+DQo8L3N2Zz4NCg==" alt="Logo" class="warning-logo" />
+            <h1>Your training portal is down.</h1>
+            <p class="progress-text">There seems to be some problem. The portal is not responding. Please refresh the page after sometime.</p>
+            <button onclick="reloadPage()" class="refresh-button mar-b-sm"><i class="refresh-icon"></i>Refresh</button>
+            <hr class="horizantal-line" />
+            <p class="delay-text">Or, if it is not working, contact your System Administrator.</p>
+        </div>
+    </section>
+</body>
+
+<script>
+    const reloadPage = () => {
+        window.location.reload();
+    }
+
+    const openCustomerSupportPage = () => {
+        window.open("http://helpdesk.microsoftcommunitytraining.com/", "_blanck");
+    }
+</script>
+
+</html>

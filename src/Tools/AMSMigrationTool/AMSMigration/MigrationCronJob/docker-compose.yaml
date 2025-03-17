@@ -1,0 +1,15 @@
+services:
+  scheduled:
+    image: ${CONTAINER_REGISTRY}.azurecr.io/ams-migration-scheduled:${IMAGE_TAG:-latest}
+    build:
+      context: .
+      additional_contexts:
+        shared: ../shared
+    environment:
+      - AZURE_CLIENT_ID
+      - AZURE_TENANT_ID
+      - AZURE_CLIENT_SECRET
+      - SERVICEBUS_NAMESPACE
+      - SERVICEBUS_QUEUE
+      - COSMOS_DB_ENDPOINT
+      - COSMOS_DB_CONNECTION_STRING

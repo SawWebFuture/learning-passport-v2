@@ -1,0 +1,409 @@
+﻿[
+  {
+    "DisplayOrder": 6,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": 1,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Hello",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "नमस्ते",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "こんにちは",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "أهلا",
+        "IsDefault": false
+      }
+    ],
+    "Type": "TextfieldType",
+    "ValidationLogic": [
+      {
+        "Regex": null,
+        "ErrorMessage": [
+          {
+            "LanguageCode": "en-US",
+            "Description": "Say Hello!"
+          },
+          {
+            "LanguageCode": "hi-IN",
+            "Description": "हैलो कहें!"
+          },
+          {
+            "LanguageCode": "ja",
+            "Description": "こんにちはと言う！"
+          },
+          {
+            "LanguageCode": "ar-SA",
+            "Description": "قل مرحبا!"
+          }
+        ],
+        "AssociationValue": null
+      }
+    ]
+  },
+  {
+    "DisplayOrder": 7,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": true,
+    "MappingId": 2,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Placeholder",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "पासवर्ड",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "パスワード",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "كلمه السر",
+        "IsDefault": false
+      }
+    ],
+    "Type": "TextfieldType",
+    "ValidationLogic": [
+      {
+        "Regex": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])[A-Za-z\\d@$!%*?&]{8,}$",
+        "ErrorMessage": [
+          {
+            "LanguageCode": "en-US",
+            "Description": "Please enter your password.",
+            "Value": "Minimum eight characters, at least one uppercase letter, one lowercase letter, one number and one special character"
+          },
+          {
+            "LanguageCode": "hi-IN",
+            "Description": "अपना पासवर्ड दर्ज करें।",
+            "Value": "न्यूनतम आठ वर्ण, कम से कम एक बड़ा अक्षर, एक छोटा अक्षर, एक संख्या और एक विशेष वर्ण"
+          },
+          {
+            "LanguageCode": "ja",
+            "Description": "パスワードを入力してください。",
+            "Value": "最小8文字、少なくとも1つの大文字、1つの小文字、1つの数字、および1つの特殊文字"
+          },
+          {
+            "LanguageCode": "ar-SA",
+            "Description": "من فضلك أدخل رقمك السري.",
+            "Value": "ثمانية أحرف على الأقل ، حرف كبير واحد على الأقل ، حرف صغير واحد ، رقم واحد وحرف خاص واحد"
+          }
+        ],
+        "AssociationValue": null
+      }
+    ]
+  },
+  {
+    "DisplayOrder": 8,
+    "Editable": false,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": 3,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Gender",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "लिंग",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "性別",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "جنس تذكير أو تأنيث",
+        "IsDefault": false
+      }
+    ],
+    "PossibleValues": [
+      { "Value": "Male", "AssociationValue": null },
+      { "Value": "Female", "AssociationValue": null },
+      { "Value": "Other", "AssociationValue": null }            
+    ],
+    "PossibleValuesFileUri": null,
+    "Type": "DropdownType"
+  },
+  {
+    "DisplayOrder": 9,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": 4,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Japanese City",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "जापानी शहर",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "日本の都市",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "مدينة يابانية",
+        "IsDefault": false
+      }
+    ],
+    "PossibleValues": [
+      {
+        "Value": "名古屋市-Nagoya",
+        "AssociationValue": null
+      },
+      {
+        "Value": "豊橋市-Toyohashi",
+        "AssociationValue": null
+      },
+      {
+        "Value": "岡崎市-Okazaki",
+        "AssociationValue": null
+      },
+      {
+        "Value": "一宮市-Ichinomiya",
+        "AssociationValue": null
+      },
+      {
+        "Value": "瀬戸市-Seto",
+        "AssociationValue": null
+      },
+      {
+        "Value": "半田市-Handa",
+        "AssociationValue": null
+      },
+      {
+        "Value": "春日井市-Kasugai",
+        "AssociationValue": null
+      },
+      {
+        "Value": "豊川市-Toyokawa",
+        "AssociationValue": null
+      },
+      {
+        "Value": "津島市-Tsushima",
+        "AssociationValue": null
+      },
+      {
+        "Value": "碧南市-Hekinan",
+        "AssociationValue": null
+      }
+    ],
+    "PossibleValuesFileUri": "https://devsangamstorageaccount.blob.core.windows.net/customprofilefields/japanese_city_names.csv",
+    "Type": "DropdownType"
+  },
+  {
+    "DisplayOrder": 10,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": 5,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Thai Cities",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "शहरों",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "都市",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "مدن",
+        "IsDefault": false
+      }
+    ],
+    "PossibleValues": [
+      {
+        "Value": "กรุงเทพมหานคร-Bangkok",
+        "AssociationValue": null
+      },
+      {
+        "Value": "นนทบุรี-Nonthaburi",
+        "AssociationValue": null
+      },
+      {
+        "Value": "ปากเกร็ด-Pak Kret",
+        "AssociationValue": null
+      },
+      {
+        "Value": "หาดใหญ่-Hat Yai",
+        "AssociationValue": null
+      },
+      {
+        "Value": "เจ้าพระยาสุรศักดิ์-Chaophraya Surasak",
+        "AssociationValue": null
+      },
+      {
+        "Value": "สุราษฎร์ธานี-Surat Thani",
+        "AssociationValue": null
+      },
+      {
+        "Value": "นครราชสีมา-Nakhon Ratchasima",
+        "AssociationValue": null
+      },
+      {
+        "Value": "เชียงใหม่-Chiang Mai",
+        "AssociationValue": null
+      },
+      {
+        "Value": "ุดรธานี-Udon Thani",
+        "AssociationValue": null
+      },
+      {
+        "Value": "พัทยา-Pattaya",
+        "AssociationValue": null
+      }
+    ],
+    "PossibleValuesFileUri": null,
+    "Type": "MultiselectType"
+  },
+  {
+    "DisplayOrder": 11,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": 6,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Arabic Words",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "अरबी शब्द",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "アラビア語",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "كلمات عربية",
+        "IsDefault": false
+      }
+    ],
+    "PossibleValues": [
+      {
+        "Value": "فبدلا",
+        "AssociationValue": null
+      },
+      {
+        "Value": "فبدلا",
+        "AssociationValue": null
+      },
+      {
+        "Value": "القدائم",
+        "AssociationValue": null
+      },
+      {
+        "Value": "كرهينه",
+        "AssociationValue": null
+      },
+      {
+        "Value": "فيسينبورغ",
+        "AssociationValue": null
+      },
+      {
+        "Value": "الفهیدي",
+        "AssociationValue": null
+      },
+      {
+        "Value": "البعضوكان",
+        "AssociationValue": null
+      },
+      {
+        "Value": "كالخطوات",
+        "AssociationValue": null
+      },
+      {
+        "Value": "بلدوين",
+        "AssociationValue": null
+      },
+      {
+        "Value": "إيكيب",
+        "AssociationValue": null
+      },
+      {
+        "Value": "النملاوية",
+        "AssociationValue": null
+      },
+      {
+        "Value": "بالتيشيه",
+        "AssociationValue": null
+      },
+      {
+        "Value": "القـومى",
+        "AssociationValue": null
+      },
+      {
+        "Value": "ظاهرأو",
+        "AssociationValue": null
+      },
+      {
+        "Value": "دراجونز",
+        "AssociationValue": null
+      },
+      {
+        "Value": "بنپەريزە",
+        "AssociationValue": null
+      },
+      {
+        "Value": "ترانزايت",
+        "AssociationValue": null
+      },
+      {
+        "Value": "المتخاصم",
+        "AssociationValue": null
+      },
+      {
+        "Value": "راولينز",
+        "AssociationValue": null
+      },
+      {
+        "Value": "كافالييه",
+        "AssociationValue": null
+      }
+    ],
+    "PossibleValuesFileUri": "https://devsangamstorageaccount.blob.core.windows.net/customprofilefields/arabic_words.csv",
+    "Type": "MultiselectType"
+  }
+]

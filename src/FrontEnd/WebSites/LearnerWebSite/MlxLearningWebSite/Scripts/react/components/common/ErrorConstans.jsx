@@ -1,0 +1,2 @@
+export const ErrorInvalidHTMLZip = { "code": 1410, "message": 'CourseHTMLContentUploadFailed' };
+export const ErrorFileExtensionNotSupported = { "code": "1352", "message":  'ErrorFileExtensionNotSupported'};

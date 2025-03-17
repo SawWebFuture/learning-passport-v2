@@ -1,0 +1,58 @@
+$buttonHeight: 40px;
+$buttonWidth: 40px;
+$paneHorizontalPadding: 1px;
+$nav-bar-background: white;
+
+.navBar {
+    height: $buttonHeight;
+    position: absolute;
+    left: 0;
+    z-index: 10;
+    padding: 2px $paneHorizontalPadding 0;
+    background: $nav-bar-background;
+}
+
+.navBarButton {
+    background: $nav-bar-background ;
+    height: $buttonHeight;
+    width: $buttonWidth;
+    border: 0;
+    border-bottom: solid 1px #dadada;
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    
+    &::-moz-focus-inner {
+        border: 0;
+    }
+
+    &:hover {
+        background: #eaeaea;
+        cursor: default;
+
+        @media screen and (-ms-high-contrast: active) {
+            background-color: Highlight;
+            color: HighlightText;
+            -ms-high-contrast-adjust: none;
+        }
+
+        .selected {
+            @media screen and (-ms-high-contrast: active) {
+                border: 1px solid Highlight;
+                background: none;
+            }
+        }
+    }
+}
+
+.selected {
+    border-bottom: 2px solid #0078d4;
+
+    @media screen and (-ms-high-contrast: active) {
+        border-bottom-color: Highlight;
+    }
+}
+
+.navBarTooltip {
+    display: inline-block;
+}

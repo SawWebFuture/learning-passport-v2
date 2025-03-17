@@ -1,0 +1,272 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                       xmlns:htmlLabel="clr-namespace:LabelHtml.Forms.Plugin.Abstractions;assembly=HtmlLabel.Forms.Plugin"
+                       x:Class="MEC_Mobile.View.JobsView"
+                       Title="{resources:Translate JobsTabTitle}">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:StringToBooleanConverter x:Key="stringtoboolean" />
+            <ValueConverters:InverseStringToBooleanConverter x:Key="inversestringtoboolean" />
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ValueConverters:JobApplyToBooleanConverter x:Key="jobapplytoboolean" />
+            <ValueConverters:AddingEllipsisToStringConverter  x:Key="addingellipsizetodesc" />
+            <ValueConverters:JobAppliedBtnVisibilityBooleanConverter  x:Key="jobappliedbtnvisibilityConverter" />
+            <ValueConverters:JobAppliedMessageVisibilityBooleanConverter  x:Key="jobappliedmessagevisibilityConverter" />
+            <ValueConverters:JobApplyingBtnVisibilityBooleanConverter  x:Key="jobapplyingbtnvisibilityConverter" />
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <AbsoluteLayout HorizontalOptions="FillAndExpand"
+                        VerticalOptions="FillAndExpand"
+                        BackgroundColor="{StaticResource AppBackgroundColor}">
+            <StackLayout AbsoluteLayout.LayoutFlags="All"
+                         AbsoluteLayout.LayoutBounds="0,0,1,0.3">
+                <Frame HasShadow="True"
+                       BorderColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                       BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                       HorizontalOptions="FillAndExpand"
+                       VerticalOptions="FillAndExpand"></Frame>
+            </StackLayout>
+            <StackLayout Padding="25,30,25,0"
+                         Spacing="0"
+                         HorizontalOptions="FillAndExpand"
+                         VerticalOptions="FillAndExpand"
+                         AbsoluteLayout.LayoutFlags="All"
+                         AbsoluteLayout.LayoutBounds="0,0,1,1">
+                <StackLayout Orientation="Horizontal"
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="Start">
+                    <StackLayout Orientation="Vertical"
+                                 HorizontalOptions="StartAndExpand">
+                        <Label Text="{resources:Translate RecommendedJobs}"
+                               TextColor="{StaticResource AppHeaderTextColor}"
+                               FontSize="Small"></Label>
+                        <BoxView HorizontalOptions="Start"
+                                 WidthRequest="50"
+                                 HeightRequest="2"
+                                 BackgroundColor="{StaticResource UnderLineColor}"></BoxView>
+                    </StackLayout>
+                    <Label Text="{resources:Translate PoweredBy}"
+                           HorizontalOptions="End"
+                           TextColor="{x:Static common:ColorConstants.PoweredByColor}"
+                           FontSize="Micro"></Label>
+                    <Image x:Name="linkedInIconImage"
+                           Source="{x:Static common:IconConstantsHelper.LinkedInIcon}"
+                           VerticalOptions="Start"></Image>
+                </StackLayout>
+                <StackLayout Padding="0,25,0,0"
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="FillAndExpand"
+                             IsVisible="{Binding ErrorMessageVisible , Converter={StaticResource inverse}}">
+                    <Frame HasShadow="True"
+                           BorderColor="Transparent"
+                           BackgroundColor="{StaticResource AppHeaderTextColor}"
+                           HorizontalOptions="FillAndExpand"
+                           VerticalOptions="FillAndExpand"
+                           Padding="0">
+                        <ListView x:Name="jobsListView"
+                                  CachingStrategy="RecycleElement"
+                                  ItemsSource="{Binding JobsData}"
+                                  IsGroupingEnabled="True"
+                                  HasUnevenRows="True"
+                                  AutomationId="{x:Static common:AutomationConstants.JobsList}"
+                                  SeparatorVisibility="Default"
+                                  SeparatorColor="{x:Static common:ColorConstants.MenuSeparatorColor}">
+                            <ListView.GroupHeaderTemplate>
+                                <DataTemplate>
+                                    <ViewCell>
+                                        <StackLayout Orientation="Vertical"
+                                                     Padding="20,20,20,3"
+                                                     BackgroundColor="White"
+                                                     HorizontalOptions="FillAndExpand"
+                                                     VerticalOptions="FillAndExpand">
+                                            <StackLayout.GestureRecognizers>
+                                                <TapGestureRecognizer CommandParameter="{Binding}"
+                                                                      Tapped="JobsHeader_Clicked" />
+                                            </StackLayout.GestureRecognizers>
+                                            <Grid RowSpacing="0">
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="Auto" />
+                                                    <RowDefinition Height="Auto" />
+                                                    <RowDefinition Height="Auto" />
+                                                </Grid.RowDefinitions>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="2*" />
+                                                    <ColumnDefinition Width="1.3*" />
+                                                </Grid.ColumnDefinitions>
+                                                <Label Grid.Row="0"
+                                                       Grid.Column="0"
+                                                       Text="{Binding job.JobName}"
+                                                       TextColor="{StaticResource JobTitleColor}"
+                                                       FontSize="Small" />
+                                                <Label Grid.Row="1"
+                                                       Grid.Column="0"
+                                                       Text="{Binding job.CompanyName}"
+                                                       TextColor="{x:Static common:ColorConstants.JobCompanyColor}"
+                                                       FontSize="Micro" />
+                                                <Label Grid.Row="2"
+                                                       Grid.Column="0"
+                                                       Text="{Binding job.Location}"
+                                                       TextColor="{x:Static common:ColorConstants.JobCityColor}"
+                                                       FontSize="Micro" />
+                                                <StackLayout Padding="0"
+                                                             Spacing="-5"
+                                                             Grid.RowSpan="3"
+                                                             Grid.Row="0"
+                                                             Grid.Column="1">
+                                                    <Label IsVisible="{Binding job.SalaryInRs , Converter={StaticResource inversestringtoboolean}}"
+                                                           Text="{resources:Translate NoSalaryInformation}"
+                                                           FontSize="Micro"
+                                                           HorizontalTextAlignment="End"
+                                                           TextColor="{StaticResource JobSalaryNoInformationColor}" />
+                                                    <Label IsVisible="{Binding job.SalaryInRs , Converter={StaticResource stringtoboolean}}"
+                                                           Text="{Binding job.SalaryInRs}"
+                                                           FontSize="Small"
+                                                           HorizontalTextAlignment="End"
+                                                           TextColor="{x:Static common:ColorConstants.JobSalaryColor}" />
+                                                    <Label Text="{Binding job.Salary_Meta}"
+                                                           VerticalOptions="Start"
+                                                           YAlign="Start"
+                                                           HorizontalTextAlignment="End"
+                                                           VerticalTextAlignment="Start"
+                                                           TextColor="{x:Static common:ColorConstants.JobSalaryMonthColor}"
+                                                           FontSize="Micro" />
+                                                </StackLayout>
+                                                <StackLayout Margin="0,20,0,0"
+                                                             IsVisible="{Binding job.ApplyStatus , Converter={StaticResource jobappliedmessagevisibilityConverter}}"
+                                                             Grid.Row="2"
+                                                             Grid.Column="1"
+                                                             Orientation="Horizontal"
+                                                             HorizontalOptions="End"
+                                                             VerticalOptions="End">
+                                                    <Image  Source="{x:Static common:IconConstantsHelper.JobAppliedImageSource}"></Image>
+                                                    <Label Text="{resources:Translate ApplyBtnText}"
+                                                           VerticalOptions="Start"
+                                                           YAlign="Start"
+                                                           HorizontalTextAlignment="End"
+                                                           VerticalTextAlignment="Start"
+                                                           TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                                           FontSize="Small" />
+                                                </StackLayout>
+                                            </Grid>
+                                            <Label Text="{Binding job.Posted}"
+                                                   HorizontalTextAlignment="End"
+                                                   TextColor="{x:Static common:ColorConstants.JobSalaryDateStatusColor}"
+                                                   FontSize="Micro" />
+                                        </StackLayout>
+                                    </ViewCell>
+                                </DataTemplate>
+                            </ListView.GroupHeaderTemplate>
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <ViewCell>
+                                        <StackLayout Orientation="Vertical"
+                                                     Padding="1,1,1,1"
+                                                     BackgroundColor="{StaticResource ExpandedListItemColor}">
+                                            <StackLayout Orientation="Vertical">
+                                                <htmlLabel:HtmlLabel Text="{Binding jobDescription , Converter={StaticResource addingellipsizetodesc}}"
+                                                                     HeightRequest="130"
+                                                                     Margin="20,20,20,0"
+                                                                     FontSize="Small" />
+                                                <StackLayout Orientation="Horizontal"
+                                                             Margin="0,0,20,10">
+                                                    <Label  HorizontalOptions="Center"
+                                                            VerticalOptions="Center"
+                                                            Margin="20,0,0,0"
+                                                            Text="{resources:Translate AppliedJobMessage}"
+                                                            IsVisible="{Binding applyStatus , Converter={StaticResource jobappliedmessagevisibilityConverter}}"
+                                                            TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                                            FontSize="Micro" />
+                                                    <StackLayout Orientation="Horizontal"
+                                                                 HorizontalOptions="EndAndExpand"
+                                                                 VerticalOptions="Center">
+                                                        <Button Text="{resources:Translate KnowMoreBtnText}"
+                                                                FontSize="Small"
+                                                                TextColor="{StaticResource KnowMoreTextColor}"
+                                                                BackgroundColor="Transparent"
+                                                                WidthRequest="65"
+                                                                HorizontalOptions="End"
+                                                                CommandParameter="{Binding jobLink}"
+                                                                Clicked="KnowMore_Clicked"></Button>
+                                                        <Button Text="{resources:Translate ApplyBtnText}"
+                                                                FontSize="Small"
+                                                                BorderWidth="1"
+                                                                BorderRadius="25"
+                                                                BorderColor="{StaticResource ApplyButtonColor}"
+                                                                TextColor="{StaticResource ApplyButtonColor}"
+                                                                BackgroundColor="Transparent"
+                                                                WidthRequest="100"
+                                                                IsEnabled="true"
+                                                                IsVisible="true"
+                                                                CommandParameter="{Binding jobData}"
+                                                                HorizontalOptions="End"
+                                                                Clicked="Apply_Clicked">
+                                                            <Button.Triggers>
+                                                                <DataTrigger TargetType="Button"
+                                                                             Binding="{Binding applyStatus , Converter={StaticResource jobapplyingbtnvisibilityConverter}}"
+                                                                             Value="True">
+                                                                    <Setter Property="TextColor"
+                                                                            Value="{StaticResource ApplyBtnDisableStateTextColor}"></Setter>
+                                                                    <Setter Property="IsEnabled"
+                                                                            Value="False" />
+                                                                    <Setter Property="BorderColor"
+                                                                            Value="{StaticResource ApplyBtnDisableBorderderTextColor}" />
+                                                                    <Setter Property="IsVisible"
+                                                                            Value="True" />
+                                                                </DataTrigger>
+                                                                <DataTrigger TargetType="Button"
+                                                                             Binding="{Binding applyStatus , Converter={StaticResource jobappliedmessagevisibilityConverter}}"
+                                                                             Value="True">
+                                                                    <Setter Property="IsVisible"
+                                                                            Value="False" />
+                                                                </DataTrigger>
+                                                            </Button.Triggers>
+                                                        </Button>
+                                                    </StackLayout>
+                                                </StackLayout>
+                                            </StackLayout>
+                                        </StackLayout>
+                                    </ViewCell>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </Frame>
+                </StackLayout>
+            </StackLayout>
+            <StackLayout BackgroundColor="{StaticResource ActivityProgressBgColor}"
+                         Opacity="0.4"
+                         Padding="12"
+                         AbsoluteLayout.LayoutFlags="PositionProportional"
+                         AbsoluteLayout.LayoutBounds="0.5,0.5,-1,-1"
+                         IsVisible="{Binding IsLoading}">
+                <ActivityIndicator x:Name="Loader"
+                                   IsRunning="{Binding IsLoading}"
+                                   IsVisible="{Binding IsLoading}"
+                                   Color="#EBC936" />
+                <Label Text="{resources:Translate LoadingJobsData}"
+                       HorizontalTextAlignment="Center"
+                       FontSize="Small"
+                       IsVisible="{Binding IsLoading}" />
+                <Label Text="{Binding ErrorMessage}"
+                       AutomationId="{x:Static common:AutomationConstants.JobsErrorMessage}"
+                       HorizontalTextAlignment="Center"
+                       FontSize="Medium"
+                       IsVisible="{Binding ErrorMessageVisible}" />
+            </StackLayout>
+            <StackLayout  Padding="12"
+                          AbsoluteLayout.LayoutFlags="PositionProportional"
+                          AbsoluteLayout.LayoutBounds="0.5,0.5,-1,-1">
+                <Label Text="{Binding ErrorMessage}"
+                       AutomationId="{x:Static common:AutomationConstants.JobsErrorMessage}"
+                       HorizontalTextAlignment="Center"
+                       FontSize="Medium"
+                       IsVisible="{Binding ErrorMessageVisible}" />
+            </StackLayout>
+        </AbsoluteLayout>
+    </ContentPage.Content>
+</pages:BaseContentView>

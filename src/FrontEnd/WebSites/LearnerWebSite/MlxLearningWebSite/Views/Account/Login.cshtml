@@ -1,0 +1,204 @@
+﻿@using System.Collections.Generic;
+@using Microsoft.AspNetCore.Http;
+@using Microsoft.AspNetCore.Authentication;
+@using Microsoft.Learning.Mlx.FrontEnd.Models;
+@using Microsoft.Learning.Mlx.Internationalization;
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@model LoginViewModel
+
+<!DOCTYPE html>
+<html lang="@LocalizedStringHandler.CultureName" dir="@(LocalizedStringHandler.RightToLeft ? "rtl" : "ltr")">
+    <head>
+        <title>@LocResources.GenericResource.Signin</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Expires" content="-1">
+        <link rel="stylesheet" href="/Content/css/offline-styles.css" />
+        <script type="text/javascript" src="/Content/js/jquery-3.3.1.min.js"></script>
+        <script type="text/javascript">
+            function setCookie(name,value,days) {
+                var expires = "";
+                if (days) {
+                    var date = new Date();
+                    date.setTime(date.getTime() + (days*24*60*60*1000));
+                    expires = "; expires=" + date.toUTCString();
+                }
+                document.cookie = name + "=" + (value || "")  + expires + "; path=/";
+            }
+            function getCookie(name) {
+                var nameEQ = name + "=";
+                var ca = document.cookie.split(';');
+                for(var i=0;i < ca.length;i++) {
+                    var c = ca[i];
+                    while (c.charAt(0)==' ') c = c.substring(1,c.length);
+                    if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
+                }
+                return null;
+            }
+            function deleteCookie(name) {   
+                document.cookie = name +'=; Path=/; Expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+            }
+            $(document).ready(function() {
+                if ($('.validation-summary-errors ul li').length > 0) {
+                    deleteCookie('_dont_show_flag');
+                }
+                $('#next-button').click(function() {
+                    var username = $('#user-name-input');
+                    var errorDiv = $('.error-text');
+                    errorDiv.text("");
+                    if (username.hasClass('has-error')) {
+                        username.removeClass('has-error');
+                    }
+                    if (!username.val().trim()) {
+                        errorDiv.text("@LocResources.GenericResource.EnterValidDetails");
+                        username.addClass('has-error');
+                        return false;
+                    }
+                    $('#user-details').text(username.val());
+                    $('#sign-in-first-step').hide();
+                    $('#sign-in-second-step').show();
+                    var emailBlock = document.getElementById('email-wrapper');
+                    emailBlock.style.display = "flex";
+                });
+                $('.back-button').click(function() {
+                    $('.error-text').text("");
+                    if ($('.pwd-input').hasClass('has-error')) {
+                        $('.pwd-input').removeClass('has-error');
+                    }
+                    var emailBlock = document.getElementById('email-wrapper');
+                    emailBlock.style.display = "none";
+                    $('#sign-in-second-step').hide();
+                    $('#sign-in-first-step').show();
+                });
+                $('.sign-in-btn').click(function() {
+                    var pwdInput = $('.pwd-input');
+                    var errorDiv = $('.error-text');
+                    errorDiv.text("");
+                    if (pwdInput.hasClass('has-error')) {
+                        pwdInput.removeClass('has-error');
+                    }
+                    if (!pwdInput.val().trim()) {
+                        errorDiv.text("@LocResources.GenericResource.EnterValidDetails");
+                        pwdInput.addClass('has-error');
+                        return false;
+                    }
+                    if (getCookie('_dont_show_flag')) {
+                        $('#login-form').submit();
+                    } else {
+                        $('.back-button').hide();
+                        $('#sign-in-second-step').hide();
+                        $('#sign-in-third-step').show();
+                    }
+                });
+                $('#dont-show-again').click(function() {
+                    if ($(this).is(':checked')) {
+                        setCookie('_dont_show_flag', true, 7);
+                    } else {
+                        deleteCookie('_dont_show_flag');
+                    }
+                });
+                $('.confirm-btn-yes').click(function() {
+                    $('#remeber-me').prop('checked', true);
+                    $('#login-form').submit();
+                });
+                $('.confirm-btn-no').click(function() {
+                    $('#remeber-me').prop('checked', false);
+                    $('#login-form').submit();
+                });
+                $('.text-box').keydown(function(event) {
+                    if(event.which === 13) {
+                        var inputId = $(this).attr('id');
+                        if(inputId === 'user-name-input') {
+                            $('#next-button').trigger('click');
+                        }
+                        if(inputId === 'pwd-input') {
+                            $('.sign-in-btn').trigger('click');
+                        }
+                    }
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <div class="app-container">
+            <div class="main-wrapper">
+                <div class="main-section">
+                    <div class="bg-wrapper">
+                        <div class="bg-image"></div>
+                    </div>
+                    <div class="login-wrapper">
+                        <form asp-controller="Account" asp-action="Login" asp-route-returnurl="@ViewData["ReturnUrl"]" method="post" class="form-horizontal signin-form" role="form" id="login-form">
+                            <div class="form-container">
+                                <div class="ms-logo">
+                                    <img alt="logo" src="/Content/images/ms_logo.svg" />
+                                </div>
+                                <div class="user-details-wrapper" id="email-wrapper">
+                                    <button type="button" aria-label="back-button" class="back-button">
+                                        <img role="presentation" src="/Content/images/back_icon.svg" />
+                                    </button>
+                                    <div class="user-details" id="user-details"></div>
+                                </div>
+                                <div id="sign-in-first-step">
+                                    <div class="heading-wrapper">
+                                        <h1>@LocResources.GenericResource.Signin</h1>
+                                        <p>@LocResources.GenericResource.OfflineLoginCredentialText</p>
+                                    </div>
+                                    <div asp-validation-summary="All" class="text-danger error-text" role="alert"></div>
+                                    <div class="form-group">
+                                        <input asp-for="Username" autocomplete="username" type="text" class="text-box form-control" placeholder="@LocResources.GenericResource.LocalCredentialsPlaceholder" maxlength="150" value="@ViewData["DevicePrefix"]" id="user-name-input" data-automation-id="user-name-input" />
+                                    </div>
+                                    <div class="form-group create-account-text">
+                                        @LocResources.GenericResource.NoAccount?
+                                        <a asp-action="Register" asp-route-returnurl="@ViewData["ReturnUrl"]" id="signup" aria-label="Create new account" data-automation-id="register-new-link">@LocResources.GenericResource.CreateOne!</a>
+                                    </div>
+                                    <div class="form-group footer-section">
+                                        <input type="button" class="btn primary-button" id="next-button" value="@LocResources.GenericResource.LoginNext" data-automation-id="next-button" />
+                                    </div>
+                                </div>
+                                <div id="sign-in-second-step">
+                                    <div class="heading-wrapper">
+                                        <h1>@LocResources.GenericResource.EnterPassword</h1>
+                                    </div>
+                                    <div class="text-danger error-text" role="alert"></div>
+                                    <div class="form-group">
+                                        <input asp-for="Password" autocomplete="current-password" type="password" class="text-box form-control pwd-input" placeholder="@LocResources.GenericResource.Password" maxlength="15" value="" id="pwd-input" data-automation-id="pwd-input" />
+                                    </div>
+                                    <div class="form-group footer-section">
+                                        <input type="button" class="btn primary-button sign-in-btn" value="@LocResources.GenericResource.Signin" data-automation-id="sign-in-btn" />
+                                    </div>
+                                </div>
+                                <div id="sign-in-third-step">
+                                    <div class="heading-wrapper">
+                                        <h1>@LocResources.GenericResource.StaySigned</h1>
+                                        <p>@LocResources.GenericResource.StaySignedHelperText</p>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="show-pwd" class="flex mar-t-md">
+                                            <input type="checkbox" id="dont-show-again" class="check-box form-control" value="" data-automation-id="dont-show-check-box" />
+                                            @LocResources.GenericResource.DontShowAgain
+                                        </label>
+                                    </div>
+                                    <div class="form-group hide">
+                                        <label asp-for="RememberMe">
+                                            <input id="remeber-me" asp-for="RememberMe" data-automation-id="remember-me-check-box" />
+                                            @Html.DisplayNameFor(m => m.RememberMe)
+                                        </label>
+                                    </div>
+                                    <div class="form-group footer-section">
+                                        <input type="button" class="btn default-button confirm-btn-no mar-r-md" value="@LocResources.GenericResource.No" data-automation-id="confirm-no-btn" />
+                                        <input type="button" class="btn primary-button confirm-btn-yes" value="@LocResources.GenericResource.Yes" data-automation-id="confirm-yes-btn" />
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+@section Scripts {
+    @{ await Html.RenderPartialAsync("_ValidationScriptsPartial"); }
+}

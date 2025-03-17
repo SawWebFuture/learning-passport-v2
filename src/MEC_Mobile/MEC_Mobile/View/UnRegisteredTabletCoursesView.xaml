@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                       xmlns:contentViews="clr-namespace:MEC_Mobile.View.ContentViews;assembly=MEC_Mobile"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                       xmlns:behaviours="clr-namespace:MEC_Mobile.Behaviours;assembly=MEC_Mobile"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:views="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                        xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:controls="clr-namespace:MEC_Mobile.Controls"
+                       x:Class="MEC_Mobile.View.UnRegisteredTabletCoursesView"
+                       x:Name="UnregisteredCoursePage" BackgroundColor="{StaticResource WhiteColor}">
+    <NavigationPage.TitleView>
+        <Frame HeightRequest="40" 
+                   Margin="0,0,10,0" 
+                   CornerRadius="5" 
+                   Padding="0"  
+                   VerticalOptions="FillAndExpand" 
+                   HorizontalOptions="FillAndExpand"
+                   HasShadow="True"
+                   BackgroundColor="#26000000" >
+            <!--Alpha/Transparency Codes 20% =33, 25% = 40, 30% = 66, 15% = 26 -->
+
+            <StackLayout Orientation="Horizontal" VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand" >
+                <controls:SearchEntry HorizontalOptions="FillAndExpand"  x:Name="CourseSearchBar"
+                    VerticalOptions="Center"
+                    TextColor="White"
+                    PlaceholderColor="White"
+                    Placeholder="{resources:Translate CourseSearchPlaceholderText}"
+                    Text="{Binding SearchText}"
+                    ReturnType="Search"
+                    ReturnCommand="{Binding SearchCommand}"
+                    ReturnCommandParameter="{Binding Text, Source={x:Reference CourseSearchBar}}"
+                    Margin="10,0,0,0"
+                    AutomationId="{x:Static common:AutomationConstants.SearchTextEntryAutomationId}">
+                    <Entry.Behaviors>
+                        <behaviours:SearchBarTextChangedBehaviour />
+                    </Entry.Behaviors>
+                </controls:SearchEntry>
+                <ffimageloadingsvg:SvgCachedImage Source="{Binding SearchIconSource}" 
+                             HeightRequest="20" 
+                             WidthRequest="20"
+                             VerticalOptions="Center" 
+                             HorizontalOptions="Start"
+                             Margin="0,0,10,0"
+                             BackgroundColor="Transparent"
+                             AutomationProperties.IsInAccessibleTree="True"
+                             AutomationProperties.HelpText="{Binding SearchIconHelpText}">
+                    <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding ClearSearchTextCommand}" NumberOfTapsRequired="1"></TapGestureRecognizer>
+                    </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                </ffimageloadingsvg:SvgCachedImage>
+            </StackLayout>
+        </Frame>
+    </NavigationPage.TitleView>
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:CategoryItemSelectedBorderColorConverter x:Key="borderColor" />
+            <ffimageloadingsvg:SvgImageSourceConverter x:Key="SvgImageSourceConverter"/>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <StackLayout>
+            <Grid BackgroundColor="{StaticResource WhiteColor}"
+              Grid.Row="1"
+              x:Name="ParentGrid"
+              RowSpacing="0"
+              ColumnSpacing="0"
+              Margin="0,10,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="0.25*" />
+                    <ColumnDefinition Width="0.75*" />
+                </Grid.ColumnDefinitions>
+                <ListView Grid.Row="0"
+                      Grid.Column="0" 
+                      Margin="0,10,0,0"
+                      x:Name="UnRegCatList"
+                      VerticalOptions="FillAndExpand"
+                      ItemsSource="{Binding UnRegisteredCategories}"
+                      ItemSelected="Category_ItemSelected"
+                      HorizontalOptions="FillAndExpand"
+                      HasUnevenRows="True"
+                      SeparatorVisibility="None"
+                      CachingStrategy="RecycleElement"
+                      IsEnabled="{Binding UnRegisterBannerVisible}"
+                      IsVisible="{Binding CategorySectionVisible}"
+                      BackgroundColor="{StaticResource WhiteColor}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <ViewCell>
+                                <Button x:Name="CategoryBtn"
+                                    WidthRequest="150"
+                                    Margin="5"
+                                    Padding="5,0"
+                                    BorderWidth="1"
+                                    BorderRadius="18"
+                                    HeightRequest="36"
+                                    BorderColor="{StaticResource CategoryBorderColor}"
+                                    BackgroundColor="{Binding CategoryBackgroundColor, Mode=TwoWay}"
+                                    TextColor="{Binding CategoryTextColor}"
+                                    FontSize="Small"
+                                    HorizontalOptions="CenterAndExpand"
+                                    VerticalOptions="CenterAndExpand"
+                                    IsEnabled="True" 
+                                    Command="{Binding Source={x:Reference UnregisteredCoursePage}, Path=BindingContext.ItemClicked }"
+                                    Text="{Binding Name}"
+                                    CommandParameter="{Binding .}"/>
+                            </ViewCell>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <StackLayout Spacing="0"
+                             Grid.Row="0"
+                             Grid.Column="{Binding CourseGridColumn}"
+                             Grid.ColumnSpan="{Binding CourseGridColSpan, Mode=TwoWay}"
+                             VerticalOptions="FillAndExpand" 
+                             HorizontalOptions="FillAndExpand">
+                    <Label Text="{Binding SelectedCategoryName}"
+                           Margin="10,0,5,0"
+                           IsVisible="{Binding CategorySectionVisible}"
+                           FontAttributes="Bold"
+                           FontSize="Medium"/>
+                    <StackLayout 
+                         HorizontalOptions="FillAndExpand"
+                         VerticalOptions="Start"
+                         Spacing="0"
+                         IsVisible="{Binding ShowSelectedCategoryLabel, Converter={StaticResource inverse}}">
+                        <Label Text="{Binding SearchResultsTitle}"
+                       Margin="20,15,5,5"
+                       TextColor="Black"
+                       FontAttributes="Bold"
+                       FontSize="Large"></Label>
+                    </StackLayout>
+                    <RefreshView IsRefreshing="{Binding IsRefreshing}"
+                                 Command="{Binding OnRefreshCommand}"                                  
+                                 VerticalOptions="FillAndExpand">
+                        <ScrollView 
+                        IsVisible="{Binding UnRegisterBannerVisible}" VerticalOptions="FillAndExpand">
+                            <StackLayout x:Name="CoursesStack">
+                            </StackLayout>
+                        </ScrollView>
+                    </RefreshView>
+                </StackLayout>
+            </Grid>
+            <Label IsVisible="{Binding ErrorMessageVisible}"
+                   Text="{Binding ErrorMessage}"
+                   Margin="10,0"
+                   HorizontalTextAlignment="Center"
+                   HorizontalOptions="CenterAndExpand"
+                   VerticalOptions="CenterAndExpand"
+                   FontSize="Medium" />
+            <ActivityIndicator IsVisible="{Binding IsLoading}"
+                               HorizontalOptions="CenterAndExpand"
+                               VerticalOptions="CenterAndExpand"
+                               x:Name="Loader"
+                               IsRunning="{Binding IsLoading}"
+                               Color="{x:Static common:ColorConstants.AppHeaderColor}"
+                               Style="{StaticResource activityIndicatorStyle}" />
+        </StackLayout>
+    </ContentPage.Content>
+</pages:BaseContentView>

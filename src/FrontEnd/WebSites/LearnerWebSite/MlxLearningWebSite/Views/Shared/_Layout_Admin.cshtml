@@ -1,0 +1,29 @@
+﻿@using Microsoft.Learning.Mlx.SAL.Models
+@using Microsoft.Learning.Mlx.FrontEnd
+@using System.Web;
+@addTagHelper "Microsoft.AspNetCore.Mvc.TagHelpers.LinkTagHelper, Microsoft.AspNetCore.Mvc.TagHelpers"
+@{
+    var appTitle = HttpUtility.HtmlDecode(ViewBag.AppTitle);
+    var fabricCssSrc = "https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/11.0.0/css/fabric.min.css";
+    var isHubDevice = Microsoft.Learning.Mlx.Commons.ConfigHelper.HubDevice;
+    if (isHubDevice)
+    {
+        fabricCssSrc = "/Content/OfflineAssets/css/fabric.min.css";
+    }
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes">
+    <title>@appTitle</title>
+    <link rel="stylesheet" href="@fabricCssSrc">
+    <link rel="stylesheet" href="/Content/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/Content/min/css/admin.min.css" asp-append-version="true">
+    <link rel="icon" href="data:,">
+    <script src="/Content/min/js/jquery-bundle.min.js"></script>
+    <style data-merge-styles="true"></style>
+</head>
+<body class="ms-Fabric">
+    @RenderBody()
+</body>
+</html>

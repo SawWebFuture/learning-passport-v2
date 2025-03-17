@@ -1,0 +1,4111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddSmall" xml:space="preserve">
+    <value>Hozzáadás</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswerFail_Text" xml:space="preserve">
+    <value>Válasszon egy választ, majd kattintson a Válasz ellenőrzése gombra</value>
+  </data>
+  <data name="Assessment_Buttons_CheckAnswer_Text" xml:space="preserve">
+    <value>Küldés</value>
+  </data>
+  <data name="Assessment_Buttons_Questions_Text" xml:space="preserve">
+    <value>KÉRDÉSEK</value>
+  </data>
+  <data name="Assessment_Buttons_Review_Text" xml:space="preserve">
+    <value>Eredmények megtekintése</value>
+  </data>
+  <data name="Assessment_Introduction_BeginButton_Text" xml:space="preserve">
+    <value>Kezdés</value>
+  </data>
+  <data name="Assessment_Introduction_IframeTitle_Text" xml:space="preserve">
+    <value>Bevezetés</value>
+  </data>
+  <data name="Assessment_Question_Title_Text" xml:space="preserve">
+    <value>%%index%%, összesen %%total%%</value>
+  </data>
+  <data name="Assessment_Results_AttemptsLeft_Text" xml:space="preserve">
+    <value>%%attempts%%/%%total%% próbálkozás</value>
+  </data>
+  <data name="Assessment_Results_Attempts_TooMany_Text" xml:space="preserve">
+    <value>Ehhez a teszthez már felhasználta az összes próbálkozási lehetőséget.</value>
+  </data>
+  <data name="Assessment_Results_CongratulationOnly_Text" xml:space="preserve">
+    <value>Gratulálunk</value>
+  </data>
+  <data name="Assessment_Results_Congratulation_Text" xml:space="preserve">
+    <value>Gratulálunk, az Ön eredménye %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_Directions_Fail_Text" xml:space="preserve">
+    <value>Újra</value>
+  </data>
+  <data name="Assessment_Results_Directions_GradeTest_Text" xml:space="preserve">
+    <value>Teszt pontszámozása</value>
+  </data>
+  <data name="Assessment_Results_Directions_Incomplete_Text" xml:space="preserve">
+    <value>Vissza a teszthez</value>
+  </data>
+  <data name="Assessment_Results_Directions_Pass_Text" xml:space="preserve">
+    <value>Eredmények összefoglalása</value>
+  </data>
+  <data name="Assessment_Results_FailNumber_Text" xml:space="preserve">
+    <value>Az Ön eredménye %%correct%%/%%total%%</value>
+  </data>
+  <data name="Assessment_Results_FailPercent_Text" xml:space="preserve">
+    <value>Az Ön eredménye %%percent%%%</value>
+  </data>
+  <data name="Assessment_Results_FirstUnanswered_Text" xml:space="preserve">
+    <value>Visszalépés az első megválaszolatlan kérdésre</value>
+  </data>
+  <data name="Assessment_Results_MustScore_Text" xml:space="preserve">
+    <value>A válaszok automatikus pontszámozásához kattintson a teszt pontszámozására</value>
+  </data>
+  <data name="Assessment_Results_Not_Answered_Text" xml:space="preserve">
+    <value>%%number%% kérdés van még hátra</value>
+  </data>
+  <data name="Assessment_Results_Question_Text" xml:space="preserve">
+    <value>A(z) %%number%%. kérdés megjelenítése</value>
+  </data>
+  <data name="Assessment_Results_Retry_Text" xml:space="preserve">
+    <value>A felmérés újrapróbálása</value>
+  </data>
+  <data name="Assessment_Results_ShowReport1_Text" xml:space="preserve">
+    <value>Megjelenítés</value>
+  </data>
+  <data name="Assessment_Results_ShowReport2_Text" xml:space="preserve">
+    <value>Visszajelzési jelentés</value>
+  </data>
+  <data name="Assessment_Results_Status_Completed_Text" xml:space="preserve">
+    <value>befejezve</value>
+  </data>
+  <data name="Assessment_Results_Status_Fail_Text" xml:space="preserve">
+    <value>sikertelen</value>
+  </data>
+  <data name="Assessment_Results_Status_Incomplete_Text" xml:space="preserve">
+    <value>hiányos</value>
+  </data>
+  <data name="Assessment_Results_Status_Incorrect_Text" xml:space="preserve">
+    <value>Helytelen válasz</value>
+  </data>
+  <data name="Assessment_Results_Status_Pass_Text" xml:space="preserve">
+    <value>sikeres</value>
+  </data>
+  <data name="Assessment_SummaryDialog_FeedbackHeader_Text" xml:space="preserve">
+    <value>Visszajelzés</value>
+  </data>
+  <data name="Assessment_SummaryDialog_QuestionHeader_Text" xml:space="preserve">
+    <value>Kérdés</value>
+  </data>
+  <data name="Cal_CalPV_GoToLes" xml:space="preserve">
+    <value>Ugrás a lecke videójához</value>
+  </data>
+  <data name="Cal_Create_ReminderCreated" xml:space="preserve">
+    <value>Az emlékeztető létrehozása a háttérben történik. Most már bezárhatja az előugró ablakot, ha szeretné.</value>
+  </data>
+  <data name="Cal_Create_UseSemi" xml:space="preserve">
+    <value>Az e-mail-címek elválasztásához használjon pontosvesszőt</value>
+  </data>
+  <data name="Cal_TopFive_NoEnt" xml:space="preserve">
+    <value>Nem találhatók bejegyzések</value>
+  </data>
+  <data name="CANCEL" xml:space="preserve">
+    <value>MÉGSE</value>
+  </data>
+  <data name="CancelSmall" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="CLOSE" xml:space="preserve">
+    <value>BEZÁRÁS</value>
+  </data>
+  <data name="Closesmall" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Hozzászólás</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Tanácsok (nem kötelező)</value>
+  </data>
+  <data name="Course" xml:space="preserve">
+    <value>Kurzus</value>
+  </data>
+  <data name="Dash_Index_ErCal" xml:space="preserve">
+    <value>Hiba történt a naptár beolvasásakor</value>
+  </data>
+  <data name="Dash_Index_ErEmail" xml:space="preserve">
+    <value>Hiba történt az e-mailek beolvasásakor</value>
+  </data>
+  <data name="DELETE" xml:space="preserve">
+    <value>TÖRLÉS</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail-cím</value>
+  </data>
+  <data name="EmailAdd" xml:space="preserve">
+    <value>E-mail-cím</value>
+  </data>
+  <data name="File_Note_NotesSaved" xml:space="preserve">
+    <value>A jegyzetek sikeresen mentve a OneDrive-re</value>
+  </data>
+  <data name="File_Note_Oops" xml:space="preserve">
+    <value>Hoppá! Hiba történt a jegyzetek OneDrive-re való mentése közben!</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Szűrés</value>
+  </data>
+  <data name="Forum_Thread_AddReply" xml:space="preserve">
+    <value>Ide írja be a válaszát...</value>
+  </data>
+  <data name="Forumjs_AddThread" xml:space="preserve">
+    <value>új hozzászóláslánc hozzáadásához kattintson ide</value>
+  </data>
+  <data name="Forumjs_EnterCommentBeforeSubmit" xml:space="preserve">
+    <value>A küldés előtt írjon be egy megjegyzést alább.</value>
+  </data>
+  <data name="Forumjs_EnterQues" xml:space="preserve">
+    <value>Küldés előtt adja meg a kérdését.</value>
+  </data>
+  <data name="Forumjs_EnterThread" xml:space="preserve">
+    <value>Kérjük, adjon meg egy hozzászóláslánccímet, hogy az emberek tudják, miről szól ez a hozzászóláslánc.</value>
+  </data>
+  <data name="Forumjs_ErDelete" xml:space="preserve">
+    <value>A bejegyzés törlése közben hiba történt! Kérjük, próbálkozzon később.</value>
+  </data>
+  <data name="Forumjs_FlagContent" xml:space="preserve">
+    <value>tartalom megjelölése nem megfelelőként</value>
+  </data>
+  <data name="Forumjs_FlagMsg1" xml:space="preserve">
+    <value>Egy felhasználó megjelölte a következő azonosítójú fórumbejegyzést</value>
+  </data>
+  <data name="Forumjs_FlagMsg2" xml:space="preserve">
+    <value>nem megfelelőként a következő megjegyzéssel:</value>
+  </data>
+  <data name="Forumjs_FlagMsg3" xml:space="preserve">
+    <value>Az alábbi hivatkozásra kattintva megtekintheti a megjelölt bejegyzést:</value>
+  </data>
+  <data name="Forumjs_InvalidEntry" xml:space="preserve">
+    <value>Érvénytelen bejegyzés!</value>
+  </data>
+  <data name="Forumjs_MustBeLoggedIn" xml:space="preserve">
+    <value>A fórumokban való részvételhez be kell jelentkeznie - a folytatáshoz jelentkezzen be fent.</value>
+  </data>
+  <data name="Forumjs_PlsWait" xml:space="preserve">
+    <value>Kérjük, várjon, amíg a hozzászóláslánc el lesz küldve</value>
+  </data>
+  <data name="Forumjs_ReasonForFlag" xml:space="preserve">
+    <value>A küldés előtt adja meg az alábbi megjelölés okát.</value>
+  </data>
+  <data name="Forumjs_ReasonForRemove" xml:space="preserve">
+    <value>Adja meg az alábbi bejegyzés eltávolításának okát</value>
+  </data>
+  <data name="Forumjs_RemoveHide" xml:space="preserve">
+    <value>tartalom eltávolítása/elrejtése</value>
+  </data>
+  <data name="Forumjs_RemoveMsg1" xml:space="preserve">
+    <value>Egy felhasználó eltávolította a következő azonosítójú fórumbejegyzést</value>
+  </data>
+  <data name="Forumjs_RemoveMsg2" xml:space="preserve">
+    <value>nem megfelelőként, a következő megjegyzéssel:</value>
+  </data>
+  <data name="Forumjs_RemovePost" xml:space="preserve">
+    <value>A bejegyzés eltávolítása sértőként</value>
+  </data>
+  <data name="Forumjs_SignInToP" xml:space="preserve">
+    <value>jelentkezzen be a fórumban való részvételhez</value>
+  </data>
+  <data name="Forumjs_SubmitComment" xml:space="preserve">
+    <value>kattintson ide a megjegyzés elküldéséhez</value>
+  </data>
+  <data name="Forumjs_SubmitReply" xml:space="preserve">
+    <value>kattintson ide a válasz elküldéséhez</value>
+  </data>
+  <data name="Forumjs_Submitting" xml:space="preserve">
+    <value>Elküldés...</value>
+  </data>
+  <data name="Forumjs_VoteUp" xml:space="preserve">
+    <value>hasznos tartalom pozitív értékelése</value>
+  </data>
+  <data name="Forumjs_VoteUseful" xml:space="preserve">
+    <value>hasznos tartalom pozitív értékelése</value>
+  </data>
+  <data name="Home_CEditor_AddChangeImage" xml:space="preserve">
+    <value>Főiskolai képembléma hozzáadása vagy módosítása</value>
+  </data>
+  <data name="Home_CEditor_AddNewLesson" xml:space="preserve">
+    <value>Új leckemodul hozzáadása</value>
+  </data>
+  <data name="Home_CEditor_AddOpt" xml:space="preserve">
+    <value>Új beállítás hozzáadása</value>
+  </data>
+  <data name="Home_CEditor_AddQuestion" xml:space="preserve">
+    <value>Kérdés hozzáadása</value>
+  </data>
+  <data name="Home_CEditor_AddToQB" xml:space="preserve">
+    <value>Kérdés hozzáadása a bankhoz</value>
+  </data>
+  <data name="Home_CEditor_AddToQuiz" xml:space="preserve">
+    <value>Hozzáadás az értékeléshez</value>
+  </data>
+  <data name="Home_CEditor_AddUpTo" xml:space="preserve">
+    <value>További referenciaként legfeljebb 5 fájlt adhat hozzá.</value>
+  </data>
+  <data name="Home_CEditor_AuthDet" xml:space="preserve">
+    <value>Szerző adatai</value>
+  </data>
+  <data name="Home_CEditor_ByPublishing" xml:space="preserve">
+    <value>A ${0} közzétételével a ${1} összes módosítása nyilvános lesz. Folytatja?</value>
+  </data>
+  <data name="Home_CEditor_CannotViewQs" xml:space="preserve">
+    <value>Ez a kérdés nem tekinthető meg, mivel hiányzik a kérdésbankból.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEdit" xml:space="preserve">
+    <value>Ide kattintva szerkesztheti {0} adatait. Ez az információ megjelenik a tanulók számára.</value>
+  </data>
+  <data name="Home_CEditor_ClickToEditModule" xml:space="preserve">
+    <value>Kattintson ide a modul szerkesztéséhez</value>
+  </data>
+  <data name="Home_CEditor_ClickToUploadCsv" xml:space="preserve">
+    <value>CSV-fájl feltöltéséhez kattintson az alábbi tallózás gombra</value>
+  </data>
+  <data name="Home_CEditor_CourseDetails" xml:space="preserve">
+    <value>{0} részletei</value>
+  </data>
+  <data name="Home_CEditor_CourseImage" xml:space="preserve">
+    <value>{0} kép</value>
+  </data>
+  <data name="Home_CEditor_DeleteModule" xml:space="preserve">
+    <value>A modul törlése</value>
+  </data>
+  <data name="Home_CEditor_DeleteQs" xml:space="preserve">
+    <value>Kérdés törlése</value>
+  </data>
+  <data name="Home_CEditor_EditingCourse" xml:space="preserve">
+    <value>{0} szerkesztése</value>
+  </data>
+  <data name="Home_CEditor_EnterCodeToReg" xml:space="preserve">
+    <value>Ha szükséges, adjon meg egy kódot a tanuló számára a regisztráláshoz.</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseEnd" xml:space="preserve">
+    <value>Nem kötelező: Adja meg {0} befejezési adatait</value>
+  </data>
+  <data name="Home_CEditor_EnterCourseStart" xml:space="preserve">
+    <value>Nem kötelező: Adja meg {0} kezdési adatait</value>
+  </data>
+  <data name="Home_CEditor_EnterDetails" xml:space="preserve">
+    <value>Adjon meg egyéb adatokat, például értékelési ütemezést, tanúsítványfeltételeket stb.</value>
+  </data>
+  <data name="Home_CEditor_EnterEligibility" xml:space="preserve">
+    <value>Adja meg a {0} jogosultságot vázlatos {1} tanmenettel/témakörökkel</value>
+  </data>
+  <data name="Home_CEditor_EnterLyncID" xml:space="preserve">
+    <value>Nem kötelező: Adja meg a szerző Lync-azonosítóját a diákokkal való kapcsolat létesítéséhez csevegőn keresztül</value>
+  </data>
+  <data name="Home_CEditor_EnterName" xml:space="preserve">
+    <value>Írja be ide a nevet</value>
+  </data>
+  <data name="Home_CEditor_EnterNamesWithComma" xml:space="preserve">
+    <value>Kötelező: adja meg a szerzők nevét megnevezéssel, vesszővel elválasztva</value>
+  </data>
+  <data name="Home_CEditor_EnterSkypeID" xml:space="preserve">
+    <value>Nem kötelező: Adja meg a szerző Skype-azonosítóját, ha híváson/csevegőn keresztül szeretne kapcsolatot létesíteni a tanulókkal</value>
+  </data>
+  <data name="Home_CEditor_EnterTheUrl" xml:space="preserve">
+    <value>Adja meg az URL-címet</value>
+  </data>
+  <data name="Home_CEditor_EnterWebUrl" xml:space="preserve">
+    <value>Adjon meg egy meglévő fájlhoz tartozó webes URL-címet.</value>
+  </data>
+  <data name="Home_CEditor_FilterQs" xml:space="preserve">
+    <value>Kérdések szűrése</value>
+  </data>
+  <data name="Home_CEditor_HelpBlurb" xml:space="preserve">
+    <value>Ez a lap egy {0} szerkesztését teszi lehetővé. &lt;br/&gt;Kattintson a Hozzáadás gombra a bal oldalon, ha leckéket és értékeléseket szeretne hozzáadni egy {1}hoz.&lt;br/&gt; Kattintson egy lecke nevére vagy egy értékelés nevére a tartalom szerkesztéséhez. &lt;br/&gt;Kattintson {2} információ gombra a bal felső sarokban {3} adatok szerkesztéséhez. &lt;br/&gt;Egy {4}szerkesztése után kattintson a közzétételre a tartalom közzétételéhez. Időt szánhat a {5} felépítésére, és több napnyi munkát tehet közzé egyetlen pillantásra.</value>
+  </data>
+  <data name="Home_CEditor_ImportFromCsv" xml:space="preserve">
+    <value>Kérdések importálása CSV-fájlból</value>
+  </data>
+  <data name="Home_CEditor_ImportQs" xml:space="preserve">
+    <value>Kérdések importálása</value>
+  </data>
+  <data name="Home_CEditor_InVideoQuiz" xml:space="preserve">
+    <value>Videón belüli értékelés</value>
+  </data>
+  <data name="Home_CEditor_ItemPartOfBase" xml:space="preserve">
+    <value>Ez az elem az alap {0} része és itt nem módosítható. Az elem szerkesztéséhez szerkessze az alap {1}</value>
+  </data>
+  <data name="Home_CEditor_LessonContent" xml:space="preserve">
+    <value>Lecke tartalma</value>
+  </data>
+  <data name="Home_CEditor_LessonDesc" xml:space="preserve">
+    <value>Lecke leírása</value>
+  </data>
+  <data name="Home_CEditor_LessonTitle" xml:space="preserve">
+    <value>Lecke címe</value>
+  </data>
+  <data name="Home_CEditor_LyncId" xml:space="preserve">
+    <value>Lync-azonosító</value>
+  </data>
+  <data name="Home_CEditor_MakeQsPriv" xml:space="preserve">
+    <value>Kérdés priváttá tétele</value>
+  </data>
+  <data name="Home_CEditor_MarkAsCorrect" xml:space="preserve">
+    <value>${0} megjelölése helyes válaszként</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSelected" xml:space="preserve">
+    <value>Megjelölés kijelöltként</value>
+  </data>
+  <data name="Home_CEditor_MarkAsSubLes" xml:space="preserve">
+    <value>Megjelölés alleckeként</value>
+  </data>
+  <data name="Home_CEditor_MoreDetails" xml:space="preserve">
+    <value>További részletek</value>
+  </data>
+  <data name="Home_CEditor_Offset" xml:space="preserve">
+    <value>Eltolás</value>
+  </data>
+  <data name="Home_CEditor_Optional" xml:space="preserve">
+    <value>nem kötelező</value>
+  </data>
+  <data name="Home_CEditor_Privacy" xml:space="preserve">
+    <value>Adatvédelem</value>
+  </data>
+  <data name="Home_CEditor_ProtectedContent" xml:space="preserve">
+    <value>Védett tartalom</value>
+  </data>
+  <data name="Home_CEditor_ProtectThisContent" xml:space="preserve">
+    <value>Biztosítsa a tartalom letöltés elleni védelmét. Csak az Azure Media Services szolgáltatáson keresztüli streamelést engedélyezze.</value>
+  </data>
+  <data name="Home_CEditor_PublishCourse" xml:space="preserve">
+    <value>{0} közzététele</value>
+  </data>
+  <data name="Home_CEditor_QuestionBank" xml:space="preserve">
+    <value>Kérdéstár</value>
+  </data>
+  <data name="Home_CEditor_QuestionEditor" xml:space="preserve">
+    <value>Kérdésszerkesztő</value>
+  </data>
+  <data name="Home_CEditor_QuizProperties" xml:space="preserve">
+    <value>Értékelés tulajdonságai</value>
+  </data>
+  <data name="Home_CEditor_ReferenceMat" xml:space="preserve">
+    <value>Referenciaanyagok</value>
+  </data>
+  <data name="Home_CEditor_RegCode" xml:space="preserve">
+    <value>Regisztrációs kód</value>
+  </data>
+  <data name="Home_CEditor_RemoveFilter" xml:space="preserve">
+    <value>Szűrő törlése</value>
+  </data>
+  <data name="Home_CEditor_RemoveOpt" xml:space="preserve">
+    <value>Lehetőség eltávolítása</value>
+  </data>
+  <data name="Home_CEditor_RemoveQs" xml:space="preserve">
+    <value>Kérdés eltávolítása az értékelésből</value>
+  </data>
+  <data name="Home_CEditor_SaveLesson" xml:space="preserve">
+    <value>Lecke mentése</value>
+  </data>
+  <data name="Home_CEditor_SaveQuiz" xml:space="preserve">
+    <value>Értékelés mentése</value>
+  </data>
+  <data name="Home_CEditor_Schedule" xml:space="preserve">
+    <value>Ütemezés</value>
+  </data>
+  <data name="Home_CEditor_SearchTags" xml:space="preserve">
+    <value>Címkék keresése</value>
+  </data>
+  <data name="Home_CEditor_ShuffleChoices" xml:space="preserve">
+    <value>Választási lehetőségek összekeverése minden felhasználó esetében</value>
+  </data>
+  <data name="Home_CEditor_SignIn" xml:space="preserve">
+    <value>Az oldal elérése bejelentkezés után lehetséges. Kérjük, először jelentkezzen be.</value>
+  </data>
+  <data name="Home_CEditor_SkypeId" xml:space="preserve">
+    <value>Skype-azonosító</value>
+  </data>
+  <data name="Home_CEditor_StartDateTitle" xml:space="preserve">
+    <value>értékelés kezdő dátuma – a tanulók e dátumot követően láthatják és kezdeményezhetik az értékelést</value>
+  </data>
+  <data name="Home_CEditor_Time" xml:space="preserve">
+    <value>Időpont</value>
+  </data>
+  <data name="Home_CEditor_ToAddQs" xml:space="preserve">
+    <value>Ha kérdéseket szeretne hozzáadni a videóhoz, lépjen a kívánt helyre a videó fenti előnézetében&lt;br /&gt;, és kattintson lenti a Kérdés hozzáadása gombra.</value>
+  </data>
+  <data name="Home_CEditor_TotalScoreTitle" xml:space="preserve">
+    <value>Az értékelés összesített pontszáma – állítsa 1-nél nagyobb értékre, pl. 10 vagy 100.</value>
+  </data>
+  <data name="Home_CEditor_UnPublishedChanges" xml:space="preserve">
+    <value>Ez a(z) {0} nem közzétett módosításokat tartalmaz. &lt;br /&gt;A módosítások érvénybe léptetéséhez tegye közzé a következőt: {1}.</value>
+  </data>
+  <data name="Home_CEditor_Uploading" xml:space="preserve">
+    <value>Feltöltés...</value>
+  </data>
+  <data name="Home_CEditor_UploadLesson" xml:space="preserve">
+    <value>Válasszon ki és töltsön fel számítógépéről egy videó vagy dokumentum formátumú leckét.</value>
+  </data>
+  <data name="Home_CEditor_UploadNew" xml:space="preserve">
+    <value>Új feltöltése</value>
+  </data>
+  <data name="Home_CourseDetails_Authors" xml:space="preserve">
+    <value>Szerzők</value>
+  </data>
+  <data name="Home_Courses_FailedToPub" xml:space="preserve">
+    <value>Nem sikerült közzétenni a következőt: ${0}. Kérjük, próbálkozzon újra később.</value>
+  </data>
+  <data name="Home_Courses_PublishCompl" xml:space="preserve">
+    <value>A közzététel sikeresen befejeződött.</value>
+  </data>
+  <data name="Home_Courses_ScreenSize" xml:space="preserve">
+    <value>A jelenlegi képernyőméret használatával a(z) {0} szerkesztése nem lehetséges.</value>
+  </data>
+  <data name="Home_CPlayer_CourseInfo" xml:space="preserve">
+    <value>{0} – információ</value>
+  </data>
+  <data name="Home_CPlayer_DownloadLesson" xml:space="preserve">
+    <value>Lecke letöltése</value>
+  </data>
+  <data name="Home_Exam_Contact" xml:space="preserve">
+    <value>Ha kérdése van, írjon a mecfeedback [kukac] microsoft.com címre.</value>
+  </data>
+  <data name="Home_Profile_SaveChanges" xml:space="preserve">
+    <value>Módosítások mentése</value>
+  </data>
+  <data name="ImportQues_ClickOK" xml:space="preserve">
+    <value>Kattintson az OK gombra a lap frissítéséhez és az összes kérdés megtekintéséhez.</value>
+  </data>
+  <data name="ImportQues_ErrorImporting" xml:space="preserve">
+    <value>Hiba a CSV importálásakor: Győződjön meg arról, hogy a feltöltött CSV-fájl mérete nem haladja meg az 50 MB-ot</value>
+  </data>
+  <data name="ImportQues_PlsUpload" xml:space="preserve">
+    <value>Töltsön fel egy .csv kiterjesztésű fájlt.</value>
+  </data>
+  <data name="IntervalCalc_Input1" xml:space="preserve">
+    <value>nem érvényes bemenet. Győződjön meg arról, hogy a tartományok pozitív egész számok és/vagy a kezdő érték kisebb, mint a záró érték</value>
+  </data>
+  <data name="kcjs_AddQs" xml:space="preserve">
+    <value>A mentés előtt adjon kérdéseket az értékeléshez.</value>
+  </data>
+  <data name="kcjs_CheckTotal" xml:space="preserve">
+    <value>Ellenőrizze a teljes pontszámot, a kezdő dátumot és a záró dátumot.</value>
+  </data>
+  <data name="kcjs_CloseWithoutSave" xml:space="preserve">
+    <value>Biztosan bezárja a módosítások mentése nélkül?</value>
+  </data>
+  <data name="kcjs_CreateAns" xml:space="preserve">
+    <value>Hozzon létre legalább egy válaszlehetőséget.</value>
+  </data>
+  <data name="kcjs_DeleteQs" xml:space="preserve">
+    <value>Biztosan törli ezt a kérdést?</value>
+  </data>
+  <data name="kcjs_EnterQs" xml:space="preserve">
+    <value>Adja meg a kérdés szövegét.</value>
+  </data>
+  <data name="kcjs_EnterValidScore" xml:space="preserve">
+    <value>Adjon meg egy érvényes pontszámot.</value>
+  </data>
+  <data name="kcjs_ErLoadingQs" xml:space="preserve">
+    <value>Hiba történt a kérdések betöltésekor. Próbálja meg frissíteni az oldalt.</value>
+  </data>
+  <data name="kcjs_ErLoadingQuiz" xml:space="preserve">
+    <value>Hiba történt az értékelés részleteinek betöltésekor. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_ErNotReport" xml:space="preserve">
+    <value>Nem sikerült a hiba jelentése. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_ErQsUpdate" xml:space="preserve">
+    <value>Hiba történt a kérdés frissítésekor. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_ErSaving" xml:space="preserve">
+    <value>Hiba történt a kérdés mentésekor. Próbálkozzon újra!</value>
+  </data>
+  <data name="kcjs_ErSavingQuiz" xml:space="preserve">
+    <value>Hiba történt az értékelés adatainak mentésekor. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_ErSearch" xml:space="preserve">
+    <value>Hiba történt a keresés közben. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_MarkOpt" xml:space="preserve">
+    <value>Jelöljön meg egy lehetőséget helyes válaszként.</value>
+  </data>
+  <data name="kcjs_ProvideErDesc" xml:space="preserve">
+    <value>Adja meg a hiba leírását, hogy hibásként jelölje meg a kérdést.</value>
+  </data>
+  <data name="kcjs_QsNotMarked" xml:space="preserve">
+    <value>A kérdés nem jelölhető meg inaktívként. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_QsNotUpdated" xml:space="preserve">
+    <value>A kérdés nem frissíthető. Próbálkozzon újra.</value>
+  </data>
+  <data name="kcjs_QsReported" xml:space="preserve">
+    <value>A kérdés hibásként lett jelentve.</value>
+  </data>
+  <data name="kcjs_ReportError" xml:space="preserve">
+    <value>Hiba jelentése</value>
+  </data>
+  <data name="kcjs_SelectValidDate" xml:space="preserve">
+    <value>Válasszon érvényes kezdő és befejező dátumokat. A befejező dátumnak a kezdő dátum után kell lennie.</value>
+  </data>
+  <data name="LMS_GetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Hiba történt az LMS-sel való kommunikáció során a következő beolvasásakor: %%name%%. Hibakód: %%errCode%%</value>
+  </data>
+  <data name="LMS_GetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Hiba történt az LMS-sel való kommunikáció során – JavaScript hiba a GetValue(%%name%%) metódusban</value>
+  </data>
+  <data name="LMS_GetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Hiba történt az LMS-sel való kommunikáció során – az API-adapter nem található a GetValue(%%name%%) metódusban</value>
+  </data>
+  <data name="LMS_SetValue_ErrorCommunicatingWithLMS_Text" xml:space="preserve">
+    <value>Hiba történt az LMS-sel való kommunikáció során a(z) %%name%% %%value%% értékre való beállításakor</value>
+  </data>
+  <data name="LMS_SetValue_JavascriptError_Text" xml:space="preserve">
+    <value>Hiba történt az LMS-sel való kommunikáció során – JavaScript hiba a SetValue(%%name%%,%%value%%) metódusban</value>
+  </data>
+  <data name="LMS_SetValue_UnableToFindApiAdapter_Text" xml:space="preserve">
+    <value>Hiba történt az LMS-sel való kommunikáció során – az API-adapter nem található a SetValue(%%name%%) metódusban</value>
+  </data>
+  <data name="Mail_PV_Error" xml:space="preserve">
+    <value>Hoppá, valami hiba történt!</value>
+  </data>
+  <data name="Mail_PV_NoMail" xml:space="preserve">
+    <value>Nincsenek e-mail-üzenetek a beérkezett üzenetek között.</value>
+  </data>
+  <data name="Mail_PV_OutlookServ" xml:space="preserve">
+    <value>Az Outlook-szolgáltatás nem tudta végrehajtani a műveletet. Ha létrehozási vagy szerkesztési műveletről van szó, a hiba egyik leggyakoribb oka egy érvénytelen érték egy vagy több mezőben.</value>
+  </data>
+  <data name="Mail_PV_PlsTryAgain" xml:space="preserve">
+    <value>Próbálkozzon újra, és győződjön meg arról, hogy a megadott értékek érvényesek.</value>
+  </data>
+  <data name="Mail_PV_TakeMeBack" xml:space="preserve">
+    <value>Visszatérés a listához</value>
+  </data>
+  <data name="Mail_PV_ViewMore" xml:space="preserve">
+    <value>Több megjelenítése</value>
+  </data>
+  <data name="Mail_TopFive_Noemail" xml:space="preserve">
+    <value>Nem találhatók e-mailek</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Üzenet</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="Add_User" xml:space="preserve">
+    <value>Felhasználó hozzáadása</value>
+  </data>
+  <data name="Add_Single_User" xml:space="preserve">
+    <value>Egyetlen felhasználó hozzáadása</value>
+  </data>
+  <data name="Notify_Title_Text" xml:space="preserve">
+    <value>Értesítés</value>
+  </data>
+  <data name="Option" xml:space="preserve">
+    <value>Lehetőség</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Lehetőségek</value>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>vagy</value>
+  </data>
+  <data name="Post" xml:space="preserve">
+    <value>Közzététel</value>
+  </data>
+  <data name="posts" xml:space="preserve">
+    <value>bejegyzések</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Kérdés</value>
+  </data>
+  <data name="Questions" xml:space="preserve">
+    <value>Kérdések</value>
+  </data>
+  <data name="recent" xml:space="preserve">
+    <value>legutóbbi</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Átnevezés</value>
+  </data>
+  <data name="SAVE" xml:space="preserve">
+    <value>MENTÉS</value>
+  </data>
+  <data name="SaveSmall" xml:space="preserve">
+    <value>Mentés</value>
+  </data>
+  <data name="AddNewGroup" xml:space="preserve">
+    <value>Új csoport hozzáadása</value>
+  </data>
+  <data name="ManuallyAddUsers" xml:space="preserve">
+    <value>Felhasználók manuális hozzáadása</value>
+  </data>
+  <data name="AutomaticallyAddUsers" xml:space="preserve">
+    <value>Felhasználók automatikus hozzáadása</value>
+  </data>
+  <data name="CloseAddUsersDialog" xml:space="preserve">
+    <value>Felhasználók hozzáadása párbeszédpanel bezárása</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>Pontszám</value>
+  </data>
+  <data name="ScormState_UnableToCommunicateWithLMS_Text" xml:space="preserve">
+    <value>nem lehet kommunikálni az LMS-sel</value>
+  </data>
+  <data name="Serv_ErCode_ErString1" xml:space="preserve">
+    <value>Nem távolíthatja el saját magát.</value>
+  </data>
+  <data name="Serv_ErCode_ErString2" xml:space="preserve">
+    <value>Már regisztrált ugyanerre a(z) {0} elemre egy másik főiskolán. Jelenleg csak egy regisztráció engedélyezett egy {0} elemhez.</value>
+  </data>
+  <data name="Serv_ErCode_ErString3" xml:space="preserve">
+    <value>Az e-mailes tartománya nincs jóváhagyva ezen {0} regisztrálásához. Lépjen kapcsolatba a(z) {0} rendszergazdájával az e-mailes tartományok korlátozásaival kapcsolatban.</value>
+  </data>
+  <data name="Serv_ErCode_ErString4" xml:space="preserve">
+    <value>A rendszerben legalább egy rendszergazdának kell lennie. Ez a rendszer egyetlen felügyelői rendszergazdája, ezért nem törölhető. Adjon hozzá egy másik rendszergazdát, majd törölje ezt.</value>
+  </data>
+  <data name="Serv_ErCode_ErString5" xml:space="preserve">
+    <value>Az ezen {0} elemben való regisztrációhoz regisztrációs kódra van szükség. A regisztrációs kód nem egyezik. Írja be a megfelelő regisztrációs kódot, és próbálkozzon újra.</value>
+  </data>
+  <data name="Serv_Impl_CalOpt_Exception" xml:space="preserve">
+    <value>Nem sikerült létrehozni a naptáreseményt: </value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErNoContent" xml:space="preserve">
+    <value>A CSV-fájlban nincs tartalom, vagy nem olvasható. Nyissa meg és ellenőrizze a CSV-fájlt, és próbálkozzon újra.</value>
+  </data>
+  <data name="Serv_Impl_CsvParser_ErParsing" xml:space="preserve">
+    <value>Hiba történt a CSV-fájl elemzésekor</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AccessDenied" xml:space="preserve">
+    <value>A hozzáférés megtagadva.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AuthorsEmpty" xml:space="preserve">
+    <value>\nA Szerzők mező nem lehet üres.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_CourseEmpty" xml:space="preserve">
+    <value>\nA(z) {0} neve nem lehet üres.\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErHeader" xml:space="preserve">
+    <value>Hiba: A CSV-fájl nem tartalmaz egy vagy több fejlécet</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErInvalid" xml:space="preserve">
+    <value>Hiba: A CSV-fájl egy vagy több érvénytelen bejegyzést tartalmaz. Például – Érték:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ErSave" xml:space="preserve">
+    <value>Hibák a mentésben:\n</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalLessons" xml:space="preserve">
+    <value>Leckék</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_FoundationalQuizzes" xml:space="preserve">
+    <value>Értékelések</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_ImportFailed" xml:space="preserve">
+    <value>Az importálási művelet sikertelen. Ha a CSV-fájl nyitva van egy másik programban, zárja be a programot, és próbálkozzon újra. Egyéb esetben lépjen kapcsolatba a rendszergazdával a következő hibaüzenettel kapcsolatban:</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_OptFailed" xml:space="preserve">
+    <value>A művelet sikertelen. Próbálkozzon újra, vagy lépjen kapcsolatba a rendszergazdával.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success1" xml:space="preserve">
+    <value>Sikeresen importálva </value>
+  </data>
+  <data name="Serv_Impl_EditCourse_Success2" xml:space="preserve">
+    <value> kérdés, összesen: </value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_SignIn" xml:space="preserve">
+    <value>A válaszok elküldéséhez be kell jelentkeznie. Győződjön meg arról, hogy bejelentkezett, és nem történt időtúllépés.</value>
+  </data>
+  <data name="Serv_Impl_LearnerCAS_storedText1" xml:space="preserve">
+    <value>Sikeresen elvégezte az oktatóanyagot</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail1" xml:space="preserve">
+    <value>Hiba: A CSV-fájl egy vagy több érvénytelen formátumú e-mailes azonosítót tartalmaz. Például:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidEmail2" xml:space="preserve">
+    <value>a következő sorszámnál:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ImportFailed" xml:space="preserve">
+    <value>Az importálási művelet sikertelen. Győződjön meg arról, hogy a CSV-fájl nincs megnyitva egyik programban sem, és próbálkozzon újra. Ha a művelet továbbra is sikertelen, próbálkozzon később, vagy lépjen kapcsolatba a rendszergazdával.</value>
+  </data>
+  <data name="Serv_Impl_OrgService_Invalid" xml:space="preserve">
+    <value>Az e-mail-cím formátuma érvénytelen. Ellenőrizze az e-mail-címet:</value>
+  </data>
+  <data name="Serv_Impl_OrgService_InvalidDomain" xml:space="preserve">
+    <value>Az e-mail-tartomány formátuma érvénytelen. Ellenőrizze az e-mail-tartományt: </value>
+  </data>
+  <data name="Serv_Impl_ReportsServ_constants" xml:space="preserve">
+    <value>Kurzus, E-mail-cím, Név, Teljesített leckék, Befejezett értékelések, Pontszám,</value>
+  </data>
+  <data name="Serv_Impl_UserServ_ErReferral" xml:space="preserve">
+    <value>Önmagának nem küldhet ajánlást. Írja be az ajánlási e-mail-címet, vagy hagyja üresen az ajánlási mezőt.</value>
+  </data>
+  <data name="Serv_Impl_UserServ_RegFailed" xml:space="preserve">
+    <value>Sikertelen regisztráció.</value>
+  </data>
+  <data name="Serv_ServiceUtility_children" xml:space="preserve">
+    <value>gyermekek</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidInput" xml:space="preserve">
+    <value>érvénytelen bemenetformátum</value>
+  </data>
+  <data name="Serv_ServiceUtility_InvalidParams" xml:space="preserve">
+    <value>A GetAllSelected paraméterei érvénytelenek</value>
+  </data>
+  <data name="Serv_ServiceUtility_NoCert" xml:space="preserve">
+    <value>Nem található tanúsítvány a(z) {0} nevű tárgyhoz</value>
+  </data>
+  <data name="Serv_ServiceUtility_parents" xml:space="preserve">
+    <value>szülők</value>
+  </data>
+  <data name="Serv_ServiceUtility_products" xml:space="preserve">
+    <value>termékek</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubName" xml:space="preserve">
+    <value>subjectName</value>
+  </data>
+  <data name="Serv_ServiceUtility_SubNameNull" xml:space="preserve">
+    <value>A subjectName nem lehet null értékű vagy üres</value>
+  </data>
+  <data name="AddModule" xml:space="preserve">
+    <value>${0} hozzáadása</value>
+  </data>
+  <data name="Sh_AddCourse_AddSuccess" xml:space="preserve">
+    <value>Sikeresen hozzáadva.</value>
+  </data>
+  <data name="Sh_AddCourse_CouldnotUpload" xml:space="preserve">
+    <value>A(z) {0} képének feltöltése nem sikerült.\nEllenőrizze, hogy a fájl érvényes kép-e.\nA mentés sikertelen. Próbálkozzon újra.</value>
+  </data>
+  <data name="Sh_AddCourse_CourseDesc" xml:space="preserve">
+    <value>${0} leírása</value>
+  </data>
+  <data name="Sh_AddCourse_CourseName" xml:space="preserve">
+    <value>$ {0} neve</value>
+  </data>
+  <data name="Sh_AddCourse_DefBase" xml:space="preserve">
+    <value>Alapértelmezett: alap</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourse" xml:space="preserve">
+    <value>Adja meg a kurzus teljes nevét</value>
+  </data>
+  <data name="Sh_AddCourse_EnterCourseDesc" xml:space="preserve">
+    <value>Adja meg a(z) {0} leírását</value>
+  </data>
+  <data name="Sh_AddCourse_ErAdd" xml:space="preserve">
+    <value>Hiba történt a hozzáadás közben.</value>
+  </data>
+  <data name="Sh_AddCourse_ErLoad" xml:space="preserve">
+    <value>Hiba történt az elemek betöltése során.</value>
+  </data>
+  <data name="Sh_AddCourse_IconUrl" xml:space="preserve">
+    <value>Ikon URL-címe</value>
+  </data>
+  <data name="Sh_AddCourse_PlsEnterName" xml:space="preserve">
+    <value>Adjon meg egy nevet.</value>
+  </data>
+  <data name="Sh_AddCourse_UpIcon" xml:space="preserve">
+    <value>Válasszon ki és töltsön fel egy ikont a számítógépéről.</value>
+  </data>
+  <data name="Sh_CoursePlay_EndDate" xml:space="preserve">
+    <value>Záró dátum</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterComments" xml:space="preserve">
+    <value>Írja be ide megjegyzéseit...</value>
+  </data>
+  <data name="Sh_CoursePlay_EnterQs" xml:space="preserve">
+    <value>Írja be ide a kérdést</value>
+  </data>
+  <data name="Sh_CoursePlay_NextPage" xml:space="preserve">
+    <value>Következő oldal</value>
+  </data>
+  <data name="Sh_CoursePlay_PrevPage" xml:space="preserve">
+    <value>Előző oldal</value>
+  </data>
+  <data name="Sh_CoursePlay_ShowQs" xml:space="preserve">
+    <value>Csak a kérdések megjelenítése</value>
+  </data>
+  <data name="Sh_CoursePlay_StartDate" xml:space="preserve">
+    <value>Kezdő dátum</value>
+  </data>
+  <data name="Sh_CoursePlay_TotSc" xml:space="preserve">
+    <value>Összesített pontszám</value>
+  </data>
+  <data name="Sh_CoursePlay_TypeComQs" xml:space="preserve">
+    <value>írja be a megjegyzését vagy kérdését...</value>
+  </data>
+  <data name="Sh_Error_ContAdmin" xml:space="preserve">
+    <value>Forduljon a rendszergazdához vagy az ügyfélszolgálathoz.</value>
+  </data>
+  <data name="Sh_Error_UnexcEr" xml:space="preserve">
+    <value>Váratlan hiba történt!</value>
+  </data>
+  <data name="Sh_LearnCourseProg_ModuleName" xml:space="preserve">
+    <value>Modulnév</value>
+  </data>
+  <data name="Sh_LearnCourseProg_StatScore" xml:space="preserve">
+    <value>Állapot/pontszám</value>
+  </data>
+  <data name="Sh_ModernLayout_Category" xml:space="preserve">
+    <value>Kategória</value>
+  </data>
+  <data name="Sh_ModernLayout_Issue" xml:space="preserve">
+    <value>Probléma</value>
+  </data>
+  <data name="Sh_ModernLayout_Like" xml:space="preserve">
+    <value>Tetszik</value>
+  </data>
+  <data name="Sh_ModernLayout_Query" xml:space="preserve">
+    <value>Lekérdezés</value>
+  </data>
+  <data name="Sh_ModernLayout_Suggestion" xml:space="preserve">
+    <value>Javaslat</value>
+  </data>
+  <data name="Sh_UserCourseDet_Completed" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="IsBlocked" xml:space="preserve">
+    <value>Zárolva</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioritás</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>Szükséges</value>
+  </data>
+  <data name="Recommended" xml:space="preserve">
+    <value>Ajánlott</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Nem kötelező</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Alapértelmezett</value>
+  </data>
+  <data name="ToolTipForBlockedCourses_UserAnalytics" xml:space="preserve">
+    <value>A tanulói hozzáférés a tanfolyamra korlátozódik.</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Zárolva</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>Zárolás feloldva</value>
+  </data>
+  <data name="Sh_UserCourseDet_LesName" xml:space="preserve">
+    <value>Lecke neve</value>
+  </data>
+  <data name="Sh_UserCourseDet_Lessons" xml:space="preserve">
+    <value>Leckék</value>
+  </data>
+  <data name="Sh_UserCourseDet_QuizName" xml:space="preserve">
+    <value>Értékelés neve</value>
+  </data>
+  <data name="Sh_UserCourseDet_Scores" xml:space="preserve">
+    <value>Pontszámok</value>
+  </data>
+  <data name="Sh_UserCourseDet_SignInReq" xml:space="preserve">
+    <value>Az oldal elérése bejelentkezés után lehetséges. Kérjük, először jelentkezzen be.</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Küldés</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Címkék</value>
+  </data>
+  <data name="VB_AccessDenied" xml:space="preserve">
+    <value>Hozzáférés megtagadva</value>
+  </data>
+  <data name="VB_AcqCred" xml:space="preserve">
+    <value>Jelenleg nincs regisztrálva a következőre: {0}.</value>
+  </data>
+  <data name="VB_AcqCred1" xml:space="preserve">
+    <value>egyetemi kreditek szerzéséhez.</value>
+  </data>
+  <data name="VB_AdminAccessDenied" xml:space="preserve">
+    <value>Az elem megtekintése hozzáférés-megtagadás miatt nem sikerült. Ha ez váratlan, forduljon a rendszergazdához.</value>
+  </data>
+  <data name="VB_AdminManagementAccess" xml:space="preserve">
+    <value>Nem rendelkezik felügyeleti hozzáféréssel egyik egyetemhez sem.</value>
+  </data>
+  <data name="VB_EarnPts" xml:space="preserve">
+    <value>Nincs bejelentkezve! Jelentkezzen be pontok gyűjtéséhez és az előrehaladása nyomon követéséhez.</value>
+  </data>
+  <data name="VB_ErSignAgain" xml:space="preserve">
+    <value>Nincs bejelentkezve, vagy a munkamenet túllépte az időkorlátot. Jelentkezzen be, és próbálkozzon újra.</value>
+  </data>
+  <data name="VB_IDNotUpdated" xml:space="preserve">
+    <value>Nem sikerült frissíteni az azonosítókártya képét! Adjon meg érvényes képformátumokat (jpg, jpeg, tiff, png, gif) az azonosítókártyájához.</value>
+  </data>
+  <data name="VB_ImgTooBig" xml:space="preserve">
+    <value>A kép túl nagy! 500 KB-nál kisebb képeket töltsön fel!</value>
+  </data>
+  <data name="VB_LessonSaved" xml:space="preserve">
+    <value>A lecke mentése sikerült. A módosítások életbe léptetéséhez tegye közzé a következőt: {0}.</value>
+  </data>
+  <data name="VB_ProfNotUpdated" xml:space="preserve">
+    <value>Nem sikerült frissíteni a profilt! Adjon meg érvényes bemeneteket az összes mezőhöz.</value>
+  </data>
+  <data name="VB_ProfProvideImg" xml:space="preserve">
+    <value>Nem sikerült frissíteni a profilt! Adjon meg érvényes képformátumokat (jpg, jpeg, tiff, png, gif) a profilképekhez.</value>
+  </data>
+  <data name="VB_SuccessMsg" xml:space="preserve">
+    <value>A profil frissítése sikerült!</value>
+  </data>
+  <data name="VB_TrackProg" xml:space="preserve">
+    <value>Nincs bejelentkezve! Jelentkezzen be a(z) {0} rendszerbe való regisztrációhoz és az előrehaladása nyomon követéséhez.</value>
+  </data>
+  <data name="videoplayerjs_SignIn" xml:space="preserve">
+    <value>Jelentkezzen be a lecke tartalmának megtekintéséhez.</value>
+  </data>
+  <data name="ViewBagConstants" xml:space="preserve">
+    <value>Egyetemek,Egyetem,Főiskolák,Főiskola,Főiskolai előkészítők,Főiskolai előkészítő,Kurzusok,Kurzus</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Igen</value>
+  </data>
+  <data name="Serv_Impl_OrgService_ErInvalidPhoneNumber" xml:space="preserve">
+    <value>Hiba: A CSV-fájl egy vagy több érvénytelen formátumú telefonszámot tartalmaz. Például:</value>
+  </data>
+  <data name="AssetIDPrefix" xml:space="preserve">
+    <value>AssetID:</value>
+  </data>
+  <data name="VideoUploadInProgress" xml:space="preserve">
+    <value>Ez eltarthat egy ideig. Látogasson vissza később.</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>Feltöltés kész. Fájl érvényesítése ...</value>
+  </data>
+  <data name="FileLocation" xml:space="preserve">
+    <value>Fájl helye :</value>
+  </data>
+  <data name="QuestionAssociatedWithKC" xml:space="preserve">
+    <value>Egy vagy több törölni kívánt kérdés hozzá van adva egy vagy több meglévő értékeléshez. Győződjön meg arról, hogy a kérdések egyike sincs hozzáadva egy értékeléshez sem, mielőtt megpróbálja törölni.</value>
+  </data>
+  <data name="QuestionDeletedSuccessfully" xml:space="preserve">
+    <value>A kiválasztott kérdés(ek) törlése sikerült.</value>
+  </data>
+  <data name="DeleteQuestions" xml:space="preserve">
+    <value>Kérdések törlése</value>
+  </data>
+  <data name="ExpectedAtleastOneChoiceOptionError" xml:space="preserve">
+    <value>A rendszer legalább egy választható lehetőséget várt a következő kérdéshez: </value>
+  </data>
+  <data name="ErrorUnsupportedUploadFileExtension" xml:space="preserve">
+    <value>Ez a fájlkiterjesztés nem támogatott!</value>
+  </data>
+  <data name="ErrorUnsupportedThumbnailFileExtension" xml:space="preserve">
+    <value>A fájlkiterjesztés nem támogatott. Jelenleg a következő fájlkiterjesztések tölthetők fel miniatűrként – jpeg, jpg, jpe, png, ico, bmp.</value>
+  </data>
+  <data name="ErrorVideoUpload" xml:space="preserve">
+    <value>Az ehhez a leckéhez utoljára feltöltött tartalom hibát eredményezett. Próbálja meg ismét feltölteni a tartalmat.</value>
+  </data>
+  <data name="LessonThreadIdPrefix" xml:space="preserve">
+    <value>A content0000</value>
+  </data>
+  <data name="ErrorPublishCourseQuizBeforePublishing" xml:space="preserve">
+    <value> közzététel előtt.</value>
+  </data>
+  <data name="ErrorPublishCourseQuizWithoutQuestion" xml:space="preserve">
+    <value>Egy vagy több értékeléshez nincs kérdés. Adjon kérdéseket az értékelés(ek)hez: </value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithoutContent" xml:space="preserve">
+    <value>Egy vagy több leckének nincs tartalma. Adjon hozzá tartalmat a következő lecké(k)hez: </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLesson" xml:space="preserve">
+    <value>A(z) {0} nem tehető közzé tartalom nélkül. A közzététel előtt adjon hozzá egy leckét.</value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContent" xml:space="preserve">
+    <value>Egy vagy több leckéhez és értékeléshez nincs tartalom. Adjon tartalmat lecké(k)hez: </value>
+  </data>
+  <data name="ErrorPublishCourseLessonAndQuizWithoutContentMiddle" xml:space="preserve">
+    <value>  és az értékelés(ek)hez adott kurzusok lekérésekor:  </value>
+  </data>
+  <data name="ErrorPublishCourseWithoutLessonAndQuiz" xml:space="preserve">
+    <value>{0} nem tehető közzé tartalom nélkül. A közzététel előtt adjon hozzá egy leckét vagy egy értékelést.</value>
+  </data>
+  <data name="Attempts" xml:space="preserve">
+    <value>Próbálkozások száma</value>
+  </data>
+  <data name="AverageScore" xml:space="preserve">
+    <value>Átlagos értékelési pontszám (%)</value>
+  </data>
+  <data name="CourseCompletion" xml:space="preserve">
+    <value>${0} elvégzése</value>
+  </data>
+  <data name="LessonName" xml:space="preserve">
+    <value>Lecke neve</value>
+  </data>
+  <data name="NumberOfLearnersWhoCompletedLesson" xml:space="preserve">
+    <value>Lecketeljesítések</value>
+  </data>
+  <data name="QuizDifficulty" xml:space="preserve">
+    <value>Értékelés nehézségi foka</value>
+  </data>
+  <data name="QuizName" xml:space="preserve">
+    <value>Értékelés neve</value>
+  </data>
+  <data name="TotalQuestions" xml:space="preserve">
+    <value>Kérdések száma</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>Tanuló e-mail-címe</value>
+  </data>
+  <data name="CourseEditor_AddLesson" xml:space="preserve">
+    <value>Lecke hozzáadása</value>
+  </data>
+  <data name="Course_SelectLearnerEnrollment" xml:space="preserve">
+    <value>Válassza ki a tanulói beiratkozási típust.</value>
+  </data>
+  <data name="LearnerEnrollment" xml:space="preserve">
+    <value>Tanulói regisztráció</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>${0} neve</value>
+  </data>
+  <data name="CourseName" xml:space="preserve">
+    <value>$ {0} neve</value>
+  </data>
+  <data name="TotalLearners" xml:space="preserve">
+    <value>Tanulók száma</value>
+  </data>
+  <data name="TotalCourses" xml:space="preserve">
+    <value>&lt;span class='text-capitalize'&gt;{0}&lt;/span&gt; (db)</value>
+  </data>
+  <data name="LearnersEnrolled" xml:space="preserve">
+    <value>Tanulók száma</value>
+  </data>
+  <data name="LearnerId" xml:space="preserve">
+    <value>Tanuló azonosítója</value>
+  </data>
+  <data name="TotalLessons" xml:space="preserve">
+    <value>Leckék száma</value>
+  </data>
+  <data name="ModuleName" xml:space="preserve">
+    <value>Modulnév</value>
+  </data>
+  <data name="TotalQuizzes" xml:space="preserve">
+    <value>Értékelések száma</value>
+  </data>
+  <data name="IsLessonCompleted" xml:space="preserve">
+    <value>Befejezve</value>
+  </data>
+  <data name="IsQuestionCorrectlyAnswered" xml:space="preserve">
+    <value>Helyes válasz</value>
+  </data>
+  <data name="QuestionText" xml:space="preserve">
+    <value>Kérdés szövege</value>
+  </data>
+  <data name="QuestionWeightage" xml:space="preserve">
+    <value>Kérdés súlyozása</value>
+  </data>
+  <data name="TenantDoesNotExist" xml:space="preserve">
+    <value>Sajnos a bérlő nem létezik.</value>
+  </data>
+  <data name="TenantConfigurationIncorrectInDatabase" xml:space="preserve">
+    <value>A bérlő adatbázisbeli konfigurációja helytelen.</value>
+  </data>
+  <data name="TenantUIConfigurationsCouldNotBeLoaded" xml:space="preserve">
+    <value>Nem sikerült betölteni az átadott bérlő UI-konfigurációit. Ellenőrizze az átadott bérlőt.</value>
+  </data>
+  <data name="PostSubmit_Message" xml:space="preserve">
+    <value>A bejegyzés elküldve. Ne feledje, hogy az adminisztrátor eltávolíthat egy bejegyzést, ha az nem felel meg a közzétételi feltételeknek, vagy nem releváns a tartalom szempontjából.</value>
+  </data>
+  <data name="InvalidComments" xml:space="preserve">
+    <value>A Küldés gomb megnyomása előtt írjon be egy megjegyzést.</value>
+  </data>
+  <data name="InvalidEntry" xml:space="preserve">
+    <value>Érvénytelen bejegyzés!</value>
+  </data>
+  <data name="ProfileImageSizeMessage" xml:space="preserve">
+    <value>A profilkép mérete nem haladhatja meg a(z) {0} MB értéket.</value>
+  </data>
+  <data name="AuthenticationIdentityType_1" xml:space="preserve">
+    <value>Kapcsolat</value>
+  </data>
+  <data name="AuthenticationIdentityType_2" xml:space="preserve">
+    <value>Telefonszám</value>
+  </data>
+  <data name="AuthenticationIdentityType_4" xml:space="preserve">
+    <value>E-mail-cím</value>
+  </data>
+  <data name="AuthenticationIdentityType_6" xml:space="preserve">
+    <value>Hitelesítő adatok</value>
+  </data>
+  <data name="InvalidIdentityFormat" xml:space="preserve">
+    <value>Kérjük, gondoskodjon róla, hogy a megadott {0} érvényes legyen.</value>
+  </data>
+  <data name="UserAdditionToCourseError" xml:space="preserve">
+    <value>Nem sikerült hozzáadni a felhasználót a kurzushoz.</value>
+  </data>
+  <data name="DownloadSampleCsv" xml:space="preserve">
+    <value> minta CSV letöltéséhez.</value>
+  </data>
+  <data name="InvalidFirstName" xml:space="preserve">
+    <value>Adjon meg egy érvényes utónevet.</value>
+  </data>
+  <data name="InvalidLastName" xml:space="preserve">
+    <value>Adjon meg egy érvényes vezetéknevet.</value>
+  </data>
+  <data name="UserAddedSuccefully" xml:space="preserve">
+    <value>A felhasználó hozzáadása sikerült.</value>
+  </data>
+  <data name="AverageQuizScorePercentage" xml:space="preserve">
+    <value>Átlagos értékelési pontszám (%)</value>
+  </data>
+  <data name="AvgQuizScore" xml:space="preserve">
+    <value>ÁTL. ÉRTÉKELÉSI PONTSZÁM</value>
+  </data>
+  <data name="EnrolledModules" xml:space="preserve">
+    <value>Regisztrált modulok</value>
+  </data>
+  <data name="EnrolledOn" xml:space="preserve">
+    <value>Beléptetve a következőbe</value>
+  </data>
+  <data name="ModuleCompletionPercentage" xml:space="preserve">
+    <value>Előrehaladás a kurzusban (%-ban)</value>
+  </data>
+  <data name="ModulesCompleted" xml:space="preserve">
+    <value>TELJESÍTETT MODULOK</value>
+  </data>
+  <data name="ModulesEnrolled" xml:space="preserve">
+    <value>REGISZTRÁLT MODULOK</value>
+  </data>
+  <data name="NumberOfQuizzesTaken" xml:space="preserve">
+    <value>Befejezett értékelések</value>
+  </data>
+  <data name="WebUrl_Error" xml:space="preserve">
+    <value>Adjon meg egy érvényes biztonságos (https) webes URL-címet.</value>
+  </data>
+  <data name="WebUrlConfirm" xml:space="preserve">
+    <value>Az URL kiválasztása az optimálisnál gyengébb felhasználói élményhez vezet, mert nem használhatja ki a feltöltött videóval vagy dokumentummal elérhető összes képességet. Biztosan folytatja?</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>Új ${0}</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="ErrorLoad_CategoriesAndModules" xml:space="preserve">
+    <value>Hiba történt a kategóriák betöltésekor.</value>
+  </data>
+  <data name="NewCourse" xml:space="preserve">
+    <value>Új ${0}</value>
+  </data>
+  <data name="ManageAdmin" xml:space="preserve">
+    <value>Adminisztrátorok kezelése</value>
+  </data>
+  <data name="EditCategoryDetails" xml:space="preserve">
+    <value>${0} részleteinek szerkesztése</value>
+  </data>
+  <data name="DeleteCategory" xml:space="preserve">
+    <value>${0} törlése</value>
+  </data>
+  <data name="ManageUsers" xml:space="preserve">
+    <value>Felhasználók kezelése</value>
+  </data>
+  <data name="EditCourseDetails" xml:space="preserve">
+    <value>${0} részleteinek szerkesztése</value>
+  </data>
+  <data name="DeleteCourse" xml:space="preserve">
+    <value>${0} törlése</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="CategoryThumbnail" xml:space="preserve">
+    <value>${0} miniatűrje</value>
+  </data>
+  <data name="CourseThumbnail" xml:space="preserve">
+    <value>${0} miniatűrje</value>
+  </data>
+  <data name="AddCourse" xml:space="preserve">
+    <value>Kurzus hozzáadása</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>Egyebek</value>
+  </data>
+  <data name="ErrorUploadImage" xml:space="preserve">
+    <value>A kurzus képének feltöltése nem sikerült.\nEllenőrizze, hogy a fájl érvényes kép-e.\nA mentés sikertelen. Próbálkozzon újra.</value>
+  </data>
+  <data name="ErrorUpdating" xml:space="preserve">
+    <value>Ez az elem nem frissíthető.</value>
+  </data>
+  <data name="ErrorDeleting" xml:space="preserve">
+    <value>Ez az elem nem törölhető.</value>
+  </data>
+  <data name="EnterCategoryName" xml:space="preserve">
+    <value>Adjon meg egy ${0} nevet.</value>
+  </data>
+  <data name="EnterCourseName" xml:space="preserve">
+    <value>Adjon meg egy ${0} nevet.</value>
+  </data>
+  <data name="CEEnterLessonName" xml:space="preserve">
+    <value>Adjon meg egy nevet a leckéhez.</value>
+  </data>
+  <data name="DragAndDropFile" xml:space="preserve">
+    <value>fájl áthúzása</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Feltöltés</value>
+  </data>
+  <data name="Pastealink" xml:space="preserve">
+    <value>Hivatkozás beillesztése</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Fájl feltöltése...</value>
+  </data>
+  <data name="ProcessingVideo" xml:space="preserve">
+    <value>Feldolgozás...</value>
+  </data>
+  <data name="DeleteLesson" xml:space="preserve">
+    <value>Lecke törlése</value>
+  </data>
+  <data name="EditLesson" xml:space="preserve">
+    <value>Lecke szerkesztése</value>
+  </data>
+  <data name="UpdateLesson" xml:space="preserve">
+    <value>Lecke frissítése</value>
+  </data>
+  <data name="EditQuiz" xml:space="preserve">
+    <value>Értékelés szerkesztése</value>
+  </data>
+  <data name="DeleteQuiz" xml:space="preserve">
+    <value>Értékelés törlése</value>
+  </data>
+  <data name="Lessons" xml:space="preserve">
+    <value>Leckék</value>
+  </data>
+  <data name="Quizzes" xml:space="preserve">
+    <value>Értékelések</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="EditNote" xml:space="preserve">
+    <value>Megjegyzés szerkesztése</value>
+  </data>
+  <data name="ReplaceString" xml:space="preserve">
+    <value>Csere</value>
+  </data>
+  <data name="NewLesson" xml:space="preserve">
+    <value>Új lecke</value>
+  </data>
+  <data name="NewQuiz" xml:space="preserve">
+    <value>Új értékelés</value>
+  </data>
+  <data name="ManualAddQuiz" xml:space="preserve">
+    <value>Értékelés manuális hozzáadása</value>
+  </data>
+  <data name="UploadPercentCompleted" xml:space="preserve">
+    <value>% kész</value>
+  </data>
+  <data name="DeleteConfirmation" xml:space="preserve">
+    <value>Biztosan törli ezt az elemet?</value>
+  </data>
+  <data name="CourseContentUploadFailed" xml:space="preserve">
+    <value>Nem sikerült feltölteni a fájlt. Próbálkozzon újra egy kis idő múlva.</value>
+  </data>
+  <data name="CourseHTMLContentUploadFailed" xml:space="preserve">
+    <value>Nem található index.html vagy home.html a Zip-fájl gyökérkönyvtárában.</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Közzététel</value>
+  </data>
+  <data name="CEPleaseEnterQuestionText" xml:space="preserve">
+    <value>Adja meg a kérdés szövegét.</value>
+  </data>
+  <data name="CEPleaseEnterOptionText" xml:space="preserve">
+    <value>Adja meg a(z) ${0} szövegét.</value>
+  </data>
+  <data name="CECreateAtLeastOneOption" xml:space="preserve">
+    <value>Hozzon létre legalább egy válaszlehetőséget.</value>
+  </data>
+  <data name="CEMarkCorrectAnswer" xml:space="preserve">
+    <value>Jelöljön meg egy lehetőséget helyes válaszként.</value>
+  </data>
+  <data name="CEErrorSavingQuestion" xml:space="preserve">
+    <value>Hiba történt a kérdés mentésekor. Próbálkozzon újra.</value>
+  </data>
+  <data name="CEAddQuestionsToQuiz" xml:space="preserve">
+    <value>A mentés előtt adjon kérdéseket az értékeléshez.</value>
+  </data>
+  <data name="CEErrorSavingQuiz" xml:space="preserve">
+    <value>Hiba történt az értékelés adatainak mentésekor. Próbálkozzon újra.</value>
+  </data>
+  <data name="CEUploadFileWithCSV" xml:space="preserve">
+    <value>Töltsön fel egy .csv kiterjesztésű fájlt.</value>
+  </data>
+  <data name="CEErrorCSVUpload" xml:space="preserve">
+    <value>Hiba a CSV importálásakor: Győződjön meg arról, hogy a feltöltött CSV-fájl mérete nem haladja meg az 50 MB-ot</value>
+  </data>
+  <data name="CEClickRefresh" xml:space="preserve">
+    <value> Kattintson az OK gombra a lap frissítéséhez és az összes kérdés megtekintéséhez.</value>
+  </data>
+  <data name="CEQuizSaved" xml:space="preserve">
+    <value>Az értékelés mentve.</value>
+  </data>
+  <data name="CEQuestionTitle" xml:space="preserve">
+    <value>Kérdés címe</value>
+  </data>
+  <data name="CEAddOption" xml:space="preserve">
+    <value>Lehetőség hozzáadása</value>
+  </data>
+  <data name="CEAddAddQuestion" xml:space="preserve">
+    <value>Kérdés hozzáadása</value>
+  </data>
+  <data name="CEBulkUploadQuestions" xml:space="preserve">
+    <value>Kérdések tömeges feltöltése</value>
+  </data>
+  <data name="CEEnterQuizTitle" xml:space="preserve">
+    <value>Adja meg az értékelés címét.</value>
+  </data>
+  <data name="CEQuizTitle" xml:space="preserve">
+    <value>Nem osztályozott értékelés címe</value>
+  </data>
+  <data name="CEImportCSV" xml:space="preserve">
+    <value>CSV importálása</value>
+  </data>
+  <data name="CESaveQuiz" xml:space="preserve">
+    <value>Értékelés mentése</value>
+  </data>
+  <data name="CEUpdateQuiz" xml:space="preserve">
+    <value>Értékelés frissítése</value>
+  </data>
+  <data name="CEUploadQuestionsList" xml:space="preserve">
+    <value>Töltse fel a kérdések listáját tartalmazó CSV-fájlt az értékeléshez való hozzáadásához</value>
+  </data>
+  <data name="CEDone" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="CEQuestionLabel" xml:space="preserve">
+    <value>Kérdés</value>
+  </data>
+  <data name="CEOptionLabel" xml:space="preserve">
+    <value>Lehetőség</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Hozzáadás</value>
+  </data>
+  <data name="AddAdmin" xml:space="preserve">
+    <value>Adminisztrátor hozzáadása</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>Felhasználó hozzáadása</value>
+  </data>
+  <data name="AddSingleUser" xml:space="preserve">
+    <value>Egyetlen felhasználó hozzáadása</value>
+  </data>
+  <data name="AddUsers" xml:space="preserve">
+    <value>Felhasználó hozzáadása (CSV)</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Adminisztrátor</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Kattintás</value>
+  </data>
+  <data name="ClickBrowserButton" xml:space="preserve">
+    <value>CSV-fájl húzása vagy feltöltése</value>
+  </data>
+  <data name="ConforAllUsers" xml:space="preserve">
+    <value>A felhasználók hozzáadása sikerült! Az intelligens csoportok frissítése folyamatban van, és hamarosan befejeződik.</value>
+  </data>
+  <data name="CourseUser" xml:space="preserve">
+    <value>CourseUser</value>
+  </data>
+  <data name="GroupUser" xml:space="preserve">
+    <value>Csoportfelhasználó</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Csoport neve</value>
+  </data>
+  <data name="AllUsersWithoutSpace" xml:space="preserve">
+    <value>AllUsers</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Kapcsolattartó</value>
+  </data>
+  <data name="Dateadded" xml:space="preserve">
+    <value>Hozzáadás dátuma</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Kész</value>
+  </data>
+  <data name="EnterFirstName" xml:space="preserve">
+    <value>Adja meg az utónevet</value>
+  </data>
+  <data name="EnterLastName" xml:space="preserve">
+    <value>Adja meg a vezetéknevet</value>
+  </data>
+  <data name="EnterValidEmailId" xml:space="preserve">
+    <value>Adjon meg egy érvényes e-mail címet.</value>
+  </data>
+  <data name="EnterValidEmailorPhoneNumber" xml:space="preserve">
+    <value>Érvényes e-mail-címet vagy telefonszámot adjon meg</value>
+  </data>
+  <data name="EnterValidPhoneNumber" xml:space="preserve">
+    <value>Érvényes telefonszámot adjon meg</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>Utónév</value>
+  </data>
+  <data name="Here" xml:space="preserve">
+    <value>itt</value>
+  </data>
+  <data name="ImportUsers" xml:space="preserve">
+    <value>Felhasználók tömeges feltöltése</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Vezetéknév</value>
+  </data>
+  <data name="ManageUser" xml:space="preserve">
+    <value>Felhasználó kezelése</value>
+  </data>
+  <data name="UserConformation" xml:space="preserve">
+    <value>Biztosan eltávolítja a felhasználó kurzusregisztrációját?</value>
+  </data>
+  <data name="UserFileSizeCheck" xml:space="preserve">
+    <value>Hiba a CSV importálásakor: Győződjön meg arról, hogy a feltöltött CSV-fájl mérete nem haladja meg az 50 MB-ot</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Felhasználók</value>
+  </data>
+  <data name="SettingsCustomizeBranding" xml:space="preserve">
+    <value>Márkajelzés testreszabása</value>
+  </data>
+  <data name="SettingsApplyChanges" xml:space="preserve">
+    <value>Módosítások alkalmazása</value>
+  </data>
+  <data name="SettingsLogo" xml:space="preserve">
+    <value>Embléma</value>
+  </data>
+  <data name="SettingsLogoApplicableToWeb" xml:space="preserve">
+    <value>Az embléma alkalmazva lesz a webes és mobilalkalmazásra</value>
+  </data>
+  <data name="SettingsMobileLogoApplicableToSplashScreen" xml:space="preserve">
+    <value>Az embléma a mobilalkalmazás kezdőképernyőjén és a tálcaikonon jelenik majd meg.</value>
+  </data>
+  <data name="SettingsWebsiteBannerImage" xml:space="preserve">
+    <value>Webhely szalagcímképe</value>
+  </data>
+  <data name="SettingsBannerWillApplicableToWeb" xml:space="preserve">
+    <value>A szalagcím alkalmazva lesz a weben. Ne használjon szöveget a szalagcímben.</value>
+  </data>
+  <data name="SettingsWelcomeText" xml:space="preserve">
+    <value>Üdvözlőszöveg</value>
+  </data>
+  <data name="SettingsTextWillApplicableToWeb" xml:space="preserve">
+    <value>A szöveg alkalmazva lesz a weben.</value>
+  </data>
+  <data name="SettingsWelcomeTextMaxLength" xml:space="preserve">
+    <value>100 karakter</value>
+  </data>
+  <data name="SettingsFooterMessage" xml:space="preserve">
+    <value>Lábléc üzenete</value>
+  </data>
+  <data name="DeleteCategoryConfirmation" xml:space="preserve">
+    <value>Biztos, hogy törli ezt: ${0}?</value>
+  </data>
+  <data name="DeleteCourseConfirmation" xml:space="preserve">
+    <value>Biztos, hogy törli ezt: ${0}?</value>
+  </data>
+  <data name="AdminConformation" xml:space="preserve">
+    <value>Biztos, hogy eltávolítja az adminisztrátort?</value>
+  </data>
+  <data name="CertificateToolTip" xml:space="preserve">
+    <value>Engedélyez egy tanúsítványt a tanulók számára a kurzus teljesítésekor</value>
+  </data>
+  <data name="EnableCertificate" xml:space="preserve">
+    <value>Tanúsítvány engedélyezése</value>
+  </data>
+  <data name="SettingsLogoHeightAlert" xml:space="preserve">
+    <value>Az embléma magassága nem lehet nagyobb ${0} képpontnál</value>
+  </data>
+  <data name="SettingsBannerHeightAlert" xml:space="preserve">
+    <value>A szalagcím magassága nem lehet nagyobb ${0} képpontnál</value>
+  </data>
+  <data name="SettingsAppTitle" xml:space="preserve">
+    <value>Alkalmazás címe</value>
+  </data>
+  <data name="SettingsFooterTitle" xml:space="preserve">
+    <value>Lábléc címe</value>
+  </data>
+  <data name="DeleteGroupConfirmation" xml:space="preserve">
+    <value>Biztos, hogy törli ezt a csoportot?</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Csoport</value>
+  </data>
+  <data name="InvalidName" xml:space="preserve">
+    <value>A(z) ${0} neve érvénytelen</value>
+  </data>
+  <data name="SettingsUpdatedSuccessfully" xml:space="preserve">
+    <value>A beállítások frissítése sikerült.</value>
+  </data>
+  <data name="QuestionsImportedSuccessfully" xml:space="preserve">
+    <value>A kérdések importálása sikerült.</value>
+  </data>
+  <data name="SettingsUpdateError" xml:space="preserve">
+    <value>Hiba történt a beállítások módosításainak frissítésekor.</value>
+  </data>
+  <data name="SettingsLoadError" xml:space="preserve">
+    <value>Hiba történt a beállítások betöltésekor.</value>
+  </data>
+  <data name="DeleteGroupAdminConfirmation" xml:space="preserve">
+    <value>Biztosan törli az adminisztrátort ebből a csoportból?</value>
+  </data>
+  <data name="DeleteUserFromGroupConfirmation" xml:space="preserve">
+    <value>Biztosan törli a felhasználót ebből a csoportból?</value>
+  </data>
+  <data name="DeleteUserConfirmation" xml:space="preserve">
+    <value>Biztos, hogy törli ezt a felhasználót?</value>
+  </data>
+  <data name="AddCoursesToGroupAdminConfirmation" xml:space="preserve">
+    <value>Biztos, hogy hozzáadja a kiválasztott kurzusokat a csoporthoz?</value>
+  </data>
+  <data name="Lesson" xml:space="preserve">
+    <value>Lecke</value>
+  </data>
+  <data name="Quiz" xml:space="preserve">
+    <value>Értékelés</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Közzétéve</value>
+  </data>
+  <data name="AddCoursesToGroupStatusAsync" xml:space="preserve">
+    <value>A kurzus hozzárendelése sikeresen megtörtént. A tartalom felhasználókhoz rendelése eltarthat néhány percig.</value>
+  </data>
+  <data name="CourseCompletionPercentage" xml:space="preserve">
+    <value>% elvégezve ebből: ${0}</value>
+  </data>
+  <data name="CourseEnrolment" xml:space="preserve">
+    <value>${0} – beiratkozások</value>
+  </data>
+  <data name="LessonsCompleted" xml:space="preserve">
+    <value>Teljesített leckék</value>
+  </data>
+  <data name="QuizzesCompleted" xml:space="preserve">
+    <value>Befejezett értékelések</value>
+  </data>
+  <data name="NotApplicable" xml:space="preserve">
+    <value>NEM ALKALMAZHATÓ</value>
+  </data>
+  <data name="NotAttempted" xml:space="preserve">
+    <value>NEM TÖRTÉNT KÍSÉRLET</value>
+  </data>
+  <data name="ReportCardWhereUserIsAdministrator" xml:space="preserve">
+    <value>{0}, ahol a felhasználó adminisztrátor</value>
+  </data>
+  <data name="ReportCardCoursesProgressDataColumns" xml:space="preserve">
+    <value>Kurzus állapota, {0} neve, {1} teljesítésének százalékos értéke, Átlagos értékelési pontszám, Regisztráció időpontja, Teljesítés időpontja, Elvégzett értékelések száma, Prioritás</value>
+  </data>
+  <data name="ReportCardLessonsProgressDataColumns" xml:space="preserve">
+    <value>{0} neve, Lecke neve, Teljesítve, Teljesítés időpontja</value>
+  </data>
+  <data name="ReportCardQuizQuestionsProgressDataColumns" xml:space="preserve">
+    <value>{0} neve, Értékelés neve, Kérdés, Helyesen megválaszolva</value>
+  </data>
+  <data name="ReportCardQuizzesProgressDataColumns" xml:space="preserve">
+    <value>{0} neve, Értékelés neve, Értékelési pontszám, Teljesítve, Teljesítés időpontja</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Ismeretlen</value>
+  </data>
+  <data name="ReportCardAuditLogDataColumns" xml:space="preserve">
+    <value>Művelet típusa, Művelet szövege, Környezetszöveg, Hozzáférés meg van-e tagadva, Hiba szövege, Dátum</value>
+  </data>
+  <data name="ReportCardGroupCreatedColumns" xml:space="preserve">
+    <value>Csoport neve, Leírás</value>
+  </data>
+  <data name="ReportCardGroupCreatedHeader" xml:space="preserve">
+    <value>Adminisztrátor által létrehozott csoportok</value>
+  </data>
+  <data name="ReportCardLessonCreatedColumns" xml:space="preserve">
+    <value>Lecke neve, Leírás</value>
+  </data>
+  <data name="ReportCardLessonCreatedHeader" xml:space="preserve">
+    <value>Adminisztrátor által létrehozott leckék</value>
+  </data>
+  <data name="ReportCardQuestionCreatedColumns" xml:space="preserve">
+    <value>Kérdés, Válasz, Válaszlehetőségek, Súlyozás</value>
+  </data>
+  <data name="ReportCardQuestionCreatedHeader" xml:space="preserve">
+    <value>Adminisztrátor által létrehozott kérdések</value>
+  </data>
+  <data name="ReportCardQuizCreatedColumns" xml:space="preserve">
+    <value>Értékelés neve, Leírás, Összes kérdés, Teljes pontszám</value>
+  </data>
+  <data name="ReportCardQuizCreatedHeader" xml:space="preserve">
+    <value>Adminisztrátor által létrehozott értékelések</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupColumns" xml:space="preserve">
+    <value>Csoport neve, felhasználók száma</value>
+  </data>
+  <data name="ReportCardUsersAddedToGroupHeader" xml:space="preserve">
+    <value>Adminisztrátor által a csoporthoz adott felhasználók</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>Minden időszak</value>
+  </data>
+  <data name="Analytics" xml:space="preserve">
+    <value>{0} ELEMZÉS</value>
+  </data>
+  <data name="ByCompletions" xml:space="preserve">
+    <value>TELJESÍTÉSEK SZERINT</value>
+  </data>
+  <data name="ByEnrolments" xml:space="preserve">
+    <value>REGISZTRÁCIÓK SZERINT</value>
+  </data>
+  <data name="CategoriesWithNoEnrollments" xml:space="preserve">
+    <value>{0} REGISZTRÁCIÓK NÉLKÜLI</value>
+  </data>
+  <data name="CompletionsIn" xml:space="preserve">
+    <value>Teljesítések a következőben:</value>
+  </data>
+  <data name="CourseCompletions" xml:space="preserve">
+    <value>${0} elvégzései</value>
+  </data>
+  <data name="CourseEnrolments" xml:space="preserve">
+    <value>${0} beiratkozásai</value>
+  </data>
+  <data name="CourseEnrolmentsIn" xml:space="preserve">
+    <value>${0} beiratkozásai itt:</value>
+  </data>
+  <data name="CoursesNeverCompleted" xml:space="preserve">
+    <value>{0} MÉG NEM LETT ELVÉGEZVE</value>
+  </data>
+  <data name="CoursesWith" xml:space="preserve">
+    <value>${0} a következővel:</value>
+  </data>
+  <data name="EnrolmentsIn" xml:space="preserve">
+    <value>Regisztrációk a következőben:</value>
+  </data>
+  <data name="LearnerEnrolments" xml:space="preserve">
+    <value>Tanulói regisztrációk</value>
+  </data>
+  <data name="LearnerPerformance" xml:space="preserve">
+    <value>Tanulói teljesítmény</value>
+  </data>
+  <data name="LearnersWithZeroPercentCompletion" xml:space="preserve">
+    <value>A TANULÓK 0%-BAN TELJESÍTETTEÉK A KURZUST</value>
+  </data>
+  <data name="NoCompletions" xml:space="preserve">
+    <value>NINCSENEK TELJESÍTÉSEK</value>
+  </data>
+  <data name="NoEnrolments" xml:space="preserve">
+    <value>NINCSENEK REGISZTRÁCIÓK</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Áttekintés</value>
+  </data>
+  <data name="QuizzesNeverAttempted" xml:space="preserve">
+    <value>MEG NEM KÍSÉRELT ÉRTÉKELÉSEK</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>Aktuális hónap</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>Aktuális hét</value>
+  </data>
+  <data name="TopCourses" xml:space="preserve">
+    <value>Első ${0}</value>
+  </data>
+  <data name="CompletionsAcrossCategories" xml:space="preserve">
+    <value>Teljesítések ehhez: ${0}</value>
+  </data>
+  <data name="CourseEnrolmentsAcrossCategories" xml:space="preserve">
+    <value>${0} regisztrációi minden {1} hatókörében</value>
+  </data>
+  <data name="EnrolmentsAcrossCategories" xml:space="preserve">
+    <value>Regisztrációk a következőben: ${0}</value>
+  </data>
+  <data name="NoOfCourseEnrolmentsAndCompletions" xml:space="preserve">
+    <value>${0} regisztrációk és teljesítések száma</value>
+  </data>
+  <data name="ItemDoesNotExist" xml:space="preserve">
+    <value>Az elem nem létezik.</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>${0} szerkesztése</value>
+  </data>
+  <data name="EditCourse" xml:space="preserve">
+    <value>{0} szerkesztése</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCategory" xml:space="preserve">
+    <value>A(z) {0} teljesítései összesen itt: {1}</value>
+  </data>
+  <data name="EnroledAcrossAllCourses" xml:space="preserve">
+    <value>A következőben regisztrált egyedi tanulók teljes száma: ${0}</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategories" xml:space="preserve">
+    <value>Az elvégzett ${0} teljes száma ebben: ${1} &lt;div class='tooltip-subtext'&gt;&lt;span&gt;a következőképpen számolva:&lt;/span&gt;&lt;span&gt;A tanulók elvégezték ezt: ${2} 1+&lt;/span&gt;&lt;span&gt;A tanulók elvégezték ezt: ${3} 2...&lt;/span&gt;&lt;span&gt;A tanulók elvégezték ezt: ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="CoursesInThisCategory" xml:space="preserve">
+    <value>A(z) ${0} teljes száma a következőben: ${1}</value>
+  </data>
+  <data name="LearnersInThisCategory" xml:space="preserve">
+    <value>${0} – tanulók száma összesen</value>
+  </data>
+  <data name="UniqueLearnersEnroled" xml:space="preserve">
+    <value>A következőben regisztrált egyedi tanulók teljes száma: ${0}</value>
+  </data>
+  <data name="AverageScoreAcrossAllQuizzes" xml:space="preserve">
+    <value>A tanuló által elvégzett összes felmérés átlagos pontszámának &lt;div class=tooltip-subtext&gt;&lt;span&gt;kiszámítása:&lt;/span&gt;&lt;span&gt;az összes befejezett felmérés összpontszáma / felmérések száma&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="AverageScoreAllLearners" xml:space="preserve">
+    <value>Az értékelésen részt vevő összes tanuló átlagos pontszáma</value>
+  </data>
+  <data name="CompletionsOfCoursesInThisCategory" xml:space="preserve">
+    <value>A(z) ${0} teljesítései összesen ebben: ${1}</value>
+  </data>
+  <data name="CourseCompletionsAcrossAllCoursesCategory" xml:space="preserve">
+    <value>Az összes ${0} egységben az elvégzett tételek teljes száma ebben: ${1} &lt;div class='tooltip-subtext'&gt;&lt;span&gt;a következőképpen számolva:&lt;/span&gt;&lt;span&gt;A tanulók elvégezték ezt: ${2} 1+&lt;/span&gt;&lt;span&gt;A tanulók elvégezték ezt: ${3} 2...&lt;/span&gt;&lt;span&gt;A tanulók elvégezték ezt: ${3} 123&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="DiffcultyLevelQuiz" xml:space="preserve">
+    <value>Az értékelés nehézségi szintje a tanulók pontszámai alapján &lt;div class=tooltip-subtext&gt;&lt;span&gt;a következőképp számítva:&lt;/span&gt;&lt;span&gt;Könnyű: ha az átlagos pontszám nagyobb mint 66%&lt;/span&gt;&lt;span&gt;Közepes: ha az átlagos pontszám 33% és 66% között van&lt;/span&gt;&lt;span&gt;Nehéz: ha az átlagos pontszám kisebb mint 33%&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="learnersEnroledForThisCourse" xml:space="preserve">
+    <value>A következőben regisztrált tanulók teljes száma: ${0}</value>
+  </data>
+  <data name="LessonHasBeenCompleted" xml:space="preserve">
+    <value>A lecke összes teljesítésének száma</value>
+  </data>
+  <data name="LessonsCompletedLearner" xml:space="preserve">
+    <value>A tanuló által teljesített összes lecke száma</value>
+  </data>
+  <data name="ProgressLearnerCourse" xml:space="preserve">
+    <value>A tanuló előrehaladása a(z) ${0} elemben &lt;div class=tooltip-subtext&gt;&lt;span&gt;a számítás alapja:&lt;/span&gt;&lt;span&gt;(teljesített leckék és értékelések száma) teljesített leckék és értékelések teljes száma&lt;/span&gt;&lt;/div&gt;</value>
+  </data>
+  <data name="QuizzesCompletedLearner" xml:space="preserve">
+    <value>A tanuló által teljesített összes értékelés száma</value>
+  </data>
+  <data name="TotalLearnersCompleted" xml:space="preserve">
+    <value>Tanulók összesített száma, akik elvégezték a következőt: ${0}</value>
+  </data>
+  <data name="TotalLessonsCourse" xml:space="preserve">
+    <value>${0} leckéinek száma összesen</value>
+  </data>
+  <data name="TotalLessonsEnroled" xml:space="preserve">
+    <value>{0} regisztrált leckéinek száma összesen</value>
+  </data>
+  <data name="TotalQuestionsAttempts" xml:space="preserve">
+    <value>Az értékelésben szereplő megoldási kísérletek száma összesen</value>
+  </data>
+  <data name="TotalQuestionsQuiz" xml:space="preserve">
+    <value>Az értékelésben szereplő kérdések száma összesen</value>
+  </data>
+  <data name="TotalQuizzesCourse" xml:space="preserve">
+    <value>${0} értékeléseinek száma összesen</value>
+  </data>
+  <data name="UniqueLearnersEnroledCategory" xml:space="preserve">
+    <value>A következőben regisztrált egyedi tanulók teljes száma: ${0}</value>
+  </data>
+  <data name="WhichLearnerEnroledCategory" xml:space="preserve">
+    <value>Az összes olyan {0}, amelyre egy tanuló regisztrálva van ebben a(z) {1} elemben</value>
+  </data>
+  <data name="WhichLearnerEnroledCompletedCategory" xml:space="preserve">
+    <value>Az ebben a(z) {1} elemben a tanuló által befejezett {0} elemek teljes száma</value>
+  </data>
+  <data name="WhoHaveCompletedThisCourse" xml:space="preserve">
+    <value>Tanulók összesített száma, akik elvégezték a következőt: ${0}</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Adminisztrátorok</value>
+  </data>
+  <data name="DownloadUsers" xml:space="preserve">
+    <value>Felhasználók letöltése</value>
+  </data>
+  <data name="NoCourseUsers" xml:space="preserve">
+    <value>Nincsenek elérhető kurzusfelhasználók</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RemoveAdmin" xml:space="preserve">
+    <value>Adminisztrátor eltávolítása</value>
+  </data>
+  <data name="RemoveUser" xml:space="preserve">
+    <value>Felhasználó eltávolítása</value>
+  </data>
+  <data name="EditCourseIcon" xml:space="preserve">
+    <value>A(z) ${0} ikonjának szerkesztése</value>
+  </data>
+  <data name="EditCourseInfo" xml:space="preserve">
+    <value>${0} adatainak szerkesztése</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Megtekintés tanulóként</value>
+  </data>
+  <data name="SuccessReplaceImage" xml:space="preserve">
+    <value>Sikerült frissíteni a kurzus képét</value>
+  </data>
+  <data name="ExtendedProfiles" xml:space="preserve">
+    <value>További profilmezők</value>
+  </data>
+  <data name="ExtendedProfilesHelpMessage" xml:space="preserve">
+    <value>A felhasználóknak regisztrációkor meg kell adniuk a keresztnevüket, a vezetéknevüket és a profilképüket. Legfeljebb 15 további mezőt adhat hozzá.</value>
+  </data>
+  <data name="FieldName" xml:space="preserve">
+    <value>Mező neve</value>
+  </data>
+  <data name="ProfileFieldsUpdatedSuccessfully" xml:space="preserve">
+    <value>A profilmezők frissítése sikerült!</value>
+  </data>
+  <data name="RemoveSplCharactersFromProfileName" xml:space="preserve">
+    <value>A mezőnév nem tartalmazhatja a következőket: pont (.), vessző (,)</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Adjon meg egy mezőnevet.</value>
+  </data>
+  <data name="ExtendedProfilePublishConfirmMessage" xml:space="preserve">
+    <value>Minden új felhasználónak meg kell adnia ezeket az adatokat a regisztrációkor. A meglévő mezők törlése vagy frissítése időigényes művelet lesz, és ugyanez a meglévő felhasználók profiljain is meg fog jelenni.</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote1" xml:space="preserve">
+    <value>Saját felhasználói mezők létrehozása</value>
+  </data>
+  <data name="ExtendedProfileZeroStateNote2" xml:space="preserve">
+    <value>Adjon hozzá legfeljebb 15 további mezőt, hogy megkérdezhesse a felhasználóit.</value>
+  </data>
+  <data name="ReadyToPublish" xml:space="preserve">
+    <value>Készen áll a közzétételre?</value>
+  </data>
+  <data name="TypePublishError" xml:space="preserve">
+    <value>Megerősítésképpen írja be a Közzététel szót.</value>
+  </data>
+  <data name="TypePublishLabel" xml:space="preserve">
+    <value>A módosítások alkalmazásához írja be a Közzététel szót</value>
+  </data>
+  <data name="NoAdminsavailable" xml:space="preserve">
+    <value>Nincs elérhető adminisztrátor.</value>
+  </data>
+  <data name="NoAdminsInGroups" xml:space="preserve">
+    <value>A csoporthoz nem lettek csoportadminisztrátorok hozzáadva.</value>
+  </data>
+  <data name="NoUsersInGroups" xml:space="preserve">
+    <value>Ez a csoport nem rendelkezik hozzáadott felhasználókkal. Közlemények küldéséhez, ${0} hozzárendeléséhez és analitikák megtekintéséhez adjon felhasználókat a csoporthoz.</value>
+  </data>
+  <data name="SelectCourseContent" xml:space="preserve">
+    <value>Válassza ki a(z) ${0} tartalmát</value>
+  </data>
+  <data name="AnalyticsTitle" xml:space="preserve">
+    <value>Elemzés</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>nap</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>hónap</value>
+  </data>
+  <data name="Weeks" xml:space="preserve">
+    <value>hét</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>év</value>
+  </data>
+  <data name="ViewAnalytics" xml:space="preserve">
+    <value>Elemzés megtekintése</value>
+  </data>
+  <data name="NotFoundHere" xml:space="preserve">
+    <value>Itt semmi sem található!</value>
+  </data>
+  <data name="PerformaceLearnerName" xml:space="preserve">
+    <value>&lt;i&gt;{0}&lt;/i&gt; teljesítménye itt: &lt;i&gt;{1}&lt;/i&gt;</value>
+  </data>
+  <data name="AverageQuizScoreLearnerPerfGridHeader" xml:space="preserve">
+    <value>AverageAssessmentScore</value>
+  </data>
+  <data name="CertificatesReceivedLearnerPerfGridHeader" xml:space="preserve">
+    <value>Kapott tanúsítványok</value>
+  </data>
+  <data name="CourseCompletionPercentageLearnerPerfGridHeader" xml:space="preserve">
+    <value>CourseCompletionPercentage</value>
+  </data>
+  <data name="CoursesEnrolledLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesRegistered</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>Csoport törlése</value>
+  </data>
+  <data name="EditGroupDetails" xml:space="preserve">
+    <value>Csoport részleteinek szerkesztése</value>
+  </data>
+  <data name="PortalName" xml:space="preserve">
+    <value>Portál neve</value>
+  </data>
+  <data name="PotalLableMessage" xml:space="preserve">
+    <value>Ez az a név, amely mindenhol meg fog jelenni.</value>
+  </data>
+  <data name="PrivacyLabelMessage" xml:space="preserve">
+    <value>A felhasználók számára az alábbi, a platform használatára vonatkozó adatvédelmi feltételek jelennek meg.</value>
+  </data>
+  <data name="RestrictedUserAccess" xml:space="preserve">
+    <value>Korlátozott felhasználói hozzáférés</value>
+  </data>
+  <data name="RestrictedUserAccessMessage" xml:space="preserve">
+    <value>Ha engedélyezett, csak az Ön által hozzáadott felhasználók regisztrálhatnak és érhetik el a portált.</value>
+  </data>
+  <data name="RestrictedAccess" xml:space="preserve">
+    <value>Korlátozott hozzáférés</value>
+  </data>
+  <data name="ShowPrivacyTerms" xml:space="preserve">
+    <value>Adatvédelmi feltételek megjelenítése</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>Védjegyezés </value>
+  </data>
+  <data name="CertificatesReceived" xml:space="preserve">
+    <value>Kapott tanúsítványok</value>
+  </data>
+  <data name="CoursesEnrolled" xml:space="preserve">
+    <value>A kurzusra való beiratkozások</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="GroupCourseCompletion" xml:space="preserve">
+    <value>Képzés befejezése</value>
+  </data>
+  <data name="QuizScore" xml:space="preserve">
+    <value>Értékelési pontszám</value>
+  </data>
+  <data name="CoursesCompletedLearnerPerfGridHeader" xml:space="preserve">
+    <value>CoursesCompleted</value>
+  </data>
+  <data name="Allusers" xml:space="preserve">
+    <value>Minden felhasználó</value>
+  </data>
+  <data name="ContactInfo" xml:space="preserve">
+    <value>Elérhetőségi adatok</value>
+  </data>
+  <data name="CourseProgress" xml:space="preserve">
+    <value>% előrehaladás: ${0}</value>
+  </data>
+  <data name="Downloadlist" xml:space="preserve">
+    <value>Lista letöltése</value>
+  </data>
+  <data name="DownloadReportCard" xml:space="preserve">
+    <value>Tanulmányi értesítő letöltése</value>
+  </data>
+  <data name="NotEnrolledcourse" xml:space="preserve">
+    <value>a felhasználó nincs regisztrálva egyetlen ${0} alatt sem.</value>
+  </data>
+  <data name="Removeusers" xml:space="preserve">
+    <value>Felhasználók eltávolítása</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="MyGroups" xml:space="preserve">
+    <value>Saját csoportok</value>
+  </data>
+  <data name="LearnerReportNotAvailable" xml:space="preserve">
+    <value>A tanuló ellenőrzője nem érhető el.</value>
+  </data>
+  <data name="Pastannouncements" xml:space="preserve">
+    <value>Korábbi közlemények</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Küldés</value>
+  </data>
+  <data name="Sendannouncement" xml:space="preserve">
+    <value>Közlemény elküldése</value>
+  </data>
+  <data name="NoUsersFound" xml:space="preserve">
+    <value>Nem találhatók felhasználók</value>
+  </data>
+  <data name="SuggestedTags" xml:space="preserve">
+    <value>Javasolt címkék</value>
+  </data>
+  <data name="AnnouncementSuccessMessage" xml:space="preserve">
+    <value>A közlemény elküldése sikerült.</value>
+  </data>
+  <data name="AnnouncementErrorMessage" xml:space="preserve">
+    <value>Hiba történt a közlemény elküldésekor.</value>
+  </data>
+  <data name="RetrieveAnnouncementErrorMessage" xml:space="preserve">
+    <value>Hiba történt a közlemények lekérésekor.</value>
+  </data>
+  <data name="SendAnnouncementValidationMessage" xml:space="preserve">
+    <value>A Feladólista és az Üzenet mezők nem lehetnek üresek.</value>
+  </data>
+  <data name="PortalName_Error" xml:space="preserve">
+    <value>Adjon egy nevet a portálnak.</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Felhasználó</value>
+  </data>
+  <data name="FileSelectionMessage" xml:space="preserve">
+    <value>Kérjük, válasszon ki egy fájlt</value>
+  </data>
+  <data name="NoAnnouncementsAvailable" xml:space="preserve">
+    <value>Nincsenek elérhető közlemények</value>
+  </data>
+  <data name="ErrorPublishCourseLessonWithVideoInProgress" xml:space="preserve">
+    <value>Nem lehet közzétenni, mialatt videófeltöltés van folyamatban</value>
+  </data>
+  <data name="ShowMore" xml:space="preserve">
+    <value>Mutasson többet</value>
+  </data>
+  <data name="AvgPercentageScore" xml:space="preserve">
+    <value>&lt;b&gt; A gyakornok ${0}-teljesítési átlagos százalékos pontszáma&lt;/b&gt;&lt;span&gt;A számítás alapja: (Az összes teljesített ${1} száma/ Az összes regisztrált ${2} száma)*100&lt;/span&gt;</value>
+  </data>
+  <data name="AvgScoreAcross" xml:space="preserve">
+    <value>&lt;b&gt;A gyakornok által teljesített összes értékelés átlagos pontszáma.&lt;/b&gt;&lt;span&gt;A számítás alapja: (Az összes teljesített értékelés pontszámainak összege / Az összes teljesített értékelés száma)&lt;/span&gt;</value>
+  </data>
+  <data name="CourseEndDate" xml:space="preserve">
+    <value>Befejezés dátuma</value>
+  </data>
+  <data name="CourseEndDateAcross" xml:space="preserve">
+    <value>Kurzus befejezési dátuma.</value>
+  </data>
+  <data name="NoOfCertificates" xml:space="preserve">
+    <value>&lt;b&gt;A gyakornok kapott tanúsítványainak száma&lt;/b&gt;</value>
+  </data>
+  <data name="TotalNoOfCourses" xml:space="preserve">
+    <value>&lt;b&gt;Az összes {0} száma, amelyekre a tanuló regisztrált&lt;/b&gt;</value>
+  </data>
+  <data name="GroupContent" xml:space="preserve">
+    <value>Tartalom</value>
+  </data>
+  <data name="AnnouceDescription" xml:space="preserve">
+    <value>A csoport résztvevőinek küldendő üzenet hozzáadása</value>
+  </data>
+  <data name="ConfirmDialogMsg" xml:space="preserve">
+    <value>Ez az üzenet lesz elküldve a következőnek: </value>
+  </data>
+  <data name="NotificationMessage1" xml:space="preserve">
+    <value>Felvettük Önt az új kurzusra </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="NotificationMessage2" xml:space="preserve">
+    <value>Az adminisztrátor hozzáadta Önt a kurzushoz </value>
+    <comment>Notification text sent to learners</comment>
+  </data>
+  <data name="ErrorVideoEncoding" xml:space="preserve">
+    <value>Hiba történt a videó kódolásakor. Ellenőrizze a hitelesítési ügyfél azonosítóját és/vagy a kurzusazonosítót</value>
+  </data>
+  <data name="NotificationGroup" xml:space="preserve">
+    <value>csoport</value>
+  </data>
+  <data name="ErrorCourseSaving" xml:space="preserve">
+    <value>Hiba történt a(z) ${0} adatainak mentésekor.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Nem érhető el</value>
+  </data>
+  <data name="RemoveAdministrator" xml:space="preserve">
+    <value>Adminisztrátor eltávolítása</value>
+  </data>
+  <data name="SiteAdministrator" xml:space="preserve">
+    <value>Céges rendszergazda</value>
+  </data>
+  <data name="SiteAdminPrivilege" xml:space="preserve">
+    <value>Biztosan eltávolítja a következő rendszergazdai felhasználó céges rendszergazdai jogosultságát:</value>
+  </data>
+  <data name="FileUploadSizeError" xml:space="preserve">
+    <value>Word- és PowerPoint-fájlok esetében legfeljebb 100 MB, Excel-fájlok esetében pedig 5 MB feltöltési méret engedélyezett. Ha nagyobb fájlt szeretne feltölteni, konvertálja PDF formátumba.</value>
+  </data>
+  <data name="AddTags" xml:space="preserve">
+    <value>Címkék hozzáadása</value>
+  </data>
+  <data name="DownloadLearnerPerfGrid" xml:space="preserve">
+    <value>Lista letöltése</value>
+  </data>
+  <data name="CEEnterValidNoOfAttempt" xml:space="preserve">
+    <value>0-nál nagyobb értéket adjon meg.</value>
+  </data>
+  <data name="CEMsgMaxNoOfAttempt" xml:space="preserve">
+    <value>Engedélyezett kísérletek maximális száma</value>
+  </data>
+  <data name="ErrorLoad_analytics" xml:space="preserve">
+    <value>Hiba történt az elemzések betöltésekor.</value>
+  </data>
+  <data name="ErrorLoad_learner" xml:space="preserve">
+    <value>Hiba történt a tanuló betöltésekor.</value>
+  </data>
+  <data name="EnterThreeCharacters" xml:space="preserve">
+    <value>A felhasználó keresésbevitelének legalább 3 karakterből kell állnia.</value>
+  </data>
+  <data name="BannerImageSize" xml:space="preserve">
+    <value>Ajánlott méret: 960 x 540 képpont</value>
+  </data>
+  <data name="CourseImageSize" xml:space="preserve">
+    <value>Ajánlott méret: 320 x 180 képpont</value>
+  </data>
+  <data name="SearchBoxPlaceholder" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="LogoImageSize" xml:space="preserve">
+    <value>Ajánlott méret: 150 x 60 képpont</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToWeb" xml:space="preserve">
+    <value>A rendszer alkalmazza a színt a tanuló legfelső sávjára.</value>
+  </data>
+  <data name="NoUsersInMsTeamsGroups" xml:space="preserve">
+    <value>A csoport a felhasználók megtekintésére és tartalmak a csoporthoz rendelésére vonatkozó képzésének engedélyezése</value>
+  </data>
+  <data name="MsTeams_HeroText" xml:space="preserve">
+    <value>Első lépések a képzésben</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Sikeres</value>
+  </data>
+  <data name="Unsuccessful" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="CSVAnswerExpectedValue" xml:space="preserve">
+    <value>1/2/3/4</value>
+    <comment>Answer value should be among 1,2,3,4</comment>
+  </data>
+  <data name="CSVExpectedValue" xml:space="preserve">
+    <value>Bármely nem nullértékű sztring</value>
+    <comment>CSV column should be a non-null string</comment>
+  </data>
+  <data name="SiteAdministrators" xml:space="preserve">
+    <value>Céges rendszergazdák</value>
+  </data>
+  <data name="PhoneInputPrompt" xml:space="preserve">
+    <value>Telefonszám megadása</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Nagyítás</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Kicsinyítés</value>
+  </data>
+  <data name="BulkUploadSuccess" xml:space="preserve">
+    <value>Az ellenőrzés sikeres volt. A tartalomfrissítés eltarthat néhány percig.</value>
+  </data>
+  <data name="UpdateRulesInGroupSuccessStatus" xml:space="preserve">
+    <value>A csoport szabályainak frissítése sikerült. Felhasználók hozzáadása.</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>Tallózás</value>
+  </data>
+  <data name="BulkUploadRetry" xml:space="preserve">
+    <value>Újra</value>
+  </data>
+  <data name="BulkUploadFileType" xml:space="preserve">
+    <value>Töltsön fel egy .${0} kiterjesztéssel rendelkező fájlt</value>
+  </data>
+  <data name="BulkUploadDragDropUploadFileType" xml:space="preserve">
+    <value>Húzzon át egy ${0}-fájlt, vagy kattintson a Tallózásra</value>
+  </data>
+  <data name="BulkUploadFail" xml:space="preserve">
+    <value>Hoppá! A fájl nem lett feltöltve.</value>
+  </data>
+  <data name="BulkUploadFileByTypeAndName" xml:space="preserve">
+    <value>Töltsön fel egy ${0}-fájlt, amely tartalmazza a következőt: ${1}</value>
+  </data>
+  <data name="BulkUploadName" xml:space="preserve">
+    <value>A következő tömeges feltöltése: ${0}</value>
+  </data>
+  <data name="BulkUploadSampleDownloadType" xml:space="preserve">
+    <value>a(z) ${0} minta letöltéséhez</value>
+  </data>
+  <data name="BulkUploadCoursesTitle" xml:space="preserve">
+    <value>Kurzusok tömeges feltöltése</value>
+  </data>
+  <data name="BulkUploadLessonsTitle" xml:space="preserve">
+    <value>Leckék tömeges feltöltése</value>
+  </data>
+  <data name="button" xml:space="preserve">
+    <value>gomb</value>
+  </data>
+  <data name="ImageLogo" xml:space="preserve">
+    <value>Kép emblémája</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Információ</value>
+  </data>
+  <data name="output" xml:space="preserve">
+    <value>kimenet</value>
+  </data>
+  <data name="BannerTitle" xml:space="preserve">
+    <value>Szalagcím címe</value>
+  </data>
+  <data name="MoreColours" xml:space="preserve">
+    <value>További színek</value>
+  </data>
+  <data name="FooterTitle" xml:space="preserve">
+    <value>Élőlábcím</value>
+  </data>
+  <data name="FooterText" xml:space="preserve">
+    <value>Élőlábszöveg</value>
+  </data>
+  <data name="ToggleWhitelist" xml:space="preserve">
+    <value>Engedélylista ki-/bekapcsolása</value>
+  </data>
+  <data name="PrivacyTerms" xml:space="preserve">
+    <value>Adatvédelmi feltételek</value>
+  </data>
+  <data name="Toggleprivacyterms" xml:space="preserve">
+    <value>Adatvédelmi feltételek ki-/bekapcsolása</value>
+  </data>
+  <data name="CourseDescription" xml:space="preserve">
+    <value>Kurzus leírása</value>
+  </data>
+  <data name="Modules" xml:space="preserve">
+    <value>Modulok</value>
+  </data>
+  <data name="LessonQuiz" xml:space="preserve">
+    <value>Leckeértékelés</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>Szabály hozzáadása</value>
+  </data>
+  <data name="ToggleCollapse" xml:space="preserve">
+    <value>Összecsukás ki-/bekapcsolása</value>
+  </data>
+  <data name="PanelHeader" xml:space="preserve">
+    <value>Panel fejléce</value>
+  </data>
+  <data name="AssignCoursesInGroup" xml:space="preserve">
+    <value>Tartalom hozzárendelése a csoportban</value>
+  </data>
+  <data name="OpenNewUser" xml:space="preserve">
+    <value>Új felhasználó megnyitása</value>
+  </data>
+  <data name="OpenBulkUploadUsers" xml:space="preserve">
+    <value>Felhasználók tömeges feltöltésének megnyitása</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Kihagyás</value>
+  </data>
+  <data name="SyncUsers" xml:space="preserve">
+    <value>Felhasználók szinkronizálása</value>
+  </data>
+  <data name="checkbox" xml:space="preserve">
+    <value>jelölőnégyzet</value>
+  </data>
+  <data name="AddExam" xml:space="preserve">
+    <value>Osztályozott értékelés hozzáadása</value>
+  </data>
+  <data name="AddPracticeQuiz" xml:space="preserve">
+    <value>Nem osztályozott értékelés hozzáadása</value>
+  </data>
+  <data name="NewAssessment" xml:space="preserve">
+    <value>Új értékelés</value>
+  </data>
+  <data name="CoursesCompleted" xml:space="preserve">
+    <value>ELVÉGZETT KURZUSOK</value>
+  </data>
+  <data name="EnrolledCourses" xml:space="preserve">
+    <value>Regisztrált kurzusok</value>
+  </data>
+  <data name="CourseNameStatic" xml:space="preserve">
+    <value>Kurzus neve</value>
+  </data>
+  <data name="ErrorFormattingCountryCode" xml:space="preserve">
+    <value>Az országkód hiányzik vagy helytelen.</value>
+  </data>
+  <data name="ErrorReadingParsing" xml:space="preserve">
+    <value>Hiba történt az adatok olvasása vagy elemzése során. Ellenőrizze, hogy az adatok formátuma helyes-e.</value>
+  </data>
+  <data name="ErrorValidatingData" xml:space="preserve">
+    <value>Hiba történt a sorokban lévő adatok érvényesítésekor</value>
+  </data>
+  <data name="IncorrectHeaderCsvParsing" xml:space="preserve">
+    <value>Egy vagy több fejléc helytelen/hiányzik.</value>
+  </data>
+  <data name="MissingFromCSV" xml:space="preserve">
+    <value>egy vagy több felhasználó esetében hiányzik. Az importálás meghiúsult.</value>
+  </data>
+  <data name="ValueOf" xml:space="preserve">
+    <value>A következő értéke:</value>
+  </data>
+  <data name="MissingRequiredHeadersIDP" xml:space="preserve">
+    <value>Nincsenek megadva a szükséges fejlécek az identitásszolgáltatóhoz.</value>
+  </data>
+  <data name="MissingRequiredHeadersCSV" xml:space="preserve">
+    <value>Hiba: A CSV-ből egy vagy több fejléc hiányzik vagy helytelen.</value>
+  </data>
+  <data name="OfflineContactInfo" xml:space="preserve">
+    <value>Felhasználó hitelesítő adata</value>
+  </data>
+  <data name="ReplaceCourseIcon" xml:space="preserve">
+    <value>Kurzus ikonjának cseréje</value>
+  </data>
+  <data name="LogoAltText" xml:space="preserve">
+    <value>A képzési program emblémája</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>Új</value>
+  </data>
+  <data name="CourseThumbLabel" xml:space="preserve">
+    <value>Kurzus miniatűrfájljának feltöltése</value>
+  </data>
+  <data name="ShowingFirst" xml:space="preserve">
+    <value>Ez a lista 1000 tanulóra van korlátozva. Az összes tanuló megtekintéséhez töltse le a listát.</value>
+  </data>
+  <data name="ImportUserProgress" xml:space="preserve">
+    <value>Felhasználói adatok importálása</value>
+  </data>
+  <data name="ExportUserProgress" xml:space="preserve">
+    <value>Felhasználói adatok exportálása</value>
+  </data>
+  <data name="EnableSeqLearning" xml:space="preserve">
+    <value>Leckesorrend korlátozása</value>
+  </data>
+  <data name="CourseSettings" xml:space="preserve">
+    <value>Tanfolyam beállításai</value>
+  </data>
+  <data name="ForceOrderingToolTip" xml:space="preserve">
+    <value>${0} felhasználása a tanulók számára csak egymás után lehetséges. ${0} kihagyása nem engedélyezett</value>
+  </data>
+  <data name="AddSubtitle" xml:space="preserve">
+    <value>Alcím hozzáadása</value>
+  </data>
+  <data name="Subtitles" xml:space="preserve">
+    <value>Feliratok</value>
+  </data>
+  <data name="SubTitleAddSuccess" xml:space="preserve">
+    <value>Sikerült hozzáadni a(z) ${0} szövegsávot.</value>
+  </data>
+  <data name="SubtitleDeleteSucess" xml:space="preserve">
+    <value>Sikerült eltávolítani a(z) ${0} szövegsávot.</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>Éppen most</value>
+  </data>
+  <data name="LastUpdated" xml:space="preserve">
+    <value>Legutóbbi frissítés</value>
+  </data>
+  <data name="SettingsLogoWidthAlert" xml:space="preserve">
+    <value>Az embléma szélessége nem lehet nagyobb ${0} képpontnál</value>
+  </data>
+  <data name="DateString" xml:space="preserve">
+    <value>Dátum</value>
+  </data>
+  <data name="LearnerName" xml:space="preserve">
+    <value>Tanuló neve</value>
+  </data>
+  <data name="CheckAgainMsg" xml:space="preserve">
+    <value>Látogasson vissza később.</value>
+  </data>
+  <data name="NoDataGraphMsg" xml:space="preserve">
+    <value>Nincs elég adat a jelentés megjelenítéséhez.</value>
+  </data>
+  <data name="NumberOfCourses" xml:space="preserve">
+    <value>Kurzusok száma</value>
+  </data>
+  <data name="TotalLearnersEnrolledCourse" xml:space="preserve">
+    <value>A kurzusra regisztrált tanulók száma összesen</value>
+  </data>
+  <data name="CompletionsLineChartAriaLabel" xml:space="preserve">
+    <value>A(z) {0} és {1} közötti kurzusregisztrációkat és -teljesítéseket megjelenítő vonaldiagram</value>
+  </data>
+  <data name="EnrollmentsLineChartAriaLabel" xml:space="preserve">
+    <value>A(z) {0} és {1} közötti regisztrációkat megjelenítő vonaldiagram</value>
+  </data>
+  <data name="TopCourseBarCompletedAriaLabel" xml:space="preserve">
+    <value>{0} tanuló fejezte be ezt a tanfolyamot: {1}</value>
+  </data>
+  <data name="TopCourseBarEnrolledAriaLabel" xml:space="preserve">
+    <value>{0} tanuló regisztrált erre a kurzusra: {1}</value>
+  </data>
+  <data name="ErrorQuestionImageFileSizeExceeded" xml:space="preserve">
+    <value>A kérdésekhez maximum 1 MB-os képek tölthetők fel.</value>
+  </data>
+  <data name="ErrorUnsupportedQuestionImageFileExtension" xml:space="preserve">
+    <value>A fájlkiterjesztés nem támogatott! Jelenleg a következő fájlkiterjesztések tölthetők fel kérdéshez tartozó képként – jpeg, jpg, png</value>
+  </data>
+  <data name="MultiSelectToolTip" xml:space="preserve">
+    <value>A tanuló kiválaszthat egyet vagy többet a hozzáadott lehetőségek közül</value>
+  </data>
+  <data name="SingleSelectToolTip" xml:space="preserve">
+    <value>A tanulók csak az egyik hozzáadott lehetőséget választhatják ki</value>
+  </data>
+  <data name="TextFieldToolTip" xml:space="preserve">
+    <value>Szövegmező</value>
+  </data>
+  <data name="CEPleaseEnterValidOption" xml:space="preserve">
+    <value>Adja meg a(z) ${0} szövegét, vagy adjon hozzá egy képet.</value>
+  </data>
+  <data name="ImageSizeError" xml:space="preserve">
+    <value>A képméret túl nagy. A méret nem haladhatja meg ezt:</value>
+  </data>
+  <data name="CEAddImage" xml:space="preserve">
+    <value>Kép hozzáadása</value>
+  </data>
+  <data name="CEInsertImageForOption" xml:space="preserve">
+    <value>Kép beszúrása a következőhöz: ${0}</value>
+  </data>
+  <data name="CERemoveImageForOption" xml:space="preserve">
+    <value>Kép törlése innen: ${0}</value>
+  </data>
+  <data name="CEReplaceImageForOption" xml:space="preserve">
+    <value>${0} képének cseréje</value>
+  </data>
+  <data name="ImageTypeError" xml:space="preserve">
+    <value>Ez a fájltípus nem támogatott. Töltsön fel egy érvényes képfájlt.</value>
+  </data>
+  <data name="AllLanguages" xml:space="preserve">
+    <value>Minden nyelv</value>
+  </data>
+  <data name="Languages" xml:space="preserve">
+    <value>Nyelvek</value>
+  </data>
+  <data name="LanguagesDescription" xml:space="preserve">
+    <value>A felhasználóknak lehetősége van a kiválasztott nyelvek egyikén megjeleníteni a platform felületét.</value>
+  </data>
+  <data name="SelectedLanguages" xml:space="preserve">
+    <value>Kijelölt nyelvek</value>
+  </data>
+  <data name="DefaultString" xml:space="preserve">
+    <value>(Alapértelmezett)</value>
+  </data>
+  <data name="EnglishDefault" xml:space="preserve">
+    <value>Angol (alapértelmezett)</value>
+  </data>
+  <data name="RemoveFromGroup" xml:space="preserve">
+    <value>Eltávolítás a csoportból</value>
+  </data>
+  <data name="RemoveFromGroupQuestion" xml:space="preserve">
+    <value>Biztosan eltávolítja a kiválasztott felhasználót a csoportból?</value>
+  </data>
+  <data name="CertificateTemplateDescription" xml:space="preserve">
+    <value>A rendszer az összes jövőbeli tanulói tanúsítványra alkalmazza a sablont</value>
+  </data>
+  <data name="CertificateTemplatesString" xml:space="preserve">
+    <value>Tanúsítványsablonok</value>
+  </data>
+  <data name="DownloadPowerPointTemplate" xml:space="preserve">
+    <value>PowerPoint-sablon letöltése</value>
+  </data>
+  <data name="DownloadSampleCertificateTemplate" xml:space="preserve">
+    <value>Töltse le a testreszabni kívánt PowerPoint-sablont. Amikor elkészült, mentse PDF-fájlként, és töltse fel.</value>
+  </data>
+  <data name="DragUploadTemplate" xml:space="preserve">
+    <value>Húzzon át egy testre szabott PDF-sablont, vagy kattintson a Csere gombra a sablon feltöltéséhez.</value>
+  </data>
+  <data name="UploadTemplate" xml:space="preserve">
+    <value>Egyéni PDF-sablon feltöltése</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadSizeAlert" xml:space="preserve">
+    <value>A sablon mérete meghaladja az 1 MB-ot.</value>
+  </data>
+  <data name="CertificateTemplateInvalidUploadTypeAlert" xml:space="preserve">
+    <value>Érvénytelen dokumentumtípus.</value>
+  </data>
+  <data name="PreviewCertificateError" xml:space="preserve">
+    <value>Hiba történt az előzetes verziójú tanúsítvány létrehozásakor.</value>
+  </data>
+  <data name="PreviewString" xml:space="preserve">
+    <value>Előzetes verzió</value>
+  </data>
+  <data name="DeleteUploadedCertificateTemplate" xml:space="preserve">
+    <value>Feltöltött sablon törlése</value>
+  </data>
+  <data name="PreviewPdfTemplateModal" xml:space="preserve">
+    <value>A tanúsítvány előzetes verziójának modálisa</value>
+  </data>
+  <data name="LanguageNoChoiceSelectedError" xml:space="preserve">
+    <value>Válasszon ki legalább egy nyelvet</value>
+  </data>
+  <data name="SelectAtleastOneLanguageError" xml:space="preserve">
+    <value>Válasszon ki legalább egy másik nyelvet</value>
+  </data>
+  <data name="EditableToolTip" xml:space="preserve">
+    <value>Megjelölés szerkeszthetőként</value>
+  </data>
+  <data name="HideSubToolTip" xml:space="preserve">
+    <value>A felhasználók nem fogják látni ezt a mezőt</value>
+  </data>
+  <data name="HideToolTip" xml:space="preserve">
+    <value>Mező elrejtése</value>
+  </data>
+  <data name="MandatoryToolTip" xml:space="preserve">
+    <value>Megjelölés kötelezőként</value>
+  </data>
+  <data name="NonEditableSubToolTip" xml:space="preserve">
+    <value>A felhasználók nem fogják tudni szerkeszteni ezt a mezőt</value>
+  </data>
+  <data name="NonEditableToolTip" xml:space="preserve">
+    <value>Megjelölés nem szerkeszthetőként</value>
+  </data>
+  <data name="OptionalToolTip" xml:space="preserve">
+    <value>Megjelölés választhatóként</value>
+  </data>
+  <data name="UnHideToolTip" xml:space="preserve">
+    <value>Mező elrejtésének visszavonása</value>
+  </data>
+  <data name="HiddenString" xml:space="preserve">
+    <value>Rejtett</value>
+  </data>
+  <data name="MandatoryString" xml:space="preserve">
+    <value>Kötelező</value>
+  </data>
+  <data name="NonEditableString" xml:space="preserve">
+    <value>Nem szerkeszthető</value>
+  </data>
+  <data name="TotalCourseItems" xml:space="preserve">
+    <value>Összes kurzuselem</value>
+  </data>
+  <data name="CourseItemsCompleted" xml:space="preserve">
+    <value>CourseItemsCompleted</value>
+  </data>
+  <data name="SmartGroupDropDownOptionsText" xml:space="preserve">
+    <value>Mezőértékek</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidContentLanguage" xml:space="preserve">
+    <value>Érvénytelen tartalomnyelv.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidParentCourseId" xml:space="preserve">
+    <value>A szülő kurzus azonosítója érvénytelen.</value>
+  </data>
+  <data name="SmartGroupFieldImageAltText" xml:space="preserve">
+    <value>Mező képe</value>
+  </data>
+  <data name="SmartGroupNoOptionsText" xml:space="preserve">
+    <value>Nincs több érték ehhez a mezőhöz</value>
+  </data>
+  <data name="SmartGroupTextFieldTagText" xml:space="preserve">
+    <value>Szöveg hozzáadása</value>
+  </data>
+  <data name="Sh_Error_Msg" xml:space="preserve">
+    <value>Hibaüzenet</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccess" xml:space="preserve">
+    <value>Korlátozott hozzáférés a kurzus hozzárendeléséhez</value>
+  </data>
+  <data name="RestrictedCourseAdministratorAccessMessage" xml:space="preserve">
+    <value>Ha engedélyezett, csak az Ön által fontosként megjelölt kurzusok lesznek engedélyezve a felhasználói csoporthoz rendeléshez.</value>
+  </data>
+  <data name="ToggleRestrictedGroup" xml:space="preserve">
+    <value>Korlátozott csoport ki-/bekapcsolása</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_InvalidCertificateTemplateId" xml:space="preserve">
+    <value>A tanúsítványsablon nem létezik.</value>
+  </data>
+  <data name="Serv_Impl_EditCourse_AutoEnrolledCoursesCantHaveChildCourses" xml:space="preserve">
+    <value>Az automatikus regisztrációjú kurzusoknak nem lehetnek nyelvi fordításai.</value>
+  </data>
+  <data name="CertificateLanguagePlaceholder" xml:space="preserve">
+    <value>Nyelv kiválasztása</value>
+  </data>
+  <data name="CertificateNamePlaceholder" xml:space="preserve">
+    <value>A tanúsítvány nevének megadása</value>
+  </data>
+  <data name="CertificateTemplateReplaceString" xml:space="preserve">
+    <value>Tanúsítványsablon cseréje</value>
+  </data>
+  <data name="CertificateTemplateSaveString" xml:space="preserve">
+    <value>Készen áll a mentésre?</value>
+  </data>
+  <data name="DragAndDropValidFile" xml:space="preserve">
+    <value>Fájl áthúzása</value>
+  </data>
+  <data name="DeleteCertificateString" xml:space="preserve">
+    <value>Biztos, hogy törli?</value>
+  </data>
+  <data name="DeleteCertificateWarning" xml:space="preserve">
+    <value>Ha már használatban van, ezt a sablont az alapértelmezett sablon váltja fel. A törölt sablon később NEM lesz elérhető a felügyeleti portálról.</value>
+  </data>
+  <data name="SaveCertificateWarning" xml:space="preserve">
+    <value>Minden kurzusban lehetőség van arra, hogy ezt a PDF-et használja a tanúsítvány sablonjaként. A sablon későbbi szerkesztései NEM jelennek meg a már kiadott tanúsítványokon.</value>
+  </data>
+  <data name="UniqueCertificateNameInfoString" xml:space="preserve">
+    <value>Adjon egyedi nevet a sablonnak.</value>
+  </data>
+  <data name="CreateTemplateSuccess" xml:space="preserve">
+    <value>Tanúsítványsablon létrehozása sikerült</value>
+  </data>
+  <data name="DeleteTemplateSuccess" xml:space="preserve">
+    <value>A tanúsítványsablon törlése sikeresen megtörtént</value>
+  </data>
+  <data name="UpdateTemplateSuccess" xml:space="preserve">
+    <value>A tanúsítványsablon frissítése sikerült</value>
+  </data>
+  <data name="CertificateTemplatesEmptyState" xml:space="preserve">
+    <value>Egyéni tanúsítványsablonok hozzáadásához kattintson az „Új sablonra”.</value>
+  </data>
+  <data name="AddCategories" xml:space="preserve">
+    <value>Kategóriák hozzáadása</value>
+  </data>
+  <data name="CourseSectionText" xml:space="preserve">
+    <value>Kurzusok</value>
+  </data>
+  <data name="DeleteLearningPath" xml:space="preserve">
+    <value>Képzési terv törlése</value>
+  </data>
+  <data name="DeleteLearningPathConfirmation" xml:space="preserve">
+    <value>Biztosan törli ezt a képzési tervet?</value>
+  </data>
+  <data name="EditLearningPath" xml:space="preserve">
+    <value>Képzési terv szerkesztése</value>
+  </data>
+  <data name="ErrorAddingLearningPath" xml:space="preserve">
+    <value>Hiba a képzési terv hozzáadásakor</value>
+  </data>
+  <data name="ErrorCourseAlreadyAssignedThroughLearningPath" xml:space="preserve">
+    <value>Ez a kurzus a hozzárendelt képzési terv része</value>
+  </data>
+  <data name="ErrorGroupLearningPathRetrieval" xml:space="preserve">
+    <value>Hiba történt a csoport képzési terveinek lekérésekor</value>
+  </data>
+  <data name="ErrorLearningPathUserSearch" xml:space="preserve">
+    <value>Hiba történt a képzési terv felhasználójának keresésekor</value>
+  </data>
+  <data name="ErrorLoadingLearningPath" xml:space="preserve">
+    <value>Hiba a képzési tervek betöltésekor</value>
+  </data>
+  <data name="ErrorMissingLearningPathName" xml:space="preserve">
+    <value>Képzési terv nevének megadása</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAccessibleCourses" xml:space="preserve">
+    <value>Hiba történt a képzési terv kurzusainak lekérésekor</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathAdministrator" xml:space="preserve">
+    <value>Hiba történt a képzési terv rendszergazdáinak lekérésekor</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathCourseAssignment" xml:space="preserve">
+    <value>Hiba történt a képzési tervhez hozzáadott kurzusok lekérésekor</value>
+  </data>
+  <data name="ErrorRetrievingLearningPathUsers" xml:space="preserve">
+    <value>Hiba történt a képzési terv felhasználói listájának lekérésekor</value>
+  </data>
+  <data name="ErrorUpdatingLearningPath" xml:space="preserve">
+    <value>Hiba a képzési terv frissítésekor</value>
+  </data>
+  <data name="LearningPathSectionText" xml:space="preserve">
+    <value>Képzési tervek</value>
+  </data>
+  <data name="LearningPathSelectCourse" xml:space="preserve">
+    <value>Kurzusok kiválasztása a képzési tervhez adáshoz</value>
+  </data>
+  <data name="LearningPathStartAddingCourse" xml:space="preserve">
+    <value>Tanfolyamok a képzési tervhez adásának megkezdése</value>
+  </data>
+  <data name="NewLearningPath" xml:space="preserve">
+    <value>Új képzési terv</value>
+  </data>
+  <data name="NoCourseAssignedToGroup" xml:space="preserve">
+    <value>A csoporthoz nem lettek kurzusok hozzárendelve.</value>
+  </data>
+  <data name="NoCourseNoLearningPathText" xml:space="preserve">
+    <value>Hozzon létre egy új képzési tervet, majd kezdjen el kurzusokat adni a képzési tervhez.</value>
+  </data>
+  <data name="NoCourseTextAdmin" xml:space="preserve">
+    <value>Nincsenek megjeleníthető kurzusok</value>
+  </data>
+  <data name="NoLearningPathAssignedToGroup" xml:space="preserve">
+    <value>A csoporthoz nem lettek képzési tervek hozzárendelve.</value>
+  </data>
+  <data name="NoUserEnrolledLearningPath" xml:space="preserve">
+    <value>Nincsenek regisztrált felhasználók ehhez a képzési tervhez</value>
+  </data>
+  <data name="SuccessDeletingLearningPathAdministrator" xml:space="preserve">
+    <value>Sikerült törölni a képzési terv rendszergazdáját</value>
+  </data>
+  <data name="SuccessLearningPathAssignmentAsync" xml:space="preserve">
+    <value>Sikerült hozzárendelni képzési tervet. A tartalom felhasználókhoz rendelése eltarthat néhány percig.</value>
+  </data>
+  <data name="UnsavedChangesCoursesAssignment" xml:space="preserve">
+    <value>Nem mentett módosításai vannak. Mentse a módosításokat, mielőtt továbblépne a Képzési terv hozzárendelése lapra.</value>
+  </data>
+  <data name="UnsavedChangesLearningPathAssignment" xml:space="preserve">
+    <value>Nem mentett módosításai vannak, mentse a módosításokat, mielőtt továbblépne a Kurzus hozzárendelése lapra.</value>
+  </data>
+  <data name="CategoryTabText" xml:space="preserve">
+    <value>Kategóriák</value>
+  </data>
+  <data name="CreateCategoryPrompt" xml:space="preserve">
+    <value>Új kategória létrehozásához használja az alábbi lehetőséget</value>
+  </data>
+  <data name="CreateLearningPathPrompt" xml:space="preserve">
+    <value>Új képzési terv létrehozásához használja az alábbi lehetőséget</value>
+  </data>
+  <data name="LearningPathUpdateSuccess" xml:space="preserve">
+    <value>A képzési terv frissítése sikerült!</value>
+  </data>
+  <data name="ActionsForOrganization" xml:space="preserve">
+    <value>Szervezeti műveletek</value>
+  </data>
+  <data name="ActionsForOrganizationAdmin" xml:space="preserve">
+    <value>Szervezeti adminisztrátori műveletek</value>
+  </data>
+  <data name="AddOrganization" xml:space="preserve">
+    <value>Szervezet hozzáadása</value>
+  </data>
+  <data name="DeleteOrganization" xml:space="preserve">
+    <value>Szervezet törlése</value>
+  </data>
+  <data name="DeleteOrganizationAdmin" xml:space="preserve">
+    <value>Szervezeti adminisztrátor törlése</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Leírás</value>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>Szervezet</value>
+  </data>
+  <data name="OrganizationAdministrators" xml:space="preserve">
+    <value>Szervezeti adminisztrátorok</value>
+  </data>
+  <data name="OrganizationDescription" xml:space="preserve">
+    <value>Szervezet leírása</value>
+  </data>
+  <data name="OrganizationList" xml:space="preserve">
+    <value>Válasszon ki szervezeteket az adminisztrátorhoz.</value>
+  </data>
+  <data name="OrganizationName" xml:space="preserve">
+    <value>Szervezet neve</value>
+  </data>
+  <data name="OrganizationPanelInfo" xml:space="preserve">
+    <value>Az adminisztrátorokkal összekapcsolandó szervezet megadása</value>
+  </data>
+  <data name="Organizations" xml:space="preserve">
+    <value>Szervezetek</value>
+  </data>
+  <data name="EditOrganization" xml:space="preserve">
+    <value>Szervezet szerkesztése</value>
+  </data>
+  <data name="EditOrganizationAdmin" xml:space="preserve">
+    <value>Szervezet rendszergazdájának szerkesztése</value>
+  </data>
+  <data name="EmptyOrganizationAdminHeader" xml:space="preserve">
+    <value>Nincsenek megjeleníthető szervezeti rendszergazdák</value>
+  </data>
+  <data name="EmptyOrganizationAdminInfo" xml:space="preserve">
+    <value>Kattintson a Rendszergazda hozzáadása gombra egy szervezeti rendszergazda létrehozásához</value>
+  </data>
+  <data name="EmptyOrganizationInfo" xml:space="preserve">
+    <value>Először hozzon létre egy új szervezetet, majd rendelje hozzá egy rendszergazdához</value>
+  </data>
+  <data name="ManageOrganizations" xml:space="preserve">
+    <value>Cégek kezelése</value>
+  </data>
+  <data name="NewOrganization" xml:space="preserve">
+    <value>Új szervezet</value>
+  </data>
+  <data name="AddOrganizationAdminSuccess" xml:space="preserve">
+    <value>A szervezet adminisztrátora sikeresen hozzáadva.</value>
+  </data>
+  <data name="AddOrganizationSuccess" xml:space="preserve">
+    <value>A szervezet hozzáadása sikerült.</value>
+  </data>
+  <data name="DeleteOrganizationAdminSuccess" xml:space="preserve">
+    <value>A szervezet adminisztrátora sikeresen törölve.</value>
+  </data>
+  <data name="DeleteOrganizationSuccess" xml:space="preserve">
+    <value>A szervezet törlése sikerült.</value>
+  </data>
+  <data name="EditOrganizationAdminSuccess" xml:space="preserve">
+    <value>A szervezet rendszergazdájának frissítése sikerült.</value>
+  </data>
+  <data name="EditOrganizationSuccess" xml:space="preserve">
+    <value>A szervezet frissítése sikerült.</value>
+  </data>
+  <data name="GlobalAdministrators" xml:space="preserve">
+    <value>Globális rendszergazdák</value>
+  </data>
+  <data name="SelectOrganization" xml:space="preserve">
+    <value>Szervezet kiválasztása</value>
+  </data>
+  <data name="DeleteOrganizationConfirmInfo" xml:space="preserve">
+    <value>A szervezet törlésével annak az összes kapcsolódó entitását az alapértelmezett szervezet számára jelöli meg, amely elérhető a globális rendszergazdák, valamint a megfelelő tartalom- és felhasználói rendszergazdák számára.</value>
+  </data>
+  <data name="GlobalAdministrator" xml:space="preserve">
+    <value>Globális rendszergazda</value>
+  </data>
+  <data name="SupportedFormatsLabel" xml:space="preserve">
+    <value>Támogatott formátumok többek közt: video és audio, pdf, doc, ppt, xls, epub és html.</value>
+  </data>
+  <data name="DefaultDropdownOption" xml:space="preserve">
+    <value>Válasszon egy lehetőséget</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Profil szerkesztése</value>
+  </data>
+  <data name="EditProfileWarning" xml:space="preserve">
+    <value>A felhasználó profilmódosítása a tanulói és felügyeleti portálokon is látható lesz a teljes platformon.</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>A felhasználói profil mentése sikerült</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>Kötelező mező</value>
+  </data>
+  <data name="SaveQuestion" xml:space="preserve">
+    <value>Készen áll a mentésre?</value>
+  </data>
+  <data name="AdduserLabel" xml:space="preserve">
+    <value>Felhasználó hozzáadása</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Engedélyezés</value>
+  </data>
+  <data name="AssignContent" xml:space="preserve">
+    <value>Tartalom hozzárendelése</value>
+  </data>
+  <data name="AutomaticEnrollments" xml:space="preserve">
+    <value>Automatikus beiratkozások</value>
+  </data>
+  <data name="AutomaticUserAddLabel" xml:space="preserve">
+    <value>A felhasználók automatikusan fel lesznek véve ebbe a csoportba, ha</value>
+  </data>
+  <data name="AvgCourseCompletionPercent" xml:space="preserve">
+    <value>Kurzusok teljesítésének átlagos százalékos aránya</value>
+  </data>
+  <data name="BulkUploadUsers" xml:space="preserve">
+    <value>Felhasználók tömeges feltöltése</value>
+  </data>
+  <data name="ChooseLanguage" xml:space="preserve">
+    <value>Nyelv kiválasztása</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Letiltva</value>
+  </data>
+  <data name="EditCourseLabel" xml:space="preserve">
+    <value>Kurzus szerkesztése</value>
+  </data>
+  <data name="EnableCourses" xml:space="preserve">
+    <value>Kurzusok engedélyezése</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Engedélyezve</value>
+  </data>
+  <data name="ExamLabel" xml:space="preserve">
+    <value>Osztályozott értékelés</value>
+  </data>
+  <data name="FileTypeImage" xml:space="preserve">
+    <value>Fájltípus képe</value>
+  </data>
+  <data name="GroupRuleFetchError" xml:space="preserve">
+    <value>Hiba történt a csoportszabályok beolvasásakor</value>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>egyezik</value>
+  </data>
+  <data name="LearningPathDescription" xml:space="preserve">
+    <value>Képzési terv leírása</value>
+  </data>
+  <data name="LearningPathName" xml:space="preserve">
+    <value>Képzési terv neve</value>
+  </data>
+  <data name="LearningPathSettings" xml:space="preserve">
+    <value>Képzési terv beállításai</value>
+  </data>
+  <data name="NewCourseLabel" xml:space="preserve">
+    <value>Új kurzus</value>
+  </data>
+  <data name="PassingPercentage" xml:space="preserve">
+    <value>Teljesítéshez szükséges százalék</value>
+  </data>
+  <data name="PerformanceOfUserInCourse" xml:space="preserve">
+    <value>${0} teljesítménye itt: ${1}</value>
+  </data>
+  <data name="PracticeTest" xml:space="preserve">
+    <value>Nem osztályozott értékelés</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Regisztrálva</value>
+  </data>
+  <data name="RestrictOrdering" xml:space="preserve">
+    <value>Rendezés korlátozása</value>
+  </data>
+  <data name="RulesApplied" xml:space="preserve">
+    <value>Alkalmazott szabályok</value>
+  </data>
+  <data name="SelectContentToAssignGroup" xml:space="preserve">
+    <value>Válassza ki a csoporthoz rendelni kívánt tartalmat.</value>
+  </data>
+  <data name="SelectCoursesRelaventForGroup" xml:space="preserve">
+    <value>Válassza ki a csoporthoz kapcsolódó kurzusokat.</value>
+  </data>
+  <data name="SelectLabel" xml:space="preserve">
+    <value>Kiválasztás</value>
+  </data>
+  <data name="SelectSubtitleFile" xml:space="preserve">
+    <value>Feliratfájl kiválasztása</value>
+  </data>
+  <data name="ShuffleQuestions" xml:space="preserve">
+    <value>Kérdések sorrendjének összekeverése</value>
+  </data>
+  <data name="TeamViewAccessLabel" xml:space="preserve">
+    <value>Nem lát saját csapatot?</value>
+  </data>
+  <data name="Unregistered" xml:space="preserve">
+    <value>Nincs regisztrálva</value>
+  </data>
+  <data name="AlignCenter" xml:space="preserve">
+    <value>Középre igazítás</value>
+  </data>
+  <data name="AlignLeft" xml:space="preserve">
+    <value>Balra igazítás</value>
+  </data>
+  <data name="AlignRight" xml:space="preserve">
+    <value>Jobbra igazítás</value>
+  </data>
+  <data name="CertificatePreview" xml:space="preserve">
+    <value>Tanúsítvány előzetes verziója</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Megerősítés</value>
+  </data>
+  <data name="ConfirmDialog" xml:space="preserve">
+    <value>Megerősítési párbeszédpanel</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Kapcsolatfelvétel</value>
+  </data>
+  <data name="ErrorFileExtensionNotSupported" xml:space="preserve">
+    <value>A feltöltött fájlkiterjesztés nem támogatott.</value>
+  </data>
+  <data name="FollowLinkLabel" xml:space="preserve">
+    <value>CTRL${0}Kattintson ide a hivatkozás követéséhez\n${1}</value>
+  </data>
+  <data name="HelpLabel" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="Insertlink" xml:space="preserve">
+    <value>Hivatkozás beszúrása</value>
+  </data>
+  <data name="InsertLink_CamelCase" xml:space="preserve">
+    <value>Hivatkozás beszúrása</value>
+  </data>
+  <data name="NewTemplate" xml:space="preserve">
+    <value>Új sablon</value>
+  </data>
+  <data name="SearchCategoriesOrCourses" xml:space="preserve">
+    <value>Kategóriák vagy kurzusok keresése</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="SupportLabel" xml:space="preserve">
+    <value>Támogatás</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>Cél</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>URL-cím</value>
+  </data>
+  <data name="AllCourses" xml:space="preserve">
+    <value>Minden kurzus</value>
+  </data>
+  <data name="Backsmall" xml:space="preserve">
+    <value>vissza</value>
+  </data>
+  <data name="BannerImage" xml:space="preserve">
+    <value>Szalagcím képe</value>
+  </data>
+  <data name="BrokenImage" xml:space="preserve">
+    <value>Nem lehet betölteni a lap képét</value>
+  </data>
+  <data name="CourseImage" xml:space="preserve">
+    <value>Kurzus képe</value>
+  </data>
+  <data name="DeleteLabel" xml:space="preserve">
+    <value>Törlés</value>
+  </data>
+  <data name="DownloadCategoryContent" xml:space="preserve">
+    <value>Kategória tartalmának letöltése</value>
+  </data>
+  <data name="DownloadCourseContent" xml:space="preserve">
+    <value>Tanfolyam tartalmának letöltése</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Kibontás</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>Fájltípus</value>
+  </data>
+  <data name="HiddenMCPFImage" xml:space="preserve">
+    <value>Rejtett több választási lehetőségű profilmező képe</value>
+  </data>
+  <data name="HiddenSCPFImage" xml:space="preserve">
+    <value>Rejtett egyválasztásos profilmező képe</value>
+  </data>
+  <data name="HiddenTPFImage" xml:space="preserve">
+    <value>Rejtett szövegprofil-mező képe</value>
+  </data>
+  <data name="ImageFor" xml:space="preserve">
+    <value>${0} képe</value>
+  </data>
+  <data name="LearningPathThumbnail" xml:space="preserve">
+    <value>Képzési terv miniatűrje</value>
+  </data>
+  <data name="MandatoryMCPFImage" xml:space="preserve">
+    <value>Kötelező feleletválasztásos profilmező képe</value>
+  </data>
+  <data name="MandatorySCPFImage" xml:space="preserve">
+    <value>Kötelező egyválasztásos profilmező képe</value>
+  </data>
+  <data name="MandatoryTPFImage" xml:space="preserve">
+    <value>Kötelező szöveg profilmezőképe</value>
+  </data>
+  <data name="MarkDefault" xml:space="preserve">
+    <value>Megjelölés alapértelmezettként</value>
+  </data>
+  <data name="MCPFImage" xml:space="preserve">
+    <value>Feleletválasztásos profilmező képe</value>
+  </data>
+  <data name="MultipleChoice" xml:space="preserve">
+    <value>Feleletválasztás</value>
+  </data>
+  <data name="NoContent" xml:space="preserve">
+    <value>Nincs tartalom</value>
+  </data>
+  <data name="NoCourses" xml:space="preserve">
+    <value>Nincsenek kurzusok</value>
+  </data>
+  <data name="NonEditableMCPFImage" xml:space="preserve">
+    <value>Nem szerkeszthető feleletválasztásos profilmező képe</value>
+  </data>
+  <data name="NonEditableSCPFImage" xml:space="preserve">
+    <value>Nem szerkeszthető egyválasztásos profilmező képe</value>
+  </data>
+  <data name="NonEditableTPFImage" xml:space="preserve">
+    <value>Nem szerkeszthető szöveg profilmezőképe</value>
+  </data>
+  <data name="OverlayImage" xml:space="preserve">
+    <value>Átfedő kép</value>
+  </data>
+  <data name="Play_url" xml:space="preserve">
+    <value>Lejátszási URL-cím</value>
+  </data>
+  <data name="QuizThumbnail" xml:space="preserve">
+    <value>Nem osztályozott értékelés miniatűrje</value>
+  </data>
+  <data name="SCPFImage" xml:space="preserve">
+    <value>Egyválasztásos profilmező képe</value>
+  </data>
+  <data name="SettingsColourPickerTitle" xml:space="preserve">
+    <value>Márka színe</value>
+  </data>
+  <data name="SingleChoice" xml:space="preserve">
+    <value>Egyetlen lehetséges válasz</value>
+  </data>
+  <data name="ThumbnailUrl" xml:space="preserve">
+    <value>Miniatűr URL-címe</value>
+  </data>
+  <data name="TPFImage" xml:space="preserve">
+    <value>Szöveges profilmező képe</value>
+  </data>
+  <data name="UnitKB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="UploadedImageSmall" xml:space="preserve">
+    <value>feltöltött kép</value>
+  </data>
+  <data name="SettingsBannerImageFileSizeAlert" xml:space="preserve">
+    <value>A szalagcím képének mérete nem haladhatja meg a(z) {0} MB értéket.</value>
+  </data>
+  <data name="SettingsLogoImageFileSizeAlert" xml:space="preserve">
+    <value>Az embléma képének mérete nem haladhatja meg a(z) ${0} MB-ot.</value>
+  </data>
+  <data name="UserDeletionSuccessAsync" xml:space="preserve">
+    <value>A törlési kérelem elküldése sikerült. A felhasználók csoportból való törlése folyamatban van, ez eltarthat néhány másodpercig.</value>
+  </data>
+  <data name="CourseDescriptionLabel" xml:space="preserve">
+    <value>Kurzus leírása</value>
+  </data>
+  <data name="CourseNameLabel" xml:space="preserve">
+    <value>Kurzus neve</value>
+  </data>
+  <data name="NoCategoryCreated" xml:space="preserve">
+    <value>Nincsenek létrehozott kategóriák</value>
+  </data>
+  <data name="NoLearningPathCreated" xml:space="preserve">
+    <value>Nincsenek létrehozott képzési tervek</value>
+  </data>
+  <data name="FeedbackPlaceholder" xml:space="preserve">
+    <value>Adja meg az űrlap URL-címét</value>
+  </data>
+  <data name="FeedbackToolTip" xml:space="preserve">
+    <value>Lehetővé teszi, hogy a tanulók egy hivatkozás segítségével visszajelzést küldjenek a képzésről.</value>
+  </data>
+  <data name="EnableFeedbackForm" xml:space="preserve">
+    <value>Visszajelzési űrlap engedélyezése</value>
+  </data>
+  <data name="PrefillFeedbackForm" xml:space="preserve">
+    <value>Ha előre ki szeretné tölteni az értékeket az űrlapon, kövesse az URL-struktúrát innen: </value>
+  </data>
+  <data name="PrefillFeedbackFormLinkText" xml:space="preserve">
+    <value>ennél a cikknél.</value>
+  </data>
+  <data name="DragToAdjust" xml:space="preserve">
+    <value>Húzza a fényképet a keretbe való igazításhoz</value>
+  </data>
+  <data name="AddChildCourseLabel" xml:space="preserve">
+    <value>Kurzus hozzáadása másik nyelven</value>
+  </data>
+  <data name="CourseLanguage" xml:space="preserve">
+    <value>Kurzus nyelve</value>
+  </data>
+  <data name="AddCourseTranslation" xml:space="preserve">
+    <value>Kurzusfordítás hozzáadása</value>
+  </data>
+  <data name="SelectCourseLanguage" xml:space="preserve">
+    <value>A kurzus nyelvének kiválasztása</value>
+  </data>
+  <data name="ErrorBoundaryHeading" xml:space="preserve">
+    <value>Sajnáljuk, úgy tűnik, hiba történt.</value>
+  </data>
+  <data name="ErrorBoundarySubHeading" xml:space="preserve">
+    <value>Próbálja meg frissíteni a lapot, vagy próbálkozzon később.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="DeleteChildCourse" xml:space="preserve">
+    <value>Biztosan törli ezt a kurzusfordítást?</value>
+  </data>
+  <data name="DeleteChildCourseTranslation" xml:space="preserve">
+    <value>Kurzusfordítás törlése</value>
+  </data>
+  <data name="DeleteParentCourse" xml:space="preserve">
+    <value>A tanfolyam törlésével a kurzus összes fordítását is törli. Biztosan folytatja?</value>
+  </data>
+  <data name="AddCoursesToGroupStatus" xml:space="preserve">
+    <value>A kurzus hozzárendelése sikerült.</value>
+  </data>
+  <data name="SuccessLearningPathAssignment" xml:space="preserve">
+    <value>Sikerült hozzárendelni a képzési tervet.</value>
+  </data>
+  <data name="UserDeletionSuccess" xml:space="preserve">
+    <value>A felhasználó törlése sikerült.</value>
+  </data>
+  <data name="CertificateTemplateCustomizeCertificateText" xml:space="preserve">
+    <value>Tanúsítvány szövegének testreszabása</value>
+  </data>
+  <data name="CertificateTemplateEditHtmlToCustomizeText" xml:space="preserve">
+    <value>Szerkessze a HTML-ben lévő mezőket a tanúsítvány igény szerinti testreszabásához.</value>
+  </data>
+  <data name="CertificateTemplateSeeInstructions" xml:space="preserve">
+    <value>A testreszabáshoz lásd az utasításokat</value>
+  </data>
+  <data name="CEExamTitle" xml:space="preserve">
+    <value>Osztályozott értékelés címe</value>
+  </data>
+  <data name="CEEnterExamTitle" xml:space="preserve">
+    <value>Adja meg az osztályozott értékelés címét</value>
+  </data>
+  <data name="CourseDeletionSuccess" xml:space="preserve">
+    <value>A kurzus törlése sikerült.</value>
+  </data>
+  <data name="CourseDeletionSuccessAsync" xml:space="preserve">
+    <value>Törlési kérelem sikeresen elküldve. Ez több percet is igénybe vehet.</value>
+  </data>
+  <data name="SomethingWentWrong" xml:space="preserve">
+    <value>Hoppá! Hiba történt.</value>
+  </data>
+  <data name="CompletedOn" xml:space="preserve">
+    <value>Teljesítve ekkor:</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Betöltés...</value>
+  </data>
+  <data name="AutoEnrollTranslationError" xml:space="preserve">
+    <value>A nyelvi fordítással rendelkező kurzusok nem jelölhetők meg automatikusan felvettként.</value>
+  </data>
+  <data name="AllCourseTranslationsExist" xml:space="preserve">
+    <value>A kurzusfordítások már léteznek az összes engedélyezett nyelvhez.</value>
+  </data>
+  <data name="AutoEnrollNotSupportTranslations" xml:space="preserve">
+    <value>Az automatikus beiratkozású kurzusoknál nem használható a nyelvi fordítás.</value>
+  </data>
+  <data name="MinimumLanguageCount" xml:space="preserve">
+    <value>Kurzusfordítások hozzáadásához legalább két nyelvet engedélyezni kell.</value>
+  </data>
+  <data name="LearningPathAdminAccessError" xml:space="preserve">
+    <value>Jelenleg nincs hozzáférése egyik kategóriához sem. Kérjen hozzáférést a globális rendszergazdától.</value>
+  </data>
+  <data name="EmptyRuleError" xml:space="preserve">
+    <value>Legalább egy szabályt ki kell jelölni.</value>
+  </data>
+  <data name="CourseAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Ez módosítja a tanfolyam-hozzárendelést a csoport minden felhasználója számára. Folytatja?</value>
+  </data>
+  <data name="LearningPathAssignmentConfirmationMessage" xml:space="preserve">
+    <value>Ez módosítja a képzésiterv-hozzárendelést a csoport minden felhasználója számára. Folytatja?</value>
+  </data>
+  <data name="UpdateRulesConfirmationMessage" xml:space="preserve">
+    <value>Ez módosítja a csoport felhasználó-hozzárendelését. Folytatja?</value>
+  </data>
+  <data name="CopyPageConferenceId" xml:space="preserve">
+    <value>Konferenciaazonosító: {confId}</value>
+  </data>
+  <data name="CopyPageCopy" xml:space="preserve">
+    <value>Másolás</value>
+  </data>
+  <data name="CopyPageFailedCopy" xml:space="preserve">
+    <value>A másolás nem sikerült</value>
+  </data>
+  <data name="CopyPageHeader" xml:space="preserve">
+    <value>Értekezlet létrehozva</value>
+  </data>
+  <data name="CopyPageLearnMore" xml:space="preserve">
+    <value>További tudnivalók a Teamsről</value>
+  </data>
+  <data name="CopyPageTeamsLink" xml:space="preserve">
+    <value>Csatlakozás a Microsoft Teams-értekezlethez</value>
+  </data>
+  <data name="CreateMeeting" xml:space="preserve">
+    <value>Értekezlet hivatkozásának létrehozása</value>
+  </data>
+  <data name="DatePickerClose" xml:space="preserve">
+    <value>Dátumválasztó bezárása</value>
+  </data>
+  <data name="DatePickerGoToToday" xml:space="preserve">
+    <value>Ugrás a mai napra</value>
+  </data>
+  <data name="DatePickerNextMonth" xml:space="preserve">
+    <value>Ugrás a következő hónapra</value>
+  </data>
+  <data name="DatePickerNextYear" xml:space="preserve">
+    <value>Ugrás a következő évre</value>
+  </data>
+  <data name="DatePickerPreviousMonth" xml:space="preserve">
+    <value>Ugrás az előző hónapra</value>
+  </data>
+  <data name="DatePickerPreviousYear" xml:space="preserve">
+    <value>Ugrás az előző évre</value>
+  </data>
+  <data name="ErrorPageAltText" xml:space="preserve">
+    <value>A hiba grafikája</value>
+  </data>
+  <data name="ErrorPageBack" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="ErrorPageHeading" xml:space="preserve">
+    <value>Az értekezlet létrehozása nem sikerült.</value>
+  </data>
+  <data name="ErrorPageSubHeading" xml:space="preserve">
+    <value>Kérjük, próbálkozzon újra. Ha a probléma továbbra is fennáll, forduljon a rendszergazdához, és ellenőrizze, hogy rendelkezik-e a megfelelő engedélyekkel.</value>
+  </data>
+  <data name="ErrorPageTryAgain" xml:space="preserve">
+    <value>Próbálkozzon újra</value>
+  </data>
+  <data name="HeaderSignOut" xml:space="preserve">
+    <value>Kijelentkezés</value>
+  </data>
+  <data name="MeetingLogoAltText" xml:space="preserve">
+    <value>Indító emblémája</value>
+  </data>
+  <data name="MeetingPageCancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="MeetingPageCreate" xml:space="preserve">
+    <value>Létrehozás</value>
+  </data>
+  <data name="MeetingPageDurationDays" xml:space="preserve">
+    <value>{days} nap</value>
+  </data>
+  <data name="MeetingPageDurationHours" xml:space="preserve">
+    <value>{hours} óra</value>
+  </data>
+  <data name="MeetingPageDurationMinutes" xml:space="preserve">
+    <value>{minutes} perc</value>
+  </data>
+  <data name="MeetingPageHeader" xml:space="preserve">
+    <value>Új értekezlet</value>
+  </data>
+  <data name="MeetingPageInvalidSubject" xml:space="preserve">
+    <value>Érvénytelen tárgy</value>
+  </data>
+  <data name="MeetingPageTitleInput" xml:space="preserve">
+    <value>Cím hozzáadása</value>
+  </data>
+  <data name="MeetingScheduleHeader" xml:space="preserve">
+    <value>Hozzon létre Teams-értekezleteket a kurzushoz.</value>
+  </data>
+  <data name="MeetingSubHeader" xml:space="preserve">
+    <value>A Teams használatához először hozzon létre egy értekezletet, amelyet megoszthat másokkal a tanfolyamon.</value>
+  </data>
+  <data name="SignInButton" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="SignInHeader" xml:space="preserve">
+    <value>Üdvözöljük a Microsoft Teams-értekezletekben</value>
+  </data>
+  <data name="SignInLogo" xml:space="preserve">
+    <value>Bejelentkezési embléma</value>
+  </data>
+  <data name="SignInSubHeader" xml:space="preserve">
+    <value>A Teamsben online értekezletekre hívhatja össze az oktatókat és diákokat.</value>
+  </data>
+  <data name="SignInSubHeaderSignIn" xml:space="preserve">
+    <value>A kezdéshez jelentkezzen be a Microsoft Teamsbe az iskolai fiókjával.</value>
+  </data>
+  <data name="MeetingPageRequiredAttendees" xml:space="preserve">
+    <value>Szükséges résztvevők hozzáadása</value>
+  </data>
+  <data name="MeetingPageEdit" xml:space="preserve">
+    <value>Frissítés</value>
+  </data>
+  <data name="MeetingPageEditHeader" xml:space="preserve">
+    <value>Értekezlet szerkesztése</value>
+  </data>
+  <data name="AllUserPageNoUser" xml:space="preserve">
+    <value>Nincsenek felhasználók kiválasztva</value>
+  </data>
+  <data name="AllUserPageSelectUser" xml:space="preserve">
+    <value>Válassza ki az értekezlethez hozzáadni kívánt felhasználókat</value>
+  </data>
+  <data name="CopyPageLinkCopy" xml:space="preserve">
+    <value>A hivatkozás másolása sikerült</value>
+  </data>
+  <data name="MeetingPagePopUp" xml:space="preserve">
+    <value>Hitelesítési célokból megjelenhet egy előugró üzenet</value>
+  </data>
+  <data name="AddToMeetingList" xml:space="preserve">
+    <value>Hozzáadás az értekezletek listájához</value>
+  </data>
+  <data name="CopyPageCopyLink" xml:space="preserve">
+    <value>Hivatkozás másolása</value>
+  </data>
+  <data name="CopyPageCopyLinkPrompt" xml:space="preserve">
+    <value>A sikeres másolás jelzése</value>
+  </data>
+  <data name="CopyPageLinkShare" xml:space="preserve">
+    <value>Másolja le a hivatkozást, hogy megoszthassa a felhasználókkal és a tanulókkal</value>
+  </data>
+  <data name="CopyPageMeetingSuccessful" xml:space="preserve">
+    <value>Az értekezlet sikeres létrehozását jelző kép</value>
+  </data>
+  <data name="CopyPageTitle" xml:space="preserve">
+    <value>Cím</value>
+  </data>
+  <data name="CreateMeetingPrompt" xml:space="preserve">
+    <value>Értekezlet létrehozása</value>
+  </data>
+  <data name="GroupsText" xml:space="preserve">
+    <value>Csoportok</value>
+  </data>
+  <data name="MaxParticipationPrompt" xml:space="preserve">
+    <value>Nem hozható létre értekezlet a következőhöz: ${0} több mint ${1} felhasználóval</value>
+  </data>
+  <data name="MeetingPageAllUsers" xml:space="preserve">
+    <value>Minden felhasználó:</value>
+  </data>
+  <data name="MeetingPageBodyInput" xml:space="preserve">
+    <value>Írja be az értekezlet adatait</value>
+  </data>
+  <data name="EnterValidGroupName" xml:space="preserve">
+    <value>Adjon meg egy érvényes csoportnevet.</value>
+  </data>
+  <data name="EnterValidOrgName" xml:space="preserve">
+    <value>Adjon meg egy érvényes szervezetnevet.</value>
+  </data>
+  <data name="LearningPathCreateSuccess" xml:space="preserve">
+    <value>A képzési terv létrehozása sikerült!</value>
+  </data>
+  <data name="EnrolledCoursesNew" xml:space="preserve">
+    <value>Felvett kurzusok</value>
+  </data>
+  <data name="EnrolledGroups" xml:space="preserve">
+    <value>Beiratkozott csoportok</value>
+  </data>
+  <data name="GroupsEnrolled_AllCaps" xml:space="preserve">
+    <value>BEIRATKOZOTT CSOPORTOK</value>
+  </data>
+  <data name="LearningPathsEnrolled_AllCaps" xml:space="preserve">
+    <value>FELVETT KÉPZÉSI TERVEK</value>
+  </data>
+  <data name="UserGroupsUnavailable" xml:space="preserve">
+    <value>A felhasználói csoportok nem érhetők el.</value>
+  </data>
+  <data name="UserLearningPathsUnavailable" xml:space="preserve">
+    <value>A képzési tervek nem érhetők el.</value>
+  </data>
+  <data name="ViewProfile" xml:space="preserve">
+    <value>Profil megtekintése</value>
+  </data>
+  <data name="ProfileDetails" xml:space="preserve">
+    <value>Profil adatai</value>
+  </data>
+  <data name="Generic_View_Learner" xml:space="preserve">
+    <value>Megtekintés tanulóként</value>
+  </data>
+  <data name="ManageUsersNotSupported" xml:space="preserve">
+    <value>A felhasználók kezelése nem lehetséges az automatikusan felvett kurzusoknál.</value>
+  </data>
+  <data name="UserNotEnrolledGroup" xml:space="preserve">
+    <value>Ez a felhasználó egyetlen csoportban sincs beiratkozva.</value>
+  </data>
+  <data name="UserNotEnrolledLearningPath" xml:space="preserve">
+    <value>Ez a felhasználó egyetlen képzési tervre sem iratkozott be.</value>
+  </data>
+  <data name="CourseNotAssignedGroup" xml:space="preserve">
+    <value>Ez a tanfolyam egyetlen csoporthoz sincs hozzárendelve.</value>
+  </data>
+  <data name="LearningPathNotAssignedGroup" xml:space="preserve">
+    <value>Ez a képzési terv egyetlen csoporthoz sincs hozzárendelve.</value>
+  </data>
+  <data name="AddGlobalAdmin" xml:space="preserve">
+    <value>Globális rendszergazda hozzáadása</value>
+  </data>
+  <data name="AddGroupAdmin" xml:space="preserve">
+    <value>Csoportadminisztrátor hozzáadása</value>
+  </data>
+  <data name="AddOrganizationAdmin" xml:space="preserve">
+    <value>Szervezeti adminisztrátor hozzáadása</value>
+  </data>
+  <data name="EnterValidContact" xml:space="preserve">
+    <value>Adjon meg egy érvényes kapcsolattartót.</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Kategóriák</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategória</value>
+  </data>
+  <data name="Courses" xml:space="preserve">
+    <value>Kurzusok</value>
+  </data>
+  <data name="CategoryCreateSuccess" xml:space="preserve">
+    <value>A kategória létrehozása sikerült!</value>
+  </data>
+  <data name="CategoryUpdateSuccess" xml:space="preserve">
+    <value>A kategória frissítése sikeresen megtörtént!</value>
+  </data>
+  <data name="CourseCreateSuccess" xml:space="preserve">
+    <value>A kurzus létrehozása sikeresen megtörtént!</value>
+  </data>
+  <data name="CourseUpdateSuccess" xml:space="preserve">
+    <value>A kurzus frissítése sikeresen megtörtént!</value>
+  </data>
+  <data name="MobileApplication" xml:space="preserve">
+    <value>Mobilalkalmazás</value>
+  </data>
+  <data name="SettingsBrandColourTextWillApplicableToMobile" xml:space="preserve">
+    <value>A szín a mobilalkalmazás kezdőképernyőjére lesz alkalmazva.</value>
+  </data>
+  <data name="SettingsMobileAppColourPickerTitle" xml:space="preserve">
+    <value>Alkalmazás háttérszíne</value>
+  </data>
+  <data name="SettingsMobileApplicationName" xml:space="preserve">
+    <value>Mobilalkalmazás neve</value>
+  </data>
+  <data name="SettingsTextWillApplicableToMobile" xml:space="preserve">
+    <value>A szöveg mobileszközökre lesz alkalmazva.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationName" xml:space="preserve">
+    <value>A szöveg a mobilalkalmazás kezdőképernyőjén jelenik meg.</value>
+  </data>
+  <data name="SettingsTextMobileApplicationShortName" xml:space="preserve">
+    <value>A szöveg a mobilalkalmazás tálcaikonjánál jelenik meg.</value>
+  </data>
+  <data name="SettingsMobileApplicationShortName" xml:space="preserve">
+    <value>Mobilalkalmazás rövid neve</value>
+  </data>
+  <data name="MobileLogo" xml:space="preserve">
+    <value>Alkalmazás emblémája (512 képpont x 512 képpont)</value>
+  </data>
+  <data name="MobileLogoSize" xml:space="preserve">
+    <value>Szükséges méret: 512px X 512px</value>
+  </data>
+  <data name="SettingsMobileAppNameTextMaxLength" xml:space="preserve">
+    <value>45 karakter</value>
+  </data>
+  <data name="SettingsMobileAppShortNameTextMaxLength" xml:space="preserve">
+    <value>12 karakter</value>
+  </data>
+  <data name="MobileAppBuildReference" xml:space="preserve">
+    <value>Ez a dokumentum segít létrehozni az AAB-fájlokat a mobilalkalmazáshoz</value>
+  </data>
+  <data name="TWABuildLinkText" xml:space="preserve">
+    <value>Útmutató mobilalkalmazások létrehozásához</value>
+  </data>
+  <data name="AddNewCourse" xml:space="preserve">
+    <value>Új kurzus hozzáadása</value>
+  </data>
+  <data name="AddOrImportCourse" xml:space="preserve">
+    <value>Új kurzus hozzáadása vagy importálása</value>
+  </data>
+  <data name="BackToMarketplace" xml:space="preserve">
+    <value>Vissza a tartalom-piactérre</value>
+  </data>
+  <data name="BulkUploadInfo" xml:space="preserve">
+    <value>Zip-fájl tallózása és feltöltése</value>
+  </data>
+  <data name="BulkUploadLabel" xml:space="preserve">
+    <value>Tömeges feltöltés</value>
+  </data>
+  <data name="ContentMarketplace" xml:space="preserve">
+    <value>Tartalom-piactér</value>
+  </data>
+  <data name="ContentProviders" xml:space="preserve">
+    <value>Tartalomszolgáltatók</value>
+  </data>
+  <data name="ImportCourse" xml:space="preserve">
+    <value>Kurzus importálása</value>
+  </data>
+  <data name="ImportHeader" xml:space="preserve">
+    <value>Mit szeretne tenni?</value>
+  </data>
+  <data name="ImportHeaderInfo" xml:space="preserve">
+    <value>Tartalom feltöltése a számítógépről/meghajtóról, vagy tartalom importálása a piactérről</value>
+  </data>
+  <data name="Marketplace" xml:space="preserve">
+    <value>Marketplace</value>
+  </data>
+  <data name="MarketPlaceCardInfo" xml:space="preserve">
+    <value>Tartalom böngészése és importálása a Marketplace-ről</value>
+  </data>
+  <data name="MarketPlaceImport" xml:space="preserve">
+    <value>Importálás</value>
+  </data>
+  <data name="NewCourseInfo" xml:space="preserve">
+    <value>Tartalom feltöltése a számítógépről vagy a lemezről offline állapotban</value>
+  </data>
+  <data name="NewcourseSmall" xml:space="preserve">
+    <value>Új kurzus</value>
+  </data>
+  <data name="SeeMoreDetails" xml:space="preserve">
+    <value>További részletek</value>
+  </data>
+  <data name="CourseImportFailure" xml:space="preserve">
+    <value>Nem sikerült importálni a kurzust. Kérjük, próbálkozzon újra később.</value>
+  </data>
+  <data name="CourseImportSuccess" xml:space="preserve">
+    <value>A tanfolyam sikeresen importálva a következő helyre: ${0}</value>
+  </data>
+  <data name="NoOfUsers" xml:space="preserve">
+    <value>Felhasználók száma</value>
+  </data>
+  <data name="TotalUsers" xml:space="preserve">
+    <value>Felhasználók összesen</value>
+  </data>
+  <data name="TotalUsersOnThePlatform" xml:space="preserve">
+    <value>A platform összes felhasználója</value>
+  </data>
+  <data name="BackToCourse" xml:space="preserve">
+    <value>Vissza a kurzushoz</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Kategória kiválasztása</value>
+  </data>
+  <data name="ChooseCategoryInfo" xml:space="preserve">
+    <value>Válassza ki a kurzus importálási kategóriáját:</value>
+  </data>
+  <data name="HoursTime" xml:space="preserve">
+    <value>óra</value>
+  </data>
+  <data name="HourTime" xml:space="preserve">
+    <value>óra</value>
+  </data>
+  <data name="MinsTime" xml:space="preserve">
+    <value>perc</value>
+  </data>
+  <data name="MinTime" xml:space="preserve">
+    <value>perc</value>
+  </data>
+  <data name="ReadLess" xml:space="preserve">
+    <value>Kevesebb információ</value>
+  </data>
+  <data name="ReadMore" xml:space="preserve">
+    <value>További információ</value>
+  </data>
+  <data name="ViewLearnerInfo" xml:space="preserve">
+    <value>A kurzus részleteinek megtekintése, ahogy a tanulónak jelenik meg</value>
+  </data>
+  <data name="ShowAnswers" xml:space="preserve">
+    <value>Válaszok megjelenítése a tanulónak</value>
+  </data>
+  <data name="AddExplanation" xml:space="preserve">
+    <value>Válasz magyarázatának hozzáadása</value>
+  </data>
+  <data name="AddExplanationToolTip" xml:space="preserve">
+    <value>Magyarázat hozzáadása</value>
+  </data>
+  <data name="MultiChoiceToggleLabel" xml:space="preserve">
+    <value>Ez több helyes válasszal rendelkező kérdés</value>
+  </data>
+  <data name="SearchLearningPaths" xml:space="preserve">
+    <value>Képzési tervek keresése</value>
+  </data>
+  <data name="SearchForGroups" xml:space="preserve">
+    <value>Csoportok keresése</value>
+  </data>
+  <data name="CategorySearchLabel" xml:space="preserve">
+    <value>Írja be a kategórianevet</value>
+  </data>
+  <data name="OKLabel" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="QuestionToggleInfo" xml:space="preserve">
+    <value>Ha módosítja az egy/több válasz beállítást, a rendszer törli az aktuális válaszkijelölést. Biztosan folytatja?</value>
+  </data>
+  <data name="AddAnotheLanguage" xml:space="preserve">
+    <value>Másik nyelv hozzáadása</value>
+  </data>
+  <data name="AddInMultipleLanguages" xml:space="preserve">
+    <value>Mezők szerkesztése a(z) ${0} mező több nyelven való hozzáadásához</value>
+  </data>
+  <data name="CreateRegularExpression" xml:space="preserve">
+    <value>Reguláris kifejezés létrehozása</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Dátum</value>
+  </data>
+  <data name="DefaultLanguage" xml:space="preserve">
+    <value>Alapértelmezett nyelv</value>
+  </data>
+  <data name="EditFields" xml:space="preserve">
+    <value>Mezők szerkesztése</value>
+  </data>
+  <data name="EnterErrorMessage" xml:space="preserve">
+    <value>Adja meg a hibaüzenetet</value>
+  </data>
+  <data name="ErrorMessageInputHelperText" xml:space="preserve">
+    <value>Ez az üzenet jelenik meg a felhasználóknak, ha eltérnek az ellenőrzési feltételektől.</value>
+  </data>
+  <data name="FillAllFields" xml:space="preserve">
+    <value>Kérjük, töltse ki az összes mezőt</value>
+  </data>
+  <data name="Heading" xml:space="preserve">
+    <value>Címsor</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="LocalizedOneLanguageOnly" xml:space="preserve">
+    <value>Jelenleg csak egy nyelvre van honosítva.</value>
+  </data>
+  <data name="Numerals" xml:space="preserve">
+    <value>Számok</value>
+  </data>
+  <data name="NumeralsFormat" xml:space="preserve">
+    <value>Csak számok (0-9)</value>
+  </data>
+  <data name="RegularExpression" xml:space="preserve">
+    <value>Reguláris kifejezés</value>
+  </data>
+  <data name="RegularExpressionInputPlaceholder" xml:space="preserve">
+    <value>Adjon meg egy olyan reguláris kifejezést, amely beviteli mintát ír le</value>
+  </data>
+  <data name="SetValidationCriteria" xml:space="preserve">
+    <value>Ellenőrzési feltételek beállítása</value>
+  </data>
+  <data name="SetValidationsFor" xml:space="preserve">
+    <value>Ellenőrzések beállítása a következőhöz:</value>
+  </data>
+  <data name="ValidationPanelHeadingHelperText" xml:space="preserve">
+    <value>Az itt beállított ellenőrzési feltételek és hibaüzenet megjelenik a felhasználók számára, amikor frissítik a profilmezők értékeit.</value>
+  </data>
+  <data name="DescriptionHelperText" xml:space="preserve">
+    <value>Ez jelenik meg a felhasználók számára a profilpanel szövegmezőjének beviteli mezőjében</value>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>Hibaüzenet</value>
+  </data>
+  <data name="AddInMoreLanguages" xml:space="preserve">
+    <value>További nyelvek hozzáadása</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nem</value>
+  </data>
+  <data name="Translation" xml:space="preserve">
+    <value>Fordítás</value>
+  </data>
+  <data name="ValidationSaveDescription" xml:space="preserve">
+    <value>Az érvényesítési szabály módosításai törlik a profilmező összes meglévő tanulói értékét.</value>
+  </data>
+  <data name="ValidationSaveHeading" xml:space="preserve">
+    <value>Érvényesítési módosítások mentése</value>
+  </data>
+  <data name="CEMultiMarkCorrectAnswer" xml:space="preserve">
+    <value>Jelöljön meg egy lehetőséget helyes válaszként.</value>
+  </data>
+  <data name="If" xml:space="preserve">
+    <value>Ha</value>
+  </data>
+  <data name="SearchProfileFieldPlaceholder" xml:space="preserve">
+    <value>Érvényes profilmezőérték keresése</value>
+  </data>
+  <data name="InvalidTenantId" xml:space="preserve">
+    <value>A TenantId érvénytelen</value>
+  </data>
+  <data name="TenantId" xml:space="preserve">
+    <value>TenantId</value>
+  </data>
+  <data name="ValidateTenantId" xml:space="preserve">
+    <value>TenantId ellenőrzése</value>
+  </data>
+  <data name="ValidTenantId" xml:space="preserve">
+    <value>A TenantId érvényes</value>
+  </data>
+  <data name="AnalyticsDisableText" xml:space="preserve">
+    <value>Részletekért keresse fel a következő helyet: ${0}</value>
+  </data>
+  <data name="Serv_Impl_Offline_ErrInvalidOfflineId" xml:space="preserve">
+    <value>A felhasználónév/jelszó érvénytelen. A felhasználónévnek legalább 2 karakterből kell állnia. A jelszónak legalább 6 karakterből kell állnia, és egy nagybetűt, kisbetűt, alfanumerikus karaktert és speciális karaktert kell tartalmaznia.</value>
+  </data>
+  <data name="CommonContentSelectInfo" xml:space="preserve">
+    <value>Ha a „Közös” beállítást választja szervezetként, a tartalom az összes szervezet számára elérhetővé válik.</value>
+  </data>
+  <data name="UpdatePassword" xml:space="preserve">
+    <value>Jelszó frissítése</value>
+  </data>
+  <data name="UpdatePasswordHelperText" xml:space="preserve">
+    <value>Nem tudja olvasni a korábbi/aktuális jelszót. Írja be az újat a frissítéshez.</value>
+  </data>
+  <data name="CreateManually" xml:space="preserve">
+    <value>Manuális létrehozás</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Jelszó megadása</value>
+  </data>
+  <data name="LearnerPassword" xml:space="preserve">
+    <value>Tanulói jelszó</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>Jelszó beállítása</value>
+  </data>
+  <data name="SystemGenerated" xml:space="preserve">
+    <value>Rendszer által létrehozott</value>
+  </data>
+  <data name="SystemGeneratedPassword" xml:space="preserve">
+    <value>Rendszer által létrehozott jelszó</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Felhasználónév</value>
+  </data>
+  <data name="EnterAtleastThreeChars" xml:space="preserve">
+    <value>Adjon meg legalább három karaktert</value>
+  </data>
+  <data name="EnterUserName" xml:space="preserve">
+    <value>Adja meg a felhasználónevet</value>
+  </data>
+  <data name="PasswordInputErrorMessage" xml:space="preserve">
+    <value>A jelszónak legalább négy karakterből kell állnia</value>
+  </data>
+  <data name="ShuffleAnswers" xml:space="preserve">
+    <value>Válaszlehetőségek összekeverése</value>
+  </data>
+  <data name="AssessmentTitle" xml:space="preserve">
+    <value>Cím</value>
+  </data>
+  <data name="QuestionTypeDropDownLabel" xml:space="preserve">
+    <value>Kérdés típusa:</value>
+  </data>
+  <data name="QuestionTypeTitle" xml:space="preserve">
+    <value>Kérdéstípus kiválasztása</value>
+  </data>
+  <data name="SingleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ – egyetlen helyes válasz</value>
+  </data>
+  <data name="MultipleChoiceQuestionOption" xml:space="preserve">
+    <value>MCQ – több helyes válasz</value>
+  </data>
+  <data name="FillInTheBlanksOption" xml:space="preserve">
+    <value>Üres helyek kitöltése</value>
+  </data>
+  <data name="TrueOrFalseOption" xml:space="preserve">
+    <value>Igaz és hamis</value>
+  </data>
+  <data name="BlankFieldNumber" xml:space="preserve">
+    <value>${0}. számú üres mező</value>
+  </data>
+  <data name="True" xml:space="preserve">
+    <value>Igaz</value>
+  </data>
+  <data name="False" xml:space="preserve">
+    <value>Hamis</value>
+  </data>
+  <data name="ExactAnswers" xml:space="preserve">
+    <value>Pontos egyezés</value>
+  </data>
+  <data name="ContainsAnswer" xml:space="preserve">
+    <value>Tartalmazza</value>
+  </data>
+  <data name="ErrorAnswerMissing" xml:space="preserve">
+    <value>Nincs(enek) megadva a helyes válasz(ok) a kérdésre. Adja meg a válasz(oka)t, majd próbálkozzon újra.</value>
+  </data>
+  <data name="ErrorBlankAbsentQuestion" xml:space="preserve">
+    <value>Adjon meg választ legalább egy üres helyen, és próbálkozzon újra.</value>
+  </data>
+  <data name="DeleteBlankNotification" xml:space="preserve">
+    <value>Az üres hely eltávolításához használja a Kuka ikont.</value>
+  </data>
+  <data name="CommonContent" xml:space="preserve">
+    <value>Gyakori tartalom</value>
+  </data>
+  <data name="AddContent" xml:space="preserve">
+    <value>Tartalom hozzáadása</value>
+  </data>
+  <data name="AttachedFiles" xml:space="preserve">
+    <value>Csatolt fájlok</value>
+  </data>
+  <data name="CopyPasteLink" xml:space="preserve">
+    <value>Másolja és illessze be a fájl hivatkozását.</value>
+  </data>
+  <data name="ReplaceFile" xml:space="preserve">
+    <value>Fájl cseréje</value>
+  </data>
+  <data name="SCORMZipFile" xml:space="preserve">
+    <value>Ez egy SCORM.zip fájl</value>
+  </data>
+  <data name="UploadFromComputer" xml:space="preserve">
+    <value>Feltöltés számítógépről</value>
+  </data>
+  <data name="UploadSCORMZip" xml:space="preserve">
+    <value>A SCORM-fájlok feltöltéséhez .zip formátum szükséges.</value>
+  </data>
+  <data name="UploadSupportedFiles" xml:space="preserve">
+    <value>Fájl feltöltése támogatott formátumokból.</value>
+  </data>
+  <data name="FillBlankToolTip" xml:space="preserve">
+    <value>A tanuló válasza helyesként lesz megjelölve, ha megfelel az adminisztrátor által megadott bármelyik értéknek. A válasz szövegében több érték is megadható, például: „Macska;A macska;macskák” stb.</value>
+  </data>
+  <data name="PasteBlankNotification" xml:space="preserve">
+    <value>Új üres hely hozzáadásához válassza az „Üres mező hozzáadása” gombot.</value>
+  </data>
+  <data name="BulkUploadOptionsHelperText" xml:space="preserve">
+    <value>További beállítások hozzáadásához használja a tömeges feltöltést</value>
+  </data>
+  <data name="DownloadOptionsHelperText" xml:space="preserve">
+    <value>Töltse le a meglévő CSV-fájlt, majd a beállítások frissítése után töltse fel. Bármely más CSV-fájl feltöltése a profilmező meglévő beállításainak elvesztését eredményezi</value>
+  </data>
+  <data name="CourseSearchLabel" xml:space="preserve">
+    <value>Írja be a kurzus nevét</value>
+  </data>
+  <data name="NoCategorySearchLabel" xml:space="preserve">
+    <value>Nincs elérhető kategória</value>
+  </data>
+  <data name="NoCourseSearchLabel" xml:space="preserve">
+    <value>Nincsenek elérhető kurzusok</value>
+  </data>
+  <data name="SearchInputLengthLabel" xml:space="preserve">
+    <value>A keresésbevitelnek legalább 3 karakterből kell állnia.</value>
+  </data>
+  <data name="SearchResultText" xml:space="preserve">
+    <value>A keresett kifejezésnek ${0} felhasználó felel meg</value>
+  </data>
+  <data name="FillBlankContainsToolTip" xml:space="preserve">
+    <value>A tanuló válasza helyesként lesz megjelölve, ha megfelel az adminisztrátor által megadott bármelyik értéknek. A válasz szövegében több érték is megadható, például: „Macska;A macska;macskák“ stb.</value>
+  </data>
+  <data name="FillBlankExactMatchToolTip" xml:space="preserve">
+    <value>A program csak egy értéket fogad el, és a válasz kiértékelésekor megkülönbözteti a kis- és nagybetűket.</value>
+  </data>
+  <data name="MatchCriterionTitle" xml:space="preserve">
+    <value>Megfeleltetés feltételének kiválasztása</value>
+  </data>
+  <data name="AddToOrganizationText" xml:space="preserve">
+    <value>Hozzáadás a szervezethez</value>
+  </data>
+  <data name="changeOrganizationLabel" xml:space="preserve">
+    <value>A szervezet módosítása mezők módosítását eredményezné, és adatvesztéssel járhatna</value>
+  </data>
+  <data name="DifferentOrganizationUpdateWarn" xml:space="preserve">
+    <value>A felhasználó már létezik egy másik szervezetben. Frissíti a szervezetet?</value>
+  </data>
+  <data name="EnrollUserError" xml:space="preserve">
+    <value>A felhasználó nem része szervezetnek</value>
+  </data>
+  <data name="EnrolUser" xml:space="preserve">
+    <value>Felhasználó regisztrációja</value>
+  </data>
+  <data name="EnrollUser" xml:space="preserve">
+    <value>Felhasználó regisztrálása</value>
+  </data>
+  <data name="OrganizationChangeText" xml:space="preserve">
+    <value>Szervezet módosítása</value>
+  </data>
+  <data name="OrganizationUpdateSuccess" xml:space="preserve">
+    <value>A szervezet frissítése sikerült.</value>
+  </data>
+  <data name="ProceedText" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="SameOrganizationUpdateWarn" xml:space="preserve">
+    <value>A felhasználó már létezik ugyanabban a szervezetben. Folytatja?</value>
+  </data>
+  <data name="AllOrganization" xml:space="preserve">
+    <value>Minden szervezet</value>
+  </data>
+  <data name="BulkEnroll" xml:space="preserve">
+    <value>Tömeges regisztráció</value>
+  </data>
+  <data name="AddDependency" xml:space="preserve">
+    <value>Függőség hozzáadása</value>
+  </data>
+  <data name="AssociateFieldErrorText" xml:space="preserve">
+    <value>Ez a művelet nem hajtható végre, mert egy másik mezővel van társítva</value>
+  </data>
+  <data name="AssociateFieldTooltip" xml:space="preserve">
+    <value>Ez a mező a(z) ${0} mezővel van társítva</value>
+  </data>
+  <data name="ChooseDependency" xml:space="preserve">
+    <value>Függőség kiválasztása</value>
+  </data>
+  <data name="ChangeDependencyConfirmationText" xml:space="preserve">
+    <value>A meglévő mezőkkel való társítások módosítása adatvesztéssel jár. Folytatja?</value>
+  </data>
+  <data name="AddInAnotherLanguage" xml:space="preserve">
+    <value>Másik nyelv hozzáadása</value>
+  </data>
+  <data name="CurrentlyLocalizedLanguage" xml:space="preserve">
+    <value>Jelenleg a következő nyelvre honosítva:</value>
+  </data>
+  <data name="DeleteThisLanguage" xml:space="preserve">
+    <value>Nyelv törlése</value>
+  </data>
+  <data name="EditLanguages" xml:space="preserve">
+    <value>Nyelvek szerkesztése</value>
+  </data>
+  <data name="SelectNewLanguage" xml:space="preserve">
+    <value>Új nyelv kiválasztása</value>
+  </data>
+  <data name="ContentAddOrEditLanguages" xml:space="preserve">
+    <value>Hozzáadás/szerkesztés több nyelven</value>
+  </data>
+  <data name="EditFieldsDescription" xml:space="preserve">
+    <value>A mezők szerkesztésével több nyelven is megadhat/beírhat mezőfejlécet.</value>
+  </data>
+  <data name="EditFieldsLabel" xml:space="preserve">
+    <value>Mezők szerkesztése</value>
+  </data>
+  <data name="GlobalSettings" xml:space="preserve">
+    <value>Általános beállítások</value>
+  </data>
+  <data name="BulkUploadDependencyText" xml:space="preserve">
+    <value>Tömeges feltöltéssel töltse fel a beállításokat (.csv).</value>
+  </data>
+  <data name="DependencyTooltipText" xml:space="preserve">
+    <value>Ez a mező egy másik mezővel van társítva</value>
+  </data>
+  <data name="AddBulkuserOrganizationWarningText" xml:space="preserve">
+    <value>Egy másik szervezethez tartozó meglévő felhasználó hozzáadása a felhasználó szervezetének megváltozását eredményezi. Folytatja?</value>
+  </data>
+  <data name="Organizationsettings" xml:space="preserve">
+    <value>Szervezeti beállítások</value>
+  </data>
+  <data name="SelfAdminRemoveInfo" xml:space="preserve">
+    <value>Saját magát nem távolíthatja el rendszergazdaként</value>
+  </data>
+  <data name="OfflineCourseSyncToolTip" xml:space="preserve">
+    <value>Tanfolyam beállításai. A tanulók offline is hozzáférhetnek ehhez a leckéhez</value>
+  </data>
+  <data name="EditRules" xml:space="preserve">
+    <value>Szabályok szerkesztése</value>
+  </data>
+</root>

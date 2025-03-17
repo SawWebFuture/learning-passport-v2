@@ -1,0 +1,107 @@
+﻿[
+  {
+    "DisplayOrder": 1,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": true,
+    "MappingId": -1,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "First Name",
+        "IsDefault": true
+      }
+    ],
+    "Type": "TextfieldUnit",
+    "ValidationLogic": null,
+    "Value": "FirstName"
+  },
+  {
+    "DisplayOrder": 3,
+    "Editable": false,
+    "Hidden": false,
+    "Mandatory": true,
+    "MappingId": -3,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Phone Number",
+        "IsDefault": true
+      }
+    ],
+    "Type": "TextfieldUnit",
+    "ValidationLogic": null,
+    "Value": "+2 3456789012"
+  },
+  {
+    "DisplayOrder": 4,
+    "Editable": true,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": -4,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "ProfilePicUrl",
+        "IsDefault": true
+      }
+    ],
+    "Type": "TextfieldUnit",
+    "ValidationLogic": null,
+    "Value": null
+  },
+  {
+    "DisplayOrder": 5,
+    "Editable": false,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": -5,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "PrivacyTerms",
+        "IsDefault": true
+      }
+    ],
+    "Type": "TextfieldUnit",
+    "ValidationLogic": null,
+    "Value": ""
+  },
+  {
+    "DisplayOrder": 6,
+    "Editable": false,
+    "Hidden": false,
+    "Mandatory": false,
+    "MappingId": 1,
+    "Name": [
+      {
+        "LanguageCode": "en-US",
+        "Value": "Gender",
+        "IsDefault": true
+      },
+      {
+        "LanguageCode": "hi-IN",
+        "Value": "लिंग",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ja",
+        "Value": "性別",
+        "IsDefault": false
+      },
+      {
+        "LanguageCode": "ar-SA",
+        "Value": "جنس تذكير أو تأنيث",
+        "IsDefault": false
+      }
+    ],
+    "Type": "DropdownType",
+    "PossibleValuesFileUri": null,
+    "PossibleValues": [
+      "Male",
+      "Female",
+      "Other"
+    ],
+    "Value": "Female"
+  }
+]

@@ -1,0 +1,915 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<pages:BaseContentView xmlns="http://xamarin.com/schemas/2014/forms"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                       xmlns:resources="clr-namespace:MEC_Mobile.Resource;assembly=MEC_Mobile"
+                       xmlns:ValueConverters="clr-namespace:MEC_Mobile.View.Converters;assembly=MEC_Mobile"
+                       xmlns:local="clr-namespace:MEC_Mobile"
+                       x:Class="MEC_Mobile.View.LessonsView"
+                       AutomationProperties.IsInAccessibleTree="False"
+                       xmlns:pages="clr-namespace:MEC_Mobile.View;assembly=MEC_Mobile"
+                       xmlns:ffimageloading="clr-namespace:FFImageLoading.Forms;assembly=FFImageLoading.Forms"
+                       xmlns:fftransformations="clr-namespace:FFImageLoading.Transformations;assembly=FFImageLoading.Transformations"
+                       xmlns:ffimageloadingsvg="clr-namespace:FFImageLoading.Svg.Forms;assembly=FFImageLoading.Svg.Forms"
+                       xmlns:design="clr-namespace:MEC_Mobile;assembly=MEC_Mobile"
+                       xmlns:common="clr-namespace:MEC_Mobile.Helpers;assembly=MEC_Mobile"
+                       xmlns:contentViews="clr-namespace:MEC_Mobile.View.ContentViews;assembly=MEC_Mobile"
+                       xmlns:control="clr-namespace:ProgressRingControl.Forms.Plugin;assembly=ProgressRing.Forms.Plugin"
+                       Title="{Binding Title}">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <ValueConverters:InverseBooleanConverter x:Key="inverse" />
+            <ValueConverters:CourseContentItemTypeToStringConverter x:Key="typetostring" />
+            <ValueConverters:CheckLessonToShowPlayIconFromConverter x:Key="showPlayIcon" />
+            <ValueConverters:ShowTickForCompletedLessons x:Key="ShowLessonCompletedTick" />
+            <ValueConverters:ShowLessonDownloadedIconFromConverter x:Key="showLocalLessonIndicator" />
+            <ValueConverters:ShowLessonNumberForIncompleteLessons x:Key="ShowLessonNumber" />
+            <ValueConverters:LockedLessonHelpText x:Key="LockedHelpText" />
+            <ValueConverters:OpacityForLessonIcons x:Key="ImageOpacity" />
+            <ValueConverters:CourseItemTypeLockedMessage x:Key="ItemType" />
+            <ValueConverters:OpacityForCertificateIcon x:Key="CertImageOpacity" />
+            <ValueConverters:LessonIdToString x:Key="LessonToString" />
+            <ValueConverters:LessonTypeToHeaderText x:Key="LessonTypeToHeaderString" />
+            <ValueConverters:CertificateImageConverter x:Key="CertificateImage" />
+            <ValueConverters:HighLightSelectedLesson x:Key="highLightSelectedLesson" />
+            <ValueConverters:HighLightSelectedLessonItem x:Key="highLightSelectedLessonItem" />
+            <ValueConverters:HighLightSelectedLessonFont x:Key="highLightSelectedLessonFont" />
+            <ValueConverters:AppColorToButtonConverter x:Key="appColorToButtonConverter" />
+            <ValueConverters:ShowQuizIndication x:Key="ShowQuizIndicationLabel" />
+            <ffimageloadingsvg:SvgImageSourceConverter x:Key="SvgImageSourceConverter"/>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <ContentPage.Content>
+        <Grid>
+            <Grid x:Name="parentLayout"                  
+              HorizontalOptions="FillAndExpand"
+              VerticalOptions="FillAndExpand"
+              BackgroundColor="{StaticResource WhiteColor}"
+              RowSpacing="0"
+              ColumnSpacing="0"
+              IsVisible="{Binding EmptyDownloadedCourseItems , Converter={StaticResource inverse}}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="{Binding FirstRowHeight}" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="0.3*" />
+                    <ColumnDefinition Width="0.7*" />
+                </Grid.ColumnDefinitions>
+                <!-- PDF button and webview: -->
+                <StackLayout x:Name="WebViewStackLayout"
+                         Grid.Row="0"
+                         Grid.Column="{Binding TopViewColumn}"
+                         Grid.ColumnSpan="{Binding TopViewColSpan}"
+                         Grid.RowSpan="{Binding TopViewRowSpan}"
+                         Padding="{Binding LeftTopMargin}"
+                         BackgroundColor="#000000"
+                         IsVisible="{Binding ShowPdfWebViewStack}">
+                    <contentViews:JSEnabledWebView x:Name="webview"
+                                               AutomationProperties.IsInAccessibleTree="True"
+                                               VerticalOptions="FillAndExpand"
+                                               BackgroundColor="#000000" />
+                </StackLayout>
+
+
+                <StackLayout BackgroundColor="White"
+                             Grid.Row="0"
+                             Grid.Column="{Binding TopViewColumn}"
+                             Grid.ColumnSpan="{Binding TopViewColSpan}"
+                             Padding="{Binding LeftTopMargin}"
+                             IsVisible="{Binding LockedItemErrorMessage}"
+                             VerticalOptions="FillAndExpand"
+                             HorizontalOptions="FillAndExpand">
+                    <StackLayout HorizontalOptions="CenterAndExpand"
+                                 VerticalOptions="CenterAndExpand"
+                                 Margin="10,5,10,0">
+                        <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonLockedImage}"
+                                                      HorizontalOptions="Center"
+                                                      HeightRequest="{Binding NoInternetImageHeight}"
+                                                      VerticalOptions="Center"
+                                                      Aspect="AspectFit"
+                                                      AutomationProperties.IsInAccessibleTree="True"
+                                                      AutomationProperties.HelpText="{resources:AccessibilityTranslate LessonLockedImage}"/>
+                        <Label x:Name="LockedText"
+                           FontSize="17"
+                           HorizontalTextAlignment="Center"
+                           FontAttributes="Bold"
+                           VerticalOptions="CenterAndExpand"
+                           Text="{Binding SelectedItemType, Converter={StaticResource ItemType}}"
+                           TextColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                           AutomationProperties.IsInAccessibleTree="True"/>
+                        <Label FontSize="14"
+                           HorizontalTextAlignment="Center"
+                           FontAttributes="Bold"
+                           VerticalOptions="CenterAndExpand"
+                           Text="{resources:Translate LockedLessonMessage}"
+                           AutomationProperties.IsInAccessibleTree="True"/>
+                    </StackLayout>
+                </StackLayout>
+
+
+                <StackLayout BackgroundColor="White"
+                             Grid.Row="0"
+                             Grid.Column="{Binding TopViewColumn}"
+                             Grid.ColumnSpan="{Binding TopViewColSpan}"
+                             Padding="{Binding LeftTopMargin}"
+                             IsVisible="{Binding InLineErrorMessageVisible}"
+                             VerticalOptions="FillAndExpand"
+                             HorizontalOptions="FillAndExpand">
+                    <StackLayout HorizontalOptions="CenterAndExpand"
+                                 VerticalOptions="CenterAndExpand"
+                                 Margin="10,5,10,0">
+                        <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.NoInternetIcon}"
+                                                      HorizontalOptions="Center"
+                                                      HeightRequest="{Binding NoInternetImageHeight}"
+                                                      VerticalOptions="Center"
+                                                      Aspect="AspectFit"/>
+                        <Label FontSize="15"
+                           HorizontalTextAlignment="Center"
+                           FontAttributes="Bold"
+                           VerticalOptions="CenterAndExpand"
+                           Text="{resources:Translate LessonLoadingError}"/>
+                        <Label FontSize="Small"
+                           HorizontalTextAlignment="Center"
+                           FontAttributes="Bold"
+                           VerticalOptions="CenterAndExpand"
+                           Text="{resources:Translate CheckInternetMsg}"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout BackgroundColor="White"
+                             Grid.Row="0"
+                             Grid.Column="{Binding TopViewColumn}"
+                             Grid.ColumnSpan="{Binding TopViewColSpan}"
+                             Padding="{Binding LeftTopMargin}"
+                             IsVisible="{Binding ViewLessonVisible}"
+                             VerticalOptions="FillAndExpand"
+                             HorizontalOptions="FillAndExpand">
+                    <Button HorizontalOptions="CenterAndExpand"
+                        VerticalOptions="CenterAndExpand"
+                        Text="{resources:Translate ViewLessonTxt}"
+                        BorderRadius="20"
+                        Margin="20,10"
+                        Padding="20,10"
+                        AutomationId="{x:Static common:AutomationConstants.ViewLessonAutomationId}"
+                        TextColor="White"
+                        BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                        Command="{Binding OpenPdfCommand}" />
+                </StackLayout>
+
+                <!--Quiz-->
+                <Grid x:Name="QuizStack" 
+                      VerticalOptions="CenterAndExpand"
+                      AutomationProperties.IsInAccessibleTree="True"
+                      AutomationProperties.HelpText ="Quiz"
+                      BackgroundColor="White"
+                      Grid.Row="0"
+                      Grid.Column="{Binding TopViewColumn}"
+                      Grid.ColumnSpan="{Binding TopViewColSpan}"
+                      Padding="{Binding LeftTopMargin}">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="0.3*" />
+                        <ColumnDefinition Width="0.7*" />
+                    </Grid.ColumnDefinitions>
+                    <ffimageloadingsvg:SvgCachedImage x:Name="StartQuizBGImage"
+                       AutomationProperties.IsInAccessibleTree="True"
+                       AutomationProperties.HelpText="{x:Static common:StringConstants.ImageName}"
+                       VerticalOptions="Center"
+                       HorizontalOptions="End"
+                       HeightRequest="100"
+                       WidthRequest="100"
+                       Grid.Row="0"
+                       Grid.Column="0"
+                       Grid.RowSpan="2"                               
+                       Source="{x:Static common:IconConstantsHelper.QuizBanner}"></ffimageloadingsvg:SvgCachedImage>
+                    <StackLayout x:Name="StartQuizStack" 
+                                 AutomationProperties.IsInAccessibleTree="True"
+                                 VerticalOptions="Center"
+                                 HorizontalOptions="StartAndExpand"
+                                 Grid.Row="0"
+                                 Grid.Column="1" 
+                                 Spacing="0"
+                                 Margin="10,0,0,10">
+                        <Label x:Name="QuizMessageLbl"                                
+                               Text="{resources:Translate QuizStartMessage}"
+                               FontSize="Large"
+                               MaxLines="2"
+                               LineBreakMode="TailTruncation"
+                               FontAttributes="Bold"
+                               HorizontalTextAlignment="Start">
+                        </Label>
+                        <Label x:Name="QuizSupportMessageLbl"                             
+                               Text="{resources:Translate QuizStartSupportMessage}"
+                               FontSize="Small"
+                               MaxLines="3"
+                               LineBreakMode="TailTruncation"
+                               HorizontalTextAlignment="Start">
+                        </Label>
+                    </StackLayout>
+                    <Button  Grid.Row="1"
+                             Grid.Column="1"
+                             x:Name="StartQuizBtn"
+                             AutomationProperties.IsInAccessibleTree="True"
+                             AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToEditHelpText}"
+                             Text="{resources:Translate StartQuizBtnTxt}"
+                             BorderRadius="20"                           
+                             Padding="20,10"                             
+                             HorizontalOptions="Start"
+                             VerticalOptions="Start"
+                             TextColor="White"
+                             BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"></Button>
+                </Grid>
+                <StackLayout Spacing="0"
+                             Grid.Row="0"
+                             Grid.Column="{Binding TopViewColumn}"
+                             Grid.ColumnSpan="{Binding TopViewColSpan}"
+                             BackgroundColor="#90000000"
+                             VerticalOptions="FillAndExpand"
+                             HorizontalOptions="FillAndExpand"
+                             IsVisible="{Binding ShowingNextLessonLoader}"
+                             AutomationProperties.IsInAccessibleTree="True">
+                    <StackLayout VerticalOptions="CenterAndExpand"
+                                 HorizontalOptions="CenterAndExpand">
+                        <Grid VerticalOptions="CenterAndExpand"
+                          HorizontalOptions="CenterAndExpand">
+                            <control:ProgressRing 
+                                        RingBaseColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center"
+                                        Grid.Row="0"
+                                        HeightRequest="80"
+                                        WidthRequest="80"
+                                        RingThickness="5"
+                                        RingProgressColor="White"
+                                        IsVisible="True"
+                                        Progress="{Binding ShowNextLessonProgress}" />
+                            <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonPlayerIcon}"
+                                                            Grid.Row="0"
+                                                            AutomationId="{x:Static common:AutomationConstants.NextLessonPlayAutomationID}"
+                                                            VerticalOptions="Center"
+                                                            HorizontalOptions="Center"
+                                                            Aspect="AspectFit"
+                                                            HeightRequest="60"
+                                                            WidthRequest="60" >
+                                <ffimageloading:CachedImage.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding NextLessonContinueCommand}" />
+                                </ffimageloading:CachedImage.GestureRecognizers>
+                            </ffimageloadingsvg:SvgCachedImage>
+                        </Grid>
+                        <Label HorizontalOptions="CenterAndExpand"
+                           VerticalOptions="StartAndExpand"
+                           Text="{resources:Translate UpNextCaps}"
+                           Margin="0"
+                           TextColor="White"
+                           FontSize="Small"
+                           LineBreakMode="TailTruncation"/>
+                        <Label HorizontalOptions="CenterAndExpand"
+                           VerticalOptions="StartAndExpand"
+                           Text="{Binding LessonNumberText}"
+                           Margin="0"
+                           TextColor="White"
+                           FontSize="Small"
+                           LineBreakMode="TailTruncation"/>
+                        <Label HorizontalOptions="CenterAndExpand"
+                           VerticalOptions="StartAndExpand"
+                           Margin="0"
+                           Text="{Binding CourseContentNextLessonTitle}"
+                           TextColor="White"
+                           FontSize="Small"
+                           FontAttributes="Bold"
+                           LineBreakMode="TailTruncation"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout x:Name="ExternalWebViewStackLayout"
+                         Grid.Row="0"
+                         Grid.Column="{Binding TopViewColumn}"
+                         Grid.ColumnSpan="{Binding TopViewColSpan}"
+                         Padding="{Binding LeftTopMargin}">
+                    <contentViews:PDFViewer x:Name="ExternalWebView"
+                                VerticalOptions="FillAndExpand"
+                                AutomationProperties.IsInAccessibleTree="True"
+                                Grid.Row="0"
+                                Grid.Column="0"
+                                HorizontalOptions="FillAndExpand"/>
+                </StackLayout>
+                <!-- Full screen Button-->
+                <ffimageloadingsvg:SvgCachedImage x:Name="MaximizeImage"
+                                            Grid.Row="0"
+                                            Grid.Column="1"
+                                            HeightRequest="50"
+                                            WidthRequest="50"
+                                            HorizontalOptions="End"
+                                            VerticalOptions="End"
+                                            Margin="0,0,10,10"
+                                            Aspect="AspectFit"                                            
+                                            AutomationProperties.IsInAccessibleTree="{Binding ShowMaximizeButton}"
+                                            AutomationProperties.Name="{resources:AccessibilityTranslate MaximizeName}"
+                                            AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToActivateHelpText}"
+                                            IsVisible="{Binding ShowMaximizeButton}"
+                                            Source="{Binding MaximizeIconSource, Converter={StaticResource SvgImageSourceConverter}}"
+                                            ReplaceStringMap="{Binding ShowMaximizeButton, Converter={StaticResource appColorToButtonConverter}}" 
+                                            DownsampleToViewSize="true">
+                    <ffimageloadingsvg:SvgCachedImage.Transformations>
+                        <fftransformations:CircleTransformation />
+                    </ffimageloadingsvg:SvgCachedImage.Transformations>
+                    <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                        <TapGestureRecognizer Command="{Binding FullScreenClicked}"
+                                              NumberOfTapsRequired="1"/>
+                    </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                </ffimageloadingsvg:SvgCachedImage>
+                <RelativeLayout  Grid.Row="0"
+                                 Grid.ColumnSpan="2"
+                                 Padding="0"
+                                 IsVisible="{Binding ShowSwipeUpButton}"
+                                 HorizontalOptions="Center"
+                                 VerticalOptions="End">
+                    <ffimageloadingsvg:SvgCachedImage HeightRequest="30"
+                                                  WidthRequest="30"
+                                                  HorizontalOptions="Start"
+                                                  VerticalOptions="End"
+                                                  Margin="0"
+                                                  Aspect="AspectFill"
+                                                  AutomationProperties.IsInAccessibleTree="{Binding ShowSwipeUpButton}"
+                                                  AutomationProperties.HelpText="Swipe Up"
+                                                  Source="{Binding SwipeUpIconSource, Converter={StaticResource SvgImageSourceConverter}}"
+                                                  ReplaceStringMap="{Binding ShowSwipeUpButton, Converter={StaticResource appColorToButtonConverter}}" />
+                </RelativeLayout>
+                <!-- Downloads layout at the bottom: -->
+                <Frame  HasShadow="True"
+                        x:Name="DownloadsFrame"
+                        Grid.Row="{Binding DownloadsLayoutRow}"
+                        Grid.Column="{Binding DownloadsLayoutColumn}"
+                        Grid.ColumnSpan="{Binding DownloadsLayoutColSpan}"
+                        BorderColor="{StaticResource AppBackgroundColor}"
+                        BackgroundColor="White"
+                        HorizontalOptions="FillAndExpand"
+                        VerticalOptions="Start"
+                        Padding="0"
+                        Margin="0"
+                        IsVisible="{Binding IsLoading , Converter={StaticResource inverse}}">
+                    <Grid Padding="10,0"
+                              x:Name="DownloadbtnLayout"
+                              RelativeLayout.WidthConstraint= "{ConstraintExpression Type=RelativeToParent, Property=Width}"
+                              RowSpacing="0">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="60" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Label x:Name="LessonTitle"
+                               HorizontalOptions="StartAndExpand"
+                               Grid.Row="0"
+                               Grid.Column="0"
+                               Grid.RowSpan="2"
+                               TextColor="{StaticResource CourseContentTypeColor}"
+                               VerticalOptions="CenterAndExpand"
+                               AutomationId="{x:Static common:AutomationConstants.LessonTitle}"
+                               FontSize="Small"
+                               FontAttributes="Bold"
+                               LineBreakMode="TailTruncation">
+                            <Label.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnLessonTitleTapped"
+                                                      NumberOfTapsRequired="1" />
+                            </Label.GestureRecognizers>
+                        </Label>
+                        <StackLayout x:Name="downloadStack"
+                                     Grid.Row="0"
+                                     Grid.Column="1"
+                                     Grid.RowSpan="2"
+                                     VerticalOptions="CenterAndExpand"
+                                     Margin="5,0"
+                                     Spacing="1"
+                                     Padding="0,3,0,0"
+                                     Orientation="Vertical">
+                            <ffimageloadingsvg:SvgCachedImage x:Name="downloadBtn"
+                                                        IsEnabled="{Binding IsEnabled}"
+                                                        HeightRequest="25"
+                                                        WidthRequest="25"
+                                                        IsVisible="{Binding ShowProgress, Converter={StaticResource inverse}}"
+                                                        AutomationProperties.IsInAccessibleTree="True"
+                                                        AutomationProperties.Name="{Binding DownloadButtonName}"
+                                                        AutomationProperties.HelpText="{Binding DownloadButtonHelpText}"
+                                                        HorizontalOptions="Center"
+                                                        VerticalOptions="Center"
+                                                        Aspect="AspectFit"
+                                                        Source="{Binding DownloadImgSource}">
+                                <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding DownloadCommand}"
+                                                          CommandParameter="{x:Reference downloadBtn}"
+                                                          NumberOfTapsRequired="1"/>
+                                </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                            </ffimageloadingsvg:SvgCachedImage>
+                            <control:ProgressRing RingThickness="3"
+                                                  RingBaseColor="{StaticResource CourseCompletionBarBackgroundColor}"
+                                                  HorizontalOptions="Center"
+                                                  VerticalOptions="Center"
+                                                  HeightRequest="25"
+                                                  WidthRequest="25"
+                                                  RingProgressColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                                  IsVisible="{Binding ShowProgress}"
+                                                  Progress="{Binding DownloadProgress}" />
+                            <Label Text="{Binding DownloadStatusText}"
+                                   TextColor="{StaticResource CourseContentTypeColor}"
+                                   FontSize="Micro"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"
+                                   x:Name="downloadBtnString" />
+                        </StackLayout>
+                        <StackLayout x:Name="commentStack"
+                                     Grid.Row="0"
+                                     Grid.Column="2"
+                                     Grid.RowSpan="2"
+                                     Margin="5,0"
+                                     VerticalOptions="CenterAndExpand"
+                                     Spacing="1">
+                            <ffimageloadingsvg:SvgCachedImage x:Name="commentBtn"                                                              
+                                                              HeightRequest="25"
+                                                              WidthRequest="25"
+                                                              HorizontalOptions="Center"
+                                                              VerticalOptions="Center"
+                                                              Aspect="AspectFill"
+                                                              IsVisible="{Binding ShowCommentStack}"
+                                                              AutomationProperties.IsInAccessibleTree="{Binding ShowCommentStack}"
+                                                              AutomationProperties.Name="{resources:AccessibilityTranslate DiscussName}"
+                                                              AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToActivateHelpText}"
+                                                              Source="{x:Static common:IconConstantsHelper.ForumsIcon}" />
+                            <Label Text="{resources:Translate CommentString}"
+                                   TextColor="{StaticResource CourseContentTypeColor}"
+                                   FontSize="Micro"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"
+                                   IsVisible="{Binding ShowCommentStack}"
+                                   x:Name="commentBtnString" />
+                        </StackLayout>
+                        <Grid.GestureRecognizers>
+                            <SwipeGestureRecognizer Command="{Binding ResizeCommand}"
+                                                Direction="Up"/>
+                        </Grid.GestureRecognizers>
+                    </Grid>
+                </Frame>
+                <!-- Lessons List View-->
+                
+                    <ListView x:Name="listView" Grid.Row="{Binding LessonsListRow}"
+                         Grid.Column="0"
+                         Grid.ColumnSpan="{Binding LessonsListColSpan}"
+                         Grid.RowSpan="{Binding LessonsListRowSpan}"
+                          CachingStrategy="RecycleElement"
+                          AutomationId="{x:Static common:AutomationConstants.LessonsList}"
+                          ItemsSource="{Binding CombinedItems}"
+                          SelectedItem="{Binding CourseContentSelectedItem, Mode=TwoWay}"
+                          IsGroupingEnabled="False"
+                          HasUnevenRows="True"
+                          BackgroundColor="{StaticResource LessonListBackgroundColor}"
+                          SeparatorVisibility="Default"
+                          SeparatorColor="DarkGray">
+                        <ListView.Footer>
+                            <StackLayout x:Name="CertificateStack"
+                                     HeightRequest="{Binding CertificateTileHeight}"
+                                     HorizontalOptions="FillAndExpand"
+                                     VerticalOptions="FillAndExpand"
+                                     Spacing="0"
+                                     IsVisible="{Binding CertificateAvailable}"
+                                     AutomationProperties.IsInAccessibleTree="{Binding CertificateAvailable}"
+                                     AutomationProperties.Name="{resources:Translate CertificateText}"
+                                     AutomationProperties.HelpText="{resources:AccessibilityTranslate DoubleTapToActivateHelpText}"
+                                     BackgroundColor="{StaticResource WhiteColor}"
+                                     FlowDirection="{x:Static common:StringConstants.FlexDirection}">
+                                <StackLayout Orientation="Horizontal"
+                                         Padding="20,5,10,5"
+                                         Spacing="14"
+                                         HorizontalOptions="FillAndExpand"
+                                         VerticalOptions="FillAndExpand"
+                                         BackgroundColor="{StaticResource TabletGridBgColor}">
+                                    <ffimageloadingsvg:SvgCachedImage Source="{Binding CourseCompleted, Converter={StaticResource CertificateImage}}"
+                                                                  VerticalOptions="Center"
+                                                                  HorizontalOptions="Start"
+                                                                  Aspect="AspectFit"
+                                                                  HeightRequest="30"
+                                                                  WidthRequest="30"></ffimageloadingsvg:SvgCachedImage>
+                                    <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.CertificateIconImage}"
+                                                                  VerticalOptions="Center"
+                                                                  HorizontalOptions="Center"
+                                                                  Aspect="AspectFit"
+                                                                  HeightRequest="60"
+                                                                  WidthRequest="80"
+                                                                  Opacity="{Binding CourseCompleted, Converter={StaticResource CertImageOpacity}}"></ffimageloadingsvg:SvgCachedImage>
+                                    <Label Text="{resources:Translate CertificateText}"
+                                       VerticalOptions="CenterAndExpand"
+                                       FontSize="Medium"
+                                       TextColor="{StaticResource LessonNameLabelColor}"
+                                       AutomationProperties.IsInAccessibleTree="True"
+                                       HeightRequest="40"
+                                       HorizontalOptions="StartAndExpand"
+                                       LineBreakMode="TailTruncation"
+                                       Margin="0" />
+                                </StackLayout>
+                                <BoxView HeightRequest="1"
+                                     Opacity="0.5"
+                                     VerticalOptions="Fill"
+                                     HorizontalOptions="FillAndExpand"
+                                     Color="{StaticResource ResultBoxViewColor}"></BoxView>
+                            </StackLayout>
+                        </ListView.Footer>
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <ViewCell 
+                                     BindingContextChanged="ViewCellBindingContextChanged">
+                                    <Grid Margin="0,0,0,0"
+                                      ColumnSpacing="10"
+                                      RowSpacing="0"
+                                      IsClippedToBounds="True"
+                                      HeightRequest="80"
+                                      AutomationProperties.IsInAccessibleTree="True"
+                                      AutomationProperties.Name="{Binding Title}"
+                                      AutomationProperties.HelpText="{Binding IsLockedItem, Converter={StaticResource LockedHelpText}}"
+                                      BackgroundColor="{Binding IsHighlightSelectedItem, Converter={StaticResource highLightSelectedLessonItem}}">
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="*" />
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="30" />
+                                            <ColumnDefinition Width="80" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <BoxView WidthRequest="6"
+                                             Grid.Row="0"
+                                             Grid.Column="0"
+                                             VerticalOptions="Fill"
+                                             Color="{StaticResource LessonListBackgroundColor}"
+                                             IsVisible="{Binding IsHighlightSelectedItem , Converter={StaticResource inverse}}"></BoxView>
+                                        <BoxView WidthRequest="6"
+                                             Grid.Row="0"
+                                             Grid.Column="0"
+                                             VerticalOptions="Fill"
+                                             Color="{x:Static common:ColorConstants.AppHeaderColor}"
+                                             IsVisible="{Binding IsHighlightSelectedItem}"></BoxView>
+                                        <!--Lesson number and completion check mark-->
+                                        <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonCompleted}"
+                                                                      Grid.Row="0"
+                                                                      Grid.Column="1"
+                                                                      VerticalOptions="Center"
+                                                                      HorizontalOptions="Center"
+                                                                      Aspect="AspectFit"
+                                                                      WidthRequest="30"
+                                                                      HeightRequest="30"
+                                                                      AutomationProperties.IsInAccessibleTree="True"
+                                                                      AutomationProperties.HelpText="{x:Static common:AutomationConstants.LessonCompleted}"
+                                                                      AutomationId="{x:Static common:AutomationConstants.LessonCompleted}"
+                                                                      IsVisible="False">
+
+                                            <ffimageloadingsvg:SvgCachedImage.Triggers>
+                                                <MultiTrigger TargetType="ffimageloadingsvg:SvgCachedImage">
+                                                    <MultiTrigger.Conditions>
+                                                        <BindingCondition Binding="{Binding CompletionPercentage, Converter={StaticResource ShowLessonCompletedTick}}"
+                                                        Value="True" />
+                                                        <BindingCondition Binding="{Binding IsLockedItem}"
+                                                        Value="False" />
+                                                    </MultiTrigger.Conditions>
+                                                    <Setter Property="IsVisible" Value="True" />
+                                                    <!-- multiple Setter elements are allowed -->
+                                                </MultiTrigger>
+                                            </ffimageloadingsvg:SvgCachedImage.Triggers>
+                                        </ffimageloadingsvg:SvgCachedImage>
+                                        <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LockImage}"
+                                                                      Grid.Row="0"
+                                                                      Grid.Column="1"
+                                                                      VerticalOptions="Center"
+                                                                      HorizontalOptions="Center"
+                                                                      Aspect="AspectFit"
+                                                                      WidthRequest="30"
+                                                                      HeightRequest="30"
+                                                                      IsVisible="{Binding IsLockedItem}">
+                                        </ffimageloadingsvg:SvgCachedImage>
+                                        <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonNumberBg}"
+                                                                      Grid.Row="0"
+                                                                      Grid.Column="1"
+                                                                      VerticalOptions="Center"
+                                                                      HorizontalOptions="Center"
+                                                                      Aspect="AspectFit"
+                                                                      WidthRequest="30"
+                                                                      HeightRequest="30"
+                                                                      IsVisible="False">
+                                            <ffimageloadingsvg:SvgCachedImage.Triggers>
+                                                <MultiTrigger TargetType="ffimageloadingsvg:SvgCachedImage">
+                                                    <MultiTrigger.Conditions>
+                                                        <BindingCondition Binding="{Binding CompletionPercentage, Converter={StaticResource ShowLessonCompletedTick}}"
+                                                        Value="False" />
+                                                        <BindingCondition Binding="{Binding IsLockedItem}"
+                                                        Value="False" />
+                                                    </MultiTrigger.Conditions>
+                                                    <Setter Property="IsVisible" Value="True" />
+                                                    <!-- multiple Setter elements are allowed -->
+                                                </MultiTrigger>
+                                            </ffimageloadingsvg:SvgCachedImage.Triggers>
+                                        </ffimageloadingsvg:SvgCachedImage>
+                                        <Label Text="{Binding ., Converter={StaticResource LessonToString}, ConverterParameter={x:Reference listView}}"
+                                           TextColor="{StaticResource WhiteColor}"
+                                           FontSize="Small"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"
+                                           Grid.Row="0"
+                                           Grid.Column="1"
+                                           AutomationProperties.IsInAccessibleTree="{Binding CompletionPercentage, Converter={StaticResource ShowLessonNumber}}"
+                                           AutomationProperties.HelpText="{Binding ., Converter={StaticResource LessonToString}, ConverterParameter={x:Reference listView}}"
+                                           IsVisible="False">
+                                            <Label.Triggers>
+                                                <MultiTrigger TargetType="Label">
+                                                    <MultiTrigger.Conditions>
+                                                        <BindingCondition Binding="{Binding CompletionPercentage, Converter={StaticResource ShowLessonCompletedTick}}"
+                                                        Value="False" />
+                                                        <BindingCondition Binding="{Binding IsLockedItem}"
+                                                        Value="False" />
+                                                    </MultiTrigger.Conditions>
+                                                    <Setter Property="IsVisible" Value="True" />
+                                                    <!-- multiple Setter elements are allowed -->
+                                                </MultiTrigger>
+                                            </Label.Triggers>
+                                        </Label>
+                                        <!--Play or pdf or quiz icons-->
+                                        <Frame  CornerRadius="4"
+                                            Padding="0"
+                                            Grid.Row="0"
+                                            Grid.Column="2"
+                                            IsClippedToBounds="True"
+                                            VerticalOptions="Center"
+                                            BackgroundColor="Transparent">
+                                            <ffimageloadingsvg:SvgCachedImage Aspect="AspectFill"
+                                                                    VerticalOptions="Center"
+                                                                    HorizontalOptions="Center"
+                                                                    DownsampleToViewSize="True"
+                                                                    Source="{Binding ThumbUrl, Converter={StaticResource SvgImageSourceConverter}}"
+                                                                    LoadingPlaceholder="{x:Static common:IconConstantsHelper.LessonFallbackIcon}"
+                                                                    HeightRequest="60"
+                                                                    WidthRequest="80"
+                                                                    Opacity="{Binding IsLockedItem, Converter={StaticResource ImageOpacity}}"/>
+                                        </Frame>
+                                        <Frame  CornerRadius="4"
+                                            Padding="0"
+                                            Grid.Row="0"
+                                            Grid.Column="2"
+                                            VerticalOptions="Center"
+                                            BackgroundColor="Transparent"
+                                            IsVisible="{Binding LessonData, Converter={StaticResource showPlayIcon}}">
+                                            <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonPlayerIcon}"
+                                                                          VerticalOptions="Center"
+                                                                          HorizontalOptions="Center"
+                                                                          Aspect="AspectFit"
+                                                                          HeightRequest="40"
+                                                                          WidthRequest="60"
+                                                                          Margin="3,0,0,0"></ffimageloadingsvg:SvgCachedImage>
+                                        </Frame>
+                                        <StackLayout  Grid.Row="0"
+                                                  Grid.Column="3"
+                                                      
+                                                  HeightRequest="60"
+                                                  Orientation="Vertical"
+                                                  HorizontalOptions="StartAndExpand"
+                                                  VerticalOptions="CenterAndExpand"
+                                                  Margin="0,0,10,0"
+                                                  Spacing="2">
+                                            <Label Text="{Binding ., Converter={StaticResource LessonTypeToHeaderString}}"
+                                               VerticalOptions="CenterAndExpand"
+                                               FontSize="Small"
+                                               TextColor="{StaticResource WhiteColor}"
+                                               HorizontalOptions="StartAndExpand"
+                                               BackgroundColor="{Binding QuizSelectionColor}"
+                                               AutomationProperties.IsInAccessibleTree="{Binding ., Converter={StaticResource ShowQuizIndicationLabel}}"
+                                               LineBreakMode="TailTruncation"
+                                               Margin="0"
+                                               IsVisible="{Binding ., Converter={StaticResource ShowQuizIndicationLabel}}" />
+                                            <Label Text="{Binding Title}"
+                                               VerticalOptions="CenterAndExpand"
+                                               VerticalTextAlignment="Center"
+                                               FontSize="Small"
+                                               AutomationProperties.IsInAccessibleTree="True"
+                                               FontAttributes="{Binding IsHighlightSelectedItem, Converter={StaticResource highLightSelectedLessonFont}}"
+                                               TextColor="{Binding IsHighlightSelectedItem, Converter={StaticResource highLightSelectedLesson}}"
+                                               HorizontalOptions="StartAndExpand"
+                                               HeightRequest="35"
+                                               LineBreakMode="WordWrap"
+                                               Margin="0"></Label>
+                                        </StackLayout>
+                                        <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.LessonDownloaded}"
+                                                                      Grid.Row="0"
+                                                                      BackgroundColor="Yellow"
+                                                                      Grid.Column="4"
+                                                                      VerticalOptions="Center"
+                                                                      HorizontalOptions="Center"
+                                                                      Margin="0,0,20,0"
+                                                                      Aspect="AspectFit"
+                                                                      WidthRequest="25"
+                                                                      HeightRequest="25"
+                                                                      IsVisible="{Binding LessonData, Converter={StaticResource showLocalLessonIndicator}}"
+                                                                      AutomationProperties.IsInAccessibleTree="{Binding LessonData, Converter={StaticResource showLocalLessonIndicator}}"
+                                                                      AutomationProperties.HelpText="{resources:Translate Downloaded}"/>
+                                    </Grid>
+                                </ViewCell>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                <StackLayout Grid.Row="{Binding SnackbarRow}"
+                         Grid.Column="0"
+                         Grid.ColumnSpan="{Binding LessonsListColSpan}"
+                         x:Name="DownloadStackLayout"
+                         IsVisible="{Binding ShowLessonsList}"
+                         Orientation="Vertical"
+                         VerticalOptions="FillAndExpand"
+                         Spacing="0">
+                    <Frame  HasShadow="True" 
+                            BorderColor="LightGray"
+                            IsClippedToBounds="True"
+                            BackgroundColor="WhiteSmoke"
+                            IsVisible="{Binding ShowDownloadSnackbar}"
+                            Margin="0"
+                            Padding="10">
+                        <StackLayout Spacing="0"
+                                     Orientation="Horizontal">
+                            <Grid VerticalOptions="Center"
+                                  HorizontalOptions="Start">
+                                <control:ProgressRing 
+                                        RingBaseColor="Transparent"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center"
+                                        Grid.Row="0"
+                                        HeightRequest="40"
+                                        WidthRequest="40"
+                                        RingThickness="2"
+                                        RingProgressColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                        Progress="{Binding CourseDownloadProgress}" />
+                                <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.DownloadIcon}"
+                                                Grid.Row="0"
+                                                VerticalOptions="Center"
+                                                HorizontalOptions="Center"
+                                                Aspect="AspectFit"
+                                                HeightRequest="15"
+                                                WidthRequest="15" >
+                                </ffimageloadingsvg:SvgCachedImage>
+                            </Grid>
+                            <Label Text="{resources:Translate DownloadingLesson}"
+                                   FontSize="Small"
+                                   HorizontalOptions="Start"
+                                   VerticalOptions="Center"
+                                   LineBreakMode="TailTruncation"/>
+                            <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.CloseIcon}"
+                                                  HorizontalOptions="EndAndExpand"
+                                                  VerticalOptions="Center"
+                                                  HeightRequest="25"
+                                                  WidthRequest="25">
+                                <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding CancelDownloadCommand}"
+                                                          NumberOfTapsRequired="1"/>
+                                </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                            </ffimageloadingsvg:SvgCachedImage>
+                        </StackLayout>
+                    </Frame>
+                    <Frame  HasShadow="True"
+                            BorderColor="LightGray"
+                            IsClippedToBounds="True"
+                            BackgroundColor="WhiteSmoke"
+                            IsVisible="{Binding ShowSuccessSnackbar}"
+                            Margin="0"
+                            Padding="10">
+                        <StackLayout Spacing="10"
+                                     Orientation="Horizontal">
+                            <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.DownloadedIcon}"
+                                                  HorizontalOptions="Start"
+                                                  VerticalOptions="Center"
+                                                  HeightRequest="20"
+                                                  WidthRequest="20"/>
+                            <Label Text="{resources:Translate CourseDownloadSuccessMsg}"
+                                   FontSize="Small"
+                                   HorizontalOptions="Start"
+                                   VerticalOptions="Center"
+                                   LineBreakMode="TailTruncation"/>
+                            <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.CloseIcon}"
+                                                  HorizontalOptions="EndAndExpand"
+                                                  VerticalOptions="Center"
+                                                  HeightRequest="25"
+                                                  WidthRequest="25">
+                                <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding ClearSuccessMsgCommand}"
+                                                          NumberOfTapsRequired="1"/>
+                                </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                            </ffimageloadingsvg:SvgCachedImage>
+                        </StackLayout>
+                    </Frame>
+                    <Frame  HasShadow="True"
+                            BorderColor="LightGray"
+                            IsClippedToBounds="True"
+                            BackgroundColor="WhiteSmoke"
+                            IsVisible="{Binding ShowErrorSnackbar}"
+                            Margin="0"
+                            Padding="10">
+                        <StackLayout Spacing="0"
+                                     Orientation="Horizontal">
+                            <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.WarningIcon}"
+                                                              VerticalOptions="Center"
+                                                              HorizontalOptions="Center"
+                                                              BackgroundColor="White"
+                                                              WidthRequest="20"
+                                                              HeightRequest="20"/>
+                            <StackLayout Spacing="2"
+                                         Margin="8,0"
+                                         VerticalOptions="Center"
+                                         Orientation="Vertical">
+                                <Label Text="{resources:Translate DownloadErrorTitle}"
+                                       FontSize="13"
+                                       HorizontalOptions="Start"
+                                       VerticalOptions="Center"
+                                       TextColor="Black"
+                                       LineBreakMode="TailTruncation"/>
+                                <Label Text="{resources:Translate DownloadErrorDescription}"
+                                       FontSize="12"
+                                       TextColor="Gray"
+                                       MaxLines="2"
+                                       HorizontalOptions="Start"
+                                       VerticalOptions="Center"
+                                       LineBreakMode="TailTruncation"/>
+                            </StackLayout>
+                            <StackLayout Orientation="Horizontal"
+                                         VerticalOptions="Center"
+                                         Spacing="5"
+                                         HorizontalOptions="EndAndExpand">
+                                <Button HorizontalOptions="EndAndExpand"
+                                        Margin="3"
+                                        TextColor="White"
+                                        Text="{resources:Translate Retry}"
+                                        BorderColor="White"
+                                        CornerRadius="20"
+                                        BackgroundColor="{x:Static common:ColorConstants.AppHeaderColor}"
+                                        FontSize="13"
+                                        Command="{Binding RetryDownloadCommand}" />
+                                <ffimageloadingsvg:SvgCachedImage Source="{x:Static common:IconConstantsHelper.CloseIcon}"
+                                                  HorizontalOptions="EndAndExpand"
+                                                  VerticalOptions="Center"
+                                                  HeightRequest="25"
+                                                  WidthRequest="25">
+                                    <ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                                        <TapGestureRecognizer Command="{Binding CancelDownloadCommand}"
+                                                          NumberOfTapsRequired="1"/>
+                                    </ffimageloadingsvg:SvgCachedImage.GestureRecognizers>
+                                </ffimageloadingsvg:SvgCachedImage>
+                            </StackLayout>
+                        </StackLayout>
+                    </Frame>
+                </StackLayout>
+                <ActivityIndicator x:Name="Loader"
+                               Grid.Row="0"
+                               Grid.RowSpan="3"
+                               Grid.Column="0"
+                               Grid.ColumnSpan="2"
+                               IsRunning="{Binding IsLoading}"
+                               IsVisible="{Binding IsLoading}"
+                               Color="{x:Static common:ColorConstants.AppHeaderColor}"
+                               Style="{StaticResource activityIndicatorStyle}" />
+                <Label Grid.Row="0"
+                   Grid.RowSpan="3"
+                   Grid.Column="0"
+                    Grid.ColumnSpan="2"
+                   Text="{Binding ErrorMessage}"
+                   AutomationId="{x:Static common:AutomationConstants.JobsErrorMessage}"
+                   IsVisible="{Binding ErrorMessageVisible}"
+                   HorizontalTextAlignment="Center"
+                   VerticalOptions="CenterAndExpand"
+                   HorizontalOptions="Center"
+                   FontSize="Medium" />
+            </Grid>
+            <StackLayout 
+                         IsVisible="{Binding EmptyDownloadedCourseItems}"
+                         HorizontalOptions="CenterAndExpand"
+                         VerticalOptions="CenterAndExpand">
+                <ffimageloadingsvg:SvgCachedImage x:Name="NoDownloadsImage"
+                       Source="{x:Static common:IconConstantsHelper.NoDownloadedLessonsImageSource}"
+                       IsVisible="{Binding ErrorMessageVisible}"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Margin="0,50,0,0"></ffimageloadingsvg:SvgCachedImage>
+                <Label Text="{resources:Translate NoDownloadsHeaderMessage}"
+                       HorizontalOptions="Center"
+                       VerticalOptions="CenterAndExpand"
+                       HorizontalTextAlignment="Center"
+                       FontSize="Large"
+                       IsVisible="{Binding ErrorMessageVisible}" />
+                <Label Text="{resources:Translate NoDownloadLongMessage}"
+                       HorizontalOptions="CenterAndExpand"
+                       VerticalOptions="Center"
+                       Margin="5,0,5,0"
+                       HorizontalTextAlignment="Center"
+                       WidthRequest="300"
+                       LineBreakMode="WordWrap"
+                       FontSize="Small"
+                       IsVisible="{Binding ErrorMessageVisible}" />
+            </StackLayout>
+        </Grid>
+    </ContentPage.Content>
+</pages:BaseContentView>

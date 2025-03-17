@@ -1,0 +1,1694 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "type": "string",
+      "defaultValue": "[resourceGroup().location]",
+      "metadata": {
+        "description": "Location for all resources."
+      }
+    },
+    "webSiteName": {
+      "type": "string"
+    },
+    "contactEmailAddresses": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "threshold": {
+      "type": "int",
+      "defaultValue": 80
+    },
+    "organizationName": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "identityType": {
+      "type": "string"
+    },
+    "webSiteAdmin": {
+      "type": "string"
+    },
+    "appInsightsLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "appServiceLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "mediaServiceLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "appServicePlanLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "keyVaultLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "sqlserverLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "redisLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "storageLocation": {
+      "type": "string",
+      "defaultValue": "[parameters('location')]"
+    },
+    "defaultStorageAccountName": {
+      "type": "string",
+      "defaultValue": "[take(concat(take(toLower(replace(parameters('webSiteName'), '-', '')), 16), 'st', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid())), 24)]"
+    },
+    "hostingPlanName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-asp-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]",
+      "minLength": 1
+    },
+    "databaseName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-db-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "stagingDatabaseName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-sdb-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "mediaServicesAccountName": {
+      "type": "string",
+      "defaultValue": "[take(concat(take(toLower(replace(parameters('webSiteName'), '-', '')), 16), 'ams', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid())), 24)]"
+    },
+    "cdnProfileName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-cdn-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "sqlserverName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-sql-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "appInsightsAutoscaleSettingsName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-aias-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "appInsightsName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-appinsights-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "keyVaultName": {
+      "type": "string",
+      "defaultValue": "[take(concat('kv-', take(toLower(replace(parameters('webSiteName'),'-','')), 16), '-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid())), 24)]"
+    },
+    "functionAppName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-fa-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "taskFunctionAppName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-tfa-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "administratorLogin": {
+      "type": "string",
+      "defaultValue": "[concat('admin', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "administratorLoginPassword": {
+      "type": "securestring",
+      "defaultValue": "[concat('P@5s!', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "databasePassword": {
+      "type": "securestring",
+      "defaultValue": "[concat(uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()), 'P@5s!')]"
+    },
+    "redisCacheName": {
+      "type": "string",
+      "defaultValue": "[take(concat(take(toLower(replace(parameters('webSiteName'), '-', '')), 16), uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid())), 24)]"
+    },
+    "publisherAuthorizationToken": {
+      "type": "securestring",
+      "defaultValue": "[newGuid()]"
+    },
+    "deploymentType": {
+      "type": "string",
+      "defaultValue": "0"
+    },
+    "azureADClientId": {
+      "type": "string",
+      "defaultValue": "NA"
+    },
+    "azureADClientSecret": {
+      "type": "securestring",
+      "defaultValue": ""
+    },
+    "azureADTenantId": {
+      "type": "string",
+      "defaultValue": "NA"
+    },
+    "azureADTenantName": {
+      "type": "string",
+      "defaultValue": "NA"
+    },
+    "azureADB2CClientId": {
+      "type": "string",
+      "defaultValue": "NA"
+    },
+    "azureADB2CClientSecret": {
+      "type": "securestring",
+      "defaultValue": ""
+    },
+    "azureADB2CTenantName": {
+      "type": "string",
+      "defaultValue": "NA"
+    },
+    "azureADB2CAuthPolicy": {
+      "type": "string",
+      "defaultValue": "NA"
+    },
+    "skuName": {
+      "type": "string",
+      "defaultValue": "P1v2",
+      "allowedValues": [
+        "D1",
+        "F1",
+        "D1",
+        "B1",
+        "B2",
+        "B3",
+        "S1",
+        "S2",
+        "S3",
+        "P1",
+        "P2",
+        "P3",
+        "P1v2",
+        "P2v2",
+        "P3v2",
+        "I1",
+        "I2",
+        "I3",
+        "Y1"
+      ],
+      "metadata": {
+        "description": "Describes plan's pricing tier and instance size. Check details at https://azure.microsoft.com/en-us/pricing/details/app-service/"
+      }
+    },
+    "skuCapacity": {
+      "type": "int",
+      "defaultValue": 1,
+      "minValue": 1,
+      "maxValue": 5,
+      "metadata": {
+        "description": "Describes plan's instance count"
+      }
+    },
+    "collation": {
+      "type": "string",
+      "defaultValue": "SQL_Latin1_General_CP1_CI_AS"
+    },
+    "maxSizeBytes": {
+      "type": "string",
+      "defaultValue": "107374182400"
+    },
+    "databaseSKU": {
+      "type": "string",
+      "defaultValue": "S2",
+      "allowedValues": [
+        "Basic",
+        "S0",
+        "S1",
+        "S2",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "metadata": {
+        "description": "Describes the performance level for production database"
+      }
+    },
+    "stagingDatabaseSKU": {
+      "type": "string",
+      "defaultValue": "S0",
+      "allowedValues": [
+        "Basic",
+        "S0",
+        "S1",
+        "S2",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "metadata": {
+        "description": "Describes the performance level for staging database"
+      }
+    },
+    "defaultStorageAccountType": {
+      "type": "string",
+      "defaultValue": "Standard_LRS",
+      "allowedValues": [
+        "Standard_LRS",
+        "Standard_ZRS",
+        "Standard_GRS",
+        "Standard_RAGRS",
+        "Premium_LRS"
+      ]
+    },
+    "managedInstance": {
+      "type": "bool",
+      "defaultValue": false
+    },
+    "autoScaleEnabled": {
+      "type": "bool",
+      "defaultValue": false
+    },
+    "_artifactsLocation": {
+      "type": "string",
+      "defaultValue": "[deployment().properties.templateLink.uri]"
+    },
+    "_artifactsLocationSasToken": {
+      "type": "securestring",
+      "defaultValue": ""
+    },
+    "dateTimeNow": {
+      "type": "string",
+      "defaultValue": "[utcNow('u')]"
+    },
+    "virtualNetworkName": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-vnet-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "networkSecurityGroups": {
+      "type": "string",
+      "defaultValue": "[concat(take(toLower(parameters('webSiteName')), 16), '-nsg-', uniqueString(resourceGroup().id, parameters('webSiteName'), newGuid()))]"
+    },
+    "appServiceSubnetName": {
+      "type": "string",
+      "defaultValue": "appServiceSubnet"
+    }
+  },
+  "variables": {
+    "ContributorRole": "[subscriptionResourceId('Microsoft.Authorization/roleDefinitions', 'b24988ac-6180-42a0-ab88-20f7382dd24c')]"
+  },
+  "resources": [
+    {
+      "apiVersion": "2020-06-01",
+      "name": "pid-e51098bc-4342-41e2-8870-f0cd1016f080-partnercenter",
+      "type": "Microsoft.Resources/deployments",
+      "properties": {
+        "mode": "Incremental",
+        "template": {
+          "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+          "contentVersion": "1.0.0.0",
+          "resources": []
+        }
+      }
+    },
+    {
+      "name": "[parameters('defaultStorageAccountName')]",
+      "type": "Microsoft.Storage/storageAccounts",
+      "location": "[parameters('storageLocation')]",
+      "apiVersion": "2021-08-01",
+      "sku": {
+        "name": "[parameters('defaultStorageAccountType')]"
+      },
+      "kind": "Storage",
+      "properties": {
+        "supportsHttpsTrafficOnly": true,
+        "encryption": {
+          "services": {
+            "blob": {
+              "enabled": true
+            }
+          },
+          "keySource": "Microsoft.Storage"
+        }
+      },
+      "resources": [
+        {
+          "name": "default",
+          "type": "blobServices",
+          "apiVersion": "2021-04-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName'))]",
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]"
+          ],
+          "properties": {
+            "cors": {
+              "corsRules": [
+                {
+                  "allowedOrigins": [
+                    "[concat('https://', reference(resourceId('Microsoft.Web/sites', parameters('webSiteName')), '2021-02-01').defaultHostName)]",
+                    "[concat('https://', reference(resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging'), '2021-02-01').defaultHostName)]"
+                  ],
+                  "allowedMethods": [
+                    "GET",
+                    "PUT",
+                    "POST"
+                  ],
+                  "maxAgeInSeconds": 200,
+                  "exposedHeaders": [
+                    "x-ms-meta-data*"
+                  ],
+                  "allowedHeaders": [
+                    "*"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "[parameters('mediaServicesAccountName')]",
+      "type": "Microsoft.Media/mediaservices",
+      "apiVersion": "2021-06-01",
+      "location": "[parameters('mediaServiceLocation')]",
+      "dependsOn": [
+        "[resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName'))]"
+      ],
+      "properties": {
+        "storageAccounts": [
+          {
+            "id": "[resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName'))]",
+            "type": "Primary"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "name": "MCTAdaptiveStreamingTransform",
+          "type": "transforms",
+          "apiVersion": "2021-06-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Media/mediaservices', parameters('mediaServicesAccountName'))]"
+          ],
+          "properties": {
+            "outputs": [
+              {
+                "preset": {
+                  "@odata.type": "#Microsoft.Media.StandardEncoderPreset",
+                  "codecs": [
+                    {
+                      "@odata.type": "#Microsoft.Media.AacAudio",
+                      "bitrate": 128000,
+                      "channels": 2,
+                      "samplingRate": 48000,
+                      "profile": "AacLc"
+                    },
+                    {
+                      "@odata.type": "#Microsoft.Media.H264Video",
+                      "layers": [
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 4070000,
+                          "height": "1080",
+                          "label": "1920x1080",
+                          "width": "1920"
+                        },
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 2110000,
+                          "height": "720",
+                          "label": "1280x720",
+                          "width": "1280"
+                        },
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 1330000,
+                          "height": "540",
+                          "label": "960x540",
+                          "width": "960"
+                        },
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 690000,
+                          "height": "360",
+                          "label": "640x360",
+                          "width": "640"
+                        },
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 430000,
+                          "height": "272",
+                          "label": "480x272",
+                          "width": "480"
+                        },
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 230000,
+                          "height": "180",
+                          "label": "320x180",
+                          "width": "320"
+                        },
+                        {
+                          "@odata.type": "#Microsoft.Media.H264Layer",
+                          "bitrate": 100000,
+                          "height": "136",
+                          "label": "240x136",
+                          "width": "240"
+                        }
+                      ]
+                    },
+                    {
+                      "@odata.type": "#Microsoft.Media.JpgImage",
+                      "start": "{Best}",
+                      "layers": [
+                        {
+                          "@odata.type": "#Microsoft.Media.JpgLayer",
+                          "height": "100%",
+                          "quality": 90,
+                          "width": "100%"
+                        }
+                      ]
+                    }
+                  ],
+                  "formats": [
+                    {
+                      "@odata.type": "#Microsoft.Media.Mp4Format",
+                      "filenamePattern": "{Basename}_{Label}_{Bitrate}{Extension}"
+                    },
+                    {
+                      "@odata.type": "#Microsoft.Media.JpgFormat",
+                      "filenamePattern": "{Basename}_{Index}{Extension}"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "streamingPolicies",
+          "apiVersion": "2021-06-01",
+          "name": "MCTClearKeyStreamingPolicy",
+          "dependsOn": [
+            "[resourceId('Microsoft.Media/mediaservices', parameters('mediaServicesAccountName'))]"
+          ],
+          "properties": {
+            "envelopeEncryption": {
+              "enabledProtocols": {
+                "download": false,
+                "smoothStreaming": false,
+                "dash": true,
+                "hls": true
+              },
+              "contentKeys": {
+                "defaultKey": {
+                  "label": "aesDefaultKey"
+                }
+              },
+              "customKeyAcquisitionUrlTemplate": "[concat('https://', parameters('websiteName'), '.azurefd.net/api/v1/ContentKey?alternativeMediaId={AlternativeMediaId}&kid={ContentKeyId}')]"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "[parameters('cdnProfileName')]",
+      "type": "Microsoft.Cdn/profiles",
+      "apiVersion": "2020-09-01",
+      "location": "[parameters('mediaServiceLocation')]",
+      "sku": {
+        "name": "Standard_Verizon"
+      }
+    },
+    {
+      "apiVersion": "2020-09-01",
+      "name": "[parameters('hostingPlanName')]",
+      "type": "Microsoft.Web/serverfarms",
+      "location": "[parameters('appServicePlanLocation')]",
+      "sku": {
+        "name": "[parameters('skuName')]",
+        "capacity": "[parameters('skuCapacity')]"
+      },
+      "properties": {}
+    },
+    {
+      "apiVersion": "2020-02-02",
+      "name": "[parameters('appInsightsName')]",
+      "type": "Microsoft.Insights/components",
+      "location": "[parameters('appInsightsLocation')]",
+      "kind": "web",
+      "properties": {
+        "Application_Type": "web"
+      }
+    },
+    {
+      "name": "[parameters('sqlserverName')]",
+      "type": "Microsoft.Sql/servers",
+      "location": "[parameters('sqlserverLocation')]",
+      "apiVersion": "2021-02-01-preview",
+      "properties": {
+        "administratorLogin": "[parameters('administratorLogin')]",
+        "administratorLoginPassword": "[parameters('administratorLoginPassword')]"
+      },
+      "resources": [
+        {
+          "name": "[parameters('databaseName')]",
+          "type": "databases",
+          "location": "[parameters('sqlserverLocation')]",
+          "apiVersion": "2021-02-01-preview",
+          "dependsOn": [
+            "[resourceId('Microsoft.Sql/servers', parameters('sqlserverName'))]"
+          ],
+          "sku": {
+            "name": "[parameters('databaseSKU')]"
+          },
+          "properties": {
+            "collation": "[parameters('collation')]",
+            "maxSizeBytes": "[parameters('maxSizeBytes')]"
+          },
+          "resources": [
+            {
+              "name": "current",
+              "type": "transparentDataEncryption",
+              "apiVersion": "2021-02-01-preview",
+              "dependsOn": [
+                "[resourceId('Microsoft.Sql/servers/databases', parameters('sqlserverName'), parameters('databaseName'))]"
+              ],
+              "properties": {
+                "state": "Enabled"
+              }
+            }
+          ]
+        },
+        {
+          "name": "[parameters('stagingDatabaseName')]",
+          "type": "databases",
+          "location": "[parameters('sqlserverLocation')]",
+          "apiVersion": "2021-02-01-preview",
+          "dependsOn": [
+            "[resourceId('Microsoft.Sql/servers', parameters('sqlserverName'))]"
+          ],
+          "sku": {
+            "name": "[parameters('stagingDatabaseSKU')]"
+          },
+          "properties": {
+            "collation": "[parameters('collation')]",
+            "maxSizeBytes": "[parameters('maxSizeBytes')]"
+          },
+          "resources": [
+            {
+              "name": "current",
+              "type": "transparentDataEncryption",
+              "apiVersion": "2021-02-01-preview",
+              "dependsOn": [
+                "[resourceId('Microsoft.Sql/servers/databases', parameters('sqlserverName'), parameters('stagingDatabaseName'))]"
+              ],
+              "properties": {
+                "state": "Enabled"
+              }
+            }
+          ]
+        },
+        {
+          "type": "Microsoft.Sql/servers/virtualNetworkRules",
+          "apiVersion": "2021-02-01-preview",
+          "name": "[concat(parameters('sqlserverName'), '/appServiceVNetConnection')]",
+          "dependsOn": [
+            "[resourceId('Microsoft.Sql/servers', parameters('sqlServerName'))]",
+            "[resourceId('Microsoft.Network/virtualNetworks', parameters('virtualNetworkName'))]"
+          ],
+          "properties": {
+            "virtualNetworkSubnetId": "[resourceId('Microsoft.Network/virtualNetworks/subnets', parameters('virtualNetworkName'), parameters('appServiceSubnetName'))]"
+          }
+        },
+        {
+          "type": "firewallrules",
+          "apiVersion": "2021-02-01-preview",
+          "dependsOn": [
+            "[resourceId('Microsoft.Sql/servers', parameters('sqlserverName'))]"
+          ],
+          "location": "[parameters('sqlserverLocation')]",
+          "name": "AllowAllWindowsAzureIps",
+          "properties": {
+            "endIpAddress": "0.0.0.0",
+            "startIpAddress": "0.0.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "Microsoft.KeyVault/vaults",
+      "apiVersion": "2021-10-01",
+      "name": "[parameters('keyVaultName')]",
+      "location": "[parameters('keyVaultLocation')]",
+      "properties": {
+        "enabledForTemplateDeployment": true,
+        "enableSoftDelete": true,
+        "enablePurgeProtection": true,
+        "sku": {
+          "family": "A",
+          "name": "premium"
+        },
+        "tenantId": "[subscription().tenantId]",
+        "networkAcls": {
+          "bypass": "AzureServices",
+          "defaultAction": "Deny",
+          "virtualNetworkRules": [ 
+            {
+              "id": "[resourceId('Microsoft.Network/virtualNetworks/subnets', parameters('virtualNetworkName'), parameters('appServiceSubnetName'))]"
+            }
+          ]
+        },
+        "accessPolicies": []
+      },
+      "dependsOn": [
+        "[resourceId('Microsoft.Network/virtualNetworks', parameters('virtualNetworkName'))]"
+      ],
+      "resources": [
+        {
+          "name": "add",
+          "type": "accessPolicies",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]",
+            "[resourceId('Microsoft.Web/sites', parameters('functionAppName'))]",
+            "[resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName'))]"
+          ],
+          "apiVersion": "2021-10-01",
+          "properties": {
+            "accessPolicies": [
+              {
+                "tenantId": "[reference(resourceId('Microsoft.Web/sites', parameters('webSiteName')), '2021-02-01', 'Full').identity.tenantId]",
+                "objectId": "[reference(resourceId('Microsoft.Web/sites', parameters('webSiteName')), '2021-02-01', 'Full').identity.principalId]",
+                "permissions": {
+                  "keys": [
+                    "sign",
+                    "get"
+                  ],
+                  "secrets": [
+                    "get",
+                    "list"
+                  ],
+                  "certificates": [
+                    "get",
+                    "list"
+                  ]
+                }
+              },
+              {
+                "tenantId": "[reference(resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging'), '2021-02-01', 'Full').identity.tenantId]",
+                "objectId": "[reference(resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging'), '2021-02-01', 'Full').identity.principalId]",
+                "permissions": {
+                  "keys": [
+                    "sign",
+                    "get"
+                  ],
+                  "secrets": [
+                    "get"
+                  ],
+                  "certificates": [
+                    "get",
+                    "list"
+                  ]
+                }
+              },
+              {
+                "tenantId": "[reference(resourceId('Microsoft.Web/sites', parameters('functionAppName')), '2021-02-01', 'Full').identity.tenantId]",
+                "objectId": "[reference(resourceId('Microsoft.Web/sites', parameters('functionAppName')), '2021-02-01', 'Full').identity.principalId]",
+                "permissions": {
+                  "secrets": [
+                    "get",
+                    "list",
+                    "set"
+                  ],
+                  "certificates": [
+                    "create",
+                    "get"
+                  ]
+                }
+              },
+              {
+                "tenantId": "[reference(resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName')), '2021-02-01', 'Full').identity.tenantId]",
+                "objectId": "[reference(resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName')), '2021-02-01', 'Full').identity.principalId]",
+                "permissions": {
+                  "secrets": [
+                    "get"
+                  ],
+                  "certificates": [
+                    "get",
+                    "list"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "ProdWebsiteUsername",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]"
+          ],
+          "properties": {
+            "value": "[list(resourceId('Microsoft.Web/sites/config', parameters('webSiteName'), 'publishingcredentials'), '2021-02-01').properties.publishingUserName]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "ProdWebsitePassword",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]"
+          ],
+          "properties": {
+            "value": "[list(resourceId('Microsoft.Web/sites/config', parameters('webSiteName'), 'publishingcredentials'), '2020-12-01').properties.publishingPassword]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "StagingWebsiteUsername",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]"
+          ],
+          "properties": {
+            "value": "[list(resourceId('Microsoft.Web/sites/slots/config', parameters('webSiteName'), 'staging', 'publishingcredentials'), '2020-12-01').properties.publishingUserName]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "StagingWebsitePassword",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]"
+          ],
+          "properties": {
+            "value": "[list(resourceId('Microsoft.Web/sites/slots/config', parameters('webSiteName'), 'staging', 'publishingcredentials'), '2020-12-01').properties.publishingPassword]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "AzureADExternalAuthClientSecret",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]"
+          ],
+          "properties": {
+            "value": "[parameters('azureADClientSecret')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "AzureADB2CExternalAuthClientSecret",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]"
+          ],
+          "properties": {
+            "value": "[parameters('azureADB2CClientSecret')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "MlxStorage",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName'))]"
+          ],
+          "properties": {
+            "value": "[concat('DefaultEndpointsProtocol=https;AccountName=',parameters('defaultStorageAccountName'),';AccountKey=',listKeys(resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName')), '2021-04-01').keys[0].value)]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "MlxStagingStorage",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName'))]"
+          ],
+          "properties": {
+            "value": "[concat('DefaultEndpointsProtocol=https;AccountName=',parameters('defaultStorageAccountName'),';AccountKey=',listKeys(resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName')), '2021-04-01').keys[0].value)]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "MlxContainer",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Sql/servers/databases', parameters('sqlserverName'), parameters('databaseName'))]"
+          ],
+          "properties": {
+            "value": "[concat('metadata=res://*/Mlx.csdl|res://*/Mlx.ssdl|res://*/Mlx.msl;provider=System.Data.SqlClient;provider connection string=\"Data Source=tcp:', reference(resourceId('Microsoft.Sql/servers', parameters('sqlserverName')), '2021-02-01-preview').fullyQualifiedDomainName, ',1433;Initial Catalog=', parameters('databaseName'), ';Persist Security Info=False;User Id=MLXSQLService@', parameters('sqlserverName'), ';Password=', parameters('databasePassword'), ';MultipleActiveResultSets=True;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;App=EntityFramework\"')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "MlxStagingContainer",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.Sql/servers/databases', parameters('sqlserverName'), parameters('stagingDatabaseName'))]"
+          ],
+          "properties": {
+            "value": "[concat('metadata=res://*/Mlx.csdl|res://*/Mlx.ssdl|res://*/Mlx.msl;provider=System.Data.SqlClient;provider connection string=\"Data Source=tcp:', reference(resourceId('Microsoft.Sql/servers', parameters('sqlserverName')), '2021-02-01-preview').fullyQualifiedDomainName, ',1433;Initial Catalog=', parameters('stagingDatabaseName'), ';Persist Security Info=False;User Id=MLXSQLService@', parameters('sqlserverName'), ';Password=', parameters('databasePassword'), ';MultipleActiveResultSets=True;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;App=EntityFramework\"')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "administratorLogin",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]"
+          ],
+          "properties": {
+            "value": "[parameters('administratorLogin')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "administratorLoginPassword",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]"
+          ],
+          "properties": {
+            "value": "[parameters('administratorLoginPassword')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "databasePassword",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]"
+          ],
+          "properties": {
+            "value": "[parameters('databasePassword')]"
+          }
+        },
+        {
+          "type": "secrets",
+          "apiVersion": "2021-10-01",
+          "name": "PublisherAuthorizationToken",
+          "dependsOn": [
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]"
+          ],
+          "properties": {
+            "value": "[parameters('publisherAuthorizationToken')]"
+          }
+        }
+      ]
+    },
+    {
+      "condition": "[parameters('managedInstance')]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('webSiteName'), 'managed'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging'), '2021-02-01', 'Full').identity.principalId]",
+        "delegatedManagedIdentityResourceId": "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "condition": "[not(parameters('managedInstance'))]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('webSiteName'), 'nonmanaged'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging'), '2021-02-01', 'Full').identity.principalId]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "condition": "[parameters('managedInstance')]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('webSiteName'), 'slot', 'managed'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites', parameters('webSiteName')), '2021-02-01', 'Full').identity.principalId]",
+        "delegatedManagedIdentityResourceId": "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "condition": "[not(parameters('managedInstance'))]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('webSiteName'), 'slot', 'nonmanaged'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites', parameters('webSiteName')), '2021-02-01', 'Full').identity.principalId]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "apiVersion": "2021-02-01",
+      "name": "[parameters('webSiteName')]",
+      "type": "Microsoft.Web/sites",
+      "location": "[parameters('appServiceLocation')]",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/serverFarms', parameters('hostingPlanName'))]",
+        "[resourceId('Microsoft.Network/virtualNetworks', parameters('virtualNetworkName'))]"
+      ],
+      "identity": {
+        "type": "SystemAssigned"
+      },
+      "properties": {
+        "serverFarmId": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]",
+        "siteConfig": {
+          "alwaysOn": true,
+          "http20Enabled": true,
+          "use32BitWorkerProcess": false
+        },
+        "httpsOnly": true,
+        "vnetRouteAllEnabled": true,
+        "virtualNetworkSubnetId": "[resourceId('Microsoft.Network/virtualNetworks/subnets', parameters('virtualNetworkName'), parameters('appServiceSubnetName'))]"
+      },
+      "resources": [
+        {
+          "name": "appsettings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/extensions', parameters('webSiteName'), 'ZipDeploy')]",
+            "[resourceId('Microsoft.Web/sites/slots/extensions', parameters('webSiteName'), 'staging', 'ZipDeploy')]",
+            "[resourceId('Microsoft.Insights/components', parameters('appInsightsName'))]",
+            "[resourceId('Microsoft.Media/mediaservices', parameters('mediaServicesAccountName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults/accessPolicies', parameters('keyVaultName'), 'add')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'ProdWebsiteUsername')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'ProdWebsitePassword')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'PublisherAuthorizationToken')]"
+          ],
+          "properties": {
+            "KeyVaultIntegrated": "True",
+            "MlxStorageConnectionString": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage'), '2021-10-01').secretUriWithVersion]",
+            "AppInsightsInstrumentationKey": "[reference(resourceId('Microsoft.Insights/components', parameters('appInsightsName')), '2020-02-02').InstrumentationKey]",
+            "WebsiteUserName": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'ProdWebsiteUsername'), '2021-10-01').secretUriWithVersion]",
+            "WebsitePassword": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'ProdWebsitePassword'), '2021-10-01').secretUriWithVersion]",
+            "KeyVaultBaseUrl": "[reference(resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName')), '2021-10-01').vaultUri]",
+            "ResourceGroupName": "[resourceGroup().name]",
+            "SubscriptionId": "[subscription().subscriptionId]",
+            "MediaServicesAccountName": "[parameters('mediaServicesAccountName')]",
+            "deploymentType": "[parameters('deploymentType')]",
+            "PublisherAuthorizationToken": "[concat('@Microsoft.KeyVault(SecretUri=', reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'PublisherAuthorizationToken'), '2021-10-01').secretUriWithVersion, ')')]",
+            "IsDeploymentStartup": "true",
+            "DistributedCacheEnabled": "[parameters('autoScaleEnabled')]"
+          }
+        },
+        {
+          "name": "connectionstrings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/config', parameters('webSiteName'), 'appsettings')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxContainer')]"
+          ],
+          "properties": {
+            "MlxContainer": {
+              "value": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxContainer'), '2021-10-01').secretUriWithVersion]",
+              "type": "Custom"
+            }
+          }
+        },
+        {
+          "name": "slotConfigNames",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/config', parameters('webSiteName'), 'metadata')]",
+            "[resourceId('Microsoft.Web/sites/slots/config', parameters('webSiteName'), 'staging', 'metadata')]"
+          ],
+          "properties": {
+            "connectionStringNames": [
+              "MlxContainer"
+            ],
+            "appSettingNames": [
+              "MlxStorageConnectionString",
+              "WebsiteUserName",
+              "WebsitePassword",
+              "WEBJOB_STOPPED"
+            ]
+          }
+        },
+        {
+          "name": "logs",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/config', parameters('webSiteName'), 'connectionstrings')]"
+          ],
+          "properties": {
+            "applicationLogs": {
+              "fileSystem": {
+                "level": "Off"
+              },
+              "azureTableStorage": {
+                "level": "Off"
+              },
+              "azureBlobStorage": {
+                "level": "Error"
+              }
+            }
+          }
+        },
+        {
+          "name": "metadata",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+            "[resourceId('Microsoft.Web/sites/config', parameters('webSiteName'), 'logs')]"
+          ],
+          "properties": {
+            "CURRENT_STACK": "dotnetcore"
+          }
+        },
+        {
+          "name": "ZipDeploy",
+          "type": "extensions",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]"
+          ],
+          "properties": {
+            "packageUri": "[uri(parameters('_artifactsLocation'), concat('artifacts/ZipDeployPackage.zip', parameters('_artifactsLocationSasToken')))]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "[concat(parameters('webSiteName'), '/staging')]",
+      "type": "Microsoft.Web/sites/slots",
+      "apiVersion": "2021-02-01",
+      "location": "[parameters('appServiceLocation')]",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+        "[resourceId('Microsoft.Web/serverFarms', parameters('hostingPlanName'))]",
+        "[resourceId('Microsoft.Network/virtualNetworks', parameters('virtualNetworkName'))]"
+      ],
+      "identity": {
+        "type": "SystemAssigned"
+      },
+      "properties": {
+        "serverFarmId": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]",
+        "siteConfig": {
+          "http20Enabled": true,
+          "use32BitWorkerProcess": false
+        },
+        "httpsOnly": true,
+        "virtualNetworkSubnetId": "[resourceId('Microsoft.Network/virtualNetworks/subnets', parameters('virtualNetworkName'), 'AppServiceSubnet')]"
+      },
+      "resources": [
+        {
+          "name": "appsettings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]",
+            "[resourceId('Microsoft.Web/sites/extensions', parameters('webSiteName'), 'ZipDeploy')]",
+            "[resourceId('Microsoft.Web/sites/slots/extensions', parameters('webSiteName'), 'staging', 'ZipDeploy')]",
+            "[resourceId('Microsoft.Insights/components', parameters('appInsightsName'))]",
+            "[resourceId('Microsoft.Media/mediaservices', parameters('mediaServicesAccountName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults/accessPolicies', parameters('keyVaultName'), 'add')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStagingStorage')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'StagingWebsiteUsername')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'StagingWebsitePassword')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'PublisherAuthorizationToken')]"
+          ],
+          "properties": {
+            "KeyVaultIntegrated": "True",
+            "MlxStorageConnectionString": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStagingStorage'), '2021-10-01').secretUriWithVersion]",
+            "AppInsightsInstrumentationKey": "[reference(resourceId('Microsoft.Insights/components', parameters('appInsightsName')), '2020-02-02').InstrumentationKey]",
+            "WebsiteUserName": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'StagingWebsiteUsername'), '2021-10-01').secretUriWithVersion]",
+            "WebsitePassword": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'StagingWebsitePassword'), '2021-10-01').secretUriWithVersion]",
+            "KeyVaultBaseUrl": "[reference(resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName')), '2021-10-01').vaultUri]",
+            "ResourceGroupName": "[resourceGroup().name]",
+            "SubscriptionId": "[subscription().subscriptionId]",
+            "MediaServicesAccountName": "[parameters('mediaServicesAccountName')]",
+            "deploymentType": "[parameters('deploymentType')]",
+            "PublisherAuthorizationToken": "[concat('@Microsoft.KeyVault(SecretUri=', reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'PublisherAuthorizationToken'), '2021-10-01').secretUriWithVersion, ')')]",
+            "IsDeploymentStartup": "true",
+            "DistributedCacheEnabled": "[parameters('autoScaleEnabled')]",
+            "WEBJOB_STOPPED": "1"
+          }
+        },
+        {
+          "name": "connectionstrings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]",
+            "[resourceId('Microsoft.Web/sites/slots/config', parameters('webSiteName'), 'staging', 'appsettings')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxContainer')]"
+          ],
+          "properties": {
+            "MlxContainer": {
+              "value": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxContainer'), '2021-10-01').secretUriWithVersion]",
+              "type": "Custom"
+            }
+          }
+        },
+        {
+          "name": "logs",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]",
+            "[resourceId('Microsoft.Web/sites/slots/config', parameters('webSiteName'), 'staging', 'connectionstrings')]"
+          ],
+          "properties": {
+            "applicationLogs": {
+              "fileSystem": {
+                "level": "Off"
+              },
+              "azureTableStorage": {
+                "level": "Off"
+              },
+              "azureBlobStorage": {
+                "level": "Error"
+              }
+            }
+          }
+        },
+        {
+          "name": "metadata",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]",
+            "[resourceId('Microsoft.Web/sites/slots/config', parameters('webSiteName'), 'staging', 'logs')]"
+          ],
+          "properties": {
+            "CURRENT_STACK": "dotnetcore"
+          }
+        },
+        {
+          "name": "ZipDeploy",
+          "type": "extensions",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites/slots', parameters('webSiteName'), 'staging')]"
+          ],
+          "properties": {
+            "packageUri": "[uri(parameters('_artifactsLocation'), concat('artifacts/ZipDeployPackage.zip', parameters('_artifactsLocationSasToken')))]"
+          }
+        }
+      ]
+    },
+    {
+      "apiVersion": "2021-02-01",
+      "type": "Microsoft.Web/sites",
+      "name": "[parameters('functionAppName')]",
+      "location": "[parameters('appServiceLocation')]",
+      "kind": "functionapp",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]"
+      ],
+      "properties": {
+        "serverFarmId": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]",
+        "siteConfig": {
+          "http20Enabled": true,
+          "alwaysOn": true,
+          "powerShellVersion": "~7.2",
+          "use32BitWorkerProcess": false
+        },
+        "httpsOnly": true,
+        "vnetRouteAllEnabled": true,
+        "dependsOn": [
+          "[resourceId('Microsoft.Network/virtualNetworks', parameters('virtualNetworkName'))]"
+        ],
+        "virtualNetworkSubnetId": "[resourceId('Microsoft.Network/virtualNetworks/subnets', parameters('virtualNetworkName'), parameters('appServiceSubnetName'))]"
+
+      },
+      "identity": {
+        "type": "SystemAssigned"
+      },
+      "resources": [
+        {
+          "name": "appsettings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('functionAppName'))]",
+            "[resourceId('Microsoft.Insights/components', parameters('appInsightsName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage')]",
+            "[resourceId('Microsoft.KeyVault/vaults/accessPolicies', parameters('keyVaultName'), 'add')]",
+            "[resourceId('Microsoft.Web/sites/extensions', parameters('webSiteName'), 'ZipDeploy')]",
+            "[resourceId('Microsoft.Web/sites/slots/extensions', parameters('webSiteName'), 'staging', 'ZipDeploy')]"
+          ],
+          "properties": {
+            "FUNCTIONS_WORKER_RUNTIME": "powershell",
+            "FUNCTIONS_EXTENSION_VERSION": "~4",
+            "AzureWebJobsStorage": "[concat('@Microsoft.KeyVault(SecretUri=', reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage'), '2021-10-01').secretUriWithVersion, ')')]",
+            "AzureWebJobsDashboard": "[concat('@Microsoft.KeyVault(SecretUri=', reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage'), '2021-10-01').secretUriWithVersion, ')')]",
+            "AzureWebJobs.UpdateDeployment.Disabled": "true",
+            "AzureWebJobs.EnableAutoScaling.Disabled": "true",
+            "AzureWebJobs.DisableAutoScaling.Disabled": "true",
+            "updateFlag": "false",
+            "APPINSIGHTS_INSTRUMENTATIONKEY": "[reference(resourceId('Microsoft.Insights/components', parameters('appInsightsName')), '2020-02-02').InstrumentationKey]",
+            "identityType": "[parameters('identityType')]",
+            "webSiteName": "[parameters('webSiteName')]",
+            "webSiteAdmin": "[parameters('webSiteAdmin')]",
+            "storageAccountName": "[parameters('defaultStorageAccountName')]",
+            "keyVaultName": "[parameters('keyVaultName')]",
+            "sqlserverName": "[parameters('sqlserverName')]",
+            "databaseName": "[parameters('databaseName')]",
+            "stagingDatabaseName": "[parameters('stagingDatabaseName')]",
+            "azureADClientId": "[parameters('azureADClientId')]",
+            "azureADTenantId": "[parameters('azureADTenantId')]",
+            "azureADTenantName": "[parameters('azureADTenantName')]",
+            "azureADB2CClientId": "[parameters('azureADB2CClientId')]",
+            "azureADB2CTenantName": "[parameters('azureADB2CTenantName')]",
+            "azureADB2CAuthPolicy": "[parameters('azureADB2CAuthPolicy')]",
+            "mediaServicesAccountName": "[parameters('mediaServicesAccountName')]",
+            "cdnProfileName": "[parameters('cdnProfileName')]",
+            "managedInstance": "[parameters('managedInstance')]",
+            "deploymentType": "[parameters('deploymentType')]",
+            "contactEmailAddresses": "[parameters('contactEmailAddresses')]",
+            "organizationName": "[parameters('organizationName')]",
+            "appInsightsName": "[parameters('appInsightsName')]",
+            "ResourceGroupName": "[resourceGroup().name]",
+            "SubscriptionId": "[subscription().subscriptionId]",
+            "dacpacUrl": "[uri(parameters('_artifactsLocation'), concat('artifacts/MlxDatabase.dacpac', parameters('_artifactsLocationSasToken')))]",
+            "sqlPackageUrl": "[uri(parameters('_artifactsLocation'), concat('artifacts/SqlPackage.zip', parameters('_artifactsLocationSasToken')))]",
+            "WEBSITE_RUN_FROM_PACKAGE": "[uri(parameters('_artifactsLocation'), concat('artifacts/DeploymentAutomationFunction.zip', parameters('_artifactsLocationSasToken')))]"
+          }
+        }
+      ]
+    },
+    {
+      "condition": "[parameters('managedInstance')]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('functionAppName'), 'managed'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('functionAppName'))]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites', parameters('functionAppName')), '2021-02-01', 'Full').identity.principalId]",
+        "delegatedManagedIdentityResourceId": "[resourceId('Microsoft.Web/sites', parameters('functionAppName'))]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "condition": "[not(parameters('managedInstance'))]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('functionAppName'), 'nonmanaged'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('functionAppName'))]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites', parameters('functionAppName')), '2021-02-01', 'Full').identity.principalId]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "name": "frontDoorDeployment",
+      "type": "Microsoft.Resources/deployments",
+      "apiVersion": "2020-06-01",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]",
+        "[resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName'))]"
+      ],
+      "properties": {
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/frontDoorTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "location": {
+            "value": "global"
+          },
+          "webSiteName": {
+            "value": "[parameters('webSiteName')]"
+          },
+          "webAppDomainName": {
+            "value": "[reference(resourceId('Microsoft.Web/sites', parameters('webSiteName')), '2021-02-01').defaultHostName]"
+          },
+          "storageDomainName": {
+            "value": "[split(reference(resourceId('Microsoft.Storage/storageAccounts', parameters('defaultStorageAccountName')), '2021-04-01').primaryEndpoints.blob, '/')[2]]"
+          }
+        },
+        "mode": "Incremental"
+      }
+    },
+    {
+      "apiVersion": "2020-10-01",
+      "name": "alertsMainTemplate",
+      "type": "Microsoft.Resources/deployments",
+      "dependsOn": [
+        "[resourceId('Microsoft.Sql/servers', parameters('sqlserverName'))]",
+        "[resourceId('Microsoft.Sql/servers/databases', parameters('sqlserverName'), parameters('databaseName'))]",
+        "[resourceId('Microsoft.Web/serverFarms', parameters('hostingPlanName'))]",
+        "[resourceId('Microsoft.Web/sites', parameters('webSiteName'))]"
+      ],
+      "properties": {
+        "mode": "Incremental",
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/alertsMainTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "location": {
+            "value": "global"
+          },
+          "sqlServerName": {
+            "value": "[parameters('sqlserverName')]"
+          },
+          "databaseName": {
+            "value": "[parameters('databaseName')]"
+          },
+          "hostingPlanName": {
+            "value": "[parameters('hostingPlanName')]"
+          },
+          "webSiteName": {
+            "value": "[parameters('webSiteName')]"
+          },
+          "contactEmailAddresses": {
+            "value": "[parameters('contactEmailAddresses')]"
+          },
+          "threshold": {
+            "value": "[parameters('threshold')]"
+          },
+          "_artifactsLocation": {
+            "value": "[parameters('_artifactsLocation')]"
+          },
+          "_artifactsLocationSasToken": {
+            "value": "[parameters('_artifactsLocationSasToken')]"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "2021-02-01",
+      "type": "Microsoft.Web/sites",
+      "name": "[parameters('taskFunctionAppName')]",
+      "location": "[parameters('appServiceLocation')]",
+      "kind": "functionapp",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]"
+      ],
+      "properties": {
+        "serverFarmId": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]",
+        "siteConfig": {
+          "http20Enabled": true,
+          "alwaysOn": true,
+          "use32BitWorkerProcess": false
+        },
+        "httpsOnly": true
+      },
+      "identity": {
+        "type": "SystemAssigned"
+      },
+      "resources": [
+        {
+          "name": "appsettings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName'))]",
+            "[resourceId('Microsoft.Insights/components', parameters('appInsightsName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage')]",
+            "[resourceId('Microsoft.KeyVault/vaults/accessPolicies', parameters('keyVaultName'), 'add')]",
+            "[resourceId('Microsoft.Web/sites/extensions', parameters('webSiteName'), 'ZipDeploy')]",
+            "[resourceId('Microsoft.Web/sites/slots/extensions', parameters('webSiteName'), 'staging', 'ZipDeploy')]"
+          ],
+          "properties": {
+            "FUNCTIONS_WORKER_RUNTIME": "dotnet",
+            "FUNCTIONS_EXTENSION_VERSION": "~4",
+            "ResourceGroupName": "[resourceGroup().name]",
+            "SubscriptionId": "[subscription().subscriptionId]",
+            "MediaServicesAccountName": "[parameters('mediaServicesAccountName')]",
+            "MlxStorageConnectionString": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage'), '2021-10-01').secretUriWithVersion]",
+            "AzureWebJobsStorage": "[concat('@Microsoft.KeyVault(SecretUri=', reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage'), '2021-10-01').secretUriWithVersion, ')')]",
+            "AzureWebJobsDashboard": "[concat('@Microsoft.KeyVault(SecretUri=', reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxStorage'), '2021-10-01').secretUriWithVersion, ')')]",
+            "APPINSIGHTS_INSTRUMENTATIONKEY": "[reference(resourceId('Microsoft.Insights/components', parameters('appInsightsName')), '2020-02-02').InstrumentationKey]",
+            "AppInsightsInstrumentationKey": "[reference(resourceId('Microsoft.Insights/components', parameters('appInsightsName')), '2020-02-02').InstrumentationKey]",
+            "WEBSITE_RUN_FROM_PACKAGE": "[uri(parameters('_artifactsLocation'), concat('artifacts/TaskAutomationFunction.zip', parameters('_artifactsLocationSasToken')))]",
+            "KeyVaultBaseUrl": "[reference(resourceId('Microsoft.KeyVault/vaults', parameters('keyVaultName')), '2021-10-01').vaultUri]",
+            "AppVersion": "[parameters('dateTimeNow')]"
+          }
+        },
+        {
+          "name": "connectionstrings",
+          "type": "config",
+          "apiVersion": "2021-02-01",
+          "dependsOn": [
+            "[resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName'))]",
+            "[resourceId('Microsoft.KeyVault/vaults/accessPolicies', parameters('keyVaultName'), 'add')]",
+            "[resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxContainer')]",
+            "[resourceId('Microsoft.Web/sites/extensions', parameters('webSiteName'), 'ZipDeploy')]",
+            "[resourceId('Microsoft.Web/sites/slots/extensions', parameters('webSiteName'), 'staging', 'ZipDeploy')]"
+          ],
+          "properties": {
+            "MlxContainer": {
+              "value": "[reference(resourceId('Microsoft.KeyVault/vaults/secrets', parameters('keyVaultName'), 'MlxContainer'), '2021-10-01').secretUriWithVersion]",
+              "type": "Custom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "apiVersion": "2015-04-01",
+      "name": "[parameters('appInsightsAutoscaleSettingsName')]",
+      "type": "Microsoft.Insights/autoscalesettings",
+      "location": "[parameters('appInsightsLocation')]",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]"
+      ],
+      "properties": {
+        "profiles": [
+          {
+            "name": "Default",
+            "capacity": {
+              "minimum": "1",
+              "maximum": "5",
+              "default": "1"
+            },
+            "rules": [
+              {
+                "metricTrigger": {
+                  "metricName": "CpuPercentage",
+                  "metricResourceUri": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]",
+                  "timeGrain": "PT5M",
+                  "statistic": "Average",
+                  "timeWindow": "PT10M",
+                  "timeAggregation": "Average",
+                  "operator": "GreaterThan",
+                  "threshold": 80.0
+                },
+                "scaleAction": {
+                  "direction": "Increase",
+                  "type": "ChangeCount",
+                  "value": "1",
+                  "cooldown": "PT10M"
+                }
+              },
+              {
+                "metricTrigger": {
+                  "metricName": "CpuPercentage",
+                  "metricResourceUri": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]",
+                  "timeGrain": "PT5M",
+                  "statistic": "Average",
+                  "timeWindow": "PT10M",
+                  "timeAggregation": "Average",
+                  "operator": "LessThan",
+                  "threshold": 30.0
+                },
+                "scaleAction": {
+                  "direction": "Decrease",
+                  "type": "ChangeCount",
+                  "value": "1",
+                  "cooldown": "PT30M"
+                }
+              }
+            ]
+          }
+        ],
+        "enabled": "[parameters('autoScaleEnabled')]",
+        "name": "[parameters('appInsightsAutoscaleSettingsName')]",
+        "targetResourceUri": "[resourceId('Microsoft.Web/serverfarms', parameters('hostingPlanName'))]"
+      }
+    },
+    {
+      "apiVersion": "2020-10-01",
+      "name": "redisTemplate",
+      "type": "Microsoft.Resources/deployments",
+      "condition": "[parameters('autoScaleEnabled')]",
+      "properties": {
+        "mode": "Incremental",
+        "expressionEvaluationOptions": {
+          "scope": "outer"
+        },
+        "templateLink": {
+          "uri": "[uri(parameters('_artifactsLocation'), concat('templates/redisTemplate.json', parameters('_artifactsLocationSasToken')))]"
+        },
+        "parameters": {
+          "redisCacheName": {
+            "value": "[parameters('redisCacheName')]"
+          },
+          "location": {
+            "value": "[parameters('redisLocation')]"
+          },
+          "existingDiagnosticsStorageAccountName": {
+            "value": "[parameters('defaultStorageAccountName')]"
+          },
+          "existingDiagnosticsStorageAccountResourceGroup": {
+            "value": "[resourceGroup().name]"
+          }
+        }
+      }
+    },
+    {
+      "condition": "[parameters('managedInstance')]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('taskFunctionAppName'), 'managed'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName'))]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName')), '2021-02-01', 'Full').identity.principalId]",
+        "delegatedManagedIdentityResourceId": "[resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName'))]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "condition": "[not(parameters('managedInstance'))]",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "name": "[guid(concat(resourceGroup().id, parameters('taskFunctionAppName'), 'nonmanaged'))]",
+      "apiVersion": "2021-04-01-preview",
+      "dependsOn": [
+        "[resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName'))]"
+      ],
+      "properties": {
+        "roleDefinitionId": "[variables('ContributorRole')]",
+        "principalId": "[reference(resourceId('Microsoft.Web/sites', parameters('taskFunctionAppName')), '2021-02-01', 'Full').identity.principalId]",
+        "scope": "[resourceGroup().id]",
+        "principalType": "ServicePrincipal"
+      }
+    },
+    {
+      "type": "Microsoft.Network/networkSecurityGroups",
+      "apiVersion": "2024-01-01",
+      "name": "[parameters('networkSecurityGroups')]",
+      "location": "[parameters('location')]"
+    },
+    {
+      "type": "Microsoft.Network/virtualNetworks",
+      "apiVersion": "2024-01-01",
+      "name": "[parameters('virtualNetworkName')]",
+      "location": "[parameters('location')]",
+      "dependsOn": [
+          "[resourceId('Microsoft.Network/networkSecurityGroups', parameters('networkSecurityGroups'))]"
+      ],
+      "properties": {
+          "addressSpace": {
+              "addressPrefixes": [
+                  "10.0.0.0/16"
+              ]
+          },
+          "subnets": [
+              {
+                "name": "default",
+                "properties": {
+                    "addressPrefix": "10.0.0.0/20",
+                    "networkSecurityGroup": {
+                        "id": "[resourceId('Microsoft.Network/networkSecurityGroups', parameters('networkSecurityGroups'))]"
+                    },
+                    "serviceEndpoints": [
+                        {
+                            "service": "Microsoft.Web",
+                            "locations": [
+                                "[parameters('location')]"
+                            ]
+                        }
+                    ]
+                  }
+              },
+              {
+                "name": "appServiceSubnet",
+                "properties": {
+                    "addressPrefix": "10.0.16.0/24",
+                    "networkSecurityGroup": {
+                        "id": "[resourceId('Microsoft.Network/networkSecurityGroups', parameters('networkSecurityGroups'))]"
+                    },
+                    "serviceEndpoints": [
+                        {
+                            "service": "Microsoft.Sql",
+                            "locations": [
+                                "[parameters('location')]"
+                            ]
+                        },
+                        {
+                            "service": "Microsoft.KeyVault",
+                            "locations": [
+                                "[parameters('location')]"
+                            ]
+                        },
+                        {
+                            "service": "Microsoft.Storage",
+                            "locations": [
+                                "[parameters('location')]"
+                            ]
+                        }
+                    ],
+                    "delegations": [
+                        {
+                            "name": "serverFarmDelegation",
+                            "properties": {
+                                "serviceName": "Microsoft.Web/serverFarms"
+                            }
+                        }
+                    ]
+                  }
+              }
+          ]
+      }
+    }
+  ]
+}
