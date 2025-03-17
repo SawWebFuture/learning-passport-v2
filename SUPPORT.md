@@ -1,24 +1,18 @@
-# TODO: The maintainer of this repo has not yet edited this file
+# Bug Reports and Feature Requests
 
-**REPO OWNER**: Do you want Customer Service & Support (CSS) support for this product/project?
+> [!IMPORTANT]
+> Community Training welcomes feedback! However, we can't guarantee that we'll respond to your submissions right away. If you need assistance, _do not_ submit a bug report here! Please submit an support request(https://helpdesk.microsoftcommunitytraining.com/).
 
-- **No CSS support:** Fill out this template with information about how to file issues and get help.
-- **Yes CSS support:** Fill out an intake form at [aka.ms/onboardsupport](https://aka.ms/onboardsupport). CSS will work with/help you to determine next steps.
-- **Not sure?** Fill out an intake as though the answer were "Yes". CSS will help you decide.
+Before submitting a bug report or feature request, please follow these guidelines:
 
-*Then remove this first heading from this SUPPORT.MD file before publishing your repo.*
+* Make sure you're running the [latest version of Community Training](https://github.com/microsoft/Community-Training/releases/latest).
 
-# Support
+* Check existing resources, such as the [troubleshooting guide](https://learn.microsoft.com/en-us/azure/industry/training-services/microsoft-community-training/) or the [release notes](https://github.com/microsoft/Community-Training/releases/latest). You'll find solutions to common problems or issues we are aware of.
 
-## How to file issues and get help  
+* Search the list of [open issues](https://github.com/microsoft/Community-Training/issues). It's very likely someone else may have already submitted your issue.
 
-This project uses GitHub Issues to track bugs and feature requests. Please search the existing 
-issues before filing new issues to avoid duplicates.  For new issues, file your bug or 
-feature request as a new Issue.
+* Fill out the appropriate [issue template](https://github.com/microsoft/Community-Training/issues/new/choose) as completely as you can. Complete and concise reports will help make your issue much easier and faster to resolve.
 
-For help and questions about using this project, please **REPO MAINTAINER: INSERT INSTRUCTIONS HERE 
-FOR HOW TO ENGAGE REPO OWNERS OR COMMUNITY FOR HELP. COULD BE A STACK OVERFLOW TAG OR OTHER
-CHANNEL. WHERE WILL YOU HELP PEOPLE?**.
 
 ## Microsoft Support Policy  
 
