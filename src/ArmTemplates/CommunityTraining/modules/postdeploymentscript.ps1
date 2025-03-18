@@ -10,7 +10,7 @@ Write-Host "Starting post resource provisioning script"
 
 $functionAppPackagePath = "./FunctionAppPackagePath.zip"
 $functionKeysEndpoint = "https://management.azure.com/subscriptions/$subscriptionId/resourceGroups/$resourceGroupName/providers/Microsoft.Web/sites/$functionAppName/host/default/listKeys?api-version=2022-03-01"
-$startupEndpoint = "https://$functionAppName.azurewebsites.net/admin/functions/MCTStartup"
+$startupEndpoint = "https://$functionAppName.azurewebsites.net/admin/functions/CTAsyncInitialization"
 
 <#
 .SYNOPSIS

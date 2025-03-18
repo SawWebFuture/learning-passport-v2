@@ -162,13 +162,13 @@ az deployment group create `
     --name $acrDeploymentName `
     --resource-group $env:RESOURCE_GROUP_NAME `
     --template-file ..\acr.bicep `
-    --parameters ..\acr.bicepparam `
+    --parameters ..\acr.bicepparam
 
 if (-not $?) {
     throw "There was an error while trying to create Azure Container Registry"
 }
 
-$acrDeployment = az deployment group show -g $env:RESOURCE_GROUP_NAME -n $acrDeploymentName | ConvertFrom-Json -Depth 10
+$acrDeployment = az deployment group show -g $env:RESOURCE_GROUP_NAME -n $acrDeploymentName | ConvertFrom-Json
 $acrName = $acrDeployment.properties.outputs.containerRegistryName.value
 
 Write-Host "Building container image for ffmpeg encoder job"

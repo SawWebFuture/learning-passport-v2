@@ -17,6 +17,7 @@ resource taskFunctionApp 'Microsoft.Web/sites@2022-09-01' = {
       alwaysOn: true
       http20Enabled: true
       use32BitWorkerProcess: false
+      netFrameworkVersion: 'v8.0'
     }
     vnetRouteAllEnabled: true
     virtualNetworkSubnetId: appServiceSubnetId
