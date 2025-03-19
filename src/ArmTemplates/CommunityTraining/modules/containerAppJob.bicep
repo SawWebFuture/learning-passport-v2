@@ -7,7 +7,6 @@ param fileShareName string
 param appInsightsName string
 param sqlServerName string
 param sqlDatabaseName string
-param sqlServerAdminLogin string
 @secure()
 param sqlServerAdminPassword string
 param acrName string
@@ -30,7 +29,7 @@ var workingDirectory = '/mnt/share'
 var logFFMpegOutputToSdtOut = false
 
 @description('SQL Server Databse Connection String')
-var sqlConnectionString = 'metadata=res://*/Mlx.csdl|res://*/Mlx.ssdl|res://*/Mlx.msl;provider=System.Data.SqlClient;provider connection string="Data Source=tcp:${sqlServerName},1433;Initial Catalog=${sqlDatabaseName};Persist Security Info=False;User Id=MLXSQLService@${sqlServerAdminLogin};Password=${sqlServerAdminPassword}MultipleActiveResultSets=True;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;App=EntityFramework;Max Pool Size=100;"'
+var sqlConnectionString = 'metadata=res://*/Mlx.csdl|res://*/Mlx.ssdl|res://*/Mlx.msl;provider=System.Data.SqlClient;provider connection string="Data Source=tcp:${sqlServerName}.database.windows.net,1433;Initial Catalog=${sqlDatabaseName};Persist Security Info=False;User Id=MLXSQLService@${sqlServerName};Password=${sqlServerAdminPassword};MultipleActiveResultSets=True;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;App=EntityFramework;Max Pool Size=100;"'
 
 resource applicationInsights 'Microsoft.Insights/components@2020-02-02' existing = {
   name: appInsightsName

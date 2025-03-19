@@ -9,6 +9,7 @@ param umiObjectId string
 param umiTenantId string
 param appServiceSubnetId string
 param containerInstanceSubnetId string
+param containerAppEnvSubnetId string
 
 param sqlAdministratorLogin string
 
@@ -72,6 +73,13 @@ resource azSqlServer 'Microsoft.Sql/servers@2021-11-01' = {
     name: 'containerInstanceVNetConnection'
     properties: {
       virtualNetworkSubnetId: containerInstanceSubnetId
+    }
+  }
+
+  resource containerAppEnvVNetConnection 'virtualNetworkRules@2022-05-01-preview' = {
+    name: 'containerAppEnvVNetConnection'
+    properties: {
+      virtualNetworkSubnetId: containerAppEnvSubnetId
     }
   }
 

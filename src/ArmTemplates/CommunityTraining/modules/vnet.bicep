@@ -4,7 +4,8 @@ param networkSecurityGroupName string
 
 var default = 'default'
 var appServiceSubnetName = 'AppServiceSubnet'
-var containerInstanceSubnetName = 'ci-subnet'
+var containerInstanceSubnetName = 'ContainerInstanceSubnet'
+var containerAppEnvSubnetName = 'ContainerAppEnvSubnet'
 
 resource securityGroup 'Microsoft.Network/networkSecurityGroups@2023-04-01' = {
   name: networkSecurityGroupName
@@ -115,6 +116,50 @@ resource virtualNetwork 'Microsoft.Network/virtualNetworks@2023-04-01' = {
           ]
         }
       }
+      {
+        name: containerAppEnvSubnetName
+        properties: {
+          addressPrefix: '10.0.18.0/23'
+          networkSecurityGroup: {
+            id: securityGroup.id
+            location: location
+          }
+          serviceEndpoints: [
+            {
+              service: 'Microsoft.Sql'
+              locations: [
+                location
+              ]
+            }
+            {
+              service: 'Microsoft.KeyVault'
+              locations: [
+                location
+              ]
+            }
+            {
+              service: 'Microsoft.Storage'
+              locations: [
+                location
+              ]
+            }
+            {
+              service: 'Microsoft.ServiceBus'
+              locations: [
+                location
+              ]
+            }
+          ]
+          delegations: [
+            {
+              name: 'Microsoft.App.environments'
+              properties:{
+                serviceName: 'Microsoft.App/environments'
+              }
+            }
+          ]
+        }
+      }
     ]
   }
 }
@@ -124,5 +169,6 @@ output vnetProperties object = {
   defaultSubnetId: virtualNetwork.properties.subnets[0].id
   appServiceSubnetId: virtualNetwork.properties.subnets[1].id
   containerInstanceSubnetId: virtualNetwork.properties.subnets[2].id
+  containerAppEnvSubnetId: virtualNetwork.properties.subnets[3].id
   securityGroupId: securityGroup.id
 }

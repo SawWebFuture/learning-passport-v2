@@ -1,6 +1,12 @@
 param(
     [Parameter(Mandatory = $true)]
+    [string]$subscriptionId,
+
+    [Parameter(Mandatory = $true)]
     [string] $resourceGroupName,
+
+    [Parameter(Mandatory = $false)]
+    [string] $location,
 
     [Parameter(Mandatory = $true)]
     [string] $portalName,
@@ -141,10 +147,25 @@ $env:SQL_PACKAGE_URL = $sqlPackageUrl
 $env:FUNCTION_APP_PACKAGE_URL = $functionAppPackageUrl
 $env:DACPAC_URL = $dacpacUrl
 
+Write-Host "Setting Azure subscription context..."
+az account set --subscription $subscriptionId
+
+$resourceGroup = az group show --name $resourceGroupName
+
+if (-not $resourceGroup) {
+    Write-Host "Resource group $resourceGroupName does not exist."
+    Get-ValidateParameter -variable $location
+    Write-Host "Creating resource group $resourceGroupName in $location"
+    az group create --name $resourceGroupName --location $location
+    if (-not $?) {
+        throw "There was an error while creating the resource group $resourceGroupName in $location"
+    }
+}
+
 # identity params
 Switch ($identityType) {
     AzureADB2C {
-        $env:AUTHENTICATION_POLICY = $azureADB2CAuthPolicy
+        $env:AUTHENTICATION_POLICY = $b2cAuthenticationPolicy
     }
 }
 
