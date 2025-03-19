@@ -1,46 +1,34 @@
-// ***********************************************************************
 // <copyright file="PublishTelemetry.cs" company="Microsoft Corporation">
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
-// <summary></summary>
-// ***********************************************************************
 
-namespace TaskAutomationFunction.Functions
+namespace CommunityTraining.TaskFunctionApp.Functions;
+
+using CommunityTraining.TaskFunctionApp.Helpers;
+
+using Microsoft.Azure.Functions.Worker;
+
+using Microsoft.Learning.Mlx.Models;
+
+/// <summary>
+/// Class containing the PublishTelemetry function which is responsible for querying and publishing telemetry of the instance.
+/// </summary>
+/// <remarks>
+/// Initializes a new instance of the <see cref="PublishTelemetry"/> class.
+/// </remarks>
+/// <param name="telemetryHelpers">AppInsights telemetry instance.</param>
+public class PublishTelemetry(TelemetryHelpers telemetryHelpers)
 {
-    using global::TaskAutomationFunction.Helpers;
-    using Microsoft.Azure.WebJobs;
-    using Microsoft.Extensions.Logging;
-    using Microsoft.Learning.Mlx.Models;
+    private readonly TelemetryHelpers telemetryHelpers = telemetryHelpers;
 
     /// <summary>
-    /// Class containing the PublishTelemetry function which is responsible for querying and publishing telemetry of the instance
+    /// Timer triggered function for collecting telemetry and publishing it.
     /// </summary>
-    public class PublishTelemetry
+    /// <param name="myTimer">Function schedule metadata.</param>
+    [Function(nameof(PublishTelemetry))]
+    public void Run([TimerTrigger("0 0 */12 * * *")] TimerInfo myTimer)
     {
-        /// <summary>
-        /// Instance of TelemetryHelper.
-        /// </summary>
-        private readonly TelemetryHelpers telemetryHelpers;
-
-        /// <summary>
-        /// Initializes a new instance of the <see cref="PublishTelemetry"/> class.
-        /// </summary>
-        /// <param name="telemetryHelpers">AppInsights telemetry instance.</param>
-        public PublishTelemetry(TelemetryHelpers telemetryHelpers)
-        {
-            this.telemetryHelpers = telemetryHelpers;
-        }
-
-        /// <summary>
-        /// Timer triggered function for collecting telemetry and publishing it
-        /// </summary>
-        /// <param name="myTimer">Function schedule metadata</param>
-        /// <param name="log">Logger instance</param>
-        [FunctionName("PublishTelemetry")]
-        public void Run([TimerTrigger("0 0 */12 * * *")] TimerInfo myTimer, ILogger log)
-        {
-            TelemetryData telemetry = telemetryHelpers.CollectTelemetry();
-            telemetryHelpers.PublishTelemetry(telemetry);
-        }
+        TelemetryData telemetry = this.telemetryHelpers.CollectTelemetry();
+        this.telemetryHelpers.PublishTelemetry(telemetry);
     }
 }

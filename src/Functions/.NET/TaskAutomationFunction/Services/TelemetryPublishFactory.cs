@@ -5,12 +5,12 @@
 // <summary></summary>
 // ***********************************************************************
 
-namespace TaskAutomationFunction.Services
+namespace CommunityTraining.TaskFunctionApp.Services
 {
-    using Microsoft.ApplicationInsights.Extensibility;
+    using CommunityTraining.TaskFunctionApp.Contracts;
+    using CommunityTraining.TaskFunctionApp.Models;
+    using Microsoft.ApplicationInsights;
     using Microsoft.Extensions.Logging;
-    using TaskAutomationFunction.Contracts;
-    using TaskAutomationFunction.Models;
 
     /// <summary>
     /// Factory to get the instance for Telemetry Publish based on configuration parameters
@@ -21,14 +21,14 @@ namespace TaskAutomationFunction.Services
         /// Get an instance of the Telemetry Publish
         /// </summary>
         /// <param name="logger">Logger.</param>
-        /// <param name="telemetryConfiguration">Instance of TelemetryConfiguration</param>
+        /// <param name="telemetryClient">Instance of TelemetryClient</param>
         /// <param name="type">Telemetry Publish Mechanism</param>
         /// <returns>IPublishData object</returns>
-        public static IPublishData GetTelemetryPublishInstance(ILogger logger, TelemetryConfiguration telemetryConfiguration, TelemetryPublishType type = TelemetryPublishType.ApplicationInsights)
+        public static IPublishData GetTelemetryPublishInstance(ILogger logger, TelemetryClient telemetryClient, TelemetryPublishType type = TelemetryPublishType.ApplicationInsights)
         {
             if (type == TelemetryPublishType.ApplicationInsights)
             {
-                return new AppInsightsPublish(logger, telemetryConfiguration);
+                return new AppInsightsPublish(logger, telemetryClient);
             }
             else
             {

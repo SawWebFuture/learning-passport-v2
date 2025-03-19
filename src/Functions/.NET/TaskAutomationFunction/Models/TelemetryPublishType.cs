@@ -5,13 +5,13 @@
 // <summary></summary>
 // ***********************************************************************
 
-namespace TaskAutomationFunction.Models
+namespace CommunityTraining.TaskFunctionApp.Models
 {
     /// <summary>
     /// Enumeration DatabaseType
     /// </summary>
     public enum TelemetryPublishType
-    {        
+    {
         /// <summary>
         /// Azure Application Insights
         /// </summary>
@@ -20,6 +20,6 @@ namespace TaskAutomationFunction.Models
         /// <summary>
         /// Default value
         /// </summary>
-        Default
+        Default,
     }
 }

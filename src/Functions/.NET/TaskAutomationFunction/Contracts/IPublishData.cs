@@ -5,7 +5,7 @@
 // <summary></summary>
 // ***********************************************************************
 
-namespace TaskAutomationFunction.Contracts
+namespace CommunityTraining.TaskFunctionApp.Contracts
 {
     using Microsoft.Learning.Mlx.Models;
 
