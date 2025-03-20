@@ -8,6 +8,7 @@ param taskFunctionAppObjectId string
 param taskFunctionAppTenantId string
 param appServiceSubnetId string
 param containerInstanceSubnetId string
+param containerAppEnvSubnetId string
 
 resource keyVault 'Microsoft.KeyVault/vaults@2023-02-01' = {
   name: keyVaultName
@@ -32,6 +33,9 @@ resource keyVault 'Microsoft.KeyVault/vaults@2023-02-01' = {
         }
         {
           id: containerInstanceSubnetId
+        }
+        {
+          id: containerAppEnvSubnetId
         }
       ]
     }

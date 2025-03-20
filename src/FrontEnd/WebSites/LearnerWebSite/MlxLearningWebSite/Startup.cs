@@ -721,9 +721,9 @@ namespace MlxLearningWebSite
 
             app.UseCookiePolicy();
 
-            app.UseAuthorization();
-
             app.UseMlxAuthorization();
+
+            app.UseAuthorization();            
 
             // middleware to add headers to the response body of requests
             app.UseAddHeaders();

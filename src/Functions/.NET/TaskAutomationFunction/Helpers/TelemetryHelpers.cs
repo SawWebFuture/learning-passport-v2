@@ -1,62 +1,45 @@
-﻿// ***********************************************************************
-// <copyright file="TelemetryHelpers.cs" company="Microsoft Corporation">
+﻿// <copyright file="TelemetryHelpers.cs" company="Microsoft Corporation">
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
-// <summary></summary>
-// ***********************************************************************
 
-namespace TaskAutomationFunction.Helpers
+namespace CommunityTraining.TaskFunctionApp.Helpers
 {
     using System;
-    using Microsoft.ApplicationInsights.Extensibility;
+
+    using CommunityTraining.TaskFunctionApp.Contracts;
+    using CommunityTraining.TaskFunctionApp.Services;
+
+    using Microsoft.ApplicationInsights;
+
     using Microsoft.Extensions.Logging;
+
     using Microsoft.Learning.Mlx.DAL;
     using Microsoft.Learning.Mlx.DAL.Contracts;
     using Microsoft.Learning.Mlx.Models;
-    using TaskAutomationFunction.Contracts;
-    using TaskAutomationFunction.Services;
 
     /// <summary>
-    /// Helpers for Capturing Telemetry data
+    /// Helpers for Capturing Telemetry data.
     /// </summary>
-    public class TelemetryHelpers
+    /// <remarks>
+    /// Initializes a new instance of the <see cref="TelemetryHelpers"/> class.
+    /// Creates instance of <see cref="TelemetryHelpers"/> class.
+    /// </remarks>
+    /// <param name="logger">Logger.</param>
+    /// <param name="dataAccessFactory">Instance of IDataAccessFactory.</param>
+    /// <param name="telemetryClient">TelemetryClient object.</param>
+    public class TelemetryHelpers(ILogger<TelemetryHelpers> logger, IDataAccessFactory dataAccessFactory, TelemetryClient telemetryClient)
     {
-        /// <summary>
-        /// Logger.
-        /// </summary>
-        private readonly ILogger<TelemetryHelpers> logger;
+        private readonly ILogger<TelemetryHelpers> logger = logger;
+        private readonly IDataAccessFactory dataAccessFactory = dataAccessFactory;
+        private readonly TelemetryClient telemetryClient = telemetryClient;
 
         /// <summary>
-        /// Private instance of the injected DataAccessFactory
+        /// Utility to collect the telemetry.
         /// </summary>
-        private readonly IDataAccessFactory dataAccessFactory;
-
-        /// <summary>
-        /// Instance of Telemetry Configuration.
-        /// </summary>
-        private readonly TelemetryConfiguration telemetryConfiguration;
-
-        /// <summary>
-        /// Initializes a new instance of the <see cref="TelemetryHelpers"/> class.
-        /// Creates instance of <see cref="TelemetryHelpers"/> class.
-        /// </summary>
-        /// <param name="logger">Logger.</param>
-        /// <param name="dataAccessFactory">Instance of IDataAccessFactory</param>
-        /// <param name="telemetryConfiguration">Instance of TelemetryConfiguration</param>
-        public TelemetryHelpers(ILogger<TelemetryHelpers> logger, IDataAccessFactory dataAccessFactory, TelemetryConfiguration telemetryConfiguration)
-        {
-            this.logger = logger;
-            this.dataAccessFactory = dataAccessFactory;
-            this.telemetryConfiguration = telemetryConfiguration;
-        }
-
-        /// <summary>
-        /// Utility to collect the telemetry
-        /// </summary>
-        /// <returns>Returns the telemetry data object</returns>
+        /// <returns>Returns the telemetry data object.</returns>
         public TelemetryData CollectTelemetry()
         {
-            ITelemetry telemetryDataProvider = dataAccessFactory.GetTelemetryInstance();
+            ITelemetry telemetryDataProvider = this.dataAccessFactory.GetTelemetryInstance();
             (int autoEnrolledCourses, int selfEnrolledCourses, int adminEnrolledCourses) = telemetryDataProvider.GetTotalCourses();
             (int totalLessons, int videoLessons, int pdfLessons, int officeLessons, int audioLessons) = telemetryDataProvider.GetTotalLessons();
             (int practiceQuizzes, int examQuizzes) = telemetryDataProvider.GetTotalQuizzes();
@@ -156,12 +139,12 @@ namespace TaskAutomationFunction.Helpers
         }
 
         /// <summary>
-        /// Utility to publish the telemetry
+        /// Utility to publish the telemetry.
         /// </summary>
-        /// <param name="telemetryData">Telemetry data</param>
+        /// <param name="telemetryData">Telemetry data.</param>
         public void PublishTelemetry(TelemetryData telemetryData)
         {
-            IPublishData dataPublisherInstance = TelemetryPublishFactory.GetTelemetryPublishInstance(logger, this.telemetryConfiguration);
+            IPublishData dataPublisherInstance = TelemetryPublishFactory.GetTelemetryPublishInstance(this.logger, this.telemetryClient);
             dataPublisherInstance.PublishTelemetryData(telemetryData);
         }
     }

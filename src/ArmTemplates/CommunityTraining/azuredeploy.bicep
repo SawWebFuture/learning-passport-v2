@@ -133,6 +133,7 @@ module containerAppsEnvironment 'modules/containerAppsEnvironment.bicep' = {
     logAnalyticsWorkspaceName: logAnalytics.outputs.workspaceName
     storageAccountName: storage.outputs.storageAccountProperties.name
     fileShareName: storage.outputs.storageAccountProperties.fileShareName
+    subnetId: vnet.outputs.vnetProperties.containerAppEnvSubnetId
   }
 }
 
@@ -154,6 +155,7 @@ module sql 'modules/sql.bicep' = {
     storageEndpointName: storage.outputs.storageAccountProperties.blobEndpointName
     appServiceSubnetId: vnet.outputs.vnetProperties.appServiceSubnetId
     containerInstanceSubnetId: vnet.outputs.vnetProperties.containerInstanceSubnetId
+    containerAppEnvSubnetId: vnet.outputs.vnetProperties.containerAppEnvSubnetId
     sqlAdministratorLogin: sqlAdministratorLogin
     sqlAdministratorLoginPassword: sqlDatabasePassword
     umiDisplayName: userAssignedIdentity.outputs.identityName
@@ -173,7 +175,6 @@ module containerAppJob 'modules/containerAppJob.bicep' = {
     appInsightsName: insights.outputs.insightsName
     sqlServerName: sql.outputs.sqlServerName
     sqlDatabaseName: sql.outputs.sqlDatabaseName
-    sqlServerAdminLogin: sqlAdministratorLogin
     sqlServerAdminPassword: sqlDatabasePassword
     acrName: acrName
     containerImageName: imageName
@@ -265,6 +266,7 @@ module keyVault 'modules/keyvault.bicep' = {
     taskFunctionAppTenantId: taskFunctionApp.outputs.taskFunctionAppProperties.tenantId
     appServiceSubnetId: vnet.outputs.vnetProperties.appServiceSubnetId
     containerInstanceSubnetId: vnet.outputs.vnetProperties.containerInstanceSubnetId
+    containerAppEnvSubnetId: vnet.outputs.vnetProperties.containerAppEnvSubnetId
   }
 }
 

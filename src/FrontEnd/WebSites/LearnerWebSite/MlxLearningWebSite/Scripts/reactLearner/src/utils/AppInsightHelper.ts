@@ -7,7 +7,7 @@ const browser = detect();
 
 export const appInsights = new ApplicationInsights({
   config: {
-    instrumentationKey: appInstrumentationKey,
+    connectionString: appInstrumentationKey,
     maxBatchInterval: 0,
     disableFetchTracking: true
   }
@@ -105,7 +105,7 @@ const createTelemetryService = () => {
 
       appInsightsStandard = new ApplicationInsights({
         config: {
-          instrumentationKey: instrumentationKey,
+          connectionString: instrumentationKey,
           maxBatchInterval: 0,
           autoTrackPageVisitTime: true,
           disableFetchTracking: true,

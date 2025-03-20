@@ -16,8 +16,6 @@ RUN wget https://aka.ms/downloadazcopy-v10-linux -O azcopy.tar.gz && \
     rm -rf azcopy.tar.gz azcopy_linux_amd64_*
 
 # Install FFMpeg
-# RUN wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz && \
-
 ARG ffmpegBinaryUrl
 
 RUN wget $ffmpegBinaryUrl && \

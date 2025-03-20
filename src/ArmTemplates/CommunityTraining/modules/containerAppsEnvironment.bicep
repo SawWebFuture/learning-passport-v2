@@ -3,6 +3,7 @@ param containerAppEnvName string
 param storageAccountName string
 param fileShareName string
 param logAnalyticsWorkspaceName string
+param subnetId string
 
 var salink = 'salink'
 
@@ -33,6 +34,9 @@ resource containerAppEnvironment 'Microsoft.App/managedEnvironments@2024-03-01' 
         maximumCount: 5
       }
     ]
+    vnetConfiguration: {
+      infrastructureSubnetId: subnetId
+    }
   }
 }
 

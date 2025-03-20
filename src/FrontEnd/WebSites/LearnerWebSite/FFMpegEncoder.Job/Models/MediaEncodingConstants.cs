@@ -183,5 +183,10 @@ namespace FFMpegEncoder.Job.Models
         /// FFMpeg binary probe version argument
         /// </summary>
         public const string FFMpegProbeVersionArgument = "-version";
+
+        /// <summary>
+        /// FFMpeg setting for HLS output argument
+        /// </summary>
+        public const string HlsOutputArgumentOption = "-f dash -use_timeline 1 -use_template 1 -seg_duration 2 -streaming 1 -hls_playlist 1 -hls_master_name {0} -init_seg_name \"data/init-stream$RepresentationID$.$ext$\" -media_seg_name \"data/chunk-stream$RepresentationID$-$Number%05d$.$ext$\"  -shortest";
     }
 }

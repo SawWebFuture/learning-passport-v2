@@ -2,7 +2,6 @@
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
 
-using System.Text;
 using FFMpegCore;
 using FFMpegEncoder.Job.Models;
 using Microsoft.Learning.Mlx.MCTMediaServices;
@@ -413,12 +412,7 @@ namespace FFMpegEncoder.Job.Helpers
         /// <returns> HLS output option</returns>
         private static string GetHlsOutputOption()
         {
-            var builder = new StringBuilder()
-                .AppendFormat("-f dash -use_timeline 1 -use_template 1 -seg_duration 2 -streaming 1 -hls_playlist 1 -hls_master_name {0} ", MediaConstants.DefaultHlsManifestFileName)
-                .Append(" -init_seg_name \"data/init-stream$RepresentationID$.$ext$\"")
-                .Append(" -media_seg_name \"data/chunk-stream$RepresentationID$-$Number%05d$.$ext$\"  -shortest");
-
-            return builder.ToString();
+            return string.Format(MediaEncodingConstants.HlsOutputArgumentOption, MediaConstants.DefaultHlsManifestFileName);
         }
 
         /// <summary>

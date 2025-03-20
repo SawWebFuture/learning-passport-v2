@@ -111,7 +111,7 @@ resource tfaAppSettings 'Microsoft.Web/sites/config@2022-09-01' = {
   parent: dotnetFunctionApp
   name: 'appsettings'
   properties: {
-    FUNCTIONS_WORKER_RUNTIME: 'dotnet'
+    FUNCTIONS_WORKER_RUNTIME: 'dotnet-isolated'
     FUNCTIONS_EXTENSION_VERSION: '~4'
     WebsiteName: appServiceName
     ResourceGroupName: resourceGroup().name
