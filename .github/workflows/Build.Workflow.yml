@@ -1,0 +1,211 @@
+name: Build Workflow
+
+on:
+  workflow_call:
+
+jobs:
+  Build_Artifacts:
+    name: Build Artifacts
+    runs-on: windows-latest
+
+    permissions:
+      contents: read
+      packages: write
+      attestations: write
+      id-token: write
+
+    steps: 
+      # Step 1: Checkout the code repository
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Step 2: Set up .NET SDK version 8.0
+      - name: Set up .NET SDK 8.0
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: '8.0'
+
+      # Step 3: Install Node.js version 16.19.0
+      - name: Install Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '16.19.0'
+
+      # Step 4: Set up MSBuild
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v1.0.2
+
+      # Step 5: Install GitVersion tool
+      - name: Install GitVersion
+        run: |
+          dotnet tool install --global GitVersion.Tool --version 5.12.0 --configfile "${{ github.workspace }}/NuGet.Config"
+          
+      # Step 6: Run GitVersion to calculate version
+      - name: Run GitVersion
+        run: dotnet-gitversion
+        env:
+          SYSTEM_ACCESSTOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Step 7: Determine semantic version from GitVersion
+      - name: Determine SemVer
+        run: |
+          dotnet-gitversion /output json /config "${{ github.workspace }}/docs/gitversion.yml"
+        id: version
+
+      # Step 8: Update Assembly Info based on version information
+      - name: Update Assembly Info
+        run: |
+          dotnet-gitversion /updateassemblyinfo src/FrontEnd/WebSites/LearnerWebSite/ServiceAbstractionLayer/Properties/GlobalAssemblyInfo.cs /ensureassemblyinfo
+
+      # Step 9: Clean npm cache to prevent conflicts
+      - name: Clean npm cache
+        run: npm cache clean --force
+
+      # # Step 10: Authenticate npm using .npmrc (for react)
+      # - name: Authenticate npm (using .npmrc) react
+      #   run: |
+      #     cp ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react/.npmrc ~/.npmrc
+
+      # Step 10: Configure npm authentication for react
+      - name: Configure npm authentication for react
+        run: |
+          echo "registry=https://registry.npmjs.org/" > ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react/.npmrc
+          echo "//registry.npmjs.org/:_authToken=${{ secrets.NPM_AUTH_TOKEN }}" >> ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react/.npmrc
+      
+      # Step 11: Install npm dependencies for React app
+      - name: Install dependencies for React
+        run: |
+          cd ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react
+          npm install --force --legacy-peer-deps
+     
+      # # Step 12: Authenticate npm using .npmrc for reactLearner
+      # - name: Authenticate npm (using .npmrc) reactLearner
+      #   run: |
+      #     cp ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner/.npmrc ~/.npmrc
+
+      # Step 12: Configure npm authentication for reactLearner
+      - name: Configure npm authentication for reactLearner
+        run: |
+          echo "registry=https://registry.npmjs.org/" > ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner/.npmrc
+          echo "//registry.npmjs.org/:_authToken=${{ secrets.NPM_AUTH_TOKEN }}" >> ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner/.npmrc
+      
+      # Step 13: Install dependencies for reactLearner app
+      - name: Install dependencies for reactLearner app
+        run: |
+          cd ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner
+          npm install
+      
+      # Step 14: Build React app
+      - name: Build React app
+        run: |
+          cd ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react
+          npm run cloudbuild:release
+       
+      # Step 15: Build React Learner app
+      - name: Build React Learner app
+        run: |
+          cd ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner
+          npm run cloudbuild:release
+      
+      # Step 16: Restore NuGet packages for MlxDatabase solution
+      - name: Restore NuGet packages for MlxDatabase
+        run: |
+          nuget restore ${{ github.workspace }}\src\Databases\MlxDatabase.sln
+
+      # Step 17: Build MlxDatabase.sln (with FullTextEnabled)
+      - name: Build MlxDatabase.sln with FullTextEnabled
+        run: |
+          msbuild "${{ github.workspace }}\src\Databases\MlxDatabase.sln" /p:Configuration=Release /p:Platform="Any CPU" /p:OutputPath="${{ github.workspace }}\src\Databases\FullTextEnabled" /p:Restore=true
+      
+      # Step 18: Build MlxDatabase.sln (with FullTextDisabled)
+      - name: Build MlxDatabase.sln with FullTextDisabled
+        run: |
+          msbuild "${{ github.workspace }}\src\Databases\MlxDatabase.sln" /p:Configuration=Release /p:Platform="Any CPU" /p:FullTextEnabled=False /p:OutputPath="${{ github.workspace }}\src\Databases\FullTextDisabled" /p:Restore=true
+
+      # Step 19: Restore dependencies for MlxLearningWebSite.sln
+      - name: Restore dependencies for MlxLearningWebSite.sln
+        run: dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.sln
+        
+      # Step 20: Build the MlxLearningWebSite application
+      - name: Build MlxLearningWebSite.sln
+        run: dotnet build ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.sln --no-restore --configuration Release -p:Platform="Any CPU"
+        
+      # Management solution uses certain packages (eg. IcMConnector) which are not available publicly.
+      # Hence, following stages are commented until we switch to CFS as default package manager.
+
+      # # Step 21: Restore dependencies for Management.sln
+      # - name: Restore dependencies for Management.sln
+      #   run: dotnet restore '${{ github.workspace }}/src/DeploymentInstances/Management.sln' --configfile ${{ github.workspace }}/NuGet.Config
+      #   env:
+      #     ob_restore_phase: true
+      
+      # # Step 22: Build Management.sln
+      # - name: Build Management.sln
+      #   run: dotnet build ${{ github.workspace }}\src\DeploymentInstances\Management.sln --no-restore --configuration Release -p:Platform="Any CPU"
+      #   env:
+      #     ob_restore_phase: true
+      
+      # Step 23: Restore dependencies for MlxLearningWebSite project
+      - name: Restore dependencies for MlxLearningWebSite
+        run: |
+          dotnet restore '${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/MlxLearningWebSite.csproj'
+
+      # Step 24: Publish the MlxLearningWebSite application
+      - name: Publish MlxLearningWebSite
+        run: |
+          dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
+       
+      # Step 25: Restore dependencies for TaskAutomationFunction
+      - name: Restore dependencies for TaskAutomationFunction
+        run: |
+          dotnet restore ${{ github.workspace }}\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj
+
+      # Step 26: Publish TaskAutomationFunction
+      - name: Publish TaskAutomationFunction
+        run: |
+          dotnet publish "${{ github.workspace }}\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
+       
+      # Step 27: Restore dependencies for FFMpegEncoder.Job
+      - name: Restore dependencies for FFMpegEncoder.Job
+        run: |
+          dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\FFMpegEncoder.Job\FFMpegEncoder.Job.csproj
+
+      # Step 28: Publish FFMpegEncoder.Job
+      - name: Publish FFMpegEncoder.Job
+        run: |
+          dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\FFMpegEncoder.Job\FFMpegEncoder.Job.csproj" --no-restore --configuration Release --self-contained false
+       
+      # Step 29: Restore dependencies for MlxLearningWebSite.Tests
+      - name: Restore dependencies for MlxLearningWebSite.Tests
+        run: |
+          dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.Tests\MlxLearningWebSite.Tests.csproj
+
+      # Step 30: Run unit tests for MlxLearningWebSite.Tests
+      - name: Run Tests MlxLearningWebSite.Tests.csproj
+        run: |
+            dotnet test "${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.Tests/MlxLearningWebSite.Tests.csproj" `
+             --no-restore `
+             --configuration Release `
+             --logger "trx" `
+             --filter "FullyQualifiedName!~Database"
+
+      # Step 31 : to run the publish-artifact.ps1 script
+      - name: Publish Artifacts
+        run: |
+          pwsh -ExecutionPolicy Bypass -File ${{ github.workspace }}/publish-artifact.ps1
+
+      # Step 32: to upload deployment artifacts after the publish-artifact.ps1 runs
+      - name: Upload Deployment Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: deployment-artifacts
+          path: |
+            ${{ github.workspace }}/Deployment/*
+            ${{ github.workspace }}/docs/*
+            ${{ github.workspace }}/IoT/*
+            ${{ github.workspace }}/ARMTemplates/*
+            ${{ github.workspace }}/APITests/*
+            ${{ github.workspace }}/UITests/*
+            ${{ github.workspace }}/LoadTests/*

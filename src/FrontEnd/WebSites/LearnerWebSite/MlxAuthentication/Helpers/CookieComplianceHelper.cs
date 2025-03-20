@@ -10,8 +10,8 @@ namespace Microsoft.Learning.Mlx.Auth.Helpers
     using System;
     using System.Linq;
     using Microsoft.AspNetCore.Http;
-    using Microsoft.CookieCompliance.IPAddressResolver;
-    using Microsoft.CookieCompliance.NetStd.IP2Geo;
+    // using Microsoft.CookieCompliance.IPAddressResolver;
+    // using Microsoft.CookieCompliance.NetStd.IP2Geo;
     using Microsoft.Learning.Mlx.Commons;
 
     /// <summary>
@@ -28,27 +28,28 @@ namespace Microsoft.Learning.Mlx.Auth.Helpers
         {
             try
             {
+                return ConfigHelper.DefaultCountry.Default;
                 //// If default country is populated in app settings, read it directly from there instead of resolving te IP Address
-                if (ConfigHelper.DefaultCountry.UseDefault)
-                {
-                    return ConfigHelper.DefaultCountry.Default;
-                }
+                /* if (ConfigHelper.DefaultCountry.UseDefault)
+                   {
+                       return ConfigHelper.DefaultCountry.Default;
+                   }
 
-                string requestHost = string.Concat(httpRequest.Scheme, Uri.SchemeDelimiter, httpRequest.Host.Value);
-                string internetProtocolAddress = GetClientIpAddress(httpRequest);
-                IPAddressResolver ipAddressResolver = IPAddressResolverFactory.Create(requestHost);
+                   string requestHost = string.Concat(httpRequest.Scheme, Uri.SchemeDelimiter, httpRequest.Host.Value);
+                   string internetProtocolAddress = GetClientIpAddress(httpRequest);
+                   IPAddressResolver ipAddressResolver = IPAddressResolverFactory.Create(requestHost);
 
-                // IPv6 with port number
-                if (internetProtocolAddress.Contains("]") && (internetProtocolAddress.IndexOf("]") < internetProtocolAddress.Length - 1))
-                {
-                    internetProtocolAddress = internetProtocolAddress.Substring(0, internetProtocolAddress.IndexOf("]") + 1);
-                }
-                else if (internetProtocolAddress.Contains(".") && internetProtocolAddress.Contains(":"))
-                {
-                    internetProtocolAddress = internetProtocolAddress.Substring(0, internetProtocolAddress.IndexOf(":"));
-                }
+                   // IPv6 with port number
+                   if (internetProtocolAddress.Contains("]") && (internetProtocolAddress.IndexOf("]") < internetProtocolAddress.Length - 1))
+                   {
+                       internetProtocolAddress = internetProtocolAddress.Substring(0, internetProtocolAddress.IndexOf("]") + 1);
+                   }
+                   else if (internetProtocolAddress.Contains(".") && internetProtocolAddress.Contains(":"))
+                   {
+                       internetProtocolAddress = internetProtocolAddress.Substring(0, internetProtocolAddress.IndexOf(":"));
+                   }
 
-                return ipAddressResolver.GetCountryCode(internetProtocolAddress);
+                   return ipAddressResolver.GetCountryCode(internetProtocolAddress); */
             }
             catch (Exception)
             {

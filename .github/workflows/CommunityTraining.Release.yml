@@ -1,0 +1,39 @@
+name: Community Training Release Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  Release_Build:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+      packages: write
+      attestations: write
+      id-token: write
+
+    steps:
+      # Step 1: Download Deployment Artifacts
+      - name: Download Deployment Artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: deployment-artifacts
+          path: ${{github.workspace}}/downloaded-artifacts/
+
+      # Step 2: Create a GitHub Release
+      - name: Create GitHub Release
+        id: create_release
+        uses: softprops/action-gh-release@v1
+        with:
+          tag_name: v1.0-${{ github.run_number }}
+          release_name: Release v1.0-${{ github.run_number }}
+          files: |
+            files: |
+              ./downloaded-artifacts/Deployment/*  # Specifies the path to the deployment artifacts to include in the release
+          body: |
+            # Automated release from the pipeline. This includes the latest build and deployment artifacts.
+            # Detailed information or release notes can be added here.
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}

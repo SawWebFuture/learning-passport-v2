@@ -1,0 +1,19 @@
+name: Community Training Pull Request Build Workflow
+
+on:
+  push:
+    branches:
+      - main 
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  Build-Artifacts-steps:
+    uses: ./.github/workflows/Build.Workflow.yml
+    permissions:
+      attestations: write
+      contents: write
+      packages: write
+      id-token: write

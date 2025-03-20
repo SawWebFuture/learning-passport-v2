@@ -1,0 +1,15 @@
+name: Community Training Official Build Workflow
+
+on:
+  schedule:
+    - cron: '0 0 * * *'  # Runs daily at midnight UTC
+  workflow_dispatch:
+
+jobs:
+  Build-Artifacts-steps:
+    uses: ./.github/workflows/Build.Workflow.yml
+    permissions:
+      attestations: write
+      contents: write
+      packages: write
+      id-token: write
