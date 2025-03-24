@@ -10,10 +10,24 @@ on:
   workflow_dispatch:
 
 jobs:
-  Build-Artifacts-steps:
-    uses: ./.github/workflows/Build.Workflow.yml
-    permissions:
-      attestations: write
-      contents: write
-      packages: write
-      id-token: write
+    Build-Artifacts-steps:
+        runs-on: windows-latest
+        permissions:
+          contents: write
+          packages: write
+          attestations: write
+          id-token: write
+
+        steps:
+          # Step 1: Checkout the code repository
+          - name: Checkout Code
+            uses: actions/checkout@v4
+            with:
+                fetch-depth: 0
+
+          # Step 2: path of reusable Action Build steps
+          - name: Use build steps from reusable action
+            uses: ./.github/actions/build-steps
+            with:
+                GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+                NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}

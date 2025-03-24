@@ -4,7 +4,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  Release_Build:
+  # Release Artifacts start
+  Release_Artifacts-steps:  
     runs-on: windows-latest
     permissions:
       contents: write
@@ -13,27 +14,40 @@ jobs:
       id-token: write
 
     steps:
-      # Step 1: Download Deployment Artifacts
-      - name: Download Deployment Artifacts
-        uses: actions/download-artifact@v4
-        with:
-          name: deployment-artifacts
-          path: ${{github.workspace}}/downloaded-artifacts/
+       # Step 1: Checkout the code repository
+       - name: Checkout Code
+         uses: actions/checkout@v4
+         with:
+            fetch-depth: 0
 
-      # Step 2: Create a GitHub Release
-      - name: Create GitHub Release
-        id: create_release
-        uses: softprops/action-gh-release@v1
-        with:
-          tag_name: v1.0-${{ github.run_number }}
-          release_name: Release v1.0-${{ github.run_number }}
-          files: |
+       # Step 2: path of reusable Action Build steps
+       - name: Use build steps from reusable action
+         uses: ./.github/actions/build-steps
+         with:
+             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+             NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
+       
+       # Step 3: Download the artifact
+       - name: Download Deployment Artifacts
+         uses: actions/download-artifact@v4
+         with:
+           name: deployment-artifacts
+           path: ./.github
+
+       # Step 4: Create GitHub Release using dynamically retrieved artifact files
+       - name: Create GitHub Release
+         id: create_release
+         uses: softprops/action-gh-release@v1
+         with:
+            tag_name: v1.0-${{ github.run_number }}
+            name: Release v1.0-${{ github.run_number }}  # Replacing release_name with 'name'
             files: |
-              ./downloaded-artifacts/Deployment/*  # Specifies the path to the deployment artifacts to include in the release
-          body: |
-            # Automated release from the pipeline. This includes the latest build and deployment artifacts.
-            # Detailed information or release notes can be added here.
-          draft: false
-          prerelease: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
+                ./.github/Deployment/*
+            body: |
+             # Automated release from the pipeline. This includes the latest build and deployment artifacts.
+             # Detailed information or release notes can be added here.
+            draft: false
+            prerelease: false
+         env:
+            GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}  
+            
