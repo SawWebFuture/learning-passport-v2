@@ -179,7 +179,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                     throw new HttpException(
                         httpStatus: HttpStatusCode.NotFound,
                         code: ErrorCode.ResourseNotFound.ToString(),
-                        message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(userContacts.CurrentContact), userContacts.CurrentContact));
+                        message: "The specified user does not exist.");
                 }
 
                 if (await resourceValidator.DoesExistUserAsync(userContacts.NewContact))
@@ -383,7 +383,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                 throw new HttpException(
                     httpStatus: HttpStatusCode.NotFound,
                     code: ErrorCode.ResourseNotFound.ToString(),
-                    message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(organizationDataHolder.UserContact), organizationDataHolder.UserContact));
+                    message: "The specified user does not exist.");
             }
 
             if (!resourceValidator.DoesExistOrganization(organizationDataHolder.OrganizationName))
@@ -490,7 +490,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                 throw new HttpException(
                     httpStatus: HttpStatusCode.NotFound,
                     code: ErrorCode.ResourseNotFound.ToString(),
-                    message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(contact), contact));
+                    message: "The specified user does not exist.");
             }
 
             try
@@ -528,7 +528,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                 throw new HttpException(
                     httpStatus: HttpStatusCode.NotFound,
                     code: ErrorCode.ResourseNotFound.ToString(),
-                    message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(contact), contact));
+                    message: "The specified user does not exist.");
             }
 
             return Ok(true);
@@ -554,7 +554,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                 throw new HttpException(
                     httpStatus: HttpStatusCode.NotFound,
                     code: ErrorCode.ResourseNotFound.ToString(),
-                    message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(contact), contact));
+                    message: "The specified user does not exist.");
             }
 
             return Ok(await this.userService.GetUsersMigrationStatusAsync(contact));
@@ -582,7 +582,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                 throw new HttpException(
                     httpStatus: HttpStatusCode.NotFound,
                     code: ErrorCode.ResourseNotFound.ToString(),
-                    message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(contactMigrationMapping.OldContact), contactMigrationMapping.OldContact));
+                    message: "The specified user does not exist.");
             }
 
             ContactMigrationMapping mapping = await this.userService.GetUsersMigrationStatusAsync(contactMigrationMapping.NewContact);

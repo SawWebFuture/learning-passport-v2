@@ -148,7 +148,7 @@ namespace MlxLearningWebSite.Tests.API
             var ex = await Assert.ThrowsAsync<HttpException>(() => userController.UpdateUserContactAsync(userContacts));
 
             Assert.Equal(HttpStatusCode.NotFound, ex.HttpStatus);
-            Assert.Equal("No resource found with parameter CurrentContact having value " + TestConstants.TestEmail1, ex.Message);
+            Assert.Equal("The specified user does not exist.", ex.Message);
         }
 
         [Fact]
@@ -301,7 +301,7 @@ namespace MlxLearningWebSite.Tests.API
             var ex = await Assert.ThrowsAsync<HttpException>(() => userController.GetUserByContactAsync(TestConstants.TestEmail1));
 
             Assert.Equal(HttpStatusCode.NotFound, ex.HttpStatus);
-            Assert.Equal("No resource found with parameter contact having value " + TestConstants.TestEmail1, ex.Message);
+            Assert.Equal("The specified user does not exist.", ex.Message);
         }
 
         [Fact]
@@ -336,7 +336,7 @@ namespace MlxLearningWebSite.Tests.API
             var ex = await Assert.ThrowsAsync<HttpException>(() => userController.GetUsersMigrationStatusAsync(TestConstants.TestEmail1));
 
             Assert.Equal(HttpStatusCode.NotFound, ex.HttpStatus);
-            Assert.Equal("No resource found with parameter contact having value " + TestConstants.TestEmail1, ex.Message);
+            Assert.Equal("The specified user does not exist.", ex.Message);
         }
 
         [Fact]
@@ -362,7 +362,7 @@ namespace MlxLearningWebSite.Tests.API
             var ex = await Assert.ThrowsAsync<HttpException>(() => userController.MigrateUsersContactAsync(contactMigrationMapping));
 
             Assert.Equal(HttpStatusCode.NotFound, ex.HttpStatus);
-            Assert.Equal("No resource found with parameter OldContact having value +91 1012640639", ex.Message);
+            Assert.Equal("The specified user does not exist.", ex.Message);
         }
 
         [Fact]
@@ -374,7 +374,7 @@ namespace MlxLearningWebSite.Tests.API
             var ex = await Assert.ThrowsAsync<HttpException>(() => userController.UpdateUserOrganizationAsync(organizationData));
 
             Assert.Equal(HttpStatusCode.NotFound, ex.HttpStatus);
-            Assert.Equal("No resource found with parameter UserContact having value " + TestConstants.TestEmail1, ex.Message);
+            Assert.Equal("The specified user does not exist.", ex.Message);
         }
 
         [Fact]
