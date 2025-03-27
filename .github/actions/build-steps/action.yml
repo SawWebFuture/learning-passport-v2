@@ -150,43 +150,49 @@ runs:
       run: |
         dotnet restore '${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/MlxLearningWebSite.csproj'
 
-    # Step 23: Publish the MlxLearningWebSite application
+    # Step 23: Publish the MlxLearningWebSite application for windows
     - name: Publish MlxLearningWebSite
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
-       
-    # Step 24: Restore dependencies for TaskAutomationFunction
+    
+    # Step 24: Publish MlxLearningWebSite application for Linux
+    - name: Publish MlxLearningWebSite for Linux
+      shell: pwsh
+      run: |
+       dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj" --no-restore --configuration Release --runtime linux-x64 --self-contained false
+
+    # Step 25: Restore dependencies for TaskAutomationFunction
     - name: Restore dependencies for TaskAutomationFunction
       shell: pwsh
       run: |
         dotnet restore ${{ github.workspace }}\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj
 
-    # Step 25: Publish TaskAutomationFunction
+    # Step 26: Publish TaskAutomationFunction
     - name: Publish TaskAutomationFunction
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
        
-    # Step 26: Restore dependencies for FFMpegEncoder.Job
+    # Step 27: Restore dependencies for FFMpegEncoder.Job
     - name: Restore dependencies for FFMpegEncoder.Job
       shell: pwsh
       run: |
         dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\FFMpegEncoder.Job\FFMpegEncoder.Job.csproj
 
-    # Step 27: Publish FFMpegEncoder.Job
+    # Step 28: Publish FFMpegEncoder.Job
     - name: Publish FFMpegEncoder.Job
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\FFMpegEncoder.Job\FFMpegEncoder.Job.csproj" --no-restore --configuration Release --self-contained false
        
-    # Step 28: Restore dependencies for MlxLearningWebSite.Tests
+    # Step 29: Restore dependencies for MlxLearningWebSite.Tests
     - name: Restore dependencies for MlxLearningWebSite.Tests
       shell: pwsh
       run: |
         dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.Tests\MlxLearningWebSite.Tests.csproj
 
-    # Step 29: Run unit tests for MlxLearningWebSite.Tests
+    # Step 30: Run unit tests for MlxLearningWebSite.Tests
     - name: Run Tests MlxLearningWebSite.Tests.csproj
       shell: pwsh
       run: |
@@ -196,13 +202,13 @@ runs:
             --logger "trx" `
             --filter "FullyQualifiedName!~Database"
 
-    # Step 30 : to run the publish-artifact.ps1 script
+    # Step 31 : to run the publish-artifact.ps1 script
     - name: Publish Artifacts
       shell: pwsh
       run: |
         pwsh -ExecutionPolicy Bypass -File ${{ github.workspace }}/publish-artifact.ps1
 
-    # Step 31: to upload deployment artifacts after the publish-artifact.ps1 runs
+    # Step 32: to upload deployment artifacts after the publish-artifact.ps1 runs
     - name: Upload Deployment Artifacts
       uses: actions/upload-artifact@v4
       with:
