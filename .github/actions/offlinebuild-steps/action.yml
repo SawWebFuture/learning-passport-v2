@@ -1,0 +1,36 @@
+name: Offline Build Workflow
+description: 'Reusable offline build and test steps for multiple workflows'
+
+runs:
+  using: 'composite'
+  steps: 
+    # Step 1: Install .NET 8 SDK
+    - name: Set up .NET SDK 8.0
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '8.0'
+
+    # Step 2: Set permissions for temp directory
+    - name: Set permissions for temp directory
+      shell: bash
+      run: |
+        sudo mkdir -p /TempDirectory
+        sudo chmod -R 777 /TempDirectory
+        
+    # Step 3: Restore the NuGet dependencies for the solution
+    - name: Restore MlxLearningWebSite.sln
+      shell: pwsh
+      run: |
+        dotnet restore ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.sln --configfile ${{ github.workspace }}/NuGet.Config -p:BuildPlatform=linux
+
+    # Step 4: Build the solution for Linux platform
+    - name: Build MlxLearningWebSite.sln Linux
+      shell: pwsh
+      run: |
+        dotnet build ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.sln --no-restore --configuration Release -p:Platform="Any CPU" -p:BuildPlatform=linux
+
+    # Step 5: Run tests project on the linux runner.
+    - name: Test MlxLearningWebSite.Tests.csproj
+      shell: pwsh
+      run: |
+        dotnet test ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite.Tests/MlxLearningWebSite.Tests.csproj --no-build --configuration Release --logger trx --filter "FullyQualifiedName!~Database"

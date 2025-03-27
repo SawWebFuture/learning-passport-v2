@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
+    # Build Artifacts on Windows Runner
     Build-Artifacts-steps:
         runs-on: windows-latest
         permissions:
@@ -27,3 +28,25 @@ jobs:
             with:
                 GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
                 NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
+
+    # Offline Build on Ubuntu Runner
+    OfflineBuild-steps:
+        runs-on: ubuntu-latest
+        permissions:
+          contents: write
+          packages: write
+          attestations: write
+          id-token: write
+
+        needs: Build-Artifacts-steps  
+
+        steps:
+          # Step 1: Checkout the code repository
+          - name: Checkout Code
+            uses: actions/checkout@v4
+            with:
+                fetch-depth: 0
+
+          # Step 2: path of reusable Action Offline Build steps
+          - name: Use build steps from reusable action
+            uses: ./.github/actions/offlinebuild-steps
