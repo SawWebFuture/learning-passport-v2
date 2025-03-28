@@ -151,16 +151,16 @@ runs:
         dotnet restore '${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/MlxLearningWebSite.csproj'
 
     # Step 23: Publish the MlxLearningWebSite application for windows
-    - name: Publish MlxLearningWebSite
+    - name: Publish MlxLearningWebSite for Windows
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
     
-    # Step 24: Publish MlxLearningWebSite application for Linux
+    # Step 24: Publish the MlxLearningWebSite application for Linux
     - name: Publish MlxLearningWebSite for Linux
       shell: pwsh
       run: |
-       dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj" --no-restore --configuration Release --runtime linux-x64 --self-contained false
+        dotnet publish "${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/MlxLearningWebSite.csproj" --configuration Release --runtime linux-x64 --self-contained false -p:BuildPlatform="linux"
 
     # Step 25: Restore dependencies for TaskAutomationFunction
     - name: Restore dependencies for TaskAutomationFunction
