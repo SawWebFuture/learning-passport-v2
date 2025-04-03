@@ -63,9 +63,9 @@ runs:
     - name: Configure npm authentication for react
       shell: pwsh
       run: |
-        echo "registry=https://registry.npmjs.org/" > ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react/.npmrc
-        echo "//registry.npmjs.org/:_authToken=${{ inputs.NPM_AUTH_TOKEN }}" >> ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react/.npmrc
-      
+        $npmrcPathReact = "${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/react/.npmrc"
+        (Get-Content $npmrcPathReact) -replace 'AUTH_TOKEN', "${{ inputs.NPM_AUTH_TOKEN }}" | Set-Content $npmrcPathReact
+        
     # Step 10: Install npm dependencies for React app
     - name: Install dependencies for React
       shell: pwsh
@@ -77,8 +77,8 @@ runs:
     - name: Configure npm authentication for reactLearner
       shell: pwsh
       run: |
-        echo "registry=https://registry.npmjs.org/" > ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner/.npmrc
-        echo "//registry.npmjs.org/:_authToken=${{ inputs.NPM_AUTH_TOKEN }}" >> ${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner/.npmrc
+        $npmrcPathReactLearner = "${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Scripts/reactLearner/.npmrc"
+        (Get-Content $npmrcPathReactLearner) -replace 'AUTH_TOKEN', "${{ inputs.NPM_AUTH_TOKEN }}" | Set-Content $npmrcPathReactLearner
       
     # Step 12: Install dependencies for reactLearner app
     - name: Install dependencies for reactLearner app
