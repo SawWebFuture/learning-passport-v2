@@ -61,15 +61,14 @@ namespace SmartGroupMembershipRectifierWebjob
 
             builder.ConfigureLogging((context, b) =>
             {
-                b.AddConfiguration(context.Configuration.GetSection("Logging"));
+                 b.AddConfiguration(context.Configuration.GetSection("Logging:ApplicationInsights"));
 
-                // If this key exists in any config, use it to enable Application Insights.
-                string appInsightsKey = context.Configuration["AppInsightsInstrumentationKey"];
-                if (!string.IsNullOrEmpty(appInsightsKey))
+                // If connection string key exists in any config, use it to enable Application Insights.
+                string appInsightsConnectionString = context.Configuration["APPLICATIONINSIGHTS_CONNECTION_STRING"];
+                if (!string.IsNullOrWhiteSpace(appInsightsConnectionString))
                 {
-                    // This uses the options callback to explicitly set the instrumentation key.
-                    b.AddApplicationInsightsWebJobs(o => o.InstrumentationKey = appInsightsKey);
-                    TelemetryConfiguration telemetryConfiguration = new TelemetryConfiguration(appInsightsKey);
+                    b.AddApplicationInsightsWebJobs(o => o.ConnectionString = appInsightsConnectionString);
+                    TelemetryConfiguration telemetryConfiguration = new TelemetryConfiguration { ConnectionString = appInsightsConnectionString };
                     AppInsightsTelemetryHelper.TelemetryConfigure(new TelemetryClient(telemetryConfiguration));
                 }
             });

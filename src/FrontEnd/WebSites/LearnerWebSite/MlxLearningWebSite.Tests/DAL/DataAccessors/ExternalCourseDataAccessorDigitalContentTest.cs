@@ -23,6 +23,8 @@ namespace MlxLearningWebSite.Tests.DAL.DataAccessors
 
         private readonly Mock<IExternalCourseContentCache> externalCourseCacheMock;
 
+        private readonly int contentProviderId;
+
         private readonly IExternalCourse externalCourse;
 
         public ExternalCourseDataAccessorDigitalContentTest()
@@ -32,6 +34,7 @@ namespace MlxLearningWebSite.Tests.DAL.DataAccessors
             Mock<CloudTableClient> mockCloudTableClient = new Mock<CloudTableClient>(storageUri, null);
             this.externalContentStorageTableContextMock = new Mock<ExternalContentStorageTableContext>(mockCloudTableClient.Object);
             this.externalCourseCacheMock = new Mock<IExternalCourseContentCache>();
+            this.contentProviderId = 2;
 
             externalCourse = new ExternalCourseDataAccessorDigitalContent(new Mock<ILogger<ExternalCourseDataAccessorDigitalContent>>().Object, externalContentStorageTableContextMock.Object, externalCourseCacheMock.Object);
         }
@@ -40,35 +43,35 @@ namespace MlxLearningWebSite.Tests.DAL.DataAccessors
         public async Task GetExternalCoursesAsync_WhenNoCacheAsync()
         {
             // Arrange
-            externalCourseCacheMock.Setup(x => x.Get()).Returns(null as List<ExternalContentCourseModel>);
-            externalContentStorageTableContextMock.Setup(x => x.GetMicrosoftDigitalContentCourses()).Returns(GetExternalContentCourseModels());
-            externalCourseCacheMock.Setup(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>())).Verifiable();
+            externalCourseCacheMock.Setup(x => x.Get(contentProviderId)).Returns(null as List<ExternalContentCourseModel>);
+            externalContentStorageTableContextMock.Setup(x => x.GetContentCoursesByProviderId(contentProviderId)).Returns(GetExternalContentCourseModels());
+            externalCourseCacheMock.Setup(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>(), contentProviderId)).Verifiable();
             int pageSize = 3;
             int skip = 0;
 
             // Act
-            ExternalDigitalContentPaginatedResponse result = await externalCourse.GetExternalCoursesAsync(pageSize, skip);
+            ExternalDigitalContentPaginatedResponse result = await externalCourse.GetExternalCoursesAsync(contentProviderId, pageSize, skip);
 
             // Assert
-            externalCourseCacheMock.Verify(x => x.Get(), Times.Once);
-            externalContentStorageTableContextMock.Verify(x => x.GetMicrosoftDigitalContentCourses(), Times.Once);
-            externalCourseCacheMock.Verify(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>()), Times.Once);
+            externalCourseCacheMock.Verify(x => x.Get(contentProviderId), Times.Once);
+            externalContentStorageTableContextMock.Verify(x => x.GetContentCoursesByProviderId(contentProviderId), Times.Once);
+            externalCourseCacheMock.Verify(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>(), contentProviderId), Times.Once);
             Assert.Equal(3, result.totalCourses);
         }
 
         [Fact]
         public async Task GetExternalCoursesAsync_WhenCacheAsync()
-        {
+        {   
             // Arrange
-            externalCourseCacheMock.Setup(x => x.Get()).Returns(GetExternalContentCourseModels);
+            externalCourseCacheMock.Setup(x => x.Get(contentProviderId)).Returns(GetExternalContentCourseModels);
 
             // Act
-            ExternalDigitalContentPaginatedResponse result = await externalCourse.GetExternalCoursesAsync(3, 0);
+            ExternalDigitalContentPaginatedResponse result = await externalCourse.GetExternalCoursesAsync(contentProviderId, 3, 0);
 
             // Assert
-            externalCourseCacheMock.Verify(x => x.Get(), Times.Once);
-            externalContentStorageTableContextMock.Verify(x => x.GetMicrosoftDigitalContentCourses(), Times.Never);
-            externalCourseCacheMock.Verify(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>()), Times.Never);
+            externalCourseCacheMock.Verify(x => x.Get(contentProviderId), Times.Once);
+            externalContentStorageTableContextMock.Verify(x => x.GetContentCoursesByProviderId(contentProviderId), Times.Never);
+            externalCourseCacheMock.Verify(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>(), contentProviderId), Times.Never);
             Assert.Equal(3, result.totalCourses);
         }
 
@@ -76,15 +79,15 @@ namespace MlxLearningWebSite.Tests.DAL.DataAccessors
         public async Task SearchExternalCoursesAsync_SuccessAsync()
         {
             // Arrange
-            externalCourseCacheMock.Setup(x => x.Get()).Returns(GetExternalContentCourseModels);
+            externalCourseCacheMock.Setup(x => x.Get(contentProviderId)).Returns(GetExternalContentCourseModels);
 
             // Act
-            ExternalDigitalContentPaginatedResponse result = await externalCourse.SearchExternalCoursesAsync("course 1", 3, 0);
+            ExternalDigitalContentPaginatedResponse result = await externalCourse.SearchExternalCoursesAsync(contentProviderId, "course 1", 3, 0);
 
             // Assert
-            externalCourseCacheMock.Verify(x => x.Get(), Times.Once);
-            externalContentStorageTableContextMock.Verify(x => x.GetMicrosoftDigitalContentCourses(), Times.Never);
-            externalCourseCacheMock.Verify(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>()), Times.Never);
+            externalCourseCacheMock.Verify(x => x.Get(contentProviderId), Times.Once);
+            externalContentStorageTableContextMock.Verify(x => x.GetContentCoursesByProviderId(contentProviderId), Times.Never);
+            externalCourseCacheMock.Verify(x => x.Set(It.IsAny<List<ExternalContentCourseModel>>(), contentProviderId), Times.Never);
             Assert.Equal(1, result.totalCourses);
         }
 

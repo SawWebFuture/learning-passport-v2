@@ -9,6 +9,8 @@ param taskFunctionAppTenantId string
 param appServiceSubnetId string
 param containerInstanceSubnetId string
 param containerAppEnvSubnetId string
+param umiTenantId string 
+param umiObjectId string 
 
 resource keyVault 'Microsoft.KeyVault/vaults@2023-02-01' = {
   name: keyVaultName
@@ -84,6 +86,16 @@ resource keyVault 'Microsoft.KeyVault/vaults@2023-02-01' = {
             'list'
           ]
           certificates: [
+            'get'
+            'list'
+          ]
+        }
+      }
+      {
+        tenantId: umiTenantId
+        objectId: umiObjectId
+        permissions: {
+          secrets: [
             'get'
             'list'
           ]

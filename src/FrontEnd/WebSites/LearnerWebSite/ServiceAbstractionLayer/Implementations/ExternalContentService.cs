@@ -34,19 +34,19 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// <summary>
         /// External course instace to fetch external courses from Microsoft digital content.
         /// </summary>
-        private ExternalCourseDataAccessorDigitalContent externalCourseMsDigitalContent;
+        private ExternalCourseDataAccessorDigitalContent externalCourseContents;
 
         /// <summary>
         /// Initializes a new instance of the <see cref="ExternalContentService"/> class.
         /// </summary>
         /// <param name="externalContentStorageTableContext">administrator service object by DI</param>
         /// <param name="externalCourseMsLearn">External course instance to fetch external courses from Microsoft learn.</param>
-        /// <param name="externalCourseMsDigitalContent">External instance to fetch external courses from Microsoft digital content.</param>
-        public ExternalContentService(ExternalContentStorageTableContext externalContentStorageTableContext, ExternalCourseDataAccessorMSLearn externalCourseMsLearn, ExternalCourseDataAccessorDigitalContent externalCourseMsDigitalContent)
+        /// <param name="externalCourseContents">External instance to fetch external courses from Microsoft digital content.</param>
+        public ExternalContentService(ExternalContentStorageTableContext externalContentStorageTableContext, ExternalCourseDataAccessorMSLearn externalCourseMsLearn, ExternalCourseDataAccessorDigitalContent externalCourseContents)
         {
             this.externalContentStorageTableContext = externalContentStorageTableContext;
             this.externalCourseMsLearn = externalCourseMsLearn;
-            this.externalCourseMsDigitalContent = externalCourseMsDigitalContent;
+            this.externalCourseContents = externalCourseContents;
         }
 
         /// <summary>
@@ -68,16 +68,14 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// <returns>Returns list of external courses.</returns>
         public Task<ExternalDigitalContentPaginatedResponse> GetExternalContentProvidersAsync(int contentProviderId, int pageSize, int skip)
         {
-            if (contentProviderId == (int)ContentProvider.MicrosoftDigitalContent)
+            if (contentProviderId == (int)ContentProvider.MSLearn)
             {
-                return externalCourseMsDigitalContent.GetExternalCoursesAsync(pageSize, skip);
+                return externalCourseMsLearn.GetExternalCoursesAsync(contentProviderId, pageSize, skip);
             }
-            else if (contentProviderId == (int)ContentProvider.MSLearn)
+            else 
             {
-                return externalCourseMsLearn.GetExternalCoursesAsync(pageSize, skip);
+                return externalCourseContents.GetExternalCoursesAsync(contentProviderId, pageSize, skip);
             }
-
-            return Task.FromResult<ExternalDigitalContentPaginatedResponse>(null);
         }
 
         /// <summary>
@@ -92,16 +90,14 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// </returns>
         public Task<ExternalDigitalContentPaginatedResponse> SearchExternalContentProvidersAsync(string searchTerm, int contentProviderId, int pageSize, int skip)
         {
-            if (contentProviderId == (int)ContentProvider.MicrosoftDigitalContent)
+            if (contentProviderId == (int)ContentProvider.MSLearn)
             {
-                return externalCourseMsDigitalContent.SearchExternalCoursesAsync(searchTerm, pageSize, skip);
+                return externalCourseMsLearn.SearchExternalCoursesAsync(contentProviderId, searchTerm, pageSize, skip);
             }
-            else if (contentProviderId == (int)ContentProvider.MSLearn)
+            else 
             {
-                return externalCourseMsLearn.SearchExternalCoursesAsync(searchTerm, pageSize, skip);
+                return externalCourseContents.SearchExternalCoursesAsync(contentProviderId, searchTerm, pageSize, skip);
             }
-
-            return Task.FromResult<ExternalDigitalContentPaginatedResponse>(null);
         }
     }
 }

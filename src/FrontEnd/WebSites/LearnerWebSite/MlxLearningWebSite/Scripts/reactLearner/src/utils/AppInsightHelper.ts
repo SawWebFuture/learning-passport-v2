@@ -2,12 +2,12 @@ import { ApplicationInsights, SeverityLevel } from '@microsoft/applicationinsigh
 import { ReactPlugin } from "@microsoft/applicationinsights-react-js";
 import { detect } from 'detect-browser';
 import { AppConfig } from '../config/appConfig';
-const { appInstrumentationKey, isAppInsightEnabled } = AppConfig;
+const { appInsightsConnectionString, isAppInsightEnabled } = AppConfig;
 const browser = detect();
 
 export const appInsights = new ApplicationInsights({
   config: {
-    connectionString: appInstrumentationKey,
+    connectionString: appInsightsConnectionString,
     maxBatchInterval: 0,
     disableFetchTracking: true
   }
@@ -98,14 +98,14 @@ let appInsightsStandard: ApplicationInsights | null = null;
 
 const createTelemetryService = () => {
   const initialize = (
-    instrumentationKey: string,
+    appInsightsConnectionString: string,
     browserHistory: object
   ): void => {
-    if (browserHistory && instrumentationKey) {
+    if (browserHistory && appInsightsConnectionString) {
 
       appInsightsStandard = new ApplicationInsights({
         config: {
-          connectionString: instrumentationKey,
+          connectionString: appInsightsConnectionString,
           maxBatchInterval: 0,
           autoTrackPageVisitTime: true,
           disableFetchTracking: true,

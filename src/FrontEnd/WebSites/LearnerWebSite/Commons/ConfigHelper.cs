@@ -252,11 +252,11 @@ namespace Microsoft.Learning.Mlx.Commons
         /// Gets the Publisher authorization token.
         /// </summary>
         public static string PublisherAuthorizationToken { get; set; }
-
+        
         /// <summary>
-        /// Gets the Instrumentation key for Application Insights
+        /// Gets the connection string for Application Insights
         /// </summary>
-        public static string AppInsightsInstrumentationKey { get; private set; }
+        public static string AppInsightsConnectionString { get; private set; }
 
         /// <summary>
         /// Gets the date time version denoting when the deployment was updated
@@ -727,6 +727,21 @@ namespace Microsoft.Learning.Mlx.Commons
         public static string PhoneBaseEndpoint { get; set; } = string.Empty;
 
         /// <summary>
+        /// Phone Auth OTP Generation Path
+        /// </summary>
+        public static string PhoneOTPGenerationPath { get; set; } = string.Empty;
+
+        /// <summary>
+        /// Phone Auth OTP Validation Path
+        /// </summary>
+        public static string PhoneOTPValidationPath { get; set; } = string.Empty;
+
+        /// <summary>
+        /// Phone Auth Token Generation Path
+        /// </summary>
+        public static string PhoneTokenPath { get; set; } = string.Empty;
+
+        /// <summary>
         /// Valid Base Key for OTP API
         /// </summary>
         public static string ValidBaseKey { get; set; } = string.Empty;
@@ -761,7 +776,7 @@ namespace Microsoft.Learning.Mlx.Commons
         /// Gets the media streaming SAS token expiry duration in seconds.
         /// </summary>
         public static int MediaSASTokenExpiryDuration { get; private set; } = Constants.MediaSASTokenExpiryDuration;
-
+    
         /// <summary>
         /// Initializes static members of the <see cref="ConfigHelper"/> class.
         /// </summary>
@@ -1187,6 +1202,9 @@ namespace Microsoft.Learning.Mlx.Commons
             ValidBaseKey = configuration["ValidBaseKey"] ?? string.Empty;
             PhoneAuthClientId = configuration["idp:PhoneExternalAuthClientId"] ?? string.Empty;
             PhoneBaseEndpoint = configuration["PhoneBaseEndpoint"] ?? string.Empty;
+            PhoneOTPGenerationPath = configuration["PhoneOTPGenerationPath"] ?? string.Empty;
+            PhoneOTPValidationPath = configuration["PhoneOTPValidationPath"] ?? string.Empty;
+            PhoneTokenPath = configuration["PhoneTokenPath"] ?? string.Empty;
             AndroidDataScheme = configuration["AndroidDataScheme"] ?? string.Empty;
             AllowedFrameAncestors = configuration["Features:AllowedFrameAncestors"] ?? string.Empty;
             MediaServicesTokenAudience = configuration["ida:AuthClientId"] ?? string.Empty;
@@ -1201,7 +1219,7 @@ namespace Microsoft.Learning.Mlx.Commons
             ContentEndpoint = configuration["ContentEndpoint"] ?? string.Empty;
             HubDeviceContentDownloadEndpoint = configuration["HubDeviceContentDownloadEndpoint"] ?? Constants.HubDeviceContentDownloadEndpoint;
             IotHubHostname = configuration["IotHubHostname"] ?? string.Empty;
-            AppInsightsInstrumentationKey = configuration["AppInsightsInstrumentationKey"] ?? string.Empty;
+            AppInsightsConnectionString = configuration["APPLICATIONINSIGHTS_CONNECTION_STRING"] ?? string.Empty;
             AllowAdditionalEmbedDomains = configuration["AllowEmbedDomains"] ?? string.Empty;
             ServiceBusNamespaceFQDN = configuration["ServiceBusNamespaceFQDN"] ?? "DefaultNamespaceName.servicebus.windows.net";
             ServiceBusTopicName = configuration["ServiceBusTopicName"] ?? Constants.DefaultServiceBusTopicName;

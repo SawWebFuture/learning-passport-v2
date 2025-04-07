@@ -22,7 +22,7 @@ resource vnet 'Microsoft.Network/virtualNetworks@2023-05-01' existing = {
   name: resourceNames.outputs.vnetName
 
   resource containerInstanceSubnet 'subnets' existing = {
-    name: 'ci-subnet'
+    name: 'ContainerInstanceSubnet'
   }
 }
 

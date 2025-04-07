@@ -34,14 +34,18 @@ namespace MlxLearningWebSite
             var builder = WebApplication.CreateBuilder(webApplicationOptions);
 
             builder.WebHost.UseIIS();
+            var isHubDevice = bool.TryParse(builder.Configuration["HubDevice"], out bool hubDevice) && hubDevice;
 
-            var connectionString = builder.Configuration.GetValue<string>("APPLICATIONINSIGHTS_CONNECTION_STRING");
-            builder.Logging
-                .AddApplicationInsights(
-                    configureTelemetryConfiguration: (configuration) => configuration.ConnectionString = connectionString,
-                    configureApplicationInsightsLoggerOptions: (options) => { })
-                .AddFilter("Azure.Core", LogLevel.Warning)
-                .AddFilter("Azure.Identity", LogLevel.Warning);
+            if (!isHubDevice)
+            {
+                var connectionString = builder.Configuration.GetValue<string>("APPLICATIONINSIGHTS_CONNECTION_STRING");
+                builder.Logging
+                    .AddApplicationInsights(
+                        configureTelemetryConfiguration: (configuration) => configuration.ConnectionString = connectionString,
+                        configureApplicationInsightsLoggerOptions: (options) => { })
+                    .AddFilter("Azure.Core", LogLevel.Warning)
+                    .AddFilter("Azure.Identity", LogLevel.Warning);
+            }
 
             builder.Configuration.AddInMemoryCollection(
             [
@@ -50,7 +54,6 @@ namespace MlxLearningWebSite
                 new KeyValuePair<string, string>("LoggingOverride:LogLevel:Microsoft.Hosting.Lifetime", LogLevel.Information.ToString())
             ]);
 
-            var isHubDevice = bool.TryParse(builder.Configuration["HubDevice"], out bool hubDevice) && hubDevice;
             if (isHubDevice)
             {
                 builder.WebHost.UseSerilog();

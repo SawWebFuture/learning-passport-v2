@@ -114,7 +114,6 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
                 ViewBag.GroupAdministrator = currentContext.User.IsInRole(Roles.GroupAdministrator);
                 ViewBag.LearningPathAdministrator = currentContext.User.IsInRole(Roles.LearningPathAdministrator);
                 ViewBag.Instructor = currentContext.User.IsInRole(Roles.Instructor);
-                ViewBag.AppInsightsInstrumentationKey = ConfigHelper.AppInsightsInstrumentationKey;
                 ViewBag.BlockedCountriesList = ConfigHelper.BlockedCountriesList;
                 ViewBag.IdpType = ConfigHelper.HubDevice ? AuthenticationIdentity.Phone : (AuthenticationIdentity)Enum.ToObject(typeof(AuthenticationIdentity), ConfigHelper.IdpSelection);
                 ViewBag.isRestrictedGroupCourseEnabled = globalSettings.RestrictedGroup;

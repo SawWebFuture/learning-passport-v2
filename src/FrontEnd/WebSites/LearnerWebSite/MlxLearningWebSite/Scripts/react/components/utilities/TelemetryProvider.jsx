@@ -11,9 +11,9 @@ class TelemetryProvider extends Component {
   componentDidMount() {
     const { history } = this.props;
     const { initialized } = this.state;
-    const AppInsightsInstrumentationKey = window.AppInsightsInstrumentationKey;
-    if (!initialized && AppInsightsInstrumentationKey && history) {
-      ai.initialize(AppInsightsInstrumentationKey, history);
+    const appInsightsConnectionString = window.appInsightsConnectionString;
+    if (!initialized && appInsightsConnectionString && history) {
+      ai.initialize(appInsightsConnectionString, history);
       this.setState({ initialized: true });
     }
 

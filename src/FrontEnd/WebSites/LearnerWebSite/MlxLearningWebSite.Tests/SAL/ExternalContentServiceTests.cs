@@ -57,13 +57,13 @@ namespace MlxLearningWebSite.Tests.SAL
             int skip = 0;
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponse = GetExternalDigitalContentPaginatedResponse(contentProviderId);
-            this.mockExternalCourseDataAccessorDigitalContent.Setup(mock => mock.GetExternalCoursesAsync(pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
+            this.mockExternalCourseDataAccessorDigitalContent.Setup(mock => mock.GetExternalCoursesAsync(contentProviderId, pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponseActual = await externalContentService.GetExternalContentProvidersAsync(contentProviderId, pageSize, skip);
 
             Assert.Equal(externalDigitalContentPaginatedResponse.courseList.Count, externalDigitalContentPaginatedResponseActual.courseList.Count);
             Assert.Equal(contentProviderId, externalDigitalContentPaginatedResponseActual.courseList[0].ContentProviderId);
-            mockExternalCourseDataAccessorMSLearn.Verify(mock => mock.GetExternalCoursesAsync(pageSize, skip), Times.Never);
+            mockExternalCourseDataAccessorMSLearn.Verify(mock => mock.GetExternalCoursesAsync(contentProviderId, pageSize, skip), Times.Never);
         }
 
         [Fact]
@@ -74,13 +74,13 @@ namespace MlxLearningWebSite.Tests.SAL
             int skip = 0;
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponse = GetExternalDigitalContentPaginatedResponse(contentProviderId);
-            this.mockExternalCourseDataAccessorMSLearn.Setup(mock => mock.GetExternalCoursesAsync(pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
+            this.mockExternalCourseDataAccessorMSLearn.Setup(mock => mock.GetExternalCoursesAsync(contentProviderId, pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponseActual = await externalContentService.GetExternalContentProvidersAsync(contentProviderId, pageSize, skip);
 
             Assert.Equal(externalDigitalContentPaginatedResponse.courseList.Count, externalDigitalContentPaginatedResponseActual.courseList.Count);
             Assert.Equal(contentProviderId, externalDigitalContentPaginatedResponseActual.courseList[0].ContentProviderId);
-            mockExternalCourseDataAccessorDigitalContent.Verify(mock => mock.GetExternalCoursesAsync(pageSize, skip), Times.Never);
+            mockExternalCourseDataAccessorDigitalContent.Verify(mock => mock.GetExternalCoursesAsync(contentProviderId, pageSize, skip), Times.Never);
         }
         
         [Fact]
@@ -92,13 +92,13 @@ namespace MlxLearningWebSite.Tests.SAL
             string searchTerm = "course";
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponse = GetExternalDigitalContentPaginatedResponse(contentProviderId);
-            this.mockExternalCourseDataAccessorDigitalContent.Setup(mock => mock.SearchExternalCoursesAsync(searchTerm, pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
+            this.mockExternalCourseDataAccessorDigitalContent.Setup(mock => mock.SearchExternalCoursesAsync(contentProviderId, searchTerm, pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponseActual = await externalContentService.SearchExternalContentProvidersAsync(searchTerm, contentProviderId, pageSize, skip);
 
             Assert.Equal(externalDigitalContentPaginatedResponse.courseList.Count, externalDigitalContentPaginatedResponseActual.courseList.Count);
             Assert.Equal(contentProviderId, externalDigitalContentPaginatedResponseActual.courseList[0].ContentProviderId);
-            mockExternalCourseDataAccessorDigitalContent.Verify(mock => mock.SearchExternalCoursesAsync(searchTerm, pageSize, skip), Times.Once);
+            mockExternalCourseDataAccessorDigitalContent.Verify(mock => mock.SearchExternalCoursesAsync(contentProviderId, searchTerm, pageSize, skip), Times.Once);
         }
         
         [Fact]
@@ -110,13 +110,13 @@ namespace MlxLearningWebSite.Tests.SAL
             string searchTerm = "course";
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponse = GetExternalDigitalContentPaginatedResponse(contentProviderId);
-            this.mockExternalCourseDataAccessorMSLearn.Setup(mock => mock.SearchExternalCoursesAsync(searchTerm, pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
+            this.mockExternalCourseDataAccessorMSLearn.Setup(mock => mock.SearchExternalCoursesAsync(contentProviderId, searchTerm, pageSize, skip)).ReturnsAsync(externalDigitalContentPaginatedResponse);
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponseActual = await externalContentService.SearchExternalContentProvidersAsync(searchTerm, contentProviderId, pageSize, skip);
 
             Assert.Equal(externalDigitalContentPaginatedResponse.courseList.Count, externalDigitalContentPaginatedResponseActual.courseList.Count);
             Assert.Equal(contentProviderId, externalDigitalContentPaginatedResponseActual.courseList[0].ContentProviderId);
-            mockExternalCourseDataAccessorMSLearn.Verify(mock => mock.SearchExternalCoursesAsync(searchTerm, pageSize, skip), Times.Once);
+            mockExternalCourseDataAccessorMSLearn.Verify(mock => mock.SearchExternalCoursesAsync(contentProviderId, searchTerm, pageSize, skip), Times.Once);
         }
 
         private ExternalDigitalContentPaginatedResponse GetExternalDigitalContentPaginatedResponse(int contentProviderId)

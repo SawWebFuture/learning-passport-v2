@@ -18,11 +18,12 @@ RUN wget https://aka.ms/downloadazcopy-v10-linux -O azcopy.tar.gz && \
 # Install FFMpeg
 ARG ffmpegBinaryUrl
 
-RUN wget $ffmpegBinaryUrl && \
-    tar -xJf ffmpeg-release-amd64-static.tar.xz && \
-    mv ffmpeg-*/ffmpeg /usr/local/bin/ && \
-    mv ffmpeg-*/ffprobe /usr/local/bin/ && \
-    rm -rf ffmpeg-release-amd64-static.tar.xz ffmpeg-*
+RUN ffmpegBinaryUrl=$(echo "$ffmpegBinaryUrl" | sed 's/\%26/\&/g') && \
+    wget -O ffmpeg_build.tar.xz ${ffmpegBinaryUrl} && \
+    tar -xJf ffmpeg_build.tar.xz && \
+    mv ffmpeg_build/bin/ffmpeg /usr/local/bin/ && \
+    mv ffmpeg_build/bin/ffprobe /usr/local/bin/ && \
+    rm -rf ffmpeg_build.tar.xz ffmpeg_*
 
 # Add AzCopy and FFmpeg to PATH
 ENV PATH="/usr/local/bin/azcopy:/usr/local/bin/ffmpeg:${PATH}"

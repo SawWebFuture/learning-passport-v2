@@ -195,7 +195,7 @@ namespace Microsoft.Learning.Mlx.SAL.BackgroundJobs
             if ((DateTime.UtcNow - activeJob.LastUpdateDateTime).TotalMinutes > 1)
             {
                 logger.LogInformation("Active Media Job has been in the same status for more than 1 minute and will be removed");
-                await this.dataAccessFactory.GetActiveMediaJobsInstance().DeleteActiveMediaJobAsync(activeJob.JobId);
+                await this.dataAccessFactory.GetActiveMediaJobsInstance().DeleteActiveMediaJobAsync(activeJob.AssetID);
             }
         }
 
@@ -226,7 +226,7 @@ namespace Microsoft.Learning.Mlx.SAL.BackgroundJobs
 
             // The job has been in a non-final state for more than the maximum time allowed and it is considered stuck.
             logger.LogWarning("The encoding job {jobId} has been in {status} state for {totalTime} minutes. Setting the encoding status to ERROR.", activeJob.JobId, activeJob.EncodingStatus, totalMinutes);
-            await this.dataAccessFactory.GetActiveMediaJobsInstance().UpdateEncodingStatusAsync(activeJob.JobId, ActiveMediaJobEncodingStatus.ERROR);
+            await this.dataAccessFactory.GetActiveMediaJobsInstance().UpdateEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.ERROR);
         }
     }
 }

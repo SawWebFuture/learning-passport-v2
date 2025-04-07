@@ -1,9 +1,9 @@
 #See https://aka.ms/containerfastmode to understand how Visual Studio uses this Dockerfile to build your images for faster debugging.
 
 # Using Ubuntu 22.04 as base OS. Can be changed later.
-FROM mcr.microsoft.com/dotnet/aspnet:6.0.15-jammy
+FROM mcr.microsoft.com/dotnet/aspnet:8.0-jammy
 WORKDIR /published
-EXPOSE 443
+EXPOSE 8080 443
 ENV KeyVaultIntegrated="false"
 ENV HubDevice="true"
 ENV idpSelection="6"
@@ -19,6 +19,7 @@ RUN apt-get install -y libc6=2.35-0ubuntu3 --allow-downgrades
 RUN apt-get install -y libc-dev-bin=2.35-0ubuntu3
 RUN apt-get install -y libc6-dev=2.35-0ubuntu3
 RUN apt-get install -y libgdiplus=6.0.4+dfsg-2
+RUN apt-get install -y libcairo2=1.16.0-5ubuntu2 
 
 # Pakcages for IronPDF
 RUN apt-get install -y libgtk2.0-0=2.24.33-2ubuntu2

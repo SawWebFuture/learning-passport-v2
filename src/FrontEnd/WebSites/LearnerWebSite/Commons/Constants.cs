@@ -127,6 +127,11 @@ namespace Microsoft.Learning.Mlx.Commons
         public const string ManifestBlobStorageApiUrl = "/api/v1/manifest/storage";
 
         /// <summary>
+        /// dummy value for FFMpegEncodingServiceBusNamespace as in offline ffmpeg encoding is not supported
+        /// </summary>
+        public const string FFMpegEncodingDummyServiceBusNamespace = "dummy-ffmpeg-namespace";
+
+        /// <summary>
         /// Maximum file size for offline download in 200MB
         /// </summary>
         public const int MaxFileSizeForOfflineDownloads = 210 * 1000 * 1000;
@@ -797,6 +802,12 @@ namespace Microsoft.Learning.Mlx.Commons
         /// </summary>
         /// <value>The default timeout for blob security</value>
         public const int MinimumContentSecurityTimeout = OneHourSeconds;
+
+        /// <summary>
+        /// Gets the prefix used to identify output container name in the lesson download url in offline
+        /// </summary>
+        /// <value>The constant string</value>
+        public const string OfflineMediaFileNamePrefix = "output-";
 
         /// <summary>
         /// Media SAS token expiration in seconds.
@@ -1883,14 +1894,14 @@ namespace Microsoft.Learning.Mlx.Commons
         public static readonly string SummaryGenerationHttpClient = "SummaryGenerationClient";
 
         /// <summary>
+        /// Named httpclient for Phone Auth service interaction.
+        /// </summary>
+        public static readonly string PhoneAuthHttpClient = "PhoneAuthHttpClient";
+
+        /// <summary>
         /// Named httpclient for certificate service.
         /// </summary>
         public static readonly string CertificateHttpClient = "CertificateHttpClient";
-
-        /// <summary>
-        /// Named httpclient for otp generation service.
-        /// </summary>
-        public static readonly string OTPGenerationHttpClient = "OTPGenerationClient";
 
         /// <summary>
         /// Request timeout value in seconds used for HLS Proxy http client

@@ -194,11 +194,15 @@ $acrName = $acrDeployment.properties.outputs.containerRegistryName.value
 
 Write-Host "Building container image for ffmpeg encoder job"
 
+# Encode the URL for the ffmpeg binary to be used as a build argument in the Dockerfile
+# This is necessary because the & in the URL is interpreted as a command separator in PowerShell
+$ffmpegBinaryUrl = $ffmpegBinaryUrl -replace '&', '%26'
+
 az acr build `
     --registry $acrName `
     --image "$($acrName).azurecr.io/$($encodingJobImageName):$($encodingJobImageTag)" `
     --file $dockerFilePath $dockerContextPath `
-    --build-arg ffmpegBinaryUrl=$ffmpegBinaryUrl
+    --secret-build-arg ffmpegBinaryUrl=$ffmpegBinaryUrl
 
 if (-not $?) {
     throw "There was an error while building the ffmpeg encoder job container image."

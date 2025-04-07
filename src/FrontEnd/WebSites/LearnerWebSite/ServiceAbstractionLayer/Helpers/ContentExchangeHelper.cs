@@ -404,6 +404,14 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             ContentUrls contentUrls;
             string fileExtension = Path.GetExtension(originalFileName).ToLower(CultureInfo.InvariantCulture);
 
+            if (IsValidLessonAndMediaFormat(uploadType, fileExtension))
+            {
+                string blobUrl = await blobStore.UploadBlobAsync(originalFileName, contentType, fileStream, ClientContentUploadContainer, false, ClientContentUploadContainer + "/", fileExtension, contentSync);
+                var newFileName = blobUrl.Split("/").Last();
+                
+                return await this.HandleMediaFileUploadAsync(newFileName, contentType);
+            }
+
             if (uploadType.Equals(SAL.Constants.LessonUploadType, StringComparison.OrdinalIgnoreCase) || uploadType.Equals(SAL.Constants.ScormLessonUploadType, StringComparison.OrdinalIgnoreCase))
             {
                 // Though we have a client side file extension check, the "accept" client-side attribute doesn't work on 
@@ -495,28 +503,9 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
                 if the file is a video or audio file. If it is, we trigger an async upload process (copy blob to blob).
                 If not, we download the file to the local directory, and then upload it to the blob storage as before.
              */
-            if (!ConfigHelper.HubDevice &&
-               (uploadType == SAL.Constants.LessonUploadType || uploadType == SAL.Constants.SecureLessonUploadType) &&
-               (VideoFileFormatSupported(fileExtension) || AudioFileFormatSupported(fileExtension)))
+            if (IsValidLessonAndMediaFormat(uploadType, fileExtension))
             {
-                var assetId = Guid.NewGuid().ToString();
-                var inputAssetContainerName = $"{MediaConstants.InputAssetNamePrefix}-{assetId}";
-                var uniqueFileName = CommonHelper.ConvertToValidFileName(originalFileName, cipherLength: 8);
-
-                var inputAssetUrl = await this.cloudStorageHelper.CopyBlobAsync(
-                    sourceContainerName: ClientContentUploadContainer,
-                    sourceBlobName: originalFileName,
-                    destinationContainerName: inputAssetContainerName,
-                    destinationBlobName: uniqueFileName,
-                    contentType: contentType);
-
-                return new ContentUrls
-                {
-                    Url = $"{AppConstants.AssetIDPrefix}{inputAssetContainerName}",
-                    DownloadUrl = string.Empty,
-                    ThumbnailUrl = string.Empty,
-                    OriginalMediaBlobUrl = inputAssetUrl
-                };
+                return await this.HandleMediaFileUploadAsync(originalFileName, contentType);
             }
 
             // If it is not a video or audio file, we download the file as before
@@ -831,6 +820,20 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         }
 
         /// <summary>
+        /// Checks if the lesson and media format is valid.
+        /// </summary>
+        /// <param name="uploadType">A more wider set of upload types including lesson, $securelesson$ and image</param>
+        /// <param name="fileExtension">Extension of the file uploaded</param>
+        /// <returns>True or False</returns>
+        [ExcludeFromCodeCoverage]
+        private static bool IsValidLessonAndMediaFormat(string uploadType, string fileExtension)
+        {
+            return !ConfigHelper.HubDevice &&
+               (uploadType == SAL.Constants.LessonUploadType || uploadType == SAL.Constants.SecureLessonUploadType) &&
+               (VideoFileFormatSupported(fileExtension) || AudioFileFormatSupported(fileExtension));
+        }
+
+        /// <summary>
         /// Uploads a generic file from it's public url to blob storage
         /// </summary>
         /// <param name="url">The url</param>
@@ -842,12 +845,34 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         private async Task<ContentUrls> UploadPublicFileToBlobAsync(string url, string courseId, string uploadType, string entityType, bool contentSync = false)
         {
             string originalFileName = GetFileNameFromUrl(url), randomFileName = Path.GetRandomFileName();
+
+            string fileExtension = Path.GetExtension(originalFileName).ToLower(CultureInfo.InvariantCulture);
+
+            if (ConfigHelper.HubDevice)
+            {
+                bool isSupportedMediaExtension = SupportedUploadContentVideoFileExtensions.Contains(fileExtension) ||
+                                 SupportedUploadContentAudioFileExtensions.Contains(fileExtension);
+                if (isSupportedMediaExtension)
+                {
+                    string outputContainerName = Uri.TryCreate(url, UriKind.Absolute, out Uri uri) ?
+                                            uri.AbsolutePath.Split('/').FirstOrDefault(segment => segment.StartsWith(Constants.OfflineMediaFileNamePrefix, StringComparison.OrdinalIgnoreCase)) :
+                                            string.Empty;
+                    if (!string.IsNullOrEmpty(outputContainerName))
+                    {
+                        originalFileName = outputContainerName + "-" + originalFileName;
+                    }
+                    else
+                    {
+                        Logger.LogDebug($"Output container not available for media lesson. CourseId: {courseId}, Url: {url}");
+                    }
+                }
+            }
+
             ContentUrls contentUrls = new ContentUrls { Url = string.Empty, DownloadUrl = string.Empty, ThumbnailUrl = string.Empty };
             Logger.LogDebug($"Inside UploadPublicFileToBlob. Params: {url} {courseId} {uploadType} {entityType} {contentSync}");
 
             if (IsValidDownloadUrl(url))
             {
-                string fileExtension = Path.GetExtension(originalFileName).ToLower(CultureInfo.InvariantCulture);
                 string containerName = GetContainerByUploadTypeAndFileExtension(uploadType, fileExtension);
                 var blob = cloudStorageHelper.Storage.GetContainerReference(containerName).GetBlockBlobReference(originalFileName);
 
@@ -899,6 +924,39 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             }
 
             return contentUrls;
+        }
+
+        /// <summary>
+        /// Handles the media file upload.
+        /// </summary>
+        /// <param name="originalFileName">Original name of the file</param>
+        /// <param name="contentType">Type of the content</param>
+        /// <returns>ContentUrls object containing Url and OriginalMediaBlobUrl</returns>
+        private async Task<ContentUrls> HandleMediaFileUploadAsync(string originalFileName, string contentType)
+        {
+            if (string.IsNullOrWhiteSpace(originalFileName))
+            {
+                throw new ArgumentException("Original file name cannot be null or empty", nameof(originalFileName));
+            }
+
+            var assetId = Guid.NewGuid().ToString();
+            var inputAssetContainerName = $"{MediaConstants.InputAssetNamePrefix}-{assetId}";
+            var uniqueFileName = CommonHelper.ConvertToValidFileName(originalFileName, cipherLength: 8);
+
+            var inputAssetUrl = await this.cloudStorageHelper.CopyBlobAsync(
+                sourceContainerName: ClientContentUploadContainer,
+                sourceBlobName: originalFileName,
+                destinationContainerName: inputAssetContainerName,
+                destinationBlobName: uniqueFileName,
+                contentType: contentType);
+
+            return new ContentUrls
+            {
+                Url = $"{AppConstants.AssetIDPrefix}{inputAssetContainerName}",
+                DownloadUrl = string.Empty,
+                ThumbnailUrl = string.Empty,
+                OriginalMediaBlobUrl = inputAssetUrl
+            };
         }
 
         /// <summary>

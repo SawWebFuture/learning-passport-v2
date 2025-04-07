@@ -473,7 +473,6 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
                 string.Format(ManifestBlobStorageHelper.GetManifestBlobApiPath(orgSettings.BannerBgImage), string.Concat(HttpContext.Request.Scheme, Uri.SchemeDelimiter, HttpContext.Request.Host.Value));
             ViewBag.FooterTitle = orgSettings.FooterTitle ?? configuration["FooterTitle"];
             ViewBag.FooterText = orgSettings.FooterText ?? configuration["FooterText"];
-            ViewBag.AppInsightsInstrumentationKey = ConfigHelper.AppInsightsInstrumentationKey;
             ViewBag.BlockedCountriesList = ConfigHelper.BlockedCountriesList;
             ViewBag.IdpType = ConfigHelper.HubDevice ? AuthenticationIdentity.Phone : (AuthenticationIdentity)Enum.ToObject(typeof(AuthenticationIdentity), ConfigHelper.IdpSelection);
             ViewBag.LanguagesSupported = orgSettings.LanguagesEnabled;
@@ -515,7 +514,6 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
             OrganizationSetting orgSettings = orgDAO.GetOrganizationSettings(organizationId);
 
             var languages = orgSettings.LanguagesEnabled?.Split(';');
-            ViewBag.AppInsightsInstrumentationKey = ConfigHelper.AppInsightsInstrumentationKey;
             ViewBag.BlockedCountriesList = ConfigHelper.BlockedCountriesList;
             ViewBag.PhoneAuthLogout = configuration["ida:PhoneLogoutEndpoint"];
             ViewBag.AppTitle = orgSettings.AppTitle;

@@ -170,12 +170,8 @@ module containerAppJob 'modules/containerAppJob.bicep' = {
     jobName: resourceNames.outputs.containerAppJobName
     containerAppsEnvironmentName: containerAppsEnvironment.outputs.containerAppEnvironmentName
     containerAppsEnvironmentStorageName: containerAppsEnvironment.outputs.containerAppEnvironmentStorage
-    storageAccountName: storage.outputs.storageAccountProperties.name
     fileShareName: storage.outputs.storageAccountProperties.fileShareName
     appInsightsName: insights.outputs.insightsName
-    sqlServerName: sql.outputs.sqlServerName
-    sqlDatabaseName: sql.outputs.sqlDatabaseName
-    sqlServerAdminPassword: sqlDatabasePassword
     acrName: acrName
     containerImageName: imageName
     containerImageTag: imageTag
@@ -183,6 +179,8 @@ module containerAppJob 'modules/containerAppJob.bicep' = {
     serviceBusQueueName: resourceNames.outputs.serviceBusEncodingQueueName
     userAssignedIdentityId: userAssignedIdentity.outputs.identityResourceId
     userAssignedIdentityClientId: userAssignedIdentity.outputs.identityClientId
+    storageConnectionStringSecretUri : keyVaultSecrets.outputs.storageConnectionStringSecretUri
+    sqlConnectionStringSecretUri : keyVaultSecrets.outputs.sqlConnectionStringSecretUri
   }
 }
 
@@ -267,6 +265,8 @@ module keyVault 'modules/keyvault.bicep' = {
     appServiceSubnetId: vnet.outputs.vnetProperties.appServiceSubnetId
     containerInstanceSubnetId: vnet.outputs.vnetProperties.containerInstanceSubnetId
     containerAppEnvSubnetId: vnet.outputs.vnetProperties.containerAppEnvSubnetId
+    umiTenantId: userAssignedIdentity.outputs.identityTenantId
+    umiObjectId: userAssignedIdentity.outputs.identityObjectId
   }
 }
 

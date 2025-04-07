@@ -322,7 +322,10 @@ namespace MlxLearningWebSite
             services.AddSingleton(x => new ServiceBusClient(ConfigHelper.ServiceBusNamespaceFQDN, new DefaultAzureCredential()));
             services.AddSingleton(x =>
             {
-                var serviceBusNamespace = ConfigHelper.FFMpegEncodingServiceBusNamespace;
+                var serviceBusNamespace = ConfigHelper.HubDevice
+                                          ? Constants.FFMpegEncodingDummyServiceBusNamespace
+                                          : ConfigHelper.FFMpegEncodingServiceBusNamespace;
+
                 ArgumentNullException.ThrowIfNullOrWhiteSpace(serviceBusNamespace, "Service bus namespace for FFMpeg encoding pipeline is not configured.");
 
                 var serviceBusFqdn = $"{serviceBusNamespace}.servicebus.windows.net";
@@ -496,12 +499,12 @@ namespace MlxLearningWebSite
             services.AddHttpClient(Constants.SummaryGenerationHttpClient)
                 .AddPolicyHandler(GetRetryPolicy());
 
-            // Http Client configuration for summarization service.
-            services.AddHttpClient(Constants.CertificateHttpClient)
+            // Http Client configuration for otp service.
+            services.AddHttpClient(Constants.PhoneAuthHttpClient)
                 .AddPolicyHandler(GetRetryPolicy());
 
-            // Http Client configuration for OTP Internal service.
-            services.AddHttpClient(Constants.OTPGenerationHttpClient)
+            // Http Client configuration for certificate service.
+            services.AddHttpClient(Constants.CertificateHttpClient)
                 .AddPolicyHandler(GetRetryPolicy());
 
             // Add app insights telemetry configurations

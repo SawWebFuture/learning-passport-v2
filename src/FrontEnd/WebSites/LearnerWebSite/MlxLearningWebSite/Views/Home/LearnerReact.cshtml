@@ -16,6 +16,7 @@
 @inject IJsonHelper Json;
 @inject IConfiguration Configuration;
 @inject IOptions<AbrConfiguration> AbrConfigurationOptions
+@inject Microsoft.ApplicationInsights.AspNetCore.JavaScriptSnippet JavaScriptSnippet;
 
 @{
     Layout = null;
@@ -28,7 +29,7 @@
     var colorTheme = ViewBag.PrimaryColourTheme;
     var deploymentName = ViewBag.DeploymentName;
     var bannerTitle = ViewBag.BannerTitle;
-    var appInstrumentationKey = ViewBag.AppInsightsInstrumentationKey;
+    var appInsightsConnectionString = Configuration.GetValue<string>("APPLICATIONINSIGHTS_CONNECTION_STRING");
     var idpType = ViewBag.IdpType;
     var BannerImage = ViewBag.BannerBgImage;
     var FooterTitle = ViewBag.FooterTitle;
@@ -88,15 +89,16 @@
             {
                 var extensionIndex = url.LastIndexOf('.');
                 int tokenStartIndex = url.IndexOf('?');
-				webpUrl = string.Join("", url.Substring(0, extensionIndex), "_webp.webp");
+                webpUrl = string.Join("", url.Substring(0, extensionIndex), "_webp.webp");
 
-                if (tokenStartIndex != -1) {
+                if (tokenStartIndex != -1)
+                {
                     webpUrl += url.Substring(tokenStartIndex);
                 }
             }
             return webpUrl;
         }
-    };
+    }    
 }
 
 <!DOCTYPE html>
@@ -109,7 +111,7 @@
     @if (EnableWebAppInstall)
     {
         <link rel="manifest" href="/manifest.webmanifest">
-        
+
         // safari related meta tags for PWA
         if (ViewBag.AppleTouchIcon != null)
         {
@@ -126,20 +128,12 @@
             padding: 0;
         }
     </style>
-    <script type="text/javascript">
-        var isAppInsightEnabled = ('False' === "@AppInsightDisabled") ? true : false;
-        var appInsights = isAppInsightEnabled && (window.appInsights || function (config) {
-                function r(config) { t[config] = function () { var i = arguments; t.queue.push(function () { t[config].apply(t, i) }) } } var t = { config: config }, u = document, e = window, o = "script", s = u.createElement(o), i, f; for (s.src = config.url || "//az416426.vo.msecnd.net/scripts/a/ai.0.js", u.getElementsByTagName(o)[0].parentNode.appendChild(s), t.cookie = u.cookie, t.queue = [], i = ["Event", "Exception", "Metric", "PageView", "Trace"]; i.length;)r("track" + i.pop()); return r("setAuthenticatedUserContext"), r("clearAuthenticatedUserContext"), config.disableExceptionTracking || (i = "onerror", r("_" + i), f = e[i], e[i] = function (config, r, u, e, o) { var s = f && f(config, r, u, e, o); return s !== !0 && t["_" + i](config, r, u, e, o), s }), t
-            }({
-                //YOUR INSTRUMENTATION KEY HERE
-                instrumentationKey: "@appInstrumentationKey"
-            }));
-        window.appInsights = appInsights;
-        if (appInsights) {
-            appInsights.trackPageView();
-        }
 
-    </script>
+    @if (!AppInsightDisabled)
+    {
+        @Html.Raw(JavaScriptSnippet.FullScript)
+    }
+
 </head>
 <body>
     @Html.AntiForgeryToken()
@@ -148,80 +142,81 @@
     <!-- Main -->
     <script defer>
         function inIframe() {
-            try {
-                return window.self !== window.top;
-            } catch (e) {
-                return true;
-            }
+        try {
+        return window.self !== window.top;
+        } catch (e) {
+        return true;
+        }
         }
 
         function GetUserInfo() {
-            var input = document.getElementsByName('__RequestVerificationToken')[0].value;
-            var userString = JSON.stringify(@Html.Raw(UserJson));
-            var user = JSON.parse(userString);
-            user.isAuthenticated = "@User.Identity.IsAuthenticated" === "True" ? true : false;
-            user.authToken = input;
-            user.isAdmin = '@isAdmin' === "True" ? true : false;
-            user.userIdHash = '@userIdHash';
-            return user;
+        var input = document.getElementsByName('__RequestVerificationToken')[0].value;
+        var userString = JSON.stringify(@Html.Raw(UserJson));
+        var user = JSON.parse(userString);
+        user.isAuthenticated = "@User.Identity.IsAuthenticated" === "True" ? true : false;
+        user.authToken = input;
+        user.isAdmin = '@isAdmin' === "True" ? true : false;
+        user.userIdHash = '@userIdHash';
+        return user;
         }
 
         function GetAppSettings() {
-            var isteamsWindow = inIframe();
-            var appConfig = {
-                logo: '@logo',
-                appTitle: '@appTitle',
-                defaultCourseImagesize: JSON.parse(JSON.stringify(@Html.Raw(ImageInfoJson))),
-                colorTheme: '@colorTheme',
-                deploymentName: '@deploymentName',
-                bannerTitle: '@bannerTitle',
-                bannerImage: '@BannerImage',
-                idpType: '@idpType',
-                footerTitle: '@FooterTitle',
-                footerText: '@FooterText',
-                LanguagesSupported: '@LanguagesSupported',
-                IsTeamsDeployment: '@IsTeamsDeployment' === 'True',
-                IsTeamsWindow: isteamsWindow,
-                appInstrumentationKey: "@appInstrumentationKey",
-                isAppInsightEnabled: ('False' === "@AppInsightDisabled") ? true : false,
-                isHubDevice: '@isHubDevice' === 'True',
-                isZeroRating: '@isZeroRating' === 'True',
-                PhoneSignOut: '@Configuration["ida:PhoneLogoutEndpoint"]',
-                isNotificationDisabled: @Json.Serialize(@isNotificationDisabled),
-                isCommentDisabled: @Json.Serialize(@isCommentDisabled),
-                allowEmbedDomains: "@allowEmbedDomains",
-                IsCertificatesEarnedMetricsEnabled: ('True' === "@isCertificatesEarnedMetricsEnabled") ? true : false,
-                IsCourseCompletionsTodayMetricsEnabled: ('True' === "@isCourseCompletionsTodayMetricsEnabled") ? true : false,
-                isPriorityViewForLearnerEnabled: @Json.Serialize(@isPriorityViewForLearnerEnabled),
-                hideTopNavBar: @Json.Serialize(@hideTopNavBar),
-                externalWebsiteURL: @Json.Serialize(@ExternalWebsiteURL),
-                externalWebsiteName: @Json.Serialize(@ExternalWebsiteName),
-                enableSeekVideo: '@EnableSeekVideo' === 'True',
-                hideCourseLibraryFlag: '@HideCourseLibraryFlag' === 'True',
-                hideDefaultFooterInLearner: '@HideDefaultFooterInLearner' === 'True',
-                hideBrandingInLearner: '@HideBrandingInLearner' === 'True',
-                enableCustomNavbar: '@ConfigHelper.EnableCustomNavbar' === 'True',
-                enableNavbarLogo: '@ConfigHelper.EnableNavbarLogo' === 'True',
-                enableNavbarSearch: '@ConfigHelper.EnableNavbarSearch' === 'True',
-                enableNavbarLanguageSelection: '@ConfigHelper.EnableNavbarLanguageSelection' === 'True',
-                enableNavbarNoticeBoard: '@ConfigHelper.EnableNavbarNoticeBoard' === 'True',
-                enableNavbarNotification: '@ConfigHelper.EnableNavbarNotification' === 'True',
-                enableNavbarProfile: '@ConfigHelper.EnableNavbarProfile' === 'True',
-                enableCustomNavbarProfile: '@ConfigHelper.EnableCustomNavbarProfile' === 'True',                
-                enablePDFLessonDownload: '@ConfigHelper.EnablePDFLessonDownload' === 'True',
-                enableVariableHeightPDFViewer: '@ConfigHelper.EnableVariableHeightPDFViewer' === 'True',
-                maxFileSizeForOfflineDownloads: '@MaxFileSizeForOfflineDownloads',
-                videoTraceLevel: @VideoTraceLevel,
-                defaultLanguage: '@DefaultLanguage',
-                OpenAIChatBotEnabled: '@ConfigHelper.OpenAIChatBotEnabled' === 'True',
-                PhoneAuthMigrationEnabledDate : ('@ConfigHelper.PhoneAuthMigrationEnabledDate' == '@DateTime.MinValue') ? null : '@ConfigHelper.PhoneAuthMigrationEnabledDate',
-                authMigrationStatus: '@(ViewBag.MigrationStatus == null ? 0 : ViewBag.MigrationStatus.MigrationStatus)',
-                authMigrationStatus: '@(ViewBag.MigrationStatus == null ? 0 : ViewBag.MigrationStatus.MigrationStatus)',
-                enableCustomScreenSizeRestrictions: @Json.Serialize(AbrConfigurationOptions.Value.EnableCustomScreenSizeRestrictions),
-                maxBandwidth: @AbrConfigurationOptions.Value.MaxBandwidth,
-                enableAdaptationMetrics: @Json.Serialize(AbrConfigurationOptions.Value.EnableAdaptationMetrics)
-            }
-            return appConfig;
+        var isteamsWindow = inIframe();
+        var appConfig = {
+        logo: '@logo',
+        appTitle: '@appTitle',
+        defaultCourseImagesize: JSON.parse(JSON.stringify(@Html.Raw(ImageInfoJson))),
+        colorTheme: '@colorTheme',
+        deploymentName: '@deploymentName',
+        bannerTitle: '@bannerTitle',
+        bannerImage: '@BannerImage',
+        idpType: '@idpType',
+        footerTitle: '@FooterTitle',
+        footerText: '@FooterText',
+        LanguagesSupported: '@LanguagesSupported',
+        IsTeamsDeployment: '@IsTeamsDeployment' === 'True',
+        IsTeamsWindow: isteamsWindow,
+        appInsightsConnectionString: "@appInsightsConnectionString",
+        isAppInsightEnabled: ('False' === "@AppInsightDisabled") ? true : false,
+        isHubDevice: '@isHubDevice' === 'True',
+        isZeroRating: '@isZeroRating' === 'True',
+        PhoneSignOut: '@Configuration["ida:PhoneLogoutEndpoint"]',
+        isNotificationDisabled: @Json.Serialize(@isNotificationDisabled),
+        isCommentDisabled: @Json.Serialize(@isCommentDisabled),
+        allowEmbedDomains: "@allowEmbedDomains",
+        IsCertificatesEarnedMetricsEnabled: ('True' === "@isCertificatesEarnedMetricsEnabled") ? true : false,
+        IsCourseCompletionsTodayMetricsEnabled: ('True' === "@isCourseCompletionsTodayMetricsEnabled") ? true : false,
+        isPriorityViewForLearnerEnabled: @Json.Serialize(@isPriorityViewForLearnerEnabled),
+        hideTopNavBar: @Json.Serialize(@hideTopNavBar),
+        externalWebsiteURL: @Json.Serialize(@ExternalWebsiteURL),
+        externalWebsiteName: @Json.Serialize(@ExternalWebsiteName),
+        enableSeekVideo: '@EnableSeekVideo' === 'True',
+        hideCourseLibraryFlag: '@HideCourseLibraryFlag' === 'True',
+        hideDefaultFooterInLearner: '@HideDefaultFooterInLearner' === 'True',
+        hideBrandingInLearner: '@HideBrandingInLearner' === 'True',
+        enableCustomNavbar: '@ConfigHelper.EnableCustomNavbar' === 'True',
+        enableNavbarLogo: '@ConfigHelper.EnableNavbarLogo' === 'True',
+        enableNavbarSearch: '@ConfigHelper.EnableNavbarSearch' === 'True',
+        enableNavbarLanguageSelection: '@ConfigHelper.EnableNavbarLanguageSelection' === 'True',
+        enableNavbarNoticeBoard: '@ConfigHelper.EnableNavbarNoticeBoard' === 'True',
+        enableNavbarNotification: '@ConfigHelper.EnableNavbarNotification' === 'True',
+        enableNavbarProfile: '@ConfigHelper.EnableNavbarProfile' === 'True',
+        enableCustomNavbarProfile: '@ConfigHelper.EnableCustomNavbarProfile' === 'True',
+        enablePDFLessonDownload: '@ConfigHelper.EnablePDFLessonDownload' === 'True',
+        enableVariableHeightPDFViewer: '@ConfigHelper.EnableVariableHeightPDFViewer' === 'True',
+        maxFileSizeForOfflineDownloads: '@MaxFileSizeForOfflineDownloads',
+        videoTraceLevel: @VideoTraceLevel,
+        defaultLanguage: '@DefaultLanguage',
+        OpenAIChatBotEnabled: '@ConfigHelper.OpenAIChatBotEnabled' === 'True',
+        PhoneAuthMigrationEnabledDate : ('@ConfigHelper.PhoneAuthMigrationEnabledDate' == '@DateTime.MinValue') ? null : '@ConfigHelper.PhoneAuthMigrationEnabledDate',
+        authMigrationStatus: '@(ViewBag.MigrationStatus == null ? 0 : ViewBag.MigrationStatus.MigrationStatus)',
+        authMigrationStatus: '@(ViewBag.MigrationStatus == null ? 0 : ViewBag.MigrationStatus.MigrationStatus)',
+        enableCustomScreenSizeRestrictions: @Json.Serialize(AbrConfigurationOptions.Value.EnableCustomScreenSizeRestrictions),
+        maxBandwidth: @AbrConfigurationOptions.Value.MaxBandwidth,
+        enableAdaptationMetrics: @Json.Serialize(AbrConfigurationOptions.Value.EnableAdaptationMetrics)
+        }
+
+        return appConfig;
         }
 
 
@@ -229,5 +224,10 @@
     <div>
         @Html.Raw(fileContent)
     </div>
+    <script>
+        if (appInsights) {
+           appInsights.trackPageView();
+        }
+    </script>
 </body>
 </html>

@@ -4,7 +4,7 @@ import { detect } from 'detect-browser';
 const browser = detect();
 
 const appInsights = new ApplicationInsights({ config: {
-  instrumentationKey: window.AppInsightsInstrumentationKey,
+  connectionString: window.appInsightsConnectionString,
   maxBatchInterval: 0,
   disableFetchTracking: true
 } });
@@ -203,11 +203,11 @@ let reactPlugin = new ReactPlugin();
 let appInsightsStandard = null;
 
 const createTelemetryService = () => {
-  const initialize = (instrumentationKey, browserHistory) => {
-    if (browserHistory && instrumentationKey) {
+  const initialize = (appInsightsConnectionString, browserHistory) => {
+    if (browserHistory && appInsightsConnectionString) {
       appInsightsStandard = new ApplicationInsights({
         config: {
-          instrumentationKey: instrumentationKey,
+          connectionString: appInsightsConnectionString,
           maxBatchInterval: 0,
           autoTrackPageVisitTime: true,
           disableFetchTracking: false,

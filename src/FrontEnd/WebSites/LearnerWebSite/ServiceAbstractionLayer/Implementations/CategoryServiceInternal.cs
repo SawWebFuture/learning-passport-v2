@@ -401,7 +401,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                 string currentDirectory = string.Empty;
 
                 // Currently supported content sources, can be extended further
-                if (Path.GetExtension(localFilePath).Equals(".json"))
+                if (Path.GetExtension(localFilePath).Equals(Constants.JsonFileExtension))
                 {
                     categoryBulk.ContentSource = SourceType.Json;
 
@@ -547,7 +547,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
             {
                 try
                 {
-                    logger.LogDebug($"Inside AddUpdateCoursesAsync... CourseUUID: {courseBulk.Uuid} CourseName: {courseBulk.CourseName}");
+                    logger.LogInformation($"Inside AddUpdateCoursesAsync... CourseUUID: {courseBulk.Uuid} CourseName: {courseBulk.CourseName}");
                     ICourse courseDao = this.dataAccessFactory.GetCourseInstance();
 
                     // Parallely creating all courses inside this category, and adding relevant lessons into it
@@ -565,12 +565,12 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                             // If course is child course
                             if (courseBulk.ParentCourseUUId != null)
                             {
-                                logger.LogDebug($"Course is a child course... CourseUUID: {courseBulk.Uuid} ");
+                                logger.LogInformation($"Course is a child course... CourseUUID: {courseBulk.Uuid} ");
 
                                 CourseDTO parentcourseData = await courseDao.GetCourseByUUIDAsync(courseBulk.ParentCourseUUId);
                                 if (parentcourseData != null)
                                 {
-                                    logger.LogDebug($"Parent course (UUID - {parentcourseData.Uuid}) found for course (UUID - {courseBulk.Uuid})...");
+                                    logger.LogInformation($"Parent course (UUID - {parentcourseData.Uuid}) found for course (UUID - {courseBulk.Uuid})...");
                                     courseBulk.ParentCourseId = parentcourseData.CourseID;
                                 }
                                 else
@@ -605,7 +605,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                         await editCourseServiceInternal.UploadCourseMetadataAsync(course.CourseID, courseBulk, userId);
                     }
 
-                // Creating shallow copy of courseBulk beforehand, as following methods modifies lessons and KCs fields during error handling
+                    // Creating shallow copy of courseBulk beforehand, as following methods modifies lessons and KCs fields during error handling
                     await this.editCourseServiceInternal.AddUpdateLessonsAsync(courseId, userId, courseBulk.ShallowCopy(), contentSync: contentSync);
                     await this.editCourseServiceInternal.AddUpdateKCsAsync(courseId, userId, courseBulk.ShallowCopy());
                 }

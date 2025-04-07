@@ -8,6 +8,7 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations
 {
     using System;
     using System.Collections.Generic;
+    using System.Globalization;
     using Microsoft.Extensions.Logging;
     using Microsoft.Learning.Mlx.DAL.Cache;
     using Microsoft.Learning.Mlx.DAL.Contracts.CacheContracts;
@@ -19,7 +20,7 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations
     public class ExternalCourseContentCache : IExternalCourseContentCache
     {
         /// <summary>
-        /// Cache time for the ms learn content.
+        /// Cache time for the all content provider.
         /// </summary>
         private const int CacheTimeInHour = 1;
 
@@ -27,11 +28,6 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations
         /// Logger.
         /// </summary>
         private readonly ILogger logger;
-
-        /// <summary>
-        /// The cache key
-        /// </summary>
-        private readonly string CacheKey;
 
         /// <summary>
         /// Injected in the constructor
@@ -43,25 +39,23 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations
         /// </summary>
         /// <param name="logger">Logger.</param>
         /// <param name="cacheService">Cache object by DI</param>
-        /// <param name="cacheKey">The cache key.</param>
-        public ExternalCourseContentCache(ILogger logger, ICache cacheService, string cacheKey)
+        public ExternalCourseContentCache(ILogger logger, ICache cacheService)
         {
             this.logger = logger;
             this.cacheService = cacheService;
-            CacheKey = cacheKey;
         }
 
         /// <inheritdoc/>
-        public List<ExternalContentCourseModel> Get()
+        public List<ExternalContentCourseModel> Get(int contentProviderId)
         {
-            string key = string.Concat(CacheConstants.ExternalCourseMSLearnKeyNamePrefix, CacheConstants.CacheKeyNameDelimiter, CacheKey);
+            string key = string.Concat(CacheConstants.ExternalCourseKeyNamePrefix, CacheConstants.CacheKeyNameDelimiter, contentProviderId.ToString(CultureInfo.InvariantCulture));
             return this.cacheService.Get<List<ExternalContentCourseModel>>(logger, key);
         }
 
         /// <inheritdoc/>
-        public void Set(List<ExternalContentCourseModel> externalDigitalContentCourseModels)
+        public void Set(List<ExternalContentCourseModel> externalDigitalContentCourseModels, int contentProviderId)
         {
-            string key = string.Concat(CacheConstants.ExternalCourseMSLearnKeyNamePrefix, CacheConstants.CacheKeyNameDelimiter, CacheKey);
+            string key = string.Concat(CacheConstants.ExternalCourseKeyNamePrefix, CacheConstants.CacheKeyNameDelimiter, contentProviderId.ToString(CultureInfo.InvariantCulture));
             this.cacheService.Add(logger, key, externalDigitalContentCourseModels, new TimeSpan(CacheTimeInHour, 0, 0));
         }
     }

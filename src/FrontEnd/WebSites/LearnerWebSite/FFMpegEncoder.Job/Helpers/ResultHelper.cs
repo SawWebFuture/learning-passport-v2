@@ -2,59 +2,58 @@
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
 
-using FFMpegEncoder.Job.Models;
+namespace CommunityTraining.EncoderJob.Helpers;
 
-namespace FFMpegEncoder.Job.Helpers
+using CommunityTraining.EncoderJob.Models;
+
+/// <summary>
+/// ResultHelper class. Used to help with result handling.
+/// </summary>
+public class ResultHelper
 {
     /// <summary>
-    /// ResultHelper class. Used to help with result handling.
+    /// Executes an action and returns a result.
     /// </summary>
-    public class ResultHelper
+    /// <typeparam name="T"> TResult value. </typeparam>
+    /// <param name="action"> action to be executed. </param>
+    /// <param name="handleError"> error action to be executed when error. </param>
+    /// <returns> Result<TResult> </returns>
+    public static Result<T> Execute<T>(Func<T> action, Action<Exception>? handleError = null)
     {
-        /// <summary>
-        /// Executes an action and returns a result.
-        /// </summary>
-        /// <typeparam name="T"> TResult value. </typeparam>
-        /// <param name="action"> action to be executed. </param>
-        /// <param name="handleError"> error action to be executed when error. </param>
-        /// <returns> Result<TResult> </returns>
-        public static Result<T> Execute<T>(Func<T> action, Action<Exception>? handleError = null)
+        try
         {
-            try
-            {
-                var result = action();
-                return Result<T>.Success(result);
-            }
-            catch (Exception ex)
-            {
-                handleError?.Invoke(ex);
-                return Result<T>.Failure(ex);
-            }
+            var result = action();
+            return Result<T>.Success(result);
         }
-
-        /// <summary>
-        /// Executes an action and returns a result.
-        /// </summary>
-        /// <typeparam name="T"> TResult value. </typeparam>
-        /// <param name="action"> action to be executed. </param>
-        /// <param name="handleError"> error action to be executed when error. </param>
-        /// <returns> Result<TResult> </returns>
-        public static async Task<Result<T>> ExecuteAsync<T>(Func<Task<T>> action, Func<Exception, Task>? handleError = null)
+        catch (Exception ex)
         {
-            try
-            {
-                var result = await action();
-                return Result<T>.Success(result);
-            }
-            catch (Exception ex)
-            {
-                if (handleError != null)
-                {
-                    await handleError(ex);
-                }
+            handleError?.Invoke(ex);
+            return Result<T>.Failure(ex);
+        }
+    }
 
-                return Result<T>.Failure(ex);
+    /// <summary>
+    /// Executes an action and returns a result.
+    /// </summary>
+    /// <typeparam name="T"> TResult value. </typeparam>
+    /// <param name="action"> action to be executed. </param>
+    /// <param name="handleError"> error action to be executed when error. </param>
+    /// <returns> Result<TResult> </returns>
+    public static async Task<Result<T>> ExecuteAsync<T>(Func<Task<T>> action, Func<Exception, Task>? handleError = null)
+    {
+        try
+        {
+            var result = await action();
+            return Result<T>.Success(result);
+        }
+        catch (Exception ex)
+        {
+            if (handleError != null)
+            {
+                await handleError(ex);
             }
+
+            return Result<T>.Failure(ex);
         }
     }
 }

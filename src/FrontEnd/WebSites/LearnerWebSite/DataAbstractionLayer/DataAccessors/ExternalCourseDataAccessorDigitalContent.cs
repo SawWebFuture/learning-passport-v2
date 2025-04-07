@@ -23,11 +23,6 @@ namespace Microsoft.Learning.Mlx.DAL.DataAccessors
     public class ExternalCourseDataAccessorDigitalContent : IExternalCourse
     {
         /// <summary>
-        /// The ms learn content cache key
-        /// </summary>
-        private static string ExternalContentCacheKey = "ExternalContentCacheKey";
-
-        /// <summary>
         /// Instance of external content storage, azure storage table based implementation.
         /// </summary>
         private readonly ExternalContentStorageTableContext externalContentStorageTableContext;
@@ -46,24 +41,25 @@ namespace Microsoft.Learning.Mlx.DAL.DataAccessors
         public ExternalCourseDataAccessorDigitalContent(ILogger<ExternalCourseDataAccessorDigitalContent> logger, ExternalContentStorageTableContext externalContentStorageTableContext, IExternalCourseContentCache externalCourseCache = null)
         {
             this.externalContentStorageTableContext = externalContentStorageTableContext;
-            this.externalCourseCache = externalCourseCache ?? new ExternalCourseContentCache(logger, CacheFactory.GetCacheInstance(), ExternalContentCacheKey);
+            this.externalCourseCache = externalCourseCache ?? new ExternalCourseContentCache(logger, CacheFactory.GetCacheInstance());
         }
 
         /// <summary>
         /// Get external courses.
         /// </summary>
+        /// <param name="contentProviderId">Id of Content Providers.</param>
         /// <param name="pageSize">Number of record in page.</param>
         /// <param name="skip">Number of record to skip.</param>
         /// <returns>
         /// Paginated list of the external courses.
         /// </returns>
-        public virtual Task<ExternalDigitalContentPaginatedResponse> GetExternalCoursesAsync(int pageSize, int skip)
+        public virtual Task<ExternalDigitalContentPaginatedResponse> GetExternalCoursesAsync(int contentProviderId, int pageSize, int skip)
         {
-            List<ExternalContentCourseModel> externalContentCourses = externalCourseCache.Get();
+            List<ExternalContentCourseModel> externalContentCourses = externalCourseCache.Get(contentProviderId);
             if (externalContentCourses == null)
             {
-                externalContentCourses = externalContentStorageTableContext.GetMicrosoftDigitalContentCourses();
-                externalCourseCache.Set(externalContentCourses);
+                externalContentCourses = externalContentStorageTableContext.GetContentCoursesByProviderId(contentProviderId);
+                externalCourseCache.Set(externalContentCourses, contentProviderId);
             }
             
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponse = new ExternalDigitalContentPaginatedResponse();
@@ -75,19 +71,20 @@ namespace Microsoft.Learning.Mlx.DAL.DataAccessors
         /// <summary>
         /// Searches the external courses asynchronous.
         /// </summary>
+        /// <param name="contentProviderId">Id of the Content Provider.</param>
         /// <param name="searchTerm">The search term.</param>
         /// <param name="pageSize">Size of the page.</param>
         /// <param name="skip">The skip.</param>
         /// <returns>
         /// List of external courses matching search term
         /// </returns>
-        public virtual Task<ExternalDigitalContentPaginatedResponse> SearchExternalCoursesAsync(string searchTerm, int pageSize, int skip)
+        public virtual Task<ExternalDigitalContentPaginatedResponse> SearchExternalCoursesAsync(int contentProviderId, string searchTerm, int pageSize, int skip)
         {
-            List<ExternalContentCourseModel> externalContentCourses = externalCourseCache.Get();
+            List<ExternalContentCourseModel> externalContentCourses = externalCourseCache.Get(contentProviderId);
             if (externalContentCourses == null)
             {
-                externalContentCourses = externalContentStorageTableContext.GetMicrosoftDigitalContentCourses();
-                externalCourseCache.Set(externalContentCourses);
+                externalContentCourses = externalContentStorageTableContext.GetContentCoursesByProviderId(contentProviderId);
+                externalCourseCache.Set(externalContentCourses, contentProviderId);
             }
 
             ExternalDigitalContentPaginatedResponse externalDigitalContentPaginatedResponse = new ExternalDigitalContentPaginatedResponse();

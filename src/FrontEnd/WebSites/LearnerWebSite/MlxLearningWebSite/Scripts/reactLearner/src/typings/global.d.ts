@@ -15,7 +15,7 @@ interface AppSettings {
   LanguagesSupported: string;
   IsTeamsDeployment: string;
   IsTeamsWindow: boolean;
-  appInstrumentationKey: string;
+  appInsightsConnectionString: string;
   isHubDevice: boolean;
   isZeroRating: boolean;
   PhoneSignOut: string;

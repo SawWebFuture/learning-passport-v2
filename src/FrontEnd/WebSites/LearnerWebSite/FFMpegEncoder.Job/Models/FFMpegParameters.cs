@@ -2,34 +2,33 @@
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
 
-namespace FFMpegEncoder.Job.Models
+namespace CommunityTraining.EncoderJob.Models;
+
+/// <summary>
+/// FFMpegParameters class. Used to store FFMpeg parameters.
+/// </summary>
+public static class FFMpegParameters
 {
     /// <summary>
-    /// FFMpegParameters class. Used to store FFMpeg parameters.
+    /// FFMpeg encoder parameters dictionary. Used top map the key of a rendition/preset to the corresponding FFMpeg parameter.
     /// </summary>
-    public class FFMpegParameters
+    public static readonly Dictionary<string, string> VideoEncoderParameters = new Dictionary<string, string>
     {
-        /// <summary>
-        /// FFMpeg encoder parameters dictionary. Used top map the key of a rendition/preset to the corresponding FFMpeg parameter.
-        /// </summary>
-        public static Dictionary<string, string> VideoEncoderParameters = new Dictionary<string, string>
-        {
-            { "FrameRate", "r" },
-            { "BitRateExpected", "b" },
-            { "BitRateMax", "maxrate" },
-            { "BitRateMin", "minrate" },
-            { "BufferSize", "bufsize" },
-            { "Preset", "preset" },
-            { "KeyIntMin", "keyint_min" },
-            { "KeyInt", "g" },
-            { "ScTreshold", "sc_threshold" },
-            { "Profile", "profile" },
-            { "Level", "level" },
-            { "BFrames", "bf" },
-            { "AdaptiveBFrame", "b_strategy" },
-            { "Slices", "slices" },
-            { "ReferenceFrames", "refs" },
-            { "EntropyEncoder", "coder" }
-        };
-    }
+        { "FrameRate", "r" },
+        { "BitRateExpected", "b" },
+        { "BitRateMax", "maxrate" },
+        { "BitRateMin", "minrate" },
+        { "BufferSize", "bufsize" },
+        { "Preset", "preset" },
+        { "KeyIntMin", "keyint_min" },
+        { "KeyInt", "g" },
+        { "ScTreshold", "sc_threshold" },
+        { "Profile", "profile" },
+        { "Level", "level" },
+        { "BFrames", "bf" },
+        { "AdaptiveBFrame", "b_strategy" },
+        { "Slices", "slices" },
+        { "ReferenceFrames", "refs" },
+        { "EntropyEncoder", "coder" }
+    };
 }

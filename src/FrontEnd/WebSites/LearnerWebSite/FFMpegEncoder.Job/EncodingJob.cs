@@ -2,6 +2,8 @@
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
 
+namespace CommunityTraining.EncoderJob;
+
 using System.Drawing;
 
 using Azure;
@@ -9,22 +11,23 @@ using Azure;
 using Azure.Messaging.ServiceBus;
 using Azure.Storage.Blobs.Models;
 
-using FFMpegCore;
+using CommunityTraining.EncoderJob.Helpers;
+using CommunityTraining.EncoderJob.Models;
 
-using FFMpegEncoder.Job.Helpers;
-using FFMpegEncoder.Job.Models;
+using FFMpegCore;
+using FFMpegCore.Exceptions;
 
 using Microsoft.ApplicationInsights;
 
 using Microsoft.Learning.Mlx.DAL;
+using Microsoft.Learning.Mlx.DAL.Contracts;
 using Microsoft.Learning.Mlx.MCTMediaServices;
 using Microsoft.Learning.Mlx.Models;
 using Microsoft.Learning.Mlx.Models.Encoding;
 using Microsoft.Learning.Mlx.Models.Enums;
 
 using Polly;
-
-namespace FFMpegEncoder.Job;
+using Polly.Retry;
 
 /// <summary>
 /// Encoding Job background service class.
@@ -72,7 +75,7 @@ public class EncodingJob : BackgroundService
         this.telemetryClient = telemetryClient;
 
         this.resiliencyPipeline = new ResiliencePipelineBuilder<Result<int>>().
-            AddRetry(new Polly.Retry.RetryStrategyOptions<Result<int>>
+            AddRetry(new RetryStrategyOptions<Result<int>>
             {
                 ShouldHandle = new PredicateBuilder<Result<int>>().HandleResult(result => !result.IsSuccess),
                 MaxRetryAttempts = appSettings.MaxRetryAttemps,
@@ -93,41 +96,46 @@ public class EncodingJob : BackgroundService
     /// <returns> None. </returns>
     protected override async Task ExecuteAsync(CancellationToken cancellationToken)
     {
-        logger.LogInformation("[process-started] Encoding Job Worker started at {dateTime}.", DateTime.UtcNow);
-        logger.LogInformation("Getting FFMpeg version...");
+        this.logger.LogInformation("[process-started] Encoding Job Worker started at {dateTime}.", DateTime.UtcNow);
+        this.logger.LogInformation("Getting FFMpeg version...");
 
         var version = FFMpegHelper.GetVersion();
 
-        logger.LogInformation("FFMpeg version: {version}", version);
+        this.logger.LogInformation("FFMpeg version: {version}", version);
 
-        var receiveMessageResult = await ReceiveMessageAsync();
+        var receiveMessageResult = await this.ReceiveMessageAsync()
+            .ConfigureAwait(false);
+
         if (!receiveMessageResult.IsSuccess)
         {
-            logger.LogError("[process-finished-with-error] Could not receive encoding job message. Error details: {error}", receiveMessageResult.Error);
+            this.logger.LogError(receiveMessageResult.Exception, "[process-finished-with-error] Could not receive encoding job message.");
             Environment.Exit(1);
         }
 
         var message = receiveMessageResult.Value!;
         var encodingPaths = GetPaths(appSettings.WorkingDirectory, message);
         var exitCode = 0;
-        using (logger.BeginScope("{assetId} - {jobName}", message.AssetId, message.JobName))
+
+        using (this.logger.BeginScope("{assetId} - {jobName}", message.AssetId, message.JobName))
         {
             try
             {
                 var processMessageResult = await resiliencyPipeline.ExecuteAsync(
                     async token =>
                     {
-                        return await ProcessMessageAsync(message, encodingPaths, token);
-                    }, cancellationToken);
+                        return await this.ProcessMessageAsync(message, encodingPaths, token)
+                            .ConfigureAwait(false);
+                    }, cancellationToken)
+                    .ConfigureAwait(false);
 
                 if (!processMessageResult.IsSuccess)
                 {
-                    logger.LogError(processMessageResult.Exception, "[process-finished-with-error] Could not process encoding job message. Error details: {error}", processMessageResult.Error);
+                    this.logger.LogError(processMessageResult.Exception, "[process-finished-with-error] Could not process encoding job message. Error details: {error}", processMessageResult.Error);
                     exitCode = 1;
                     return;
                 }
 
-                logger.LogInformation("[process-finished-success] Encoding Job Worker finished at {dateTime}.", DateTime.UtcNow);
+                this.logger.LogInformation("[process-finished-success] Encoding Job Worker finished at {dateTime}.", DateTime.UtcNow);
             }
             finally
             {
@@ -149,10 +157,11 @@ public class EncodingJob : BackgroundService
     private static async Task GetThumbnailAsync(string videoFilePath, string outputPath, int height, TimeSpan duration, double percentage)
     {
         var dutationInSeconds = duration.TotalSeconds;
-        var snapshotSecods = (percentage / 100) * dutationInSeconds;
+        var snapshotSecods = percentage / 100 * dutationInSeconds;
         var outputFilePath = string.Format(MediaEncodingConstants.InputPathFormat, outputPath, MediaConstants.DefaultThumbnailFileName);
 
-        await FFMpeg.SnapshotAsync(videoFilePath, outputFilePath, new Size(-2, height), TimeSpan.FromSeconds(snapshotSecods));
+        await FFMpeg.SnapshotAsync(videoFilePath, outputFilePath, new Size(-2, height), TimeSpan.FromSeconds(snapshotSecods))
+            .ConfigureAwait(false);
     }
 
     /// <summary>
@@ -163,8 +172,7 @@ public class EncodingJob : BackgroundService
     /// <returns> The inputs and outputs paths for the encoding process. </returns>
     private static EncodingPaths GetPaths(string workingDirectory, EncodingJobMessage message)
     {
-        var paths = new EncodingPaths(workingDirectory, message.InputAssetContainer, message.OutputAssetContainer, message.FileName);
-        return paths;
+        return new EncodingPaths(workingDirectory, message.InputAssetContainer, message.OutputAssetContainer, message.FileName);
     }
 
     /// <summary>
@@ -208,117 +216,155 @@ public class EncodingJob : BackgroundService
         DirectoryHelper.TryDelete(paths.InputPath);
     }
 
+    /// <summary>
+    /// Analyses the input asset for details like audio, video, duration, framerate, etc.
+    /// </summary>
+    /// <param name="localFilePath">The local relative path to the input asset.</param>
+    /// <returns>Result. The result object contains the media analysis object if FFProbe is successful or FFMpegException if failure.</returns>
+    private static Result<IMediaAnalysis> AnalyseInputAsset(string localFilePath)
+    {
+        try
+        {
+            var mediaAnalysis = FFProbe.Analyse(localFilePath);
+            if (mediaAnalysis is null)
+            {
+                return Result<IMediaAnalysis>.Failure(new FFMpegException(FFMpegExceptionType.File, "Unable to generate media information from FFProbe"));
+            }
+
+            return Result<IMediaAnalysis>.Success(mediaAnalysis);
+        }
+        catch (FFMpegException ex)
+        {
+            return Result<IMediaAnalysis>.Failure(ex);
+        }
+    }
+
     private async Task<Result<int>> ProcessMessageAsync(EncodingJobMessage message, EncodingPaths encodingPaths, CancellationToken cancellationToken)
     {
-        var inputBlobProperties = await this.WaitForBlobCopyAsync(
-            containerName: message.InputAssetContainer,
-            blobName: message.FileName);
+        var inputBlobPropertiesResult = await this.WaitForBlobCopyAsync(
+                containerName: message.InputAssetContainer,
+                blobName: message.FileName)
+            .ConfigureAwait(false);
 
-        logger.LogInformation("Deleting source file from client upload container");
-        await this.RemoveSourceBlobAsync(inputBlobProperties);
+        if (!inputBlobPropertiesResult.IsSuccess)
+        {
+            this.logger.LogError("Could not get the input blob properties. Error details: {error}", inputBlobPropertiesResult.Error);
+            return Result<int>.Failure(inputBlobPropertiesResult.Exception!);
+        }
 
-        logger.LogInformation("Creating encoding directories for asset {assetId}...", message.AssetId);
+        this.logger.LogInformation("Deleting source file from client upload container");
+        await this.RemoveSourceBlobAsync(inputBlobPropertiesResult.Value!)
+            .ConfigureAwait(false);
+
+        this.logger.LogInformation("Creating encoding directories for asset {assetId}...", message.AssetId);
 
         var createDirectoriesResult = CreateDirectories(encodingPaths);
         if (!createDirectoriesResult.IsSuccess)
         {
-            logger.LogError("Could not create directories for asset {assetId}. Error details: {error}", message.AssetId, createDirectoriesResult.Error);
+            this.logger.LogError("Could not create directories for asset {assetId}. Error details: {error}", message.AssetId, createDirectoriesResult.Error);
             return Result<int>.Failure(createDirectoriesResult.Exception!);
         }
 
-        logger.LogInformation("Getting active media job for asset {assetId}...", message.AssetId);
+        this.logger.LogInformation("Getting active media job for asset {assetId}...", message.AssetId);
 
-        var getActiveJobResult = await GetActiveMediaJobAsync(message.AssetId);
+        var getActiveJobResult = await this.GetActiveMediaJobAsync(message.AssetId)
+            .ConfigureAwait(false);
+
         if (!getActiveJobResult.IsSuccess)
         {
-            logger.LogError("Could not get the active media job for asset {assetId}. Error details: {error}", message.AssetId, getActiveJobResult.Error);
+            this.logger.LogError(getActiveJobResult.Exception!, "Could not get the active media job for asset {assetId}.", message.AssetId);
             return Result<int>.Failure(getActiveJobResult.Exception!);
         }
 
         var activeJob = getActiveJobResult.Value!;
+        var activeJobDataObj = this.dataAccessFactory.GetActiveMediaJobsInstance();
 
         try
         {
-            await UpdateEncodingStatusAsync(activeJob.JobId, ActiveMediaJobEncodingStatus.RUNNING);
+            this.logger.LogInformation("Updating encoding status for asset {assetId} to {status}", message.AssetId, ActiveMediaJobEncodingStatus.RUNNING);
+            await activeJobDataObj.UpdateEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.RUNNING)
+                .ConfigureAwait(false);
 
-            // Setup EncodingJobProgress
-            var progressTracker = new EncodingJobProgress(appSettings.EncoderSettings.ProgressNotificationSecondsInterval, appSettings.EncoderSettings.ProgressNotificationPercentageInterval);
-            progressTracker.OnCombinedProgressIntervalElapsed += async (progress) =>
+            var progressTracker = this.SetupProgressTracker(activeJobDataObj, activeJob.AssetID);
+
+            this.logger.LogInformation("Downloading asset {assetId} from container {container} to {inputPath}", message.AssetId, message.InputAssetContainer, encodingPaths.InputPath);
+            await this.DownloadFileAsync(
+                    message.InputAssetContainer,
+                    message.FileName,
+                    encodingPaths.InputPath,
+                    progressTracker.UpdateDownloadProgress,
+                    cancellationToken)
+                .ConfigureAwait(false);
+
+            this.logger.LogInformation("Analyzing media {mediaFile}...", encodingPaths.VideoFilePath);
+            var mediaAnalysisResult = AnalyseInputAsset(encodingPaths.VideoFilePath);
+
+            if (!mediaAnalysisResult.IsSuccess)
             {
-                await UpdateEncodingProgressAsync(activeJob.JobId, progress);
-            };
-
-            logger.LogInformation("Downloading asset {assetId} from container {container} to {inputPath}", message.AssetId, message.InputAssetContainer, encodingPaths.InputPath);
-            
-            var downloadProgress = new Progress<double>(progressTracker.UpdateDownloadProgress);
-            await azureStorageHelper.DownloadBlobFileToLocalDirAsync(message.InputAssetContainer, message.FileName, encodingPaths.InputPath, downloadProgress, cancellationToken);
-
-            logger.LogInformation("Analyzing media {mediaFile}...", encodingPaths.VideoFilePath);
-            
-            var mediaInfo = FFProbe.Analyse(encodingPaths.VideoFilePath);
-            if (mediaInfo == null)
-            {
-                logger.LogError("FFProbe failed to analyze media {mediaFile}", encodingPaths.VideoFilePath);
-                throw new Exception($"FFProbe failed to analyze media {encodingPaths.VideoFilePath}");
+                this.logger.LogError(mediaAnalysisResult.Exception, "FFProbe failed to analyze media {mediaFile}.", encodingPaths.VideoFilePath);
+                return Result<int>.Failure(mediaAnalysisResult.Exception!);
             }
 
-            // Log basic info
-            var isAudioFile = mediaInfo.IsAudioFile();
-            var hasAudio = mediaInfo.HasAudio();
-            var hasVideo = mediaInfo.HasVideo();
+            var mediaAnalysis = mediaAnalysisResult.Value!;
 
-            logger.LogInformation("Basic media info for asset {assetId}. Duration: {duration} | Format: {format} | BitRate: {bitRate} | IsAudioFile: {isAudioFile} | HasAudioStream: {hasAudio} | HasVideoStream: {hasVideo}", message.AssetId, mediaInfo.Duration, mediaInfo.Format.FormatName, mediaInfo.Format.BitRate, isAudioFile, hasAudio, hasVideo);
-            
+            var isAudioFile = mediaAnalysis.IsAudioFile();
+            var hasAudio = mediaAnalysis.HasAudio();
+            var hasVideo = mediaAnalysis.HasVideo();
+
+            this.logger.LogInformation(
+                "Basic media info for asset {assetId}. Duration: {duration} | Format: {format} | BitRate: {bitRate} | IsAudioFile: {isAudioFile} | HasAudioStream: {hasAudio} | HasVideoStream: {hasVideo}",
+                message.AssetId,
+                mediaAnalysis.Duration,
+                mediaAnalysis.Format.FormatName,
+                mediaAnalysis.Format.BitRate,
+                isAudioFile,
+                hasAudio,
+                hasVideo);
+
             if (!isAudioFile)
             {
-                logger.LogInformation("Getting thumbnail for asset {assetId}...", message.AssetId);
-                await GetThumbnailAsync(encodingPaths.VideoFilePath, encodingPaths.ThumbnailPath, appSettings.EncoderSettings.ThumbnailHeight, mediaInfo.Duration, MediaEncodingConstants.DefaultThumbnailPercentage);
+                this.logger.LogInformation("Getting thumbnail for asset {assetId}...", message.AssetId);
+                await GetThumbnailAsync(
+                        encodingPaths.VideoFilePath,
+                        encodingPaths.ThumbnailPath,
+                        this.appSettings.EncoderSettings.ThumbnailHeight,
+                        mediaAnalysis.Duration,
+                        MediaEncodingConstants.DefaultThumbnailPercentage)
+                    .ConfigureAwait(false);
             }
 
-            // Get FFMpeg processor
-            logger.LogInformation("Getting FFMpeg processor for asset {assetId}...", message.AssetId);
+            this.telemetryClient.TrackEvent("FFMpegEncoding", new Dictionary<string, string>() { { "AssetId", message.AssetId } });
+            await this.TranscodeAsync(
+                    message.AssetId,
+                    encodingPaths,
+                    mediaAnalysis,
+                    progressTracker.UpdateEncodingProgress,
+                    cancellationToken)
+                .ConfigureAwait(false);
 
-            var processor = FFMpegArgumentProcessorHelper.GetProcessor(encodingPaths.VideoFilePath, encodingPaths.DashManifestOutputFilePath, encodingPaths.Mp4DownloadVideoPath, appSettings.EncoderSettings, mediaInfo);
+            await this.UploadOutputAssetsAsync(
+                    message.AssetId,
+                    message.OutputAssetContainer,
+                    encodingPaths,
+                    progressTracker.UpdateUploadProgress,
+                    cancellationToken)
+                .ConfigureAwait(false);
 
-            logger.LogInformation("FFMpeg arguments for asset {assetId}: {arguments}", message.AssetId, processor.Arguments);
+            this.logger.LogInformation("Finished upload process for asset {assetId} to storage {destinationStorageAccount}", message.AssetId, azureStorageHelper.AccountName);
+            this.logger.LogInformation("Updating encoding status for asset {assetId} to {status}", message.AssetId, ActiveMediaJobEncodingStatus.FINISHED);
 
-            if (appSettings.EncoderSettings.LogFFMpegOutputToStdOut)
-            {
-                // FFMpeg process sends its output to the stderr stream
-                processor.NotifyOnError(data => logger.LogInformation("[FFMpeg]: {data}", data));
-            }
-
-            // Set progress notification event handler
-            processor.NotifyOnProgress(progressTracker.UpdateEncodingProgress, mediaInfo.Duration);
-
-            logger.LogInformation("Starting FFMpeg encoding process for asset {assetId}...", message.AssetId);
-            
-            this.telemetryClient.TrackEvent("FFMpegStartingEncoding", new Dictionary<string, string>() { { "AssetId", message.AssetId } });
-            await processor.ProcessAsynchronously(throwOnError: true);
-
-            logger.LogInformation("Finished FFMpeg encoding process for asset {assetId}...", message.AssetId);
-            logger.LogInformation("Waiting for file to be ready for upload...");
-
-            await Task.Delay(5000, cancellationToken);
-
-            logger.LogInformation("Starting upload process for asset {assetId} to storage {destinationStorageAccount}", message.AssetId, azureStorageHelper.AccountName);
-
-            var azCopyParams = await GetAzCopyParamsAsync(message.OutputAssetContainer, encodingPaths);
-            var azCopyProgress = new Progress<double>(progressTracker.UpdateUploadProgress);
-
-            await azCopyHelper.ExecuteAzCopyAsync(azCopyParams, azCopyProgress, cancellationToken);
-            
-            logger.LogInformation("Finished upload process for asset {assetId} to storage {destinationStorageAccount}", message.AssetId, azureStorageHelper.AccountName);
-
-            await UpdateEncodingStatusAsync(activeJob.JobId, ActiveMediaJobEncodingStatus.FINISHED);
+            await activeJobDataObj.UpdateEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.FINISHED)
+                .ConfigureAwait(false);
 
             return Result<int>.Success(0);
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "An error occurred while processing the message for asset {assetId}", message.AssetId);
-           
-            await UpdateEncodingStatusAsync(activeJob.JobId, ActiveMediaJobEncodingStatus.ERROR);
+            this.logger.LogError(ex, "An error occurred while processing the message for asset {assetId}", message.AssetId);
+
+            await activeJobDataObj.UpdateEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.ERROR)
+                .ConfigureAwait(false);
+
             return Result<int>.Failure(ex);
         }
     }
@@ -329,21 +375,23 @@ public class EncodingJob : BackgroundService
     /// <param name="containerName">Container name.</param>
     /// <param name="blobName">Blob name.</param>
     /// <returns>Task. Result of the task contains the blob properties.</returns>
-    private async Task<BlobProperties> WaitForBlobCopyAsync(string containerName, string blobName)
+    private async Task<Result<BlobProperties>> WaitForBlobCopyAsync(string containerName, string blobName)
     {
         while (true)
         {
-            var blobProperties = await this.azureStorageHelper.GetBlobPropertiesAsync(containerName, blobName);
+            var blobProperties = await this.azureStorageHelper.GetBlobPropertiesAsync(containerName, blobName)
+                .ConfigureAwait(false);
+
             if (!blobProperties.BlobCopyStatus.HasValue)
             {
-                throw new InvalidOperationException($"Unable to verify blob copy status for {containerName}/{blobName}");
+                return Result<BlobProperties>.Failure(new InvalidOperationException($"Unable to verify blob copy status for {containerName}/{blobName}"));
             }
 
             switch (blobProperties.BlobCopyStatus.Value)
             {
                 case CopyStatus.Failed:
                 case CopyStatus.Aborted:
-                    throw new InvalidOperationException($"Blob copy failed for {containerName}/{blobName}");
+                    return Result<BlobProperties>.Failure(new InvalidOperationException($"Blob copy failed for {containerName}/{blobName}"));
 
                 case CopyStatus.Pending:
                     this.logger.LogInformation("Waiting for copy operation of {containerName}/{blobName}", containerName, blobName);
@@ -351,42 +399,12 @@ public class EncodingJob : BackgroundService
 
                 case CopyStatus.Success:
                     this.logger.LogInformation("Blob copy succeeded for {containerName}/{blobName}", containerName, blobName);
-                    return blobProperties;
+                    return Result<BlobProperties>.Success(blobProperties);
             }
 
-            await Task.Delay(1000);
+            await Task.Delay(1000)
+                .ConfigureAwait(false);
         }
-    }
-
-    /// <summary>
-    /// Update the encoding progress in the database. Used for progress event handlers.
-    /// </summary>
-    /// <param name="jobId"> active media job id. </param>
-    /// <param name="progress"> current progress. </param>
-    /// <returns> None </returns>
-    private async Task UpdateEncodingProgressAsync(string jobId, double progress)
-    {
-        try
-        {
-            await this.dataAccessFactory.GetActiveMediaJobsInstance()
-                .UpdateEncodingProgressAsync(jobId, progress);
-        }
-        catch (Exception ex)
-        {
-            logger.LogError(ex, "An error occurred while updating the progress.");
-        }
-    }
-
-    /// <summary>
-    /// Update the encoding status in the database.
-    /// </summary>
-    /// <param name="jobId"> active media job id. </param>
-    /// <param name="status"> encoding status. </param>
-    /// <returns> None </returns>
-    private async Task UpdateEncodingStatusAsync(string jobId, ActiveMediaJobEncodingStatus status)
-    {
-        await this.dataAccessFactory.GetActiveMediaJobsInstance()
-            .UpdateEncodingStatusAsync(jobId, status);
     }
 
     /// <summary>
@@ -397,8 +415,10 @@ public class EncodingJob : BackgroundService
     {
         try
         {
-            logger.LogInformation("Receiving encoding job message...");
-            var rawMessage = await serviceBusReceiver.ReceiveMessageAsync();
+            this.logger.LogInformation("Receiving encoding job message...");
+            var rawMessage = await this.serviceBusReceiver.ReceiveMessageAsync()
+                .ConfigureAwait(false);
+
             if (rawMessage == null)
             {
                 return Result<EncodingJobMessage>.Failure(new Exception("No message was found."));
@@ -415,7 +435,6 @@ public class EncodingJob : BackgroundService
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "An error occurred while trying to receive the encoding job message.");
             return Result<EncodingJobMessage>.Failure(ex);
         }
     }
@@ -429,8 +448,11 @@ public class EncodingJob : BackgroundService
     {
         try
         {
-            var activeMediaJob = await this.dataAccessFactory.GetActiveMediaJobsInstance().GetByAssetIdAsync(assetId);
-            if (activeMediaJob == null)
+            var activeMediaJob = await this.dataAccessFactory.GetActiveMediaJobsInstance()
+                .GetByAssetIdAsync(assetId)
+                .ConfigureAwait(false);
+
+            if (activeMediaJob is null)
             {
                 return Result<ActiveMediaJobDto>.Failure(new Exception($"No active job found for asset {assetId}"));
             }
@@ -439,7 +461,6 @@ public class EncodingJob : BackgroundService
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "An error occurred while trying to get the active media job for asset {assetId}", assetId);
             return Result<ActiveMediaJobDto>.Failure(ex);
         }
     }
@@ -452,18 +473,20 @@ public class EncodingJob : BackgroundService
     /// <returns> AzCopyParams </returns>
     private async Task<AzCopyParams> GetAzCopyParamsAsync(string destinationContainer, EncodingPaths encodingPaths)
     {
-        var blobSasToken = await azureStorageHelper.GenerateBlobSasTokenAsync(destinationContainer, true);
-        if (!string.IsNullOrEmpty(appSettings.AzureStorageSettings.FileShareName))
-        {
-            logger.LogInformation("Getting az copy params to upload from file share to storage");
+        var blobSasToken = await this.azureStorageHelper.GenerateBlobSasTokenAsync(destinationContainer, true)
+            .ConfigureAwait(false);
 
-            var fileShareSasToken = azureStorageHelper.GenerateFileShareSasToken();
+        if (!string.IsNullOrEmpty(this.appSettings.AzureStorageSettings.FileShareName))
+        {
+            this.logger.LogInformation("Getting az copy params to upload from file share to storage");
+
+            var fileShareSasToken = this.azureStorageHelper.GenerateFileShareSasToken();
             var fromFileShareToBlobParams = new AzCopyParams
             {
                 FromTo = AzCopyFromTo.FileShareToBlob,
-                StorageAccountName = azureStorageHelper.AccountName,
+                StorageAccountName = this.azureStorageHelper.AccountName,
                 SourceFilesPath = Path.Combine(encodingPaths.FileShareOutputPath, "*"),
-                SourceContainerName = appSettings.AzureStorageSettings.FileShareName,
+                SourceContainerName = this.appSettings.AzureStorageSettings.FileShareName,
                 SourceSASToken = fileShareSasToken,
                 DestinationContainerName = destinationContainer,
                 DestinationSASToken = blobSasToken,
@@ -472,11 +495,11 @@ public class EncodingJob : BackgroundService
             return fromFileShareToBlobParams;
         }
 
-        logger.LogInformation("Getting az copy params to upload from volume to storage");
+        this.logger.LogInformation("Getting az copy params to upload from volume to storage");
         var fromLocalToBlobParams = new AzCopyParams
         {
             FromTo = AzCopyFromTo.LocalToBlob,
-            StorageAccountName = azureStorageHelper.AccountName,
+            StorageAccountName = this.azureStorageHelper.AccountName,
             SourceFilesPath = Path.Combine(encodingPaths.LocalOutputPath, "*"),
             DestinationContainerName = destinationContainer,
             DestinationSASToken = blobSasToken,
@@ -490,11 +513,103 @@ public class EncodingJob : BackgroundService
         try
         {
             var copySource = blobProperties.CopySource.Segments.Last();
-            await this.azureStorageHelper.DeleteBlobAsync(ClientUploadContainer, ClientUploadContainer, copySource);
+            await this.azureStorageHelper.DeleteBlobAsync(ClientUploadContainer, ClientUploadContainer, copySource)
+                .ConfigureAwait(false);
         }
         catch (RequestFailedException ex)
         {
             this.logger.LogError(ex, "Unable to delete source blob");
         }
+    }
+
+    private EncodingJobProgress SetupProgressTracker(IActiveMediaJobs activeJobsDataObj, string assetId)
+    {
+        var progressTracker = new EncodingJobProgress(
+            progressNotificationSecondsInterval: this.appSettings.EncoderSettings.ProgressNotificationSecondsInterval,
+            progressNotificationPercentageInterval: this.appSettings.EncoderSettings.ProgressNotificationPercentageInterval);
+
+        progressTracker.OnCombinedProgressIntervalElapsed += async (progress) =>
+        {
+            progress = Math.Round(progress, 2);
+
+            this.logger.LogInformation("Updating encoding progress for job {assetId} to {progress}", assetId, progress);
+            await activeJobsDataObj.UpdateEncodingProgressAsync(assetId, progress)
+                .ConfigureAwait(false);
+        };
+
+        return progressTracker;
+    }
+
+    private async Task DownloadFileAsync(
+        string containerName,
+        string fileName,
+        string downloadPath,
+        Action<double> downloadProgressHandler,
+        CancellationToken cancellationToken)
+    {
+        var downloadProgress = new Progress<double>(downloadProgressHandler);
+        await this.azureStorageHelper.DownloadBlobFileToLocalDirAsync(
+                containerName: containerName,
+                blobName: fileName,
+                downloadPath: downloadPath,
+                progress: downloadProgress,
+                cancellationToken: cancellationToken)
+            .ConfigureAwait(false);
+    }
+
+    private async Task TranscodeAsync(
+        string assetId,
+        EncodingPaths localPathResolver,
+        IMediaAnalysis mediaAnalysis,
+        Action<double> onPercentageProgress,
+        CancellationToken cancellationToken)
+    {
+        // Get FFMpeg processor
+        this.logger.LogInformation("Getting FFMpeg processor for asset {assetId}...", assetId);
+        var processor = FFMpegArgumentProcessorHelper.GetProcessor(
+            localPathResolver.VideoFilePath,
+            localPathResolver.DashManifestOutputFilePath,
+            localPathResolver.Mp4DownloadVideoPath,
+            this.appSettings.EncoderSettings,
+            mediaAnalysis);
+
+        this.logger.LogInformation("FFMpeg arguments for asset {assetId}: {arguments}", assetId, processor.Arguments);
+
+        if (this.appSettings.EncoderSettings.LogFFMpegOutputToStdOut)
+        {
+            // FFMpeg process sends its output to the stderr stream
+            processor.NotifyOnError(data => logger.LogInformation("[FFMpeg]: {data}", data));
+        }
+
+        // Set progress notification event handler
+        processor.NotifyOnProgress(onPercentageProgress, mediaAnalysis.Duration);
+
+        this.logger.LogInformation("Starting FFMpeg encoding process for asset {assetId}...", assetId);
+
+        await processor.ProcessAsynchronously(throwOnError: true)
+            .ConfigureAwait(false);
+
+        this.logger.LogInformation("Finished FFMpeg encoding process for asset {assetId}...", assetId);
+        this.logger.LogInformation("Waiting for file to be ready for upload...");
+
+        await Task.Delay(5000, cancellationToken)
+            .ConfigureAwait(false);
+    }
+
+    private async Task UploadOutputAssetsAsync(
+        string assetId,
+        string outputAssetContainer,
+        EncodingPaths localPathResolver,
+        Action<double> onUploadProgress,
+        CancellationToken cancellationToken)
+    {
+        this.logger.LogInformation("Starting upload process for asset {assetId}", assetId);
+
+        var azCopyParams = await this.GetAzCopyParamsAsync(outputAssetContainer, localPathResolver)
+            .ConfigureAwait(false);
+
+        var azCopyProgress = new Progress<double>(onUploadProgress);
+        await this.azCopyHelper.ExecuteAzCopyAsync(azCopyParams, azCopyProgress, cancellationToken)
+            .ConfigureAwait(false);
     }
 }

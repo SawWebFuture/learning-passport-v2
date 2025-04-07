@@ -2,7 +2,7 @@ import React, { Component, Fragment } from "react";
 import { withAITracking } from "@microsoft/applicationinsights-react-js";
 import { ai } from "./AppInsightHelper";
 import { AppConfig } from "../config/appConfig";
-const { appInstrumentationKey } = AppConfig;
+const { appInsightsConnectionString } = AppConfig;
 import { RouteComponentProps, withRouter } from "react-router-dom";
 
 interface IProps extends RouteComponentProps {
@@ -18,9 +18,8 @@ class TelemetryProvider extends Component<IProps> {
   componentDidMount() {
     const { history } = this.props;
     const { initialized } = this.state;
-    const AppInsightsInstrumentationKey = appInstrumentationKey;
-    if (!initialized && AppInsightsInstrumentationKey && history) {
-      ai.initialize(AppInsightsInstrumentationKey, history);
+    if (!initialized && appInsightsConnectionString && history) {
+      ai.initialize(appInsightsConnectionString, history);
       this.setState({ initialized: true });
     }
 

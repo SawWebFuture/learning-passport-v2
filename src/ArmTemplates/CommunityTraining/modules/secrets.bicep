@@ -93,3 +93,5 @@ resource azureADB2C 'Microsoft.KeyVault/vaults/secrets@2023-02-01' = if(identity
 }
 
 output clientSecretUri string = identityType == 'AzureADB2C' ? azureADB2C.properties.secretUriWithVersion : azureAD.properties.secretUriWithVersion
+output storageConnectionStringSecretUri string = storageConnectionString.properties.secretUriWithVersion
+output sqlConnectionStringSecretUri string = sqlConnectionStringSecret.properties.secretUriWithVersion

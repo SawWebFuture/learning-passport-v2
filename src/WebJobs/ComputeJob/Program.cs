@@ -11,6 +11,8 @@ namespace ComputeJob
     using System.Collections.Generic;
     using System.IO;
     using System.Net;
+    using Microsoft.ApplicationInsights.Extensibility;
+    using Microsoft.ApplicationInsights;
     using Microsoft.Azure.Storage;
     using Microsoft.Extensions.Configuration;
     using Microsoft.Extensions.DependencyInjection;
@@ -22,6 +24,7 @@ namespace ComputeJob
     using Microsoft.Learning.Mlx.DAL.Helpers;
     using Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations;
     using Microsoft.Learning.Mlx.DAL.Mapping;
+    using Microsoft.Learning.Mlx.Diagnostics;
     using Microsoft.Learning.Mlx.StAL;
 
     /// <summary>
@@ -67,12 +70,13 @@ namespace ComputeJob
             {
                 b.AddConfiguration(context.Configuration.GetSection("Logging:ApplicationInsights"));
 
-                // If this key exists in any config, use it to enable Application Insights.
-                string appInsightsKey = context.Configuration["AppInsightsInstrumentationKey"];
-                if (!string.IsNullOrEmpty(appInsightsKey))
+                // If connection string key exists in any config, use it to enable Application Insights.
+                string appInsightsConnectionString = context.Configuration["APPLICATIONINSIGHTS_CONNECTION_STRING"];
+                if (!string.IsNullOrWhiteSpace(appInsightsConnectionString))
                 {
-                    // This uses the options callback to explicitly set the instrumentation key.
-                    b.AddApplicationInsightsWebJobs(o => o.InstrumentationKey = appInsightsKey);
+                    b.AddApplicationInsightsWebJobs(o => o.ConnectionString = appInsightsConnectionString);
+                    TelemetryConfiguration telemetryConfiguration = new TelemetryConfiguration { ConnectionString = appInsightsConnectionString };
+                    AppInsightsTelemetryHelper.TelemetryConfigure(new TelemetryClient(telemetryConfiguration));
                 }
             });
 

@@ -5,9 +5,9 @@
 using Azure.Identity;
 using Azure.Messaging.ServiceBus;
 
-using FFMpegEncoder.Job;
-using FFMpegEncoder.Job.Helpers;
-using FFMpegEncoder.Job.Models;
+using CommunityTraining.EncoderJob;
+using CommunityTraining.EncoderJob.Helpers;
+using CommunityTraining.EncoderJob.Models;
 
 using Microsoft.ApplicationInsights.Extensibility;
 
@@ -25,23 +25,23 @@ using Serilog;
 
 var builder = Host.CreateApplicationBuilder(args);
 
-var aiConnectionString = builder.Configuration.GetValue<string>("APPLICATIONINSIGHTS_CONNECTION_STRING");
+var appInsightsConnectionString = builder.Configuration.GetValue<string>("APPLICATIONINSIGHTS_CONNECTION_STRING");
 
-ArgumentNullException.ThrowIfNullOrWhiteSpace(aiConnectionString);
+ArgumentNullException.ThrowIfNullOrWhiteSpace(appInsightsConnectionString);
 
 // configure logging
 Log.Logger = new LoggerConfiguration()
     .Enrich.FromLogContext()
     .WriteTo.Console(restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Debug)
     .WriteTo.ApplicationInsights(
-        new TelemetryConfiguration { ConnectionString = aiConnectionString },
+        new TelemetryConfiguration { ConnectionString = appInsightsConnectionString },
         TelemetryConverter.Traces,
         restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Information)
     .CreateLogger();
 
 builder.Services.AddApplicationInsightsTelemetryWorkerService(options =>
 {
-    options.ConnectionString = aiConnectionString;
+    options.ConnectionString = appInsightsConnectionString;
 });
 
 builder.Logging.ClearProviders();

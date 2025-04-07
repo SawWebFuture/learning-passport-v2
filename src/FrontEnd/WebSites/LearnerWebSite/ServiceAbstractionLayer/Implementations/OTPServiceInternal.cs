@@ -62,13 +62,12 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         public async Task<OTPResponse> GenerateOtpAsync(OTPPayload payload)
         {
             payload.ClientId = ConfigHelper.PhoneAuthClientId;
-            string phoneBaseEndpoint = ConfigHelper.PhoneBaseEndpoint;
             string otpToken = await GetEncryptionKeyAsync();
             var jsonContent = JsonConvert.SerializeObject(payload);
             var httpContent = new StringContent(jsonContent, Encoding.UTF8, MediaTypeNames.Application.Json);
-            HttpClient httpClient = this.httpClientFactory.CreateClient(Constants.SummaryGenerationHttpClient);
+            HttpClient httpClient = this.httpClientFactory.CreateClient(Constants.PhoneAuthHttpClient);
             httpClient.DefaultRequestHeaders.Add("Authorization-Token", otpToken);
-            HttpResponseMessage httpResponse = await httpClient.PostAsync(phoneBaseEndpoint + "/api/v1/generateotp", httpContent);
+            HttpResponseMessage httpResponse = await httpClient.PostAsync(ConfigHelper.PhoneBaseEndpoint + ConfigHelper.PhoneOTPGenerationPath, httpContent);
 
             string content = await httpResponse.Content.ReadAsStringAsync();
             OTPResponse response = JsonConvert.DeserializeObject<OTPResponse>(content);
@@ -83,7 +82,6 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         public async Task<OTPResponse> ValidateOtpAsync(OTPValidate payload)
         {
             payload.ClientId = ConfigHelper.PhoneAuthClientId;
-            string phoneBaseEndpoint = ConfigHelper.PhoneBaseEndpoint;
             string otpToken = await GetEncryptionKeyAsync();
             var formContent = new FormUrlEncodedContent(new[]
             {
@@ -91,9 +89,9 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                     new KeyValuePair<string, string>("OTP", payload.OTP),
                     new KeyValuePair<string, string>("PhoneNumber", payload.PhoneNumber)
             });
-            HttpClient httpClient = this.httpClientFactory.CreateClient(Constants.SummaryGenerationHttpClient);
+            HttpClient httpClient = this.httpClientFactory.CreateClient(Constants.PhoneAuthHttpClient);
             httpClient.DefaultRequestHeaders.Add("Authorization-Token", otpToken);
-            HttpResponseMessage httpResponse = await httpClient.PostAsync(phoneBaseEndpoint + "/api/v1/validateotp", formContent);
+            HttpResponseMessage httpResponse = await httpClient.PostAsync(ConfigHelper.PhoneBaseEndpoint + ConfigHelper.PhoneOTPValidationPath, formContent);
             string content = await httpResponse.Content.ReadAsStringAsync();
             OTPResponse response = JsonConvert.DeserializeObject<OTPResponse>(content);
             return response;
@@ -105,11 +103,9 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// <returns>Encrypted Token</returns>
         private async Task<string> GetEncryptionKeyAsync()
         {
-            string phoneBaseEndpoint = ConfigHelper.PhoneBaseEndpoint;
-            string validBaseKey = ConfigHelper.ValidBaseKey;
-            var httpContent = new StringContent("\"" + validBaseKey + "\"", Encoding.UTF8, "application/json");
-            HttpClient httpClient = this.httpClientFactory.CreateClient(Constants.SummaryGenerationHttpClient);
-            HttpResponseMessage httpResponse = await httpClient.PostAsync(phoneBaseEndpoint + "/api/v1/token", httpContent);
+            var httpContent = new StringContent("\"" + ConfigHelper.ValidBaseKey + "\"", Encoding.UTF8, "application/json");
+            HttpClient httpClient = this.httpClientFactory.CreateClient(Constants.PhoneAuthHttpClient);
+            HttpResponseMessage httpResponse = await httpClient.PostAsync(ConfigHelper.PhoneBaseEndpoint + ConfigHelper.PhoneTokenPath, httpContent);
             string response = await httpResponse.Content.ReadAsStringAsync();
             return response.Replace("\"", string.Empty);
         }

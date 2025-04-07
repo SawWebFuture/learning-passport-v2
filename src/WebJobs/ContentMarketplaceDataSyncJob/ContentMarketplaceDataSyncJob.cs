@@ -15,6 +15,9 @@ using Microsoft.Learning.Mlx.DAL.Helpers;
 using Microsoft.Learning.Mlx.Models;
 using Newtonsoft.Json.Linq;
 using Microsoft.Azure.Cosmos.Table;
+using Microsoft.ApplicationInsights.Extensibility;
+using Microsoft.ApplicationInsights;
+using Microsoft.Learning.Mlx.Diagnostics;
 
 namespace ContentMarketplaceDataSyncWebJob
 {
@@ -45,9 +48,18 @@ namespace ContentMarketplaceDataSyncWebJob
         public static async Task Main()
         {
             var host = Host.CreateDefaultBuilder()
-                            .ConfigureLogging(logging =>
+                            .ConfigureLogging((context, b) =>
                             {
-                                logging.AddConsole();
+                                b.AddConfiguration(context.Configuration.GetSection("Logging:ApplicationInsights"));
+
+                                // If connection string key exists in any config, use it to enable Application Insights.
+                                string appInsightsConnectionString = context.Configuration["APPLICATIONINSIGHTS_CONNECTION_STRING"];
+                                if (!string.IsNullOrWhiteSpace(appInsightsConnectionString))
+                                {
+                                    b.AddApplicationInsightsWebJobs(o => o.ConnectionString = appInsightsConnectionString);
+                                    TelemetryConfiguration telemetryConfiguration = new TelemetryConfiguration { ConnectionString = appInsightsConnectionString };
+                                    AppInsightsTelemetryHelper.TelemetryConfigure(new TelemetryClient(telemetryConfiguration));
+                                }
                             })
                             .ConfigureServices((context, services) => 
                             {

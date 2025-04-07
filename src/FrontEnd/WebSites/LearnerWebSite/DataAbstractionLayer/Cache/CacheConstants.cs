@@ -50,9 +50,9 @@ namespace Microsoft.Learning.Mlx.DAL.Cache
         public const string CoursesMetaDataKeyNamePrefix = "COURSE_META_DATA";
 
         /// <summary>
-        /// External course of MS learn Key name prefix for cache
+        /// External course of Key name prefix for cache
         /// </summary>
-        public const string ExternalCourseMSLearnKeyNamePrefix = "COURSE_META_DATA";
+        public const string ExternalCourseKeyNamePrefix = "COURSE_META_DATA";
 
         /// <summary>
         /// Key name delimiter for cache

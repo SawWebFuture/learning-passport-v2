@@ -413,7 +413,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                 // Parallely creating all lessons inside a course
                 try
                 {
-                    logger.LogDebug($"AddUpdate LessonUUID: {lesson.Uuid}, under CourseUUID: {courseBulk.Uuid}");
+                    logger.LogInformation($"AddUpdate LessonUUID: {lesson.Uuid}, under CourseUUID: {courseBulk.Uuid}");
                     if (lesson.LessonType != LessonType.ExternalLink)
                     {
                         string uploadType = lesson.LessonType == LessonType.Scorm1_2 ? SAL.Constants.ScormLessonUploadType : SAL.Constants.LessonUploadType;

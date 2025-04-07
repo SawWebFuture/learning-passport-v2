@@ -185,7 +185,7 @@ namespace Microsoft.Learning.Mlx.StAL
             var destinationContainer = cloudBlobClient.GetContainerReference(destinationContainerName);
 
             await destinationContainer.CreateIfNotExistsAsync();
-            
+
             var sourceBlob = sourceContainer.GetDirectoryReference(sourceContainerName).GetBlockBlobReference(sourceBlobName);
             var destinationBlob = destinationContainer.GetBlockBlobReference(destinationBlobName);
 

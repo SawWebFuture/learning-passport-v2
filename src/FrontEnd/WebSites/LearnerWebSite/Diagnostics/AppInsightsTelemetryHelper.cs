@@ -40,13 +40,14 @@ namespace Microsoft.Learning.Mlx.Diagnostics
                 {
                     // TODO: Move to DI
                     TelemetryConfiguration telemetryConfiguration;
-                    if (string.IsNullOrWhiteSpace(ConfigHelper.AppInsightsInstrumentationKey))
+                    if (string.IsNullOrWhiteSpace(ConfigHelper.AppInsightsConnectionString))
                     {
                         telemetryConfiguration = TelemetryConfiguration.CreateDefault();
                     }
                     else
                     {
-                        telemetryConfiguration = new TelemetryConfiguration(ConfigHelper.AppInsightsInstrumentationKey);
+                        telemetryConfiguration = TelemetryConfiguration.CreateDefault();
+                        telemetryConfiguration.ConnectionString = ConfigHelper.AppInsightsConnectionString;
                     }
 
                     telemetry = new TelemetryClient(telemetryConfiguration);

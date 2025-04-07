@@ -1,16 +1,23 @@
-﻿@using Microsoft.Learning.Mlx.SAL.Models
+﻿@using System.Web;
+
+@using Microsoft.Learning.Mlx.Commons;
+@using Microsoft.Learning.Mlx.SAL.Models
 @using Microsoft.Learning.Mlx.FrontEnd
-@using System.Web;
+
+@inject Microsoft.ApplicationInsights.AspNetCore.JavaScriptSnippet JavaScriptSnippet;
+
 @addTagHelper "Microsoft.AspNetCore.Mvc.TagHelpers.LinkTagHelper, Microsoft.AspNetCore.Mvc.TagHelpers"
 @{
     var appTitle = HttpUtility.HtmlDecode(ViewBag.AppTitle);
     var fabricCssSrc = "https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/11.0.0/css/fabric.min.css";
-    var isHubDevice = Microsoft.Learning.Mlx.Commons.ConfigHelper.HubDevice;
+    var isHubDevice = ConfigHelper.HubDevice;
+    var AppInsightDisabled = ConfigHelper.BrowserAppInsightsDisabled;
     if (isHubDevice)
     {
         fabricCssSrc = "/Content/OfflineAssets/css/fabric.min.css";
     }
 }
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +27,12 @@
     <link rel="stylesheet" href="/Content/font-awesome/css/font-awesome.min.css">
     <link rel="stylesheet" href="/Content/min/css/admin.min.css" asp-append-version="true">
     <link rel="icon" href="data:,">
+
+    @if (!AppInsightDisabled)
+    {
+        @Html.Raw(JavaScriptSnippet.FullScript)
+    }
+
     <script src="/Content/min/js/jquery-bundle.min.js"></script>
     <style data-merge-styles="true"></style>
 </head>

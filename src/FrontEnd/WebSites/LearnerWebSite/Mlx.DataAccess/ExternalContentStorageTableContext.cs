@@ -49,29 +49,7 @@ namespace Microsoft.Learning.Mlx.DataAccess
         /// <param name="tableClient">Cloud table client.</param>
         public ExternalContentStorageTableContext(CloudTableClient tableClient = null)
         {
-            try
-            {
-                if (tableClient == null)
-                {
-                    var connectionString = Secrets.GetStorageConnectionString();
-                    ArgumentNullException.ThrowIfNullOrWhiteSpace(connectionString);
-
-                    CloudStorageAccount storageAccount = CloudStorageAccount.Parse(connectionString);
-                    this.tableClient = storageAccount.CreateCloudTableClient(new TableClientConfiguration());
-                }
-                else
-                {
-                    this.tableClient = tableClient;
-                }
-            }
-            catch (ArgumentNullException ex)
-            {
-                throw new ArgumentException("Azure Storage connection string is missing.", ex);
-            }
-            catch (Exception)
-            {
-                throw;
-            }
+            this.tableClient = tableClient ?? CreateCloudTableClient();
         }
 
         /// <summary>
@@ -94,23 +72,42 @@ namespace Microsoft.Learning.Mlx.DataAccess
         }
 
         /// <summary>
-        /// Get content/courses for Microsoft digital content.
+        /// Get content/courses by Content Provider Id.
         /// </summary>
         /// <returns>List of external digital content course model.</returns>
-        public virtual List<ExternalContentCourseModel> GetMicrosoftDigitalContentCourses()
+        public virtual List<ExternalContentCourseModel> GetContentCoursesByProviderId(int contentProviderId)
         {
             List<ExternalContentCourseModel> externalContentCourses = new List<ExternalContentCourseModel>();
-            var tableQuery = new TableQuery<ExternalContentCourseModel>().Where(TableQuery.GenerateFilterCondition(
-                PartitionKeyConstant, QueryComparisons.Equal, PartitionKeyForContentProvider));
+            var filter = TableQuery.CombineFilters(
+                                    TableQuery.GenerateFilterCondition(PartitionKeyConstant, QueryComparisons.Equal, PartitionKeyForContentProvider),
+                                    TableOperators.And,
+                                    TableQuery.GenerateFilterConditionForInt("ContentProviderId", QueryComparisons.Equal, contentProviderId));
+            var tableQuery = new TableQuery<ExternalContentCourseModel>().Where(filter);
+
             IEnumerable<ExternalContentCourseModel> dynamicTableEntities = tableClient.GetTableReference(DigitalContentTableConstant).ExecuteQuery(tableQuery);
             
             foreach (ExternalContentCourseModel model in dynamicTableEntities)
             {
-                model.ContentProviderId = (int)ImportContentType.MsDigitalContent;
                 externalContentCourses.Add(model);
             }
 
             return externalContentCourses;
+        }
+
+        /// <summary>
+        /// Creates and returns a CloudTableClient instance using the Azure Storage connection string.
+        /// </summary>
+        /// <returns>A configured CloudTableClient instance.</returns>
+        /// <exception cref="ArgumentException">Thrown when the connection string is missing or empty.</exception>
+        /// <exception cref="InvalidOperationException">Thrown when the connection string format is invalid.</exception>
+        private static CloudTableClient CreateCloudTableClient()
+        {
+            var connectionString = Secrets.GetStorageConnectionString();
+            ArgumentNullException.ThrowIfNullOrWhiteSpace(nameof(connectionString));
+
+            return CloudStorageAccount
+                    .Parse(connectionString)
+                    .CreateCloudTableClient(new TableClientConfiguration());
         }
     }
 }

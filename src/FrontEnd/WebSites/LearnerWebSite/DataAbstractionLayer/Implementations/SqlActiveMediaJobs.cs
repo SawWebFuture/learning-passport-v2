@@ -11,14 +11,11 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations
     using System.Collections.Generic;
     using System.Data.Entity;
     using System.Linq;
-    using System.Net;
     using System.Threading.Tasks;
-    using Microsoft.Learning.Mlx.Commons;
     using Microsoft.Learning.Mlx.DAL.Contracts;
     using Microsoft.Learning.Mlx.DAL.Implementations.DatabaseImplementations;
     using Microsoft.Learning.Mlx.DAL.Mapping;
     using Microsoft.Learning.Mlx.DataAccess.Entities;
-    using Microsoft.Learning.Mlx.Diagnostics;
     using Microsoft.Learning.Mlx.Models;
     using Microsoft.Learning.Mlx.Models.Enums;
 
@@ -128,14 +125,10 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations
             await this.DbContext.SaveChangesAsync();
         }
 
-        /// <summary>
-        /// Updates the status of the ActiveMediaJob
-        /// </summary>
-        /// <param name="jobId">Job Id</param>
-        /// <param name="status">Job status</param>
-        public async Task UpdateEncodingStatusAsync(string jobId, ActiveMediaJobEncodingStatus status)
+        /// <inheritdoc />
+        public async Task UpdateEncodingStatusAsync(string assetId, ActiveMediaJobEncodingStatus status)
         {
-            var activeJob = await this.DbContext.ActiveMediaJobs.Where(x => x.JobId == jobId).FirstOrDefaultAsync();
+            var activeJob = await this.DbContext.ActiveMediaJobs.Where(x => x.AssetID == assetId).FirstOrDefaultAsync();
             activeJob.ThumbnailStatus = status.ToString();
             activeJob.EncodingStatus = status.ToString();
             activeJob.LastUpdateDateTime = DateTime.UtcNow;
@@ -154,28 +147,20 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations
             await this.DbContext.SaveChangesAsync();
         }
 
-        /// <summary>
-        /// Updates the encoding progress of the ActiveMediaJob
-        /// </summary>
-        /// <param name="jobId">Job Id</param>
-        /// <param name="progress">Progress of the job</param>
-        /// <returns>A <see cref="Task"/> representing the result of the asynchronous operation.</returns>
-        public async Task UpdateEncodingProgressAsync(string jobId, double progress)
+        /// <inheritdoc />
+        public async Task UpdateEncodingProgressAsync(string assetId, double progress)
         {
-            var activeJob = await this.DbContext.ActiveMediaJobs.Where(x => x.JobId == jobId).FirstOrDefaultAsync();
+            var activeJob = await this.DbContext.ActiveMediaJobs.Where(x => x.AssetID == assetId).FirstOrDefaultAsync();
             activeJob.ThumbnailTaskProgress = progress;
             activeJob.EncodingTaskProgress = progress;
             activeJob.LastUpdateDateTime = DateTime.UtcNow;
             await this.DbContext.SaveChangesAsync();
         }
 
-        /// <summary>
-        /// Deletes the job from the active media jobs table
-        /// </summary>
-        /// <param name="jobId">Job Id</param>
-        public async Task DeleteActiveMediaJobAsync(string jobId)
+        /// <inheritdoc />
+        public async Task DeleteActiveMediaJobAsync(string assetId)
         {
-            var activeJob = await this.DbContext.ActiveMediaJobs.Where(x => x.JobId == jobId).FirstOrDefaultAsync();
+            var activeJob = await this.DbContext.ActiveMediaJobs.Where(x => x.AssetID == assetId).FirstOrDefaultAsync();
             if (activeJob != null)
             {
                 this.DbContext.ActiveMediaJobs.Remove(activeJob);

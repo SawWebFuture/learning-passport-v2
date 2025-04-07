@@ -51,23 +51,23 @@ namespace Microsoft.Learning.Mlx.DAL.Contracts
         /// <summary>
         /// Updates the status of the ActiveMediaJob
         /// </summary>
-        /// <param name="jobId">Job Id</param>
+        /// <param name="assetId">Asset Id</param>
         /// <param name="status">Job status</param>
-        Task UpdateEncodingStatusAsync(string jobId, ActiveMediaJobEncodingStatus status);
+        Task UpdateEncodingStatusAsync(string assetId, ActiveMediaJobEncodingStatus status);
 
         /// <summary>
         /// Updates the encoding progress of the ActiveMediaJob
         /// </summary>
-        /// <param name="jobId">Job Id</param>
+        /// <param name="assetId">assetId Id</param>
         /// <param name="progress">Progress of the job</param>
         /// <returns>A <see cref="Task"/> representing the result of the asynchronous operation.</returns>
-        Task UpdateEncodingProgressAsync(string jobId, double progress);
+        Task UpdateEncodingProgressAsync(string assetId, double progress);
 
         /// <summary>
         /// Deletes the job from the active media jobs table
         /// </summary>
-        /// <param name="jobId">Job Id</param>
-        Task DeleteActiveMediaJobAsync(string jobId);
+        /// <param name="assetId">Asset Id</param>
+        Task DeleteActiveMediaJobAsync(string assetId);
 
         /// <summary>
         /// Asynchronously gets the Active Media Job instance by Asset Id.
