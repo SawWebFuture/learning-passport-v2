@@ -14,6 +14,7 @@ using global::Azure.Messaging.ServiceBus;
 using Microsoft.Extensions.Logging;
 
 using Microsoft.Learning.Mlx.DAL;
+using Microsoft.Learning.Mlx.Diagnostics;
 using Microsoft.Learning.Mlx.MCTMediaServices.Interfaces;
 using Microsoft.Learning.Mlx.Models.Encoding;
 
@@ -58,6 +59,6 @@ public class FFMpegEncodingService(
         await this.dataAccessFactory.GetActiveMediaJobsInstance()
             .AddAsync(assetId, MediaConstants.DefaultJobName, lessonId);
 
-        this.logger.LogInformation("Encoding queued for assetId: {assetId}", assetId);
+        this.logger.LogInformation("Encoding queued for assetId: {assetId}", LoggerHelper.ScrubLog(assetId));
     }
 }

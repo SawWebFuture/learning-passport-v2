@@ -414,6 +414,7 @@ namespace MlxLearningWebSite.Tests.SAL
             int courseId = 1;
             int userId = 1;
             UpdateItemsOrder updateItemsOrder = new UpdateItemsOrder();
+            updateItemsOrder.CourseItemIdsCsv = "1";
             mockDataAccessFactory.Setup(mock => mock.GetCourseItemInstance(It.IsAny<int?>())).Returns(mockICourseItem.Object);
             mockICourseItem.Setup(mock => mock.UpdateItemsOrder(It.IsAny<int>(), It.IsAny<string>(), It.IsAny<int>())).Verifiable();
 

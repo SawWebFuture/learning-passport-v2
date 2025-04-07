@@ -75,7 +75,7 @@ namespace Management.Functions
                     (!notificationType.Equals(Constants.SubscriptionNotificationName, StringComparison.InvariantCultureIgnoreCase) &&
                     !notificationType.Equals(Constants.ResourceNotificationName, StringComparison.InvariantCultureIgnoreCase)))
                 {
-                    logger.LogRequestError(notificationType, body, ErrorResources.InvalidNotificationType, ErrorCode.InvalidNotificationType);
+                    logger.LogRequestError(notificationType, LogHelper.ScrubLog(body), ErrorResources.InvalidNotificationType, ErrorCode.InvalidNotificationType);
                     return new BadRequestObjectResult(new Error(ErrorCode.InvalidNotificationType, ErrorResources.InvalidNotificationType));
                 }
                 else

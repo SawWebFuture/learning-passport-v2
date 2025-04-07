@@ -24,6 +24,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
     using Microsoft.Learning.Mlx.DAL;
     using Microsoft.Learning.Mlx.DAL.Contracts;
     using Microsoft.Learning.Mlx.DAL.Helpers;
+    using Microsoft.Learning.Mlx.Diagnostics;
     using Microsoft.Learning.Mlx.Models;
     using Microsoft.Learning.Mlx.Models.Enums;
     using Microsoft.Learning.Mlx.Models.QueueContract;
@@ -332,7 +333,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// <returns>The course Id</returns>
         public int AddCourse(int categoryId, int userId, CourseMetadata courseMetadata)
         {
-            logger.LogDebug($"Inside AddCourse. Params: {categoryId} {userId} {courseMetadata.ToJsonString()}");
+            logger.LogDebug($"Inside AddCourse. Params: {categoryId} {userId} {LoggerHelper.ScrubLog(courseMetadata.ToJsonString())}");
 
             Enum.TryParse(courseMetadata.ContentLanguage.Replace("-", "_").ToUpper(), out ContentLanguage contentLanguage);
             if (contentLanguage == 0)

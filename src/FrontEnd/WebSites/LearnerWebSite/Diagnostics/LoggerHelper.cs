@@ -221,6 +221,16 @@ namespace Microsoft.Learning.Mlx.Diagnostics
         }
 
         /// <summary>
+        /// Scrubs the log by removing new line characters.
+        /// </summary>
+        /// <param name="log">The log string to be scrubbed.</param>
+        /// <returns>The scrubbed log string.</returns>
+        public static string ScrubLog(string log)
+        {
+            return log.Replace(Environment.NewLine, string.Empty).Replace("\n", string.Empty).Replace("\r", string.Empty);
+        }
+
+        /// <summary>
         /// prepare log from status code and message
         /// </summary>
         /// <param name="statusCode"> status code </param>

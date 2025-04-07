@@ -230,7 +230,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
 
             lock (timer)
             {
-                logger.LogWarning("Updating log level to {0} and video trace level to {1}", request.LogLevel, request.VideoTraceLevel);
+                logger.LogWarning("Updating log level to {0} and video trace level to {1}", LoggerHelper.ScrubLog(request.LogLevel.ToString()), request.VideoTraceLevel);
 
                 // Resetting previous active timer
                 ResetTimer();
@@ -269,7 +269,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
 
                 // Starting new timer which will reset the log level back to default value.
                 RestartTimer();
-                logger.LogWarning("Log level updated to {0} and video trace level to {1}", request.LogLevel, request.VideoTraceLevel);
+                logger.LogWarning("Log level updated to {0} and video trace level to {1}", LoggerHelper.ScrubLog(request.LogLevel.ToString()), request.VideoTraceLevel);
             }
 
             return Ok(request);

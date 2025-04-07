@@ -1605,7 +1605,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                     }
                     else
                     {
-                        logger.LogInformation(string.Format("Offline user not found. User identity {0}", user.Identity));
+                        logger.LogInformation(string.Format("Offline user not found. User identity {0}", LoggerHelper.ScrubLog(user.Identity)));
                     }
                 }
             }
@@ -1649,7 +1649,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                     }
                     else
                     {
-                        logger.LogInformation(string.Format("Offline user not found. User identity {0}", user.Identity));
+                        logger.LogInformation(string.Format("Offline user not found. User identity {0}", LoggerHelper.ScrubLog(user.Identity)));
                     }
                 }
             }

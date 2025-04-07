@@ -1237,7 +1237,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// <param name="userId">User Id.</param>
         public void UpdateItemsOrder(int courseId, UpdateItemsOrder courseItemIdsCsvContent, int userId)
         {
-            logger.LogDebug($"UpdateItemsOrder Items order: '{courseItemIdsCsvContent.CourseItemIdsCsv}' for CourseId: {courseId}");
+            logger.LogDebug($"UpdateItemsOrder Items order: '{LoggerHelper.ScrubLog(courseItemIdsCsvContent.CourseItemIdsCsv)}' for CourseId: {courseId}");
             ICourseItem courseItemDAO = dataAccessFactory.GetCourseItemInstance();
             courseItemDAO.UpdateItemsOrder(courseId, courseItemIdsCsvContent.CourseItemIdsCsv, userId);
         }

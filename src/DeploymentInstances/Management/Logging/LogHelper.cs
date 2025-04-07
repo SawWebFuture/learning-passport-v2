@@ -7,6 +7,7 @@
 
 namespace Management.Logging
 {
+    using System;
     using System.Collections.Generic;
     using System.Net;
     using Management.Error;
@@ -481,6 +482,16 @@ namespace Management.Logging
             };
 
             logger.LogError(ErrorResources.InvalidDeploymentInfoTableConnector, parameters);
+        }
+
+        /// <summary>
+        /// Scrubs the log by removing new line characters.
+        /// </summary>
+        /// <param name="log">The log string to be scrubbed.</param>
+        /// <returns>The scrubbed log string.</returns>
+        public static string ScrubLog(string log)
+        {
+            return log.Replace(Environment.NewLine, string.Empty).Replace("\n", string.Empty).Replace("\r", string.Empty);
         }
     }
 }

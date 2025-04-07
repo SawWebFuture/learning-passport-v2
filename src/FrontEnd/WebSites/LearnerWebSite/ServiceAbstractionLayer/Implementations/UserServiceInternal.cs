@@ -28,6 +28,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
     using Microsoft.Learning.Mlx.DAL.DataAccessors;
     using Microsoft.Learning.Mlx.DAL.Helpers;
     using Microsoft.Learning.Mlx.DataAccess.Entities;
+    using Microsoft.Learning.Mlx.Diagnostics;
     using Microsoft.Learning.Mlx.Models;
     using Microsoft.Learning.Mlx.Models.QueueContract;
     using Microsoft.Learning.Mlx.Models.Users;
@@ -510,7 +511,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                     }
                     else
                     {
-                        logger.LogInformation(string.Format("Offline user not found. User identity {0}", user.Identity));
+                        logger.LogInformation(string.Format("Offline user not found. User identity {0}", LoggerHelper.ScrubLog(user.Identity)));
                     }
                 }
             }

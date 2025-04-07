@@ -108,7 +108,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         /// <returns>Boolean indicating success</returns>
         public static bool IsValidDownloadUrl(string url)
         {
-            Logger.LogDebug($"Inside IsValidDownloadUrl. Params: {url}");
+            Logger.LogDebug($"Inside IsValidDownloadUrl. Params: {LoggerHelper.ScrubLog(url)}");
 
             if (string.IsNullOrWhiteSpace(url))
             {
@@ -399,7 +399,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         /// <returns>An array of strings containing url, download url and thumbnail url</returns>
         public virtual async Task<ContentUrls> UploadGenericFileToBlobAsync(Stream fileStream, string originalFileName, string dirName, string uploadType, string entityType, string contentType, bool contentSync = false)
         {
-            Logger.LogDebug($"Inside UploadGenericFileToBlob Params: {fileStream} {originalFileName} {dirName} {uploadType} {entityType} {contentType} {contentSync}");
+            Logger.LogDebug($"Inside UploadGenericFileToBlob Params: {fileStream} {LoggerHelper.ScrubLog(originalFileName)} {LoggerHelper.ScrubLog(dirName)} {LoggerHelper.ScrubLog(uploadType)} {LoggerHelper.ScrubLog(entityType)} {contentType} {contentSync}");
 
             ContentUrls contentUrls;
             string fileExtension = Path.GetExtension(originalFileName).ToLower(CultureInfo.InvariantCulture);

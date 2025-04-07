@@ -80,7 +80,7 @@ namespace Management.Functions
 
                 if (latestDeployment == null)
                 {
-                    logger.LogDeploymentInformationMissingError(customerDetails.WebsiteName);
+                    logger.LogDeploymentInformationMissingError(LogHelper.ScrubLog(customerDetails.WebsiteName));
                     return new BadRequestObjectResult(new Error(ErrorCode.DeploymentInformationMissing, ErrorResources.DeploymentInformationMissing));
                 }
 
@@ -90,7 +90,7 @@ namespace Management.Functions
 
                 if (!isTokenValid)
                 {
-                    logger.LogUnauthorizedMSITokenError(customerDetails.WebsiteName);
+                    logger.LogUnauthorizedMSITokenError(LogHelper.ScrubLog(customerDetails.WebsiteName));
                     return new UnauthorizedResult();
                 }
 
