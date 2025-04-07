@@ -1,6 +1,0 @@
-exceptions
-| where timestamp >= ago(2d) 
-| summarize count(problemId) by Exception=tostring(split(problemId,":")[0]), tostring(customDimensions["ApplicationName"])
-| summarize sum(count_problemId), arg_max(count_problemId, Exception) by customDimensions_ApplicationName
-| project-rename Deployment=customDimensions_ApplicationName , Total_Exception_Count=sum_count_problemId , Modal_Exception_Message=Exception, Modal_Exception_Count=count_problemId
-| order by Total_Exception_Count desc nulls last

@@ -1,2 +1,0 @@
-﻿newman run SangamLearner.postman_collection.json -e TestSangam.postman_environment.json -d TestCasesJsonFormat.json --export-environment TestSangam.postman_environment.json -k --ignore-redirects --reporters junit --reporter-junit-export "./newman/LearnerApiTestResults.xml" --verbose
-newman run SangamAdmin.postman_collection.json -e TestSangam.postman_environment.json -d TestCasesJsonFormat.json --export-environment TestSangam.postman_environment.json -k --ignore-redirects --reporters junit --reporter-junit-export "./newman/AdminApiTestResults.xml" --verbose

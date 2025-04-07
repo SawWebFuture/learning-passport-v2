@@ -1,7 +1,0 @@
-customEvents
-| where timestamp >= ago(200d)
-| extend DeviceModel = tolower(client_Type), DeviceProvider = tolower(client_Model), DeviceCarrier =  tolower(customDimensions["CarrierName"]) 
-| summarize dcount(user_Id), count(name == "StartSessionLog"), count(name == "CrashMetricsLog" or name == "UnhandledErrorLog"), count(name == "HandledErrorLog"), dcountif(user_Id, name == "CrashMetricsLog" or name == "UnhandledErrorLog")  by tostring(customDimensions["AppNamespace"]), application_Version, bin(timestamp, 1d), DeviceCarrier, DeviceModel, DeviceProvider, client_CountryOrRegion, client_OS
-| extend CrashFreeUsers = toint(dcount_user_Id)-dcountif_user_Id
-| project Time = timestamp, App = customDimensions_AppNamespace, AppVersion = application_Version, Users = dcount_user_Id, CrashFreeUsers, Sessions = count_, Crashes = count_1, Exceptions = count_2, Location = client_CountryOrRegion, OS = client_OS, DeviceModel, DeviceProvider, DeviceCarrier
-| order by App , AppVersion

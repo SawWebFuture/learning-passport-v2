@@ -1,6 +1,0 @@
-customEvents
-| where timestamp >= ago(2d)
-| summarize dcount(user_Id), count(name == "StartSessionLog"), count(name == "CrashMetricsLog" or name == "UnhandledErrorLog"), count(name == "HandledErrorLog"), dcountif(user_Id, name == "CrashMetricsLog" or name == "UnhandledErrorLog")  by tostring(customDimensions["AppNamespace"]), application_Version
-| extend CrashFreeUsers = toint(dcount_user_Id)-dcountif_user_Id
-| project App = customDimensions_AppNamespace, Version = application_Version , Users = dcount_user_Id , CrashFreeUsers , Sessions = count_, Crashes = count_1, Exceptions = count_2
-| order by App , Version
