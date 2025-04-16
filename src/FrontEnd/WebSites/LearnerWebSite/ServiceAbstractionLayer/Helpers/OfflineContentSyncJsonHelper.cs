@@ -1,4 +1,4 @@
-﻿//-------------------------------------------------------------------------------------
+//-------------------------------------------------------------------------------------
 // <copyright file="OfflineContentSyncJsonHelper.cs" company="Microsoft Corporation">
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
@@ -125,8 +125,19 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             foreach (CourseContentItem item in lessonItems)
             {
                 LessonResult lessonResult = (LessonResult)item.Data;
-                lessonResult.DownloadUrl = secureAccessHelper.GetBlobSasUri(lessonResult.DownloadUrl, true);
-                lessonResult.ThumbnailUrl = secureAccessHelper.GetBlobSasUri(lessonResult.ThumbnailUrl, true);
+
+                // check if it is a audio or video asset processed by ffmpeg to know if we have to create a SAS for the media storage account
+                bool isMediaLesson = lessonResult.LessonType.Equals(LessonType.Video.ToString()) || lessonResult.LessonType.Equals(LessonType.Audio.ToString());
+                if (isMediaLesson)
+                {
+                    lessonResult.DownloadUrl = secureAccessHelper.GetMediaBlobSasUri(lessonResult.DownloadUrl, true);
+                    lessonResult.ThumbnailUrl = secureAccessHelper.GetMediaBlobSasUri(lessonResult.ThumbnailUrl, true);
+                }
+                else
+                {
+                    lessonResult.DownloadUrl = secureAccessHelper.GetBlobSasUri(lessonResult.DownloadUrl, true);
+                    lessonResult.ThumbnailUrl = secureAccessHelper.GetBlobSasUri(lessonResult.ThumbnailUrl, true);
+                }
             }
 
             return lessonList;
