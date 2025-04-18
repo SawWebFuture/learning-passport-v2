@@ -229,7 +229,7 @@ namespace Microsoft.Learning.Mlx.Diagnostics
         {
             if (string.IsNullOrEmpty(log) || string.IsNullOrWhiteSpace(log))
             {
-                return log;
+                return string.Empty;
             }
 
             return log.Replace(Environment.NewLine, string.Empty).Replace("\n", string.Empty).Replace("\r", string.Empty);
