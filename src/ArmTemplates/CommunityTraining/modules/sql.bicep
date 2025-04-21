@@ -121,3 +121,4 @@ resource auditingSettings 'Microsoft.Sql/servers/auditingSettings@2021-11-01' = 
 
 output sqlServerName string = azSqlServer.name
 output sqlDatabaseName string = azSqlServerDbName
+output sqlServerId string = azSqlServer.id
