@@ -181,6 +181,7 @@ module containerAppJob 'modules/containerAppJob.bicep' = {
     userAssignedIdentityClientId: userAssignedIdentity.outputs.identityClientId
     storageConnectionStringSecretUri : keyVaultSecrets.outputs.storageConnectionStringSecretUri
     sqlConnectionStringSecretUri : keyVaultSecrets.outputs.sqlConnectionStringSecretUri
+    cacheConnectionStringSecretUri : keyVaultSecrets.outputs.cacheConnectionStringSecretUri
   }
 }
 

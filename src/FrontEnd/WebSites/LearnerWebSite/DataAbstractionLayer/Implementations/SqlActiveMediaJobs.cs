@@ -138,11 +138,6 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations
                 activeJob.ThumbnailTaskProgress = 100;
                 activeJob.EncodingTaskProgress = 100;
             }
-            else if (status == ActiveMediaJobEncodingStatus.PENDING_RETRY)
-            {
-                activeJob.ThumbnailTaskProgress = 0;
-                activeJob.EncodingTaskProgress = 0;
-            }
 
             await this.DbContext.SaveChangesAsync();
         }

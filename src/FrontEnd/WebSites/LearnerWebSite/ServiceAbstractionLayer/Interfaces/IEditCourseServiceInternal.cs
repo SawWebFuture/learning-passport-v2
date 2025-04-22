@@ -39,9 +39,8 @@ namespace Microsoft.Learning.Mlx.SAL.Interfaces
         /// Gets all active media jobs for the required course
         /// </summary>
         /// <param name="courseId">The course identifier.</param>
-        /// <param name="userId">User Id</param>
         /// <returns>List of all active media jobs</returns>
-        List<LessonStatus> GetLessonsStatus(int courseId, int userId);
+        List<LessonStatus> GetLessonsStatus(int courseId);
 
         /// <summary>
         /// Add or update KC.

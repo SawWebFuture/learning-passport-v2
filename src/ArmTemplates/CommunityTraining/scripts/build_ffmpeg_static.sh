@@ -119,3 +119,7 @@ echo "Testing FFmpeg..."
 ./ffmpeg -version
 
 echo "Compilation complete! Binary is at $BUILD_DIR/"
+cd $HOME
+tar -czf ffmpeg_build.tar.xz ffmpeg_build
+echo "Compressed build directory to ffmpeg_build.tar.xz"
+echo "Done!"

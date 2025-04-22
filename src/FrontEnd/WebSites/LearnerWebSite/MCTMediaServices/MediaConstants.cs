@@ -80,11 +80,6 @@ namespace Microsoft.Learning.Mlx.MCTMediaServices
         public const string FFMpegEncodingQueueName = "ffmpeg-sbq";
 
         /// <summary>
-        /// The maximum time in minutes that a job can be in a non-final state.
-        /// </summary>
-        public const int MaxTimeInMinutesInNonFinalState = 300;
-
-        /// <summary>
         /// The maximum number of retry attemps for a job.
         /// </summary>
         public const int MaxRetryCount = 5;

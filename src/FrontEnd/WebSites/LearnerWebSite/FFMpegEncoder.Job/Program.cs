@@ -8,7 +8,7 @@ using Azure.Messaging.ServiceBus;
 using CommunityTraining.EncoderJob;
 using CommunityTraining.EncoderJob.Helpers;
 using CommunityTraining.EncoderJob.Models;
-
+using Microsoft.ApplicationInsights;
 using Microsoft.ApplicationInsights.Extensibility;
 
 using Microsoft.Azure.Storage;
@@ -19,6 +19,7 @@ using Microsoft.Learning.Mlx.DAL.Contracts.CacheContracts;
 using Microsoft.Learning.Mlx.DAL.Helpers;
 using Microsoft.Learning.Mlx.DAL.Implementations.CacheImplementations;
 using Microsoft.Learning.Mlx.DAL.Mapping;
+using Microsoft.Learning.Mlx.Diagnostics;
 using Microsoft.Learning.Mlx.StAL;
 
 using Serilog;
@@ -29,12 +30,16 @@ var appInsightsConnectionString = builder.Configuration.GetValue<string>("APPLIC
 
 ArgumentNullException.ThrowIfNullOrWhiteSpace(appInsightsConnectionString);
 
+var telemetryConfiguration = new TelemetryConfiguration { ConnectionString = appInsightsConnectionString };
+
+AppInsightsTelemetryHelper.TelemetryConfigure(new TelemetryClient(telemetryConfiguration));
+
 // configure logging
 Log.Logger = new LoggerConfiguration()
     .Enrich.FromLogContext()
     .WriteTo.Console(restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Debug)
     .WriteTo.ApplicationInsights(
-        new TelemetryConfiguration { ConnectionString = appInsightsConnectionString },
+        telemetryConfiguration,
         TelemetryConverter.Traces,
         restrictedToMinimumLevel: Serilog.Events.LogEventLevel.Information)
     .CreateLogger();

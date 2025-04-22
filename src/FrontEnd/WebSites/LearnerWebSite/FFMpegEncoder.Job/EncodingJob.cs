@@ -22,10 +22,11 @@ using Microsoft.ApplicationInsights;
 using Microsoft.Learning.Mlx.DAL;
 using Microsoft.Learning.Mlx.DAL.Contracts;
 using Microsoft.Learning.Mlx.MCTMediaServices;
+using Microsoft.Learning.Mlx.MCTMediaServices.Helpers;
 using Microsoft.Learning.Mlx.Models;
 using Microsoft.Learning.Mlx.Models.Encoding;
 using Microsoft.Learning.Mlx.Models.Enums;
-
+using Newtonsoft.Json;
 using Polly;
 using Polly.Retry;
 
@@ -44,8 +45,6 @@ public class EncodingJob : BackgroundService
     private readonly AzCopyHelper azCopyHelper;
     private readonly TelemetryClient telemetryClient;
     private readonly ResiliencePipeline<Result<int>> resiliencyPipeline;
-    private readonly HashSet<ActiveMediaJobEncodingStatus> finalJobStatuses =
-        [ActiveMediaJobEncodingStatus.FINISHED, ActiveMediaJobEncodingStatus.ERROR];
 
     /// <summary>
     /// Initializes a new instance of the <see cref="EncodingJob"/> class.
@@ -351,22 +350,74 @@ public class EncodingJob : BackgroundService
                 .ConfigureAwait(false);
 
             this.logger.LogInformation("Finished upload process for asset {assetId} to storage {destinationStorageAccount}", message.AssetId, azureStorageHelper.AccountName);
-            this.logger.LogInformation("Updating encoding status for asset {assetId} to {status}", message.AssetId, ActiveMediaJobEncodingStatus.FINISHED);
 
-            await activeJobDataObj.UpdateEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.FINISHED)
-                .ConfigureAwait(false);
+            await ProcessSuccessEncodingStatusAsync(activeJob, !isAudioFile).ConfigureAwait(false);
 
             return Result<int>.Success(0);
         }
         catch (Exception ex)
         {
-            this.logger.LogError(ex, "An error occurred while processing the message for asset {assetId}", message.AssetId);
-
-            await activeJobDataObj.UpdateEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.ERROR)
+            this.logger.LogError(ex, "An error occurred while processing the message for asset {assetId}, removing the active media job", message.AssetId);
+            await this.HandleFinalEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.ERROR)
                 .ConfigureAwait(false);
 
             return Result<int>.Failure(ex);
         }
+    }
+
+    /// <summary>
+    /// Processes active media jobs that are in a Finished state.
+    /// </summary>
+    /// <param name="activeJob"> active media job </param>
+    /// <param name="isVideoFile"> whether the file is video or not </param>
+    private async Task ProcessSuccessEncodingStatusAsync(ActiveMediaJobDto activeJob, bool isVideoFile)
+    {
+        var activeLesson = await this.dataAccessFactory.GetLessonInstance().GetAsync(activeJob.LessonId)
+            .ConfigureAwait(false);
+        this.logger.LogInformation("Lesson Data - DownloadUrl {DownloadUrl} - ThumbnailUrl {ThumbnailUrl} - Url: {Url} - VideoAsset: {VideoAsset}", activeLesson.DownloadUrl, activeLesson.ThumbnailUrl, activeLesson.Url, activeLesson.VideoAsset);
+
+        int courseId = this.dataAccessFactory.GetCourseItemInstance().GetCourseIdByCourseItemId(activeLesson.CourseItemId);
+
+        this.logger.LogInformation("Updating Lesson Urls (Url, PlaybackUrl, DownloadUrl, ThumbnailUrl, VideoAsset)");
+
+        // The assetId is obtained by parsing the AssetID property of the ActiveMediaJob (e.g. "AssetID:input-1ef56fd6-6b8a-479e-9682-ad220c314d40")
+        var assetId = activeJob.AssetID[14..];
+        string url = MediaAssetsHelper.GetDashManifestUrl(assetId);
+        string playbackUrl = MediaAssetsHelper.GetDashManifestUrl(assetId);
+        string downloadUrl = MediaAssetsHelper.GetDownloarUrl(assetId);
+        string thumbnailUrl = isVideoFile ? MediaAssetsHelper.GetThumbnailUrl(assetId) : string.Empty;
+
+        // Store the input and output asset ids.
+        string videoAsset = JsonConvert.SerializeObject(new MediaAsset
+        {
+            InputMediaAssetName = activeJob.AssetID[8..],
+            ThumbnailAssetName = isVideoFile ? MediaAssetsHelper.GetOutputRelativePath(assetId) : string.Empty,
+            OutputMediaAssetName = MediaAssetsHelper.GetOutputRelativePath(assetId),
+        });
+
+        await this.dataAccessFactory.GetLessonInstance().UpdateLessonUrlsAsync(courseId, activeLesson.LessonId, url, playbackUrl, downloadUrl, isVideoFile, thumbnailUrl, videoAsset)
+            .ConfigureAwait(false);
+        this.logger.LogInformation("Updated Lesson in Database");
+
+        await this.HandleFinalEncodingStatusAsync(activeJob.AssetID, ActiveMediaJobEncodingStatus.FINISHED)
+            .ConfigureAwait(false);
+    }
+
+    private async Task HandleFinalEncodingStatusAsync(string assetId, ActiveMediaJobEncodingStatus status)
+    {
+        this.logger.LogInformation("Updating the status of the asset {assetId} to {status}", assetId, status);
+        await this.dataAccessFactory.GetActiveMediaJobsInstance().UpdateEncodingStatusAsync(assetId, status)
+            .ConfigureAwait(false);
+
+        // Admin UI depends on the final job state to refresh the page. Hence when a job
+        // is finished, it is not instantly removed from the active media jobs table, to
+        // provide UI with sufficient time to observe a finished state in its subsequent
+        // polls and auto-refresh without having the admin to do it manually.
+        await Task.Delay(20000).ConfigureAwait(false);
+
+        this.logger.LogInformation("Removing the active media job with asset id {assetId}", assetId);
+        await this.dataAccessFactory.GetActiveMediaJobsInstance().DeleteActiveMediaJobAsync(assetId)
+            .ConfigureAwait(false);
     }
 
     /// <summary>

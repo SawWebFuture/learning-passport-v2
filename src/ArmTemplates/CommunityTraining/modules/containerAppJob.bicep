@@ -15,10 +15,12 @@ param userAssignedIdentityClientId string
 param keyVaultIntegrated bool = false
 param storageConnectionStringSecretUri string
 param sqlConnectionStringSecretUri string
+param cacheConnectionStringSecretUri string
 
 var mountPath = '/mnt/share'
 var storageAccountConnectionStringSecretName = 'sg-connection-string-secret'
 var sqlConnectionStringSecretName = 'sql-connection-string-secret'
+var cacheConnectionStringSecretName = 'cache-connection-string-secret'
 
 @description('Container app job working directory')
 var workingDirectory = '/mnt/share'
@@ -52,7 +54,7 @@ resource ffmpegEncodingContainerAppJob 'Microsoft.App/jobs@2024-02-02-preview' =
     configuration: {
       triggerType: 'Event'
       replicaRetryLimit: 0
-      replicaTimeout: 36000
+      replicaTimeout: 18000
       eventTriggerConfig: {
         parallelism: 1
         replicaCompletionCount: 1
@@ -91,6 +93,11 @@ resource ffmpegEncodingContainerAppJob 'Microsoft.App/jobs@2024-02-02-preview' =
             keyVaultUrl: sqlConnectionStringSecretUri
             identity: userAssignedIdentityId
           }
+          {
+            name: cacheConnectionStringSecretName
+            keyVaultUrl: cacheConnectionStringSecretUri
+            identity: userAssignedIdentityId
+          }
       ]
     }
     workloadProfileName: 'Consumption'
@@ -105,6 +112,14 @@ resource ffmpegEncodingContainerAppJob 'Microsoft.App/jobs@2024-02-02-preview' =
             {
               name: 'MlxStorageConnectionString'
               secretRef: storageAccountConnectionStringSecretName
+            }
+            {
+              name: 'DistributedCacheEnabled'
+              value: 'true'
+            }
+            {
+              name: 'ConnectionStrings__CacheConnectionString'
+              secretRef: cacheConnectionStringSecretName
             }
             {
               name: 'ConnectionStrings__MlxContainer'

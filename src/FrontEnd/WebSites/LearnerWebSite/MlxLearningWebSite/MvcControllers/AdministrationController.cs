@@ -89,15 +89,9 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
         [Route("meeting")]
         public async Task<ActionResult> Home(int? courseId, int? groupId)
         {
-            if (!ConfigHelper.HubDevice)
-            {
-                // Initialize background media services job, if not already done
-                await this.backgroundJobsHelper.InitializeBackgroundJobsAsync();
-            }
-
             ConfigHelper.FillInstitutionNamesMap(ViewBag);
             ViewBag.Layout = "Admin";
-       
+
             var currentContext = HttpContext;
             if (currentContext.User.Identity.IsAuthenticated && (currentContext.User.IsInRole(Roles.SuperAdministrator) || currentContext.User.IsInRole(Roles.LearningPathAdministrator) || currentContext.User.IsInRole(Roles.Administrator) || currentContext.User.IsInRole(Roles.GroupAdministrator) || currentContext.User.IsInRole(Roles.Instructor)))
             {

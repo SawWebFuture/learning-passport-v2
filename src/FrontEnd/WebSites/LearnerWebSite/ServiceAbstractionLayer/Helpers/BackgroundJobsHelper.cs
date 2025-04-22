@@ -38,11 +38,6 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         #region job intervals
 
         /// <summary>
-        /// Media Services job interval in seconds.
-        /// </summary>
-        private const int MediaServicesJobInterval = 30;
-
-        /// <summary>
         /// <see cref="StreamingLocatorMigrationJob"/> interval in seconds.
         /// </summary>
         private const int StreamingLocatorMigrationJobInterval = 1800;
@@ -82,11 +77,6 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         #region job keys
 
         /// <summary>
-        /// Media Services job key
-        /// </summary>
-        private readonly JobKey mediaServicesJobKey;
-
-        /// <summary>
         /// Streaming locator migration job key
         /// </summary>
         private readonly JobKey streamingLocatorMigrationJobKey;
@@ -122,38 +112,11 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             // DI services
             this.backgroundJobsSchedulerFactory = schedulerFactory;
 
-            this.mediaServicesJobKey = JobKey.Create("MediaServicesJob", BackgroundJobsGroupName);
             this.streamingLocatorMigrationJobKey = JobKey.Create("StreamingLocatorMigrationJob", BackgroundMigrationJobsGroupName);
 
             this.edgeDeviceContentSyncJobKey = JobKey.Create(EdgeDeviceContentSyncJob, EdgeBackgroundJobsGroupName);
             this.edgeDeviceComputeJobKey = JobKey.Create(EdgeDeviceComputeJob, EdgeBackgroundJobsGroupName);
             this.edgeDeviceDataMigrationJobKey = JobKey.Create("EdgeDeviceDataMigrationJob", EdgeBackgroundJobsGroupName);
-        }
-
-        /// <summary>
-        /// Initialize and schedules all background jobs.
-        /// </summary>
-        public async Task InitializeBackgroundJobsAsync()
-        {
-            if (!ConfigHelper.HubDevice)
-            {
-                var backgroundJobsScheduler = await this.backgroundJobsSchedulerFactory.GetScheduler(Constants.BackgroundJobsSchedulerName);
-                if (!(await backgroundJobsScheduler.CheckExists(this.mediaServicesJobKey)))
-                {
-                    IJobDetail job = JobBuilder.Create<FFMpegEncodingJobStatusCheckerJob>()
-                                           .WithIdentity(this.mediaServicesJobKey)
-                                           .Build();
-
-                    ITrigger trigger = TriggerBuilder.Create()
-                                                     .StartNow()
-                                                     .WithSimpleSchedule(x => x
-                                                        .WithIntervalInSeconds(MediaServicesJobInterval)
-                                                        .RepeatForever())
-                                                        .Build();
-
-                    await backgroundJobsScheduler.ScheduleJob(job, trigger);
-                }
-            }
         }
 
         /// <summary>
@@ -219,15 +182,6 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
 
                 await backgroundJobsScheduler.ScheduleJob(dataMigrationJob, dataMigrationJobTrigger);
             }
-        }
-
-        /// <summary>
-        /// Resumes the media services job.
-        /// </summary>
-        public virtual async Task ResumeMediaServicesJobAsync()
-        {
-            var backgroundJobsScheduler = await this.backgroundJobsSchedulerFactory.GetScheduler(Constants.BackgroundJobsSchedulerName);
-            await backgroundJobsScheduler.ResumeJob(this.mediaServicesJobKey);
         }
     }
 }
