@@ -41,5 +41,5 @@ resource networkSecurityPerimeterName_resourceAssociation 'Microsoft.Network/net
 }
 output nspAssociationId string = networkSecurityPerimeterName_resourceAssociation.id
 output nspAssociationName string = networkSecurityPerimeterName_resourceAssociation.name
-output nspAssociationProperties object = networkSecurityPerimeterName_resourceAssociation.properties
-
+output nspAssociationPrivateLinkResourceId string = networkSecurityPerimeterName_resourceAssociation.properties.privateLinkResource.id
+output nspAssociationProfileId string = networkSecurityPerimeterName_resourceAssociation.properties.profile.id
