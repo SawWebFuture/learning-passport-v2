@@ -10,7 +10,7 @@ resource azRedisCache 'Microsoft.Cache/redis@2023-04-01' = {
   location: location
   properties: {
     enableNonSslPort: false
-    minimumTlsVersion: '1.2'
+    minimumTlsVersion: '1.3'
     sku: {
       name: 'Standard'
       capacity: 1

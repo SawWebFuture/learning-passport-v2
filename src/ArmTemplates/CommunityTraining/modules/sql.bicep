@@ -37,7 +37,7 @@ resource azSqlServer 'Microsoft.Sql/servers@2021-11-01' = {
     }
     publicNetworkAccess: 'Enabled'
 
-    minimalTlsVersion: '1.2'
+    minimalTlsVersion: '1.3'
     administratorLogin: sqlAdministratorLogin
     administratorLoginPassword: sqlAdministratorLoginPassword
   }
