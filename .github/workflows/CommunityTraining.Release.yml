@@ -5,7 +5,7 @@ on:
 
 jobs:
   # Release Artifacts start
-  Release_Artifacts-steps:  
+  Release_Artifacts-steps:
     runs-on: windows-latest
     permissions:
       contents: write
@@ -14,40 +14,56 @@ jobs:
       id-token: write
 
     steps:
-       # Step 1: Checkout the code repository
-       - name: Checkout Code
-         uses: actions/checkout@v4
-         with:
-            fetch-depth: 0
+      # Step 1:Check if the user has admin permission on the repository
+      - name: Check admin permissions via GitHub API
+        shell: bash
+        env:
+          ACTOR: ${{ github.actor }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$(curl -s -H "Authorization: token $GITHUB_TOKEN" \
+              "https://api.github.com/repos/$REPO/collaborators/$ACTOR/permission" | jq -r '.permission')" = "admin" ]; then
+              echo "User has sufficient permissions. Continuing with release."
+          else
+              echo "User does not have sufficient permissions. Exiting."
+              exit 1
+          fi
 
-       # Step 2: path of reusable Action Build steps
-       - name: Use build steps from reusable action
-         uses: ./.github/actions/build-steps
-         with:
-             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-             NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
+      # Step 2: Checkout the code repository
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+           fetch-depth: 0
+
+      # Step 3: path of reusable Action Build steps
+      - name: Use build steps from reusable action
+        uses: ./.github/actions/build-steps
+        with:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
        
-       # Step 3: Download the artifact
-       - name: Download Deployment Artifacts
-         uses: actions/download-artifact@v4
-         with:
-           name: deployment-artifacts
-           path: ./.github
+      # Step 4: Download the artifact
+      - name: Download Deployment Artifacts
+        uses: actions/download-artifact@v4
+        with:
+            name: deployment-artifacts
+            path: ./.github
 
-       # Step 4: Create GitHub Release using dynamically retrieved artifact files
-       - name: Create GitHub Release
-         id: create_release
-         uses: softprops/action-gh-release@v1
-         with:
-            tag_name: v1.0-${{ github.run_number }}
-            name: Release v1.0-${{ github.run_number }}  # Replacing release_name with 'name'
-            files: |
+      # Step 5: Create GitHub Release using dynamically retrieved artifact files
+      - name: Create GitHub Release
+        id: create_release
+        uses: softprops/action-gh-release@v1
+        with:
+           tag_name: v1.0-${{ github.run_number }}
+           name: Release v1.0-${{ github.run_number }}  # Replacing release_name with 'name'
+           files: |
                 ./.github/Deployment/*
-            body: |
-             # Automated release from the pipeline. This includes the latest build and deployment artifacts.
-             # Detailed information or release notes can be added here.
-            draft: false
-            prerelease: false
-         env:
-            GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}  
+           body: |
+            # Automated release from the pipeline. This includes the latest build and deployment artifacts.
+            # Detailed information or release notes can be added here.
+           draft: false
+           prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}  
             
