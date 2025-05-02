@@ -1,16 +1,8 @@
 param location string
-@description('The name of the NSP.')
 param networkSecurityPerimeterName string
-
-@description('The name of the NSP Profile.')
 param profileName string = 'defaultProfile'
-
-@description('The resource id of the resource to associate.')
 param passResourceId string
-
-@description('The name of the association corresponding to resource.')
 param resourceAssociationName string = 'association-${substring(passResourceId,(lastIndexOf(passResourceId,'/')+1))}'
-@description('The association mode.')
 param associationMode string = 'Learning'
 
 resource networkSecurityPerimeter 'Microsoft.Network/networkSecurityPerimeters@2024-06-01-preview' existing = {

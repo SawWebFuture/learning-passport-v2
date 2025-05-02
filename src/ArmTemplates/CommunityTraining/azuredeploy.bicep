@@ -1,6 +1,6 @@
 param location string = resourceGroup().location
 param networkSecurityPerimeterName string 
-param profileName string
+param nspProfileName string
 
 @secure()
 param dacpacUrl string
@@ -379,7 +379,7 @@ module networkPerimeterModule 'modules/networksecurityperimeter.bicep' = {
   params: {
     location: location
     networkSecurityPerimeterName : networkSecurityPerimeterName
-    profileName : profileName
+    profileName : nspProfileName
     }
     dependsOn: [
       keyVault
@@ -393,7 +393,7 @@ module nspKeyVaultAssociation 'modules/nspAssociation.bicep' = {
   params: {
     networkSecurityPerimeterName: networkSecurityPerimeterName
     location: location
-    profileName: profileName
+    profileName: nspProfileName
     passResourceId:keyVault.outputs.keyVaultId
     resourceAssociationName: 'keyvault-association'
   }
@@ -407,7 +407,7 @@ module nspSqlAssociation 'modules/nspAssociation.bicep' = {
   params: {
     location: location
     networkSecurityPerimeterName: networkSecurityPerimeterName
-    profileName: profileName
+    profileName: nspProfileName
     passResourceId: sql.outputs.sqlServerId
     resourceAssociationName: 'sql-association'
   }
@@ -421,7 +421,7 @@ module nspStorageAssociation 'modules/nspAssociation.bicep' = {
   params: {
     networkSecurityPerimeterName: networkSecurityPerimeterName
     location: location
-    profileName: profileName
+    profileName: nspProfileName
     passResourceId: storage.outputs.storageAccountProperties.id
     resourceAssociationName: 'storage-association'
   }

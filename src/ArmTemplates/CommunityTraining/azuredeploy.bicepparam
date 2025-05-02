@@ -24,4 +24,4 @@ param imageName =  readEnvironmentVariable('IMAGE_NAME', '')
 param imageTag =  readEnvironmentVariable('IMAGE_TAG', '')
 
 param networkSecurityPerimeterName = readEnvironmentVariable('NSP_NAME', '')
-param profileName = 'defaultProfile'
+param nspProfileName = 'defaultProfile'
