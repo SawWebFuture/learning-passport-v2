@@ -9,21 +9,16 @@ Download Visual Studio Code from this [link](https://code.visualstudio.com/).
 ### Node
 
 Node is easy to install & it includes [NPM](https://npmjs.org/).
-You should be able to run the following command after the installation.
+You should be able to run the following command after the installation. Please ensure the following node and npm version are installed and not the latest version.
 
     $ node --version
-    v0.10.24
+    v16.19.1
 
     $ npm --version
-    1.3.21
+    8.19.3
 ---
 
 ## How to start using this project?
-
-### Clone the repository on local and checkout dev branch
-
-    $ git clone https://msazure.visualstudio.com/DefaultCollection/One/_git/DI-ProjectSangam
-    $ git checkout dev
 
 ### Use VS Code or power shell to do the next steps
 
@@ -32,7 +27,7 @@ You should be able to run the following command after the installation.
 
 ### Scripts defined in package.json of project
 
-*  **webpack** : creates bundle.js.gz and bundle.js.map file as part of the build
+**webpack** : creates bundle.js.gz and bundle.js.map file as part of the build
 
 **Command to build for production** : npm run webpack
 
