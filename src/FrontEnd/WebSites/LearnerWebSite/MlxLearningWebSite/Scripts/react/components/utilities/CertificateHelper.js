@@ -90,7 +90,8 @@ export const updateCertificateTemplate = (templateId, templateData, translate, c
     .catch(error => {
       // The error object has the error message in the Reason field
       // Show Error Alert with the same
-      Alert.error(error.Reason);
+      const errorMessage = error?.error?.message || error?.Reason || 'An unexpected error occurred.';
+      toastHelper(errorMessage, toastType.error);
     });
 }
 
@@ -120,9 +121,8 @@ export const addCertificateTemplate = (templateData, translate, callback) => {
       callback({ ...templateData, templateId: response });
     })
     .catch(error => {
-      // The error object has the error message in the Reason field
-      // Show Error Alert with the same
-      Alert.error(error.Reason);
+      const errorMessage = error?.error?.message || error?.Reason || 'An unexpected error occurred.';
+      toastHelper(errorMessage, toastType.error);
     });
 }
 
