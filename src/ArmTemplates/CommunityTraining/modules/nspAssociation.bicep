@@ -9,12 +9,12 @@ resource networkSecurityPerimeter 'Microsoft.Network/networkSecurityPerimeters@2
   name: networkSecurityPerimeterName
 }
 
-resource networkSecurityPerimeterName_profile 'Microsoft.Network/networkSecurityPerimeters/profiles@2024-06-01-preview' existing = {
+resource networkSecurityPerimeterProfile 'Microsoft.Network/networkSecurityPerimeters/profiles@2024-06-01-preview' existing = {
   name: profileName
   parent: networkSecurityPerimeter
 }
 
-resource networkSecurityPerimeterName_resourceAssociation 'Microsoft.Network/networkSecurityPerimeters/resourceAssociations@2024-06-01-preview' = {
+resource networkSecurityPerimeterResourceAssociation 'Microsoft.Network/networkSecurityPerimeters/resourceAssociations@2024-06-01-preview' = {
   parent: networkSecurityPerimeter
   name: resourceAssociationName
   location: location
@@ -23,15 +23,15 @@ resource networkSecurityPerimeterName_resourceAssociation 'Microsoft.Network/net
       id: passResourceId
     }
     profile: {
-      id: networkSecurityPerimeterName_profile.id
+      id: networkSecurityPerimeterProfile.id
     }
     accessMode: associationMode
   }
   dependsOn: [
-    networkSecurityPerimeterName_profile
+    networkSecurityPerimeterProfile
   ]
 }
-output nspAssociationId string = networkSecurityPerimeterName_resourceAssociation.id
-output nspAssociationName string = networkSecurityPerimeterName_resourceAssociation.name
-output nspAssociationPrivateLinkResourceId string = networkSecurityPerimeterName_resourceAssociation.properties.privateLinkResource.id
-output nspAssociationProfileId string = networkSecurityPerimeterName_resourceAssociation.properties.profile.id
+output nspAssociationId string = networkSecurityPerimeterResourceAssociation.id
+output nspAssociationName string = networkSecurityPerimeterResourceAssociation.name
+output nspAssociationPrivateLinkResourceId string = networkSecurityPerimeterResourceAssociation.properties.privateLinkResource.id
+output nspAssociationProfileId string = networkSecurityPerimeterResourceAssociation.properties.profile.id
