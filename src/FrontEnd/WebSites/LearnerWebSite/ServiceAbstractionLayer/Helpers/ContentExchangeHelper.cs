@@ -950,7 +950,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
                 destinationContainerName: inputAssetContainerName,
                 destinationBlobName: uniqueFileName,
                 contentType: contentType);
-
+                
             return new ContentUrls
             {
                 Url = $"{AppConstants.AssetIDPrefix}{inputAssetContainerName}",

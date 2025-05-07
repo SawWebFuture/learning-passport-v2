@@ -285,7 +285,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
             }
             
             int lessonId = lessonDAO.AddUpdateLesson(lessonContent, courseId, userId, courseItemUuid);
-            if (!ConfigHelper.HubDevice && (lessonContent.LessonType == LessonType.Audio || lessonContent.LessonType == LessonType.Video))
+            if (!ConfigHelper.HubDevice && (lessonContent.LessonType == LessonType.Audio || lessonContent.LessonType == LessonType.Video) && (!string.IsNullOrWhiteSpace(lessonContent.OriginalMediaBlobUrl)))
             {
                 await this.encodingService.EncodeAsync(lessonContent.Url, lessonContent.OriginalMediaBlobUrl, lessonId);
             }
