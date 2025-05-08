@@ -7,12 +7,12 @@ var appServiceSubnetName = 'AppServiceSubnet'
 var containerInstanceSubnetName = 'ContainerInstanceSubnet'
 var containerAppEnvSubnetName = 'ContainerAppEnvSubnet'
 
-resource securityGroup 'Microsoft.Network/networkSecurityGroups@2023-04-01' = {
+resource securityGroup 'Microsoft.Network/networkSecurityGroups@2024-05-01' = {
   name: networkSecurityGroupName
   location: location
 }
 
-resource virtualNetwork 'Microsoft.Network/virtualNetworks@2023-04-01' = {
+resource virtualNetwork 'Microsoft.Network/virtualNetworks@2024-05-01' = {
   name: virtualNetworkName
   location: location
   properties: {
@@ -26,6 +26,9 @@ resource virtualNetwork 'Microsoft.Network/virtualNetworks@2023-04-01' = {
         name: default
         properties: {
           addressPrefix: '10.0.0.0/20'
+          privateEndpointNetworkPolicies: 'Disabled'
+          privateLinkServiceNetworkPolicies: 'Enabled'
+          defaultOutboundAccess: false
           networkSecurityGroup: {
             id: securityGroup.id
             location: location
@@ -44,6 +47,9 @@ resource virtualNetwork 'Microsoft.Network/virtualNetworks@2023-04-01' = {
         name: appServiceSubnetName
         properties: {
           addressPrefix: '10.0.16.0/24'
+          privateEndpointNetworkPolicies: 'Disabled'
+          privateLinkServiceNetworkPolicies: 'Enabled'
+          defaultOutboundAccess: false
           serviceEndpoints: [
             {
               service: 'Microsoft.Sql'
@@ -82,6 +88,9 @@ resource virtualNetwork 'Microsoft.Network/virtualNetworks@2023-04-01' = {
         name: containerInstanceSubnetName
         properties: {
           addressPrefix: '10.0.17.0/28'
+          privateEndpointNetworkPolicies: 'Disabled'
+          privateLinkServiceNetworkPolicies: 'Enabled'
+          defaultOutboundAccess: false
           networkSecurityGroup: {
             id: securityGroup.id
             location: location
@@ -120,6 +129,9 @@ resource virtualNetwork 'Microsoft.Network/virtualNetworks@2023-04-01' = {
         name: containerAppEnvSubnetName
         properties: {
           addressPrefix: '10.0.18.0/23'
+          privateEndpointNetworkPolicies: 'Disabled'
+          privateLinkServiceNetworkPolicies: 'Enabled'
+          defaultOutboundAccess: false
           networkSecurityGroup: {
             id: securityGroup.id
             location: location
