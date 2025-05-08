@@ -39,9 +39,6 @@ resource containerAppEnvironment 'Microsoft.App/managedEnvironments@2024-03-01' 
       internal: true
     }
   }
-  tags: {
-    'skip-CloudGov-CAE-FPTag': 'false'
-  }
 }
 
 resource containerAppEnvironmentStorage 'Microsoft.App/managedEnvironments/storages@2023-05-01' = {
