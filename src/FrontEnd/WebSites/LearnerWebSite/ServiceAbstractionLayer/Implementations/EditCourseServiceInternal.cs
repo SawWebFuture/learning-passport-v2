@@ -285,10 +285,9 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
             }
             
             int lessonId = lessonDAO.AddUpdateLesson(lessonContent, courseId, userId, courseItemUuid);
-            if (!ConfigHelper.HubDevice && (lessonContent.LessonType == LessonType.Audio || lessonContent.LessonType == LessonType.Video))
+            if (!ConfigHelper.HubDevice && (lessonContent.LessonType == LessonType.Audio || lessonContent.LessonType == LessonType.Video) && (!string.IsNullOrWhiteSpace(lessonContent.OriginalMediaBlobUrl)))
             {
                 await this.encodingService.EncodeAsync(lessonContent.Url, lessonContent.OriginalMediaBlobUrl, lessonId);
-                await this.backgroundJobsHelper.ResumeMediaServicesJobAsync();
             }
 
             // Generating function app endpoints if openai chatbot is enabled and lesson type is not an external link or media
@@ -606,9 +605,8 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// Gets all active media jobs for the required course
         /// </summary>
         /// <param name="courseId">The course identifier.</param>
-        /// <param name="userId">User Id</param>
         /// <returns>List of all active media jobs</returns>
-        public List<LessonStatus> GetLessonsStatus(int courseId, int userId)
+        public List<LessonStatus> GetLessonsStatus(int courseId)
         {
             return dataAccessFactory.GetActiveMediaJobsInstance().GetLessonsStatus(courseId);
         }

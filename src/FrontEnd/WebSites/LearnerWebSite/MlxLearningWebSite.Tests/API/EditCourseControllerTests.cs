@@ -79,7 +79,7 @@ namespace MlxLearningWebSite.Tests.API
 
             Assert.Equal(HttpStatusCode.NotFound, ex.HttpStatus);
             Assert.Equal("No resource found with parameter courseId having value 1", ex.Message);
-            mockEditCourseService.Verify(m => m.GetLessonsStatus(1, 1), Times.Never);
+            mockEditCourseService.Verify(m => m.GetLessonsStatus(1), Times.Never);
         }
 
         [Fact]
@@ -92,7 +92,7 @@ namespace MlxLearningWebSite.Tests.API
 
             Assert.Equal(HttpStatusCode.Forbidden, ex.HttpStatus);
             Assert.Equal("Current user does not have permission for this operation on courseId having value 1", ex.Message);
-            mockEditCourseService.Verify(m => m.GetLessonsStatus(1, 1), Times.Never);
+            mockEditCourseService.Verify(m => m.GetLessonsStatus(1), Times.Never);
         }
 
         [Fact]
@@ -102,7 +102,7 @@ namespace MlxLearningWebSite.Tests.API
             mockResourceValidator.Setup(m => m.DoesExistCourseAsync(1)).ReturnsAsync(true);
             mockAuthorizationManager.Setup(m => m.CanPerformCourseAdminOperations(1, TestConstants.SuperAdmin.Id)).Returns(true);
             await editCourseController.GetLessonsStatusAsync(1);
-            mockEditCourseService.Verify(m => m.GetLessonsStatus(1, 1), Times.Once);
+            mockEditCourseService.Verify(m => m.GetLessonsStatus(1), Times.Once);
         }
 
         [Fact]

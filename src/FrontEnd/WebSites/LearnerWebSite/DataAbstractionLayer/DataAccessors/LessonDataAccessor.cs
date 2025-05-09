@@ -297,9 +297,10 @@ namespace Microsoft.Learning.Mlx.DAL.DataAccessors
         }
 
         /// <inheritdoc />
-        public async Task UpdateLessonUrlsAsync(int lessonId, string url, string playbackUrl, string downloadUrl, bool isVideoFile, string thumbnailUrl, string videoAsset)
+        public async Task UpdateLessonUrlsAsync(int courseId, int lessonId, string url, string playbackUrl, string downloadUrl, bool isVideoFile, string thumbnailUrl, string videoAsset)
         {
             await this.lessonDb.UpdateLessonUrlsAsync(lessonId, url, playbackUrl, downloadUrl, isVideoFile, thumbnailUrl, videoAsset);
+            this.courseCache.RemoveCourse(courseId);
         }
 
         /// <summary>

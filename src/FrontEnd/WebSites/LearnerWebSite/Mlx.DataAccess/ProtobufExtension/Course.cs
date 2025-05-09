@@ -44,7 +44,8 @@ namespace Microsoft.Learning.Mlx.DataAccess.Entities
     [ProtoPartialMember(29, "ImportContentType")]
     [ProtoPartialMember(30, "ImportContentURL")]
     [ProtoPartialMember(31, "Uuid")]
-    [ProtoPartialMember(32, "SummaryGenerationStatus")]
+    [ProtoPartialMember(32, "OfflineSync")]
+    [ProtoPartialMember(33, "SummaryGenerationStatus")]
     public partial class Course
     {
     }

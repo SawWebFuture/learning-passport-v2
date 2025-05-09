@@ -491,6 +491,11 @@ namespace Management.Logging
         /// <returns>The scrubbed log string.</returns>
         public static string ScrubLog(string log)
         {
+            if (string.IsNullOrEmpty(log) || string.IsNullOrWhiteSpace(log))
+            {
+                return string.Empty;
+            }
+
             return log.Replace(Environment.NewLine, string.Empty).Replace("\n", string.Empty).Replace("\r", string.Empty);
         }
     }

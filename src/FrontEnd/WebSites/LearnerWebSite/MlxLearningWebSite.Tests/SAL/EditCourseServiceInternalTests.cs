@@ -344,14 +344,12 @@ namespace MlxLearningWebSite.Tests.SAL
             mockDataAccessFactory.Setup(mock => mock.GetLessonInstance()).Returns(mockILesson.Object);
             mockILesson.Setup(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>())).Returns(lessonId);
             mockILesson.Setup(mock => mock.GetAsync(It.IsAny<int>())).ReturnsAsync(null as DALEntities.Lesson);
-            mockBackgroundJobsHelper.Setup(mock => mock.ResumeMediaServicesJobAsync()).Verifiable();
             
             int response = await editCourseServiceInternal.AddUpdateLessonAsync(courseId, lessonContent, userId);
             Assert.Equal(lessonId, response);
 
             mockDataAccessFactory.Verify(mock => mock.GetLessonInstance(), Times.Once);
             mockILesson.Verify(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>()), Times.Once);
-            mockBackgroundJobsHelper.Verify(mock => mock.ResumeMediaServicesJobAsync(), Times.Never);
         }
 
         [Fact]
@@ -368,7 +366,6 @@ namespace MlxLearningWebSite.Tests.SAL
             mockDataAccessFactory.Setup(mock => mock.GetLessonInstance()).Returns(mockILesson.Object);
             mockILesson.Setup(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>())).Returns(lessonId);
             mockILesson.Setup(mock => mock.GetAsync(It.IsAny<int>())).ReturnsAsync(null as DALEntities.Lesson);
-            mockBackgroundJobsHelper.Setup(mock => mock.ResumeMediaServicesJobAsync()).Verifiable();
             mockBlobOperation.Setup(mock => mock.RemoveBlobDataAsync(It.IsAny<DALEntities.Lesson>())).Verifiable();
             
             int response = await editCourseServiceInternal.AddUpdateLessonAsync(courseId, lessonContent, userId);
@@ -376,7 +373,6 @@ namespace MlxLearningWebSite.Tests.SAL
 
             mockDataAccessFactory.Verify(mock => mock.GetLessonInstance(), Times.Once);
             mockILesson.Verify(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>()), Times.Once);
-            mockBackgroundJobsHelper.Verify(mock => mock.ResumeMediaServicesJobAsync(), Times.Once);
             mockBlobOperation.Verify(mock => mock.RemoveBlobDataAsync(It.IsAny<DALEntities.Lesson>()), Times.Never);
         }
 
@@ -395,7 +391,6 @@ namespace MlxLearningWebSite.Tests.SAL
             mockDataAccessFactory.Setup(mock => mock.GetLessonInstance()).Returns(mockILesson.Object);
             mockILesson.Setup(mock => mock.GetAsync(It.IsAny<int>())).ReturnsAsync(null as DALEntities.Lesson);
             mockILesson.Setup(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>())).Returns(lessonId);
-            mockBackgroundJobsHelper.Setup(mock => mock.ResumeMediaServicesJobAsync()).Verifiable();
             mockBlobOperation.Setup(mock => mock.RemoveBlobDataAsync(It.IsAny<DALEntities.Lesson>())).Verifiable();
             
             int response = await editCourseServiceInternal.AddUpdateLessonAsync(courseId, lessonContent, userId);
@@ -404,7 +399,6 @@ namespace MlxLearningWebSite.Tests.SAL
             mockDataAccessFactory.Verify(mock => mock.GetLessonInstance(), Times.Once);
             mockILesson.Verify(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>()), Times.Once);
             mockILesson.Verify(mock => mock.GetAsync(It.IsAny<int>()), Times.Never);
-            mockBackgroundJobsHelper.Verify(mock => mock.ResumeMediaServicesJobAsync(), Times.Never);
             mockBlobOperation.Verify(mock => mock.RemoveBlobDataAsync(It.IsAny<DALEntities.Lesson>()), Times.Never);
         }
 
@@ -968,14 +962,13 @@ namespace MlxLearningWebSite.Tests.SAL
         [Fact]
         public async Task GetLessonsStatus_ValidSuccess()
         {
-            int userId = 1;
             int courseId = 1;
 
             Mock<IActiveMediaJobs> mockMediaJobs = new Mock<IActiveMediaJobs>();
-            mockMediaJobs.Setup(m => m.GetJobByAssetId(It.IsAny<string>())).Returns((DALEntities.ActiveMediaJobs)null);
+            mockMediaJobs.Setup(m => m.GetLessonsStatus(It.IsAny<int>())).Returns(new List<LessonStatus>());
             mockDataAccessFactory.Setup(m => m.GetActiveMediaJobsInstance(It.IsAny<DatabaseType>())).Returns(mockMediaJobs.Object);
 
-            var result = editCourseServiceInternal.GetLessonsStatus(courseId, userId);
+            var result = editCourseServiceInternal.GetLessonsStatus(courseId);
             mockDataAccessFactory.Verify(mock => mock.GetActiveMediaJobsInstance(It.IsAny<DatabaseType>()), Times.Once());
         }
 
@@ -992,7 +985,6 @@ namespace MlxLearningWebSite.Tests.SAL
             mockDataAccessFactory.Setup(mock => mock.GetLessonInstance()).Returns(mockILesson.Object);
             mockILesson.Setup(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>())).Returns(lessonId);
             mockILesson.Setup(mock => mock.GetAsync(It.IsAny<int>())).ReturnsAsync(lessonObjForDeletion);
-            mockBackgroundJobsHelper.Setup(mock => mock.ResumeMediaServicesJobAsync()).Verifiable();
             mockBlobOperation.Setup(mock => mock.RemoveBlobDataAsync(It.IsAny<DALEntities.Lesson>())).Verifiable();
 
             // mocks required for AddCourse call.
@@ -1021,7 +1013,6 @@ namespace MlxLearningWebSite.Tests.SAL
             mockDataAccessFactory.Setup(mock => mock.GetLessonInstance()).Returns(mockILesson.Object);
             mockILesson.Setup(mock => mock.AddUpdateLesson(It.IsAny<Lesson>(), It.IsAny<int>(), It.IsAny<int>(), It.IsAny<string>())).Returns(lessonId);
             mockILesson.Setup(mock => mock.GetAsync(It.IsAny<int>())).ReturnsAsync(lessonObjForDeletion);
-            mockBackgroundJobsHelper.Setup(mock => mock.ResumeMediaServicesJobAsync()).Verifiable();
             mockBlobOperation.Setup(mock => mock.RemoveBlobDataAsync(It.IsAny<DALEntities.Lesson>())).Verifiable();
 
             // mocks required for AddCourse call.

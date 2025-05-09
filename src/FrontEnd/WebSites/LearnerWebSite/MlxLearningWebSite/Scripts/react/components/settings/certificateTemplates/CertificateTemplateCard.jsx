@@ -94,6 +94,7 @@ const CertificateTemplateCard = ({ template, index, languages, translate }) => {
         pageName: IEventPages.certificateSettings,
       });
       addCertificateTemplate(templateState, translate, (templateData) => {
+        templateState.name = templateState.name?.trim();
         dispatch({ type: 'ADD_TEMPLATE', payload: { ...templateData, editMode: false } });
       });
     } else {
@@ -104,6 +105,7 @@ const CertificateTemplateCard = ({ template, index, languages, translate }) => {
         metadata: { templateId: template.templateId, templateLang: templateState.language },
       });
       updateCertificateTemplate(template.templateId, templateState, translate, (templateData) => {
+        templateState.name = templateState.name?.trim();
         setEditMode(false);
         dispatch({
           type: 'UPDATE_TEMPLATE',

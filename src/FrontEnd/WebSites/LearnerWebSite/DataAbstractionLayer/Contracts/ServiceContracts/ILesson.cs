@@ -205,6 +205,7 @@ namespace Microsoft.Learning.Mlx.DAL.Contracts
         /// <summary>
         /// Updates the Streaming and Download URLs for the lesson
         /// </summary>
+        /// <param name="courseId">Course Id</param>
         /// <param name="lessonId">Lesson Id</param>
         /// <param name="url">Streaming URL</param>
         /// <param name="playbackUrl">Playback URL</param>
@@ -212,6 +213,6 @@ namespace Microsoft.Learning.Mlx.DAL.Contracts
         /// <param name="isVideoFile">Is Video File</param>
         /// <param name="thumbnailUrl">Thumbnail URL</param>
         /// <param name="videoAsset">Video Asset</param>
-        Task UpdateLessonUrlsAsync(int lessonId, string url, string playbackUrl, string downloadUrl, bool isVideoFile, string thumbnailUrl, string videoAsset);
+        Task UpdateLessonUrlsAsync(int courseId, int lessonId, string url, string playbackUrl, string downloadUrl, bool isVideoFile, string thumbnailUrl, string videoAsset);
     }
 }

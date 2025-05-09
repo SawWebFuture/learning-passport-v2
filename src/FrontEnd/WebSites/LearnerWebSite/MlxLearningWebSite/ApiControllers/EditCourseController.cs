@@ -138,7 +138,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
 
             try
             {
-                return Ok(this.editCourseService.GetLessonsStatus(courseId, HttpContext.GetCurrentUser().Id));
+                return Ok(this.editCourseService.GetLessonsStatus(courseId));
             }
             catch (Exception ex)
             {

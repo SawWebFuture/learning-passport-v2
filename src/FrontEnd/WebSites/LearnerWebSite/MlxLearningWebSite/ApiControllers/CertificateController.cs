@@ -177,6 +177,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
                         message: string.Format(ErrorResource.ErrorResourceNotFound, nameof(templateId), templateId));
                 }
 
+                templateData.Name = templateData.Name?.Trim();
                 this.certificateService.UpdateTemplate(templateId, templateData, HttpContext.GetCurrentUser().Id);
                 return NoContent();
             }

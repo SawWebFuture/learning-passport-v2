@@ -404,7 +404,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             ContentUrls contentUrls;
             string fileExtension = Path.GetExtension(originalFileName).ToLower(CultureInfo.InvariantCulture);
 
-            if (IsValidLessonAndMediaFormat(uploadType, fileExtension))
+            if (!ConfigHelper.HubDevice && IsValidLessonAndMediaFormat(uploadType, fileExtension))
             {
                 string blobUrl = await blobStore.UploadBlobAsync(originalFileName, contentType, fileStream, ClientContentUploadContainer, false, ClientContentUploadContainer + "/", fileExtension, contentSync);
                 var newFileName = blobUrl.Split("/").Last();
@@ -417,7 +417,9 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
                 // Though we have a client side file extension check, the "accept" client-side attribute doesn't work on 
                 // all the browsers and it is recommended to use a server side validation
                 if (string.IsNullOrWhiteSpace(fileExtension) ||
-                    (!SupportedUploadContentDocumentFileExtensions.Contains(fileExtension, StringComparer.OrdinalIgnoreCase) &&
+                    (!SupportedUploadContentVideoFileExtensions.Contains(fileExtension, StringComparer.OrdinalIgnoreCase) &&
+                    !SupportedUploadContentAudioFileExtensions.Contains(fileExtension, StringComparer.OrdinalIgnoreCase) && 
+                    !SupportedUploadContentDocumentFileExtensions.Contains(fileExtension, StringComparer.OrdinalIgnoreCase) &&
                     !SupportedHTMLLessonPackageExtensions.Contains(fileExtension, StringComparer.OrdinalIgnoreCase) &&
                     !ZipExtension.Equals(fileExtension, StringComparison.OrdinalIgnoreCase)))
                 {
@@ -503,7 +505,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
                 if the file is a video or audio file. If it is, we trigger an async upload process (copy blob to blob).
                 If not, we download the file to the local directory, and then upload it to the blob storage as before.
              */
-            if (IsValidLessonAndMediaFormat(uploadType, fileExtension))
+            if (!ConfigHelper.HubDevice && IsValidLessonAndMediaFormat(uploadType, fileExtension))
             {
                 return await this.HandleMediaFileUploadAsync(originalFileName, contentType);
             }
@@ -828,8 +830,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
         [ExcludeFromCodeCoverage]
         private static bool IsValidLessonAndMediaFormat(string uploadType, string fileExtension)
         {
-            return !ConfigHelper.HubDevice &&
-               (uploadType == SAL.Constants.LessonUploadType || uploadType == SAL.Constants.SecureLessonUploadType) &&
+            return (uploadType == SAL.Constants.LessonUploadType || uploadType == SAL.Constants.SecureLessonUploadType) &&
                (VideoFileFormatSupported(fileExtension) || AudioFileFormatSupported(fileExtension));
         }
 
@@ -949,7 +950,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
                 destinationContainerName: inputAssetContainerName,
                 destinationBlobName: uniqueFileName,
                 contentType: contentType);
-
+                
             return new ContentUrls
             {
                 Url = $"{AppConstants.AssetIDPrefix}{inputAssetContainerName}",

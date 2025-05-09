@@ -128,71 +128,56 @@ runs:
     - name: Build MlxLearningWebSite.sln
       shell: pwsh
       run: dotnet build ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.sln --no-restore --configuration Release -p:Platform="Any CPU"
-        
-    # Management solution uses certain packages (eg. IcMConnector) which are not available publicly.
-    # Hence, following stages are commented until we switch to CFS as default package manager.
-
-    # # Step 20: Restore dependencies for Management.sln
-    # - name: Restore dependencies for Management.sln
-    #   run: dotnet restore '${{ github.workspace }}/src/DeploymentInstances/Management.sln' --configfile ${{ github.workspace }}/NuGet.Config
-    #   env:
-    #     ob_restore_phase: true
       
-    # # Step 21: Build Management.sln
-    # - name: Build Management.sln
-    #   run: dotnet build ${{ github.workspace }}\src\DeploymentInstances\Management.sln --no-restore --configuration Release -p:Platform="Any CPU"
-    #   env:
-    #     ob_restore_phase: true
-      
-    # Step 22: Restore dependencies for MlxLearningWebSite project
+    # Step 20: Restore dependencies for MlxLearningWebSite project
     - name: Restore dependencies for MlxLearningWebSite
       shell: pwsh
       run: |
         dotnet restore '${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/MlxLearningWebSite.csproj'
 
-    # Step 23: Publish the MlxLearningWebSite application for windows
+    # Step 21: Publish the MlxLearningWebSite application for windows
     - name: Publish MlxLearningWebSite for Windows
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite\MlxLearningWebSite.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
     
-    # Step 24: Publish the MlxLearningWebSite application for Linux
+    # Step 22: Publish the MlxLearningWebSite application for Linux
     - name: Publish MlxLearningWebSite for Linux
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}/src/FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/MlxLearningWebSite.csproj" --configuration Release --runtime linux-x64 --self-contained false -p:BuildPlatform="linux"
 
-    # Step 25: Restore dependencies for TaskAutomationFunction
+    # Step 23: Restore dependencies for TaskAutomationFunction
     - name: Restore dependencies for TaskAutomationFunction
       shell: pwsh
       run: |
         dotnet restore ${{ github.workspace }}\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj
 
-    # Step 26: Publish TaskAutomationFunction
+    # Step 24: Publish TaskAutomationFunction
     - name: Publish TaskAutomationFunction
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\Functions\.NET\TaskAutomationFunction\TaskAutomationFunction.csproj" --no-restore --configuration Release --runtime win-x64 --self-contained false
        
-    # Step 27: Restore dependencies for FFMpegEncoder.Job
+    # Step 25: Restore dependencies for FFMpegEncoder.Job
     - name: Restore dependencies for FFMpegEncoder.Job
       shell: pwsh
       run: |
         dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\FFMpegEncoder.Job\FFMpegEncoder.Job.csproj
 
-    # Step 28: Publish FFMpegEncoder.Job
+    # Step 26: Publish FFMpegEncoder.Job
     - name: Publish FFMpegEncoder.Job
       shell: pwsh
       run: |
         dotnet publish "${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\FFMpegEncoder.Job\FFMpegEncoder.Job.csproj" --no-restore --configuration Release --self-contained false
        
-    # Step 29: Restore dependencies for MlxLearningWebSite.Tests
+    # Step 27: Restore dependencies for MlxLearningWebSite.Tests
     - name: Restore dependencies for MlxLearningWebSite.Tests
       shell: pwsh
       run: |
         dotnet restore ${{ github.workspace }}\src\FrontEnd\WebSites\LearnerWebSite\MlxLearningWebSite.Tests\MlxLearningWebSite.Tests.csproj
 
-    # Step 30: Run unit tests for MlxLearningWebSite.Tests
+    # Step 28: Run unit tests for MlxLearningWebSite.Tests
     - name: Run Tests MlxLearningWebSite.Tests.csproj
       shell: pwsh
       run: |
@@ -202,13 +187,13 @@ runs:
             --logger "trx" `
             --filter "FullyQualifiedName!~Database"
 
-    # Step 31 : to run the publish-artifact.ps1 script
+    # Step 29: to run the publish-artifact.ps1 script
     - name: Publish Artifacts
       shell: pwsh
       run: |
         pwsh -ExecutionPolicy Bypass -File ${{ github.workspace }}/publish-artifact.ps1
 
-    # Step 32: to upload deployment artifacts after the publish-artifact.ps1 runs
+    # Step 30: to upload deployment artifacts after the publish-artifact.ps1 runs
     - name: Upload Deployment Artifacts
       uses: actions/upload-artifact@v4
       with:

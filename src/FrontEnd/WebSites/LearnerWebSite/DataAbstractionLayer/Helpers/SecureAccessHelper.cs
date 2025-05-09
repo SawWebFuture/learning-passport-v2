@@ -112,8 +112,9 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
         /// Return SAS URL for given file link in the media storage account
         /// </summary>
         /// <param name="fileUrl">File link - can be expired secure link or a raw blob link</param>
+        /// <param name="forOfflineContentSync"> Flag representing whether the secureUri is for Offline content sync</param>
         /// <returns>A valid secure media blob link</returns>
-        public virtual string GetMediaBlobSasUri(string fileUrl)
+        public virtual string GetMediaBlobSasUri(string fileUrl, bool forOfflineContentSync = false)
         {
             if (string.IsNullOrWhiteSpace(fileUrl))
             {
@@ -129,13 +130,25 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
             blobUrl = ContentDeliveryHelper.ReplaceContentEndpoint(blobUrl, blobEndpoint);
             
             var blob = new CloudBlockBlob(new Uri(blobUrl), credentials);
-            var containerName = blob.Container.Name;
+            var uriCacheKey = blob.Container.Name;
 
-            var sasToken = blobSASCache.GetBlobSASToken(containerName);
-            if (IsSASTokenStale(sasToken, Constants.MediaContentSecurityTimeout))
+            int contentSecurityTimeout = Constants.MediaContentSecurityTimeout;
+            int expiryPeriod = ConfigHelper.MediaSASTokenExpiryDuration;
+
+            if (forOfflineContentSync)
             {
-                sasToken = SignSasTokenWithHeaders(blob, credentials, ConfigHelper.MediaSASTokenExpiryDuration);
-                blobSASCache.SetBlobSASToken(containerName, sasToken);
+                contentSecurityTimeout = Constants.OfflineContentSyncMinimumContentSecurityTimeout;
+                expiryPeriod = Constants.OfflineContentSyncSASTokenExpiryDuration;
+
+                // changing the cache key for offline content sync, as expiry period is different
+                uriCacheKey = string.Concat(uriCacheKey, Constants.OfflineSync);
+            }
+
+            var sasToken = blobSASCache.GetBlobSASToken(uriCacheKey);
+            if (IsSASTokenStale(sasToken, contentSecurityTimeout))
+            {
+                sasToken = SignSasTokenWithHeaders(blob, credentials, expiryPeriod);
+                blobSASCache.SetBlobSASToken(uriCacheKey, sasToken);
             }
 
             blobUrl = CloudStorageHelper.SecureUrl(blobUrl);

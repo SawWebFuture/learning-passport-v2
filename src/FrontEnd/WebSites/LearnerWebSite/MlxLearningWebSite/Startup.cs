@@ -391,9 +391,6 @@ namespace MlxLearningWebSite
             services.AddSingleton<GroupActionTriggerServiceProvider>();
             services.AddSingleton<Microsoft.Learning.Mlx.SAL.API.APIAccessFactory>();
 
-            // registering background jobs with singleton scope.
-            services.AddSingleton<FFMpegEncodingJobStatusCheckerJob>();
-
             // registering filters with singleton scope.
             services.AddSingleton<CultureSelectionAttribute>();
             services.AddSingleton<AutoValidateAntiforgeryTokenAttribute>();

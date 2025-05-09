@@ -45,7 +45,11 @@ namespace PDFHelper
             }
 
             Installation.ChromeBrowserLimit = Environment.ProcessorCount * 32;
-            License.LicenseKey = EncryptionHelper.AesDecryptText(ConfigHelper.IronPdfLicenseKey, ConfigHelper.IronPdfLicenseEncryptionKey);
+            
+            //Uncomment this if you want to use an encrypted license key.
+            //License.LicenseKey = EncryptionHelper.AesDecryptText(ConfigHelper.IronPdfLicenseKey, ConfigHelper.IronPdfLicenseEncryptionKey);
+
+            License.LicenseKey = ConfigHelper.IronPdfLicenseKey;
 
             if (ConfigHelper.HubDevice)
             {

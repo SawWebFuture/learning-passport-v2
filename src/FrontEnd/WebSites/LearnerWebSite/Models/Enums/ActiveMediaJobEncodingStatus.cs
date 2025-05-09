@@ -33,11 +33,5 @@ namespace Microsoft.Learning.Mlx.Models.Enums
         /// </summary>
         [EnumMember(Value = "ERROR")]
         ERROR,
-
-        /// <summary>
-        /// The encoding job has failed but is pending retry
-        /// </summary>
-        [EnumMember(Value = "PENDING_RETRY")]
-        PENDING_RETRY,
     }
 }

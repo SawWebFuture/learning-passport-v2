@@ -341,6 +341,11 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
                 lessonResult.DownloadUrl = sasUri;
                 lessonResult.ThumbnailUrl = secureAccessHelper.GetBlobSasUri(lessonResult.ThumbnailUrl);
 
+                if (ConfigHelper.HubDevice && (lessonResult.LessonType.Equals(LessonType.Video.ToString()) || lessonResult.LessonType.Equals(LessonType.Audio.ToString())))
+                {
+                    lessonResult.PlaybackUrl = sasUri;
+                }
+
                 string accessUrl = lessonResult.Url;
                 if (Constants.SupportedManifestBlobContentExtension.Contains(System.IO.Path.GetExtension(accessUrl).ToLower(CultureInfo.InvariantCulture)))
                 {
