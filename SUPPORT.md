@@ -1,7 +1,7 @@
 # Bug Reports and Feature Requests
 
 > [!IMPORTANT]
-> Community Training welcomes feedback! However, we can't guarantee that we'll respond to your submissions right away. If you need assistance, _do not_ submit a bug report here! Please submit an support request(https://helpdesk.microsoftcommunitytraining.com/).
+> Community Training welcomes feedback! However, we can't guarantee that we'll respond to your submissions right away. If you need assistance, _do not_ submit a bug report here! Please reach out to one of the listed partners.
 
 Before submitting a bug report or feature request, please follow these guidelines:
 
