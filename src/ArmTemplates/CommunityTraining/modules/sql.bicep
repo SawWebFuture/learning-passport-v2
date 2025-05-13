@@ -1,5 +1,4 @@
 param location string = resourceGroup().location
-param storageEndpointName string = ''
 param azSqlServerName string
 param azSqlServerDbName string
 param azSqlServerDbSku string
@@ -10,15 +9,12 @@ param umiTenantId string
 param appServiceSubnetId string
 param containerInstanceSubnetId string
 param containerAppEnvSubnetId string
+param logAnalyticsWorkspaceId string
 
 param sqlAdministratorLogin string
 
 @secure()
 param sqlAdministratorLoginPassword string
-
-resource blobContributorRoleDefinition 'Microsoft.Authorization/roleDefinitions@2022-04-01' existing = {
-  name: 'ba92f5b4-2d11-453d-a403-e96b0029c9fe'
-}
 
 resource azSqlServer 'Microsoft.Sql/servers@2021-11-01' = {
   name: azSqlServerName
@@ -99,23 +95,37 @@ resource azSqlServer 'Microsoft.Sql/servers@2021-11-01' = {
   }
 }
 
-resource sqlServerBlobContributor 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
-  name: guid(resourceGroup().id, azSqlServer.id, blobContributorRoleDefinition.id)
+resource masterdatabase 'Microsoft.Sql/servers/databases@2023-08-01' = {
+  parent: azSqlServer
+  location: location
+  name: 'master'
+  properties: {}
+}
+
+resource diagnosticSettings 'Microsoft.Insights/diagnosticSettings@2021-05-01-preview' = {
+  scope: masterdatabase
+  name: 'SQLSecurityAuditEvents'
   properties: {
-    principalId: azSqlServer.identity.principalId
-    roleDefinitionId: blobContributorRoleDefinition.id
-    principalType: 'ServicePrincipal'
+    workspaceId: logAnalyticsWorkspaceId
+    logs: [
+      {
+        category: 'SQLSecurityAuditEvents'
+        enabled: true
+        retentionPolicy: {
+          days: 90
+          enabled: false
+        }
+      }
+    ]
   }
 }
 
-resource auditingSettings 'Microsoft.Sql/servers/auditingSettings@2021-11-01' = {
+resource auditSettings 'Microsoft.Sql/servers/auditingSettings@2023-08-01' = {
   name: 'default'
   parent: azSqlServer
   properties: {
     state: 'Enabled'
-    storageEndpoint: storageEndpointName
-    storageAccountSubscriptionId: subscription().subscriptionId
-    isManagedIdentityInUse: true
+    isAzureMonitorTargetEnabled: true
   }
 }
 

@@ -19,6 +19,7 @@ var appInsightsName = '${take(toLower(portalName), 16)}-ai-${uniqueString(resour
 var serviceBusNamespace = '${take(toLower(portalName), 16)}-sbns-${uniqueString(resourceGroup().id, portalName)}'
 var containerAppEnvName = '${take(toLower(portalName), 16)}-cae-${uniqueString(resourceGroup().id, portalName)}'
 var containerAppJobName = 'encoderjob-${uniqueString(resourceGroup().id, portalName)}'
+var acrName = take('${toLower(replace(portalName, '-', ''))}cr${uniqueString(resourceGroup().id, toLower(portalName))}', 16)
 
 output storageAccountName string = storageAccountName
 output frontdoorProfileName string = frontdoorProfileName
@@ -41,3 +42,4 @@ output serviceBusNamespace string = serviceBusNamespace
 output containerAppEnvName string = containerAppEnvName
 output containerAppJobName string = containerAppJobName
 output serviceBusEncodingQueueName string = 'ffmpeg-sbq'
+output acrName string = acrName
