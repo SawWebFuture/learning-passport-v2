@@ -15,5 +15,5 @@ $context = New-AzStorageContext -StorageAccountName $StorageAccount -StorageAcco
 Write-Host "Listing storage tables to migrate"
 $tableList = Get-AzStorageTable -Context $context | Where-Object { $_.Name.StartsWith('Forum') } | ForEach-Object { $_.Name }
 
-$env:TABLE_LIST = $tableList
+$env:TABLE_LIST = $tableList -join ";"
 
