@@ -1,4 +1,6 @@
 param location string = resourceGroup().location
+param networkSecurityPerimeterName string 
+param nspProfileName string
 
 @secure()
 param dacpacUrl string
@@ -399,6 +401,62 @@ module postDeploymentScript 'modules/postdeploymentscript.bicep' = {
     hosting
     appSettings
     publishSqlScript
+  ]
+}
+
+module networkPerimeterModule 'modules/networksecurityperimeter.bicep' = {
+  name: 'networkPerimeterModule'
+  params: {
+    location: location
+    networkSecurityPerimeterName : networkSecurityPerimeterName
+    profileName : nspProfileName
+    }
+    dependsOn: [
+      keyVault
+      storage
+      sql
+    ]
+}
+
+module nspKeyVaultAssociation 'modules/nspAssociation.bicep' = {
+  name: 'nspAssociation-keyvault'
+  params: {
+    networkSecurityPerimeterName: networkSecurityPerimeterName
+    location: location
+    profileName: nspProfileName
+    passResourceId:keyVault.outputs.keyVaultId
+    resourceAssociationName: 'keyvault-association'
+  }
+  dependsOn: [
+    networkPerimeterModule
+  ]
+}
+
+module nspSqlAssociation 'modules/nspAssociation.bicep' = {
+  name: 'nspAssociation-sql'
+  params: {
+    location: location
+    networkSecurityPerimeterName: networkSecurityPerimeterName
+    profileName: nspProfileName
+    passResourceId: sql.outputs.sqlServerId
+    resourceAssociationName: 'sql-association'
+  }
+  dependsOn: [
+    networkPerimeterModule
+  ]
+}
+
+module nspStorageAssociation 'modules/nspAssociation.bicep' = {
+  name: 'nspAssociation-storage'
+  params: {
+    networkSecurityPerimeterName: networkSecurityPerimeterName
+    location: location
+    profileName: nspProfileName
+    passResourceId: storage.outputs.storageAccountProperties.id
+    resourceAssociationName: 'storage-association'
+  }
+  dependsOn: [
+    networkPerimeterModule
   ]
 }
 

@@ -27,6 +27,9 @@ resource storageAccount 'Microsoft.Storage/storageAccounts@2022-09-01' = {
       keyExpirationPeriodInDays: 90
     }
   }
+  tags: {
+   'skip-CloudGov-StoragAcc-SS': 'true'
+  }
 }
 
 resource storageAccountFileService 'Microsoft.Storage/storageAccounts/fileServices@2021-04-01' = {

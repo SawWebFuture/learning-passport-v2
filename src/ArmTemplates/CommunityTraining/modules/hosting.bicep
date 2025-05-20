@@ -17,6 +17,7 @@ resource appServiceProd 'Microsoft.Web/sites@2022-09-01' = {
     siteConfig: {
       alwaysOn: true
       http20Enabled: true
+      minTlsVersion: '1.3'
       use32BitWorkerProcess: false
       metadata: [
         {
@@ -46,6 +47,7 @@ resource appServiceStagingSlot 'Microsoft.Web/sites/slots@2022-09-01' = {
     siteConfig: {
       use32BitWorkerProcess: false
       http20Enabled: true
+      minTlsVersion: '1.3'
       metadata: [
         {
           name: 'CURRENT_STACK'
