@@ -238,7 +238,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
         /// <response code="404">Organization with specified Id does not exist.</response>
         [HttpGet]
         [Route("api/v{version:apiVersion}/organization/{organizationId:int}/config")]
-        [Authorize(Roles = Roles.SuperAdministrator + "," + Roles.Instructor + "," + Roles.Administrator)]
+        [Authorize(Roles = Roles.SuperAdministrator + "," + Roles.Instructor + "," + Roles.Administrator + "," + Roles.LearningPathAdministrator)]
         [ProducesResponseType(typeof(OrganizationModel), StatusCodes.Status200OK)]
         public IActionResult GetOrganizationConfig([FromRoute] int organizationId)
         {
