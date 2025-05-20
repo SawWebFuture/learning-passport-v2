@@ -14,7 +14,12 @@ param functionAppPackageUrl string
 @secure()
 param zipDeployPackageUrl string
 
-param acrName string
+@secure()
+param encoderJobPackageUrl string
+
+@secure()
+param ffmpegBinaryUrl string
+
 param imageName string
 param imageTag string
 
@@ -68,12 +73,19 @@ var fileShareName = 'ffmpeg-fileshare'
 var sqlDatabasePassword = 'P@5s!${uniqueString(resourceGroup().id, resourceNames.outputs.appServiceName, guid)}'
 var sqlAdministratorLogin = 'admin${uniqueString(resourceGroup().id, resourceNames.outputs.appServiceName)}'
 
+module containerRegistry 'modules/acr.bicep' = {
+  name: 'AzContainerRegistry'
+  params: {
+    acrName: resourceNames.outputs.acrName
+  }
+}
+
 module userAssignedIdentity 'modules/deploymentscriptsidentity.bicep' = {
   name: 'AzUserAssignedIdentity'
   params: {
     location: location
     userAssignedIdentityName: resourceNames.outputs.userAssignedIdentityName
-    acrName: acrName
+    acrName: containerRegistry.outputs.containerRegistryName
   }
 }
 
@@ -128,6 +140,20 @@ module storage 'modules/storage.bicep' = {
   }
 }
 
+module encoderimagebuildscript 'modules/encoderimagebuildscript.bicep' = {
+  name: 'AzEncoderJobImageBuildScript'
+  params: {
+    acrName: containerRegistry.outputs.containerRegistryName
+    binaryUrl: ffmpegBinaryUrl
+    deploymentScriptIdentityName: userAssignedIdentity.outputs.identityName
+    encoderJobPackageUrl: encoderJobPackageUrl
+    imageName: imageName
+    imageTag: imageTag
+    storageAccountName: storage.outputs.storageAccountProperties.name
+    subnetId: vnet.outputs.vnetProperties.containerInstanceSubnetId
+  }
+}
+
 module containerAppsEnvironment 'modules/containerAppsEnvironment.bicep' = {
   name: 'AzContainerAppsEnvironment'
   params: {
@@ -154,7 +180,6 @@ module sql 'modules/sql.bicep' = {
     azSqlServerDbSku: sqlDatabaseSku
     azSqlServerName: resourceNames.outputs.sqlServerName
     maxDbSizeInBytes: maxDbSizeInBytes
-    storageEndpointName: storage.outputs.storageAccountProperties.blobEndpointName
     appServiceSubnetId: vnet.outputs.vnetProperties.appServiceSubnetId
     containerInstanceSubnetId: vnet.outputs.vnetProperties.containerInstanceSubnetId
     containerAppEnvSubnetId: vnet.outputs.vnetProperties.containerAppEnvSubnetId
@@ -163,6 +188,7 @@ module sql 'modules/sql.bicep' = {
     umiDisplayName: userAssignedIdentity.outputs.identityName
     umiObjectId: userAssignedIdentity.outputs.identityObjectId
     umiTenantId: userAssignedIdentity.outputs.identityTenantId
+    logAnalyticsWorkspaceId: logAnalytics.outputs.id
   }
 }
 
@@ -174,7 +200,7 @@ module containerAppJob 'modules/containerAppJob.bicep' = {
     containerAppsEnvironmentStorageName: containerAppsEnvironment.outputs.containerAppEnvironmentStorage
     fileShareName: storage.outputs.storageAccountProperties.fileShareName
     appInsightsName: insights.outputs.insightsName
-    acrName: acrName
+    acrName: containerRegistry.outputs.containerRegistryName
     containerImageName: imageName
     containerImageTag: imageTag
     serviceBusNamespace: serviceBus.outputs.namespace
@@ -185,6 +211,9 @@ module containerAppJob 'modules/containerAppJob.bicep' = {
     sqlConnectionStringSecretUri : keyVaultSecrets.outputs.sqlConnectionStringSecretUri
     cacheConnectionStringSecretUri : keyVaultSecrets.outputs.cacheConnectionStringSecretUri
   }
+  dependsOn: [
+    encoderimagebuildscript
+  ]
 }
 
 module redis 'modules/redis.bicep' = {

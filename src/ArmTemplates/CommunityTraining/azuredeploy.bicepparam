@@ -18,8 +18,9 @@ param zipDeployPackageUrl =  readEnvironmentVariable('ZIP_DEPLOY_PACKAGE_URL', '
 param sqlPackageUrl = readEnvironmentVariable('SQL_PACKAGE_URL', '')
 param functionAppPackageUrl = readEnvironmentVariable('FUNCTION_APP_PACKAGE_URL', '')
 param dacpacUrl = readEnvironmentVariable('DACPAC_URL', '')
+param encoderJobPackageUrl = readEnvironmentVariable('ENCODER_JOB_PACKAGE_URL', '')
+param ffmpegBinaryUrl = readEnvironmentVariable('FFMPEG_BINARY_URL', '')
 
-param acrName =  readEnvironmentVariable('ACR_NAME', '')
 param imageName =  readEnvironmentVariable('IMAGE_NAME', '')
 param imageTag =  readEnvironmentVariable('IMAGE_TAG', '')
 

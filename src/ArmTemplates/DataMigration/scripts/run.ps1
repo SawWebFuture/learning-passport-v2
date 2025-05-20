@@ -30,6 +30,8 @@ Set-AzContext -Subscription $SubscriptionId
 # 3. Invoke Azure Data Factory Pipeline
 Write-Host "Triggering Azure Data Factory pipeline..." -ForegroundColor Cyan
 
+$tables = $env:TABLE_LIST -split ";"
+
 # Start the pipeline run
 $pipelineParameters = @{
     sourceServerFQDN                    = $SourceSqlServerFQDN
@@ -47,7 +49,7 @@ $pipelineParameters = @{
     currentPortalName                   = $CurrentPortalName
     newPortalName                       = $NewPortalName
     migrateUrls                         = $true
-    tables                              = $env:TABLE_LIST
+    tables                              = $tables
     vaultBaseUrl                        = $VaultBaseUrl
 }
 

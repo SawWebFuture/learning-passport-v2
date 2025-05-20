@@ -70,50 +70,6 @@ function Get-ValidateParameter {
     Process { $variable }
 }
 
-<#
-.SYNOPSIS
-Download and extract a zip file
-.DESCRIPTION
-Download and extract a zip file
-.PARAMETER Url
-The URL of the zip file to download
-.PARAMETER ExtractPath
-The path to extract the zip file to
-.EXAMPLE
-DownloadAndExtractZip -Url 'https://example.com/file.zip' -ExtractPath 'C:\path\to\extract'
-#>
-function DownloadAndExtractZip {
-    Param(
-        [Parameter(Mandatory = $true)]
-        [string] $Url,
-  
-        [Parameter(Mandatory = $true)]
-        [string] $ExtractPath
-    )
-  
-    $invalidChars = [System.IO.Path]::GetInvalidFileNameChars() -join ''
-    $invalidCharsPattern = "[$invalidChars]"
-  
-    $absoluteUrlPath = Split-Path -Path (New-Object System.Uri $Url).AbsolutePath -Leaf
-    $fileName = $absoluteUrlPath -replace $invalidCharsPattern, '_'
-  
-    $filePath = Join-Path -Path $env:TEMP -ChildPath $fileName
-  
-    Invoke-WebRequest -Uri $Url -OutFile $filePath
-  
-    if (-not $?) {
-        throw "There was an error while downloading the zip file from $Url"
-    }
-  
-    Expand-Archive -Path $filePath -DestinationPath $ExtractPath -Force
-  
-    if (-not $?) {
-        throw "There was an error while extracting the zip file to $ExtractPath"
-    }
-  
-    Remove-Item -Path $filePath
-}
-
 $ErrorActionPreference = "Stop"
 
 $encodingJobImageName = 'ffmpeg-encoder-job'
@@ -150,6 +106,8 @@ $env:ZIP_DEPLOY_PACKAGE_URL = $zipDeployPackageUrl
 $env:SQL_PACKAGE_URL = $sqlPackageUrl
 $env:FUNCTION_APP_PACKAGE_URL = $functionAppPackageUrl
 $env:DACPAC_URL = $dacpacUrl
+$env:ENCODER_JOB_PACKAGE_URL = $encodingJobPackageUrl
+$env:FFMPEG_BINARY_URL = $ffmpegBinaryUrl
 
 Write-Host "Setting Azure subscription context..."
 az account set --subscription $subscriptionId
@@ -173,46 +131,6 @@ Switch ($identityType) {
     }
 }
 
-$currDir = (Get-Location).Path
-$dockerContextPath = "$($currDir)\encodingjob"
-$dockerFilePath = "$($currDir)\encodingjob\Dockerfile"
-
-Write-Host "Downloading and extracting ffmpeg encoder job package"
-DownloadAndExtractZip -Url $encodingJobPackageUrl -ExtractPath $dockerContextPath
-
-Write-Host "Creating Azure Container Registry"
-$acrDeploymentName = "AzContainerRegistry"
-
-az deployment group create `
-    --name $acrDeploymentName `
-    --resource-group $env:RESOURCE_GROUP_NAME `
-    --template-file ..\acr.bicep `
-    --parameters ..\acr.bicepparam
-
-if (-not $?) {
-    throw "There was an error while trying to create Azure Container Registry"
-}
-
-$acrDeployment = az deployment group show -g $env:RESOURCE_GROUP_NAME -n $acrDeploymentName | ConvertFrom-Json
-$acrName = $acrDeployment.properties.outputs.containerRegistryName.value
-
-Write-Host "Building container image for ffmpeg encoder job"
-
-# Encode the URL for the ffmpeg binary to be used as a build argument in the Dockerfile
-# This is necessary because the & in the URL is interpreted as a command separator in PowerShell
-$ffmpegBinaryUrl = $ffmpegBinaryUrl -replace '&', '%26'
-
-az acr build `
-    --registry $acrName `
-    --image "$($acrName).azurecr.io/$($encodingJobImageName):$($encodingJobImageTag)" `
-    --file $dockerFilePath $dockerContextPath `
-    --secret-build-arg ffmpegBinaryUrl=$ffmpegBinaryUrl
-
-if (-not $?) {
-    throw "There was an error while building the ffmpeg encoder job container image."
-}
-
-$env:ACR_NAME = $acrName
 $env:IMAGE_NAME = $encodingJobImageName
 $env:IMAGE_TAG = $encodingJobImageTag
 
