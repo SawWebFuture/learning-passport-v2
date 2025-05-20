@@ -103,7 +103,7 @@ export class ScormAdapter {
   private static errorCode: string = "0";
   private static intialDataModel = {};
   private static isComplete = {};
-  private static parentCourseId: string = "";
+  private static isFinishCalledBeforeInitialize: boolean = false;
 
   static initializeScormLessonMetadata = (scoIds: string[], courseItemId: number, isLessonChange: boolean, scoId: string) => {    
     ScormAdapter.isComplete[courseItemId] = false;
@@ -111,7 +111,7 @@ export class ScormAdapter {
     ScormAdapter.nextCourseItemId = -1;
     ScormAdapter.intialDataModel = Object.assign({}, getDataModel(ScormAdapter.user.Id, ScormAdapter.user.Name));
     let scormLessonMetadata: ExternalContentMetadata = {};
-    if (isLessonChange && ScormAdapter.courseItemId !== -1 && ScormAdapter.isInitialized[ScormAdapter.courseItemId]) {
+    if (isLessonChange && ScormAdapter.courseItemId !== -1 && ScormAdapter.isInitialized[ScormAdapter.courseItemId] && !this.isFinishCalledBeforeInitialize) {
       ScormAdapter.nextCourseItemId = courseItemId;
       ScormAdapter.setNextScoId(scoId);
     }
@@ -178,6 +178,7 @@ export class ScormAdapter {
   static SCORMAPI = {
     LMSInitialize: (): boolean => {
       ScormAdapter.isInitialized[ScormAdapter.courseItemId] = true;
+      this.isFinishCalledBeforeInitialize = false;
       return true;
     },
     LMSGetValue: (key: string): string => {
@@ -262,6 +263,7 @@ export class ScormAdapter {
       const isCompleted = ScormAdapter._isLessonComplete(courseItemId) ? ScormLessonStatus.Completed : ScormLessonStatus.NotCompleted;
       const score = ScormAdapter._calculateScore(metadata);
       externalContentMiddleware.UpdateCourseModuleStatus(courseItemId, isCompleted, score);
+      this.isFinishCalledBeforeInitialize = true;
       return true;
     },
     LMSGetLastError: (): string => {
