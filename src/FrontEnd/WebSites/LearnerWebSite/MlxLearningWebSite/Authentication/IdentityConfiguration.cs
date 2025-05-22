@@ -174,7 +174,7 @@ public class IdentityConfiguration
         // for multi-tenant teams configuration, ensure tenant to organization mapping is created before creating valid authentication ticket.
         if (IsMultiTenantTeamsConfiguration() && fedUser.TenantId is not null)
         {
-            var organization = await CreateTenantOrganizationAsync(context.HttpContext, user.UserID, fedUser.TenantId, user is not null);
+            var organization = await CreateTenantOrganizationAsync(context.HttpContext, user, fedUser.TenantId);
 
             // ensure that the user is added to the database
             userDataObj.AddUpdateUser(
@@ -316,15 +316,13 @@ public class IdentityConfiguration
     /// Creates tenant to organization mapping for multi-tenant teams deployments.
     /// </summary>
     /// <param name="context">HttpContext object.</param>
-    /// <param name="userId">Current user identifier.</param>
+    /// <param name="user">Current user.</param>
     /// <param name="tenantId">Current user's tenant identifier.</param>
-    /// <param name="userExists">Value indicating whether user already exists in the system.</param>
     /// <returns>Task. The result of the task contains the organization data entity.</returns>
     private static Task<Organization> CreateTenantOrganizationAsync(
         HttpContext context,
-        int userId,
-        string tenantId,
-        bool userExists)
+        MLXUser user,
+        string tenantId)
     {
         var logger = context.RequestServices.GetRequiredService<ILogger<IdentityConfiguration>>();
         var dataAccessFactory = context.RequestServices.GetRequiredService<IDataAccessFactory>();
@@ -333,14 +331,14 @@ public class IdentityConfiguration
         var organization = organizationDataObj.GetOrganizationByTenantId(tenantId);
 
         // Migration : If the user already exist, and the org is not present, we will create a new org and add the user to the org
-        if (organization is null && userExists)
+        if (organization is null && user is not null)
         {
             if (ConfigHelper.VerboseAuthenticationLoggingEnabled)
             {
                 logger.LogInformation("Mapping user's tenant to organization");
             }
 
-            int orgId = organizationDataObj.AddOrgTenantMapping(userId, tenantId);
+            int orgId = organizationDataObj.AddOrgTenantMapping(user.UserID, tenantId);
             organization = organizationDataObj.GetOrganizationById(orgId);
         }
 
