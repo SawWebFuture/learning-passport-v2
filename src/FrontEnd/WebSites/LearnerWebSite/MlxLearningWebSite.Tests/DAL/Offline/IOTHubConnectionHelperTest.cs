@@ -7,6 +7,7 @@
 
 namespace MlxLearningWebSite.Tests.DAL.Offline
 {
+    using Azure.Identity;
     using System;
     using System.Collections.Generic;
     using System.Threading.Tasks;
@@ -40,7 +41,7 @@ namespace MlxLearningWebSite.Tests.DAL.Offline
             mockCloudStorageHelper = TestMockFactory.GetMockCloudStorageHelper();
             mockDataAccessFactory = new Mock<IDataAccessFactory>();
             mockRegistryManager = new Mock<RegistryManager>();
-            iotHubConnectionHelper = new IOTHubConnectionHelper(new Mock<ILogger<IOTHubConnectionHelper>>().Object, mockCloudStorageHelper.Object, mockDataAccessFactory.Object, mockRegistryManager.Object);
+            iotHubConnectionHelper = new IOTHubConnectionHelper(new Mock<ILogger<IOTHubConnectionHelper>>().Object, mockCloudStorageHelper.Object, mockDataAccessFactory.Object, new ManagedIdentityCredential(), mockRegistryManager.Object);
         }
 
         [Fact]

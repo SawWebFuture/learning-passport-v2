@@ -8,6 +8,7 @@ namespace MlxLearningWebSite.Tests.Jobs
 {
     using System;
     using System.Threading.Tasks;
+    using Azure.Identity;
     using Microsoft.Azure.Devices;
     using Microsoft.Extensions.Logging;
     using Microsoft.Learning.Mlx.DAL;
@@ -57,7 +58,7 @@ namespace MlxLearningWebSite.Tests.Jobs
 
             Mock<CloudStorageHelper> mockCloudStorageHelper = TestMockFactory.GetMockCloudStorageHelper();
             Mock<RegistryManager> mockRegistryManager = new Mock<RegistryManager>();
-            mockIotHubConnectionHelper = new Mock<IOTHubConnectionHelper>(new Mock<ILogger<IOTHubConnectionHelper>>().Object, mockCloudStorageHelper.Object, mockDataAccessFactory.Object, mockRegistryManager.Object);
+            mockIotHubConnectionHelper = new Mock<IOTHubConnectionHelper>(new Mock<ILogger<IOTHubConnectionHelper>>().Object, mockCloudStorageHelper.Object, mockDataAccessFactory.Object, new ManagedIdentityCredential(), mockRegistryManager.Object);
             edgeDeviceUpdateHelper = new EdgeDeviceUpdateHelper(new Mock<ILogger<EdgeDeviceUpdateHelper>>().Object, mockIotHubConnectionHelper.Object, mockDataAccessFactory.Object);
         }
 

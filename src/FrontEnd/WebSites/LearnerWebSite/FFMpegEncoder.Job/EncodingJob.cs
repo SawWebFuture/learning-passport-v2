@@ -413,7 +413,7 @@ public class EncodingJob : BackgroundService
         // is finished, it is not instantly removed from the active media jobs table, to
         // provide UI with sufficient time to observe a finished state in its subsequent
         // polls and auto-refresh without having the admin to do it manually.
-        await Task.Delay(20000).ConfigureAwait(false);
+        await Task.Delay(60000).ConfigureAwait(false);
 
         this.logger.LogInformation("Removing the active media job with asset id {assetId}", assetId);
         await this.dataAccessFactory.GetActiveMediaJobsInstance().DeleteActiveMediaJobAsync(assetId)

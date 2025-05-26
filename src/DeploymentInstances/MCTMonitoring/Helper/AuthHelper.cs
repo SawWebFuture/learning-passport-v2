@@ -19,7 +19,7 @@ namespace MCTMonitoring.Helper.Alert
         /// <returns>Returns jwt token in string.</returns>
         public static async Task<string> GetManagementAzureTokenAsync()
         {
-            var credential = new DefaultAzureCredential();
+            var credential = new ManagedIdentityCredential();
             TokenRequestContext tokenRequestContext = new TokenRequestContext(new[] { Constants.AzureManagementEndpoint });
             AccessToken accessToken = await credential.GetTokenAsync(tokenRequestContext);
 

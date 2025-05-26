@@ -147,7 +147,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
                 // Along with changing the server to IISExpress in visual studio profile.
                 // var tokenCredential = new VisualStudioCredential();
                 // MSITokenCache[resourceName] = tokenCredential.GetToken(new TokenRequestContext(new string[] { resourceName }), default);
-                var tokenCredential = new DefaultAzureCredential();
+                var tokenCredential = new ManagedIdentityCredential();
                 MSITokenCache[resourceName] = tokenCredential.GetToken(new TokenRequestContext(new string[] { resourceName }));
             }
 

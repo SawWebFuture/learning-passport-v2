@@ -15,7 +15,7 @@ namespace MlxLearningWebSite
     using System.Threading;
 
     using AspNetCoreRateLimit;
-
+    using Azure.Core;
     using Azure.Identity;
     using Azure.Messaging.ServiceBus;
 
@@ -318,9 +318,16 @@ namespace MlxLearningWebSite
             });
             services.AddSingleton<CloudStorage>();
 
+            services.AddSingleton<TokenCredential>(x => new ManagedIdentityCredential());
+
             // register service bus client
-            services.AddSingleton(x => new ServiceBusClient(ConfigHelper.ServiceBusNamespaceFQDN, new DefaultAzureCredential()));
-            services.AddSingleton(x =>
+            services.AddSingleton(serviceProvider =>
+            {
+                var tokenCredential = serviceProvider.GetRequiredService<TokenCredential>();
+                return new ServiceBusClient(ConfigHelper.ServiceBusNamespaceFQDN, tokenCredential);
+            });
+
+            services.AddSingleton(serviceProvider =>
             {
                 var serviceBusNamespace = ConfigHelper.HubDevice
                                           ? Constants.FFMpegEncodingDummyServiceBusNamespace
@@ -329,8 +336,9 @@ namespace MlxLearningWebSite
                 ArgumentNullException.ThrowIfNullOrWhiteSpace(serviceBusNamespace, "Service bus namespace for FFMpeg encoding pipeline is not configured.");
 
                 var serviceBusFqdn = $"{serviceBusNamespace}.servicebus.windows.net";
+                var tokenCredential = serviceProvider.GetRequiredService<TokenCredential>();
 
-                return new ServiceBusClient(serviceBusFqdn, new DefaultAzureCredential(), new ServiceBusClientOptions()
+                return new ServiceBusClient(serviceBusFqdn, tokenCredential, new ServiceBusClientOptions()
                 {
                     TransportType = ServiceBusTransportType.AmqpWebSockets
                 });

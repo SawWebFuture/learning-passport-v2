@@ -776,7 +776,12 @@ namespace Microsoft.Learning.Mlx.Commons
         /// Gets the media streaming SAS token expiry duration in seconds.
         /// </summary>
         public static int MediaSASTokenExpiryDuration { get; private set; } = Constants.MediaSASTokenExpiryDuration;
-    
+
+        /// <summary>
+        /// Client id of the Azure Managed Identity for the application
+        /// </summary>
+        public static string ManagedIdentityClientId { get; set; } = string.Empty;
+
         /// <summary>
         /// Initializes static members of the <see cref="ConfigHelper"/> class.
         /// </summary>
@@ -1269,6 +1274,7 @@ namespace Microsoft.Learning.Mlx.Commons
             var additionalExtensionsForBlobDownload = configuration["AdditionalExtensionsForBlobDownload"] ?? string.Empty;
             AdditionalExtensionsForBlobDownload = string.IsNullOrWhiteSpace(additionalExtensionsForBlobDownload) ? new List<string> { } : additionalExtensionsForBlobDownload.Split(',').ToList();
             FFMpegEncodingServiceBusNamespace = configuration["FFMpegEncodingServiceBusNamespace"] ?? string.Empty;
+            ManagedIdentityClientId = configuration["AZURE_CLIENT_ID"] ?? string.Empty;
         }
 
         /// <summary>

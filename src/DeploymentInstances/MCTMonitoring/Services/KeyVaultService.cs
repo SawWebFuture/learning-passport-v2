@@ -92,7 +92,7 @@ namespace MCTMonitoring.Services
         {
             if (this.certificateClient == null)
             {
-                this.certificateClient = new CertificateClient(new Uri(this.uri), new DefaultAzureCredential());
+                this.certificateClient = new CertificateClient(new Uri(this.uri), new ManagedIdentityCredential());
             }
         }
 
@@ -100,7 +100,7 @@ namespace MCTMonitoring.Services
         {
             if (this.secretClient == null)
             {
-                this.secretClient = new SecretClient(new Uri(this.uri), new DefaultAzureCredential());
+                this.secretClient = new SecretClient(new Uri(this.uri), new ManagedIdentityCredential());
             }
         }
     }

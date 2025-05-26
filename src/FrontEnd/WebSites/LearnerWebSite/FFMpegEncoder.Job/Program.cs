@@ -2,6 +2,7 @@
 // Copyright (c) Microsoft Corporation. All rights reserved.
 // </copyright>
 
+using Azure.Core;
 using Azure.Identity;
 using Azure.Messaging.ServiceBus;
 
@@ -82,6 +83,12 @@ builder.Services.AddSingleton<AzureStorageHelper>();
 
 builder.Services.AddSingleton<AzCopyHelper>();
 
+builder.Services.AddSingleton<TokenCredential>(x => 
+{
+    var clientId = builder.Configuration.GetValue<string>("AZURE_CLIENT_ID");
+    return new ManagedIdentityCredential(clientId: clientId);
+});
+
 // register service bus receiver
 builder.Services.AddSingleton(serviceProvider =>
 {
@@ -96,8 +103,9 @@ builder.Services.AddSingleton(serviceProvider =>
 
     if (!string.IsNullOrEmpty(serviceBusNamespace))
     {
+        var tokenCredential = serviceProvider.GetRequiredService<TokenCredential>();
         string serviceBusFqdn = $"{serviceBusNamespace}.servicebus.windows.net";
-        serviceBusClient = new ServiceBusClient(serviceBusFqdn, new DefaultAzureCredential(), serviceBusClientOptions);
+        serviceBusClient = new ServiceBusClient(serviceBusFqdn, tokenCredential, serviceBusClientOptions);
     }
     else
     {

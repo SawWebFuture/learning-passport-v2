@@ -4,6 +4,7 @@
 // </copyright>
 // <summary></summary>
 // ***********************************************************************
+using Azure.Core;
 using Azure.Identity;
 
 namespace Microsoft.Learning.Mlx.DAL.Offline
@@ -17,7 +18,6 @@ namespace Microsoft.Learning.Mlx.DAL.Offline
     using Microsoft.Azure.Storage.Blob;
     using Microsoft.Extensions.Logging;
     using Microsoft.Learning.Mlx.Commons;
-    using Microsoft.Learning.Mlx.DAL.Contracts.ServiceContracts;
     using Microsoft.Learning.Mlx.DataAccess.Entities;
     using Microsoft.Learning.Mlx.Diagnostics;
     using Microsoft.Learning.Mlx.Models;
@@ -75,7 +75,8 @@ namespace Microsoft.Learning.Mlx.DAL.Offline
         /// <param name="cloudStorageHelper">Instance of CloudStorageHelper.</param>
         /// <param name="dataAccessFactory">Instance of IDataAccessFactory</param>
         /// <param name="registryManager">Instance of registry manager.</param>
-        public IOTHubConnectionHelper(ILogger<IOTHubConnectionHelper> logger, CloudStorageHelper cloudStorageHelper, IDataAccessFactory dataAccessFactory, RegistryManager registryManager = null)
+        /// <param name="tokenCredential">Instance of Token credential class</param>
+        public IOTHubConnectionHelper(ILogger<IOTHubConnectionHelper> logger, CloudStorageHelper cloudStorageHelper, IDataAccessFactory dataAccessFactory, TokenCredential tokenCredential, RegistryManager registryManager = null)
         {
             this.logger = logger;
             this.cloudStorageHelper = cloudStorageHelper;
@@ -83,7 +84,7 @@ namespace Microsoft.Learning.Mlx.DAL.Offline
 
             if (registryManager == null && !string.IsNullOrWhiteSpace(ConfigHelper.IotHubHostname))
             {
-                this.registryManager = RegistryManager.Create(ConfigHelper.IotHubHostname, new DefaultAzureCredential());
+                this.registryManager = RegistryManager.Create(ConfigHelper.IotHubHostname, tokenCredential);
             }
             else
             {

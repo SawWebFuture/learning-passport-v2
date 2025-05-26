@@ -11,7 +11,9 @@ namespace Microsoft.Learning.Mlx.DataAccess.Entities
     using System.Data.SqlClient;
     using global::Azure.Core;
     using global::Azure.Identity;
-    
+
+    using Microsoft.Learning.Mlx.Commons;
+
     /// <summary>
     /// Class MlxContainer.
     /// </summary>
@@ -63,7 +65,8 @@ namespace Microsoft.Learning.Mlx.DataAccess.Entities
                     SqlConnection conn = (SqlConnection)Database.Connection;
                     if (string.IsNullOrWhiteSpace(MSITokenCache.Token) || MSITokenCache.ExpiresOn <= DateTimeOffset.UtcNow.Add(MSITokenRefreshBuffer))
                     {
-                        TokenCredential tokenCredential = new DefaultAzureCredential();
+                        var clientId = ConfigHelper.ManagedIdentityClientId;
+                        TokenCredential tokenCredential = string.IsNullOrEmpty(clientId) ? new ManagedIdentityCredential() : new ManagedIdentityCredential(clientId: clientId);
                         MSITokenCache = tokenCredential.GetToken(new TokenRequestContext(new string[] { DBResourceName }), default);
                     }
 
