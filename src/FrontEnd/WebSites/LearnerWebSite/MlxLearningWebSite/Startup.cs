@@ -82,7 +82,6 @@ namespace MlxLearningWebSite
     using Microsoft.Learning.Mlx.Internationalization;
     using Microsoft.Learning.Mlx.MCTEventFramework.Implementation;
     using Microsoft.Learning.Mlx.MCTEventFramework.Interface;
-    using Microsoft.Learning.Mlx.MCTEventFramework.Models.MessageBody;
     using Microsoft.Learning.Mlx.MCTMediaServices.Implementations;
     using Microsoft.Learning.Mlx.MCTMediaServices.Interfaces;
     using Microsoft.Learning.Mlx.Models;
@@ -133,7 +132,8 @@ namespace MlxLearningWebSite
         /// This method gets called by the runtime. Use this method to add services to the container.
         /// </summary>
         /// <param name="services">Service collection</param>
-        public void ConfigureServices(IServiceCollection services)
+        /// <param name="environment">Environment information</param>
+        public void ConfigureServices(IServiceCollection services, IWebHostEnvironment environment)
         {
             ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
 
@@ -318,7 +318,21 @@ namespace MlxLearningWebSite
             });
             services.AddSingleton<CloudStorage>();
 
-            services.AddSingleton<TokenCredential>(x => new ManagedIdentityCredential());
+            services.AddSingleton<TokenCredential>(x =>
+            {
+                TokenCredential tokenCredential;
+                var clientId = this.Configuration.GetValue<string>("AZURE_CLIENT_ID");
+                if (environment.IsProduction())
+                {
+                    tokenCredential = string.IsNullOrWhiteSpace(clientId) ? new ManagedIdentityCredential() : new ManagedIdentityCredential(clientId: clientId);
+                }
+                else
+                {
+                    tokenCredential = new DefaultAzureCredential(); // CodeQL [SM05137] This is non-production testing code which doesn't get invoked in production.
+                }
+
+                return tokenCredential;
+            });
 
             // register service bus client
             services.AddSingleton(serviceProvider =>

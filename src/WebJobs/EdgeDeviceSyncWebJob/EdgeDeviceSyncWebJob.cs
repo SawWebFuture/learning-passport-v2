@@ -9,6 +9,8 @@ namespace EdgedeviceContentSyncWebJob
     using System.IO;
     using System.Net;
     using System.Threading.Tasks;
+    using Azure.Core;
+    using Azure.Identity;
     using Microsoft.ApplicationInsights;
     using Microsoft.ApplicationInsights.Extensibility;
     using Microsoft.Azure.Devices.Shared;
@@ -82,8 +84,24 @@ namespace EdgedeviceContentSyncWebJob
                 }
             });
 
-            builder.ConfigureServices(services =>
+            builder.ConfigureServices((context, services) =>
             {
+                services.AddSingleton<TokenCredential>(x =>
+                {
+                    TokenCredential tokenCredential;
+                    var clientId = Environment.GetEnvironmentVariable("AZURE_CLIENT_ID");
+                    if (context.HostingEnvironment.IsProduction())
+                    {
+                        tokenCredential = string.IsNullOrWhiteSpace(clientId) ? new ManagedIdentityCredential() : new ManagedIdentityCredential(clientId: clientId);
+                    }
+                    else
+                    {
+                        tokenCredential = new DefaultAzureCredential(); // CodeQL [SM05137] This is non-production testing code which doesn't get invoked in production.
+                    }
+
+                    return tokenCredential;
+                });
+
                 services.AddAutoMapper(typeof(CourseProfile), typeof(LessonProfile), typeof(KCProfile));
                 services.AddSingleton<CloudStorageAccount>(x =>
                 {

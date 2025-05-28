@@ -85,8 +85,18 @@ builder.Services.AddSingleton<AzCopyHelper>();
 
 builder.Services.AddSingleton<TokenCredential>(x => 
 {
+    TokenCredential tokenCredential;
     var clientId = builder.Configuration.GetValue<string>("AZURE_CLIENT_ID");
-    return new ManagedIdentityCredential(clientId: clientId);
+    if (builder.Environment.IsProduction())
+    {
+        tokenCredential = string.IsNullOrWhiteSpace(clientId) ? new ManagedIdentityCredential() : new ManagedIdentityCredential(clientId: clientId);
+    }
+    else
+    {
+        tokenCredential = new DefaultAzureCredential(); // CodeQL [SM05137] This is non-production testing code which doesn't get invoked in production.
+    }
+
+    return tokenCredential;
 });
 
 // register service bus receiver

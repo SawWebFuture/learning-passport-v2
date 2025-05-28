@@ -1615,6 +1615,11 @@ namespace Microsoft.Learning.Mlx.Commons
         public const string APIDeprecationNoticeTemplate = "API version {0} for {1} will retire on {2}";
 
         /// <summary>
+        /// The environment variable key for ASP.NET Core environment
+        /// </summary>
+        public const string ASPNETCoreEnvironmentKey = "ASPNETCORE_ENVIRONMENT";
+
+        /// <summary>
         /// Home directory path as on Azure App Service File System
         /// </summary>
         public static readonly string HomeDirectory = Environment.GetEnvironmentVariable("HOME");

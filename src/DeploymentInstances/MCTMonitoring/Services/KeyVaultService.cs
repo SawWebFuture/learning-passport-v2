@@ -92,7 +92,7 @@ namespace MCTMonitoring.Services
         {
             if (this.certificateClient == null)
             {
-                this.certificateClient = new CertificateClient(new Uri(this.uri), new ManagedIdentityCredential());
+                this.certificateClient = new CertificateClient(new Uri(this.uri), new ManagedIdentityCredential()); // Change it to DefaultAzureCredential() when testing locally as the ManagedIdentityCredential will not work outside of Azure environment.
             }
         }
 
@@ -100,7 +100,7 @@ namespace MCTMonitoring.Services
         {
             if (this.secretClient == null)
             {
-                this.secretClient = new SecretClient(new Uri(this.uri), new ManagedIdentityCredential());
+                this.secretClient = new SecretClient(new Uri(this.uri), new ManagedIdentityCredential()); // Change it to DefaultAzureCredential() when testing locally as the ManagedIdentityCredential will not work outside of Azure environment.
             }
         }
     }

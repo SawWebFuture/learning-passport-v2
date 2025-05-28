@@ -60,7 +60,7 @@ namespace MlxLearningWebSite
             }
 
             var startup = new Startup(builder.Configuration);
-            startup.ConfigureServices(builder.Services);
+            startup.ConfigureServices(builder.Services, builder.Environment);
 
             var app = builder.Build();
 

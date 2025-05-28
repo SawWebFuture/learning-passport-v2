@@ -11,7 +11,7 @@ namespace Microsoft.Learning.Mlx.DataAccess.Entities
     using System.Data.SqlClient;
     using global::Azure.Core;
     using global::Azure.Identity;
-
+    using Microsoft.Extensions.Hosting;
     using Microsoft.Learning.Mlx.Commons;
 
     /// <summary>
@@ -65,8 +65,18 @@ namespace Microsoft.Learning.Mlx.DataAccess.Entities
                     SqlConnection conn = (SqlConnection)Database.Connection;
                     if (string.IsNullOrWhiteSpace(MSITokenCache.Token) || MSITokenCache.ExpiresOn <= DateTimeOffset.UtcNow.Add(MSITokenRefreshBuffer))
                     {
+                        TokenCredential tokenCredential;
                         var clientId = ConfigHelper.ManagedIdentityClientId;
-                        TokenCredential tokenCredential = string.IsNullOrEmpty(clientId) ? new ManagedIdentityCredential() : new ManagedIdentityCredential(clientId: clientId);
+                        var environment = Environment.GetEnvironmentVariable(Constants.ASPNETCoreEnvironmentKey);
+                        if (environment == Environments.Production)
+                        {
+                            tokenCredential = string.IsNullOrWhiteSpace(clientId) ? new ManagedIdentityCredential() : new ManagedIdentityCredential(clientId: clientId);
+                        }
+                        else
+                        {
+                            tokenCredential = new DefaultAzureCredential(); // CodeQL [SM05137] This is non-production testing code which doesn't get invoked in production.
+                        }
+
                         MSITokenCache = tokenCredential.GetToken(new TokenRequestContext(new string[] { DBResourceName }), default);
                     }
 

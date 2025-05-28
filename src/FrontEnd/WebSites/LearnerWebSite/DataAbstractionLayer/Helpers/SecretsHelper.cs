@@ -20,7 +20,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
     using global::Azure.Identity;
 
     using Microsoft.Extensions.Configuration;
-
+    using Microsoft.Extensions.Hosting;
     using Microsoft.Learning.Mlx.Commons;
     using Microsoft.Learning.Mlx.Commons.Enums;
     using Microsoft.Learning.Mlx.Commons.Exception;
@@ -145,10 +145,9 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
                 // Keeping this as commented as we mark local deployment also as development.
                 // Below lines of code are used to fetch auth token for the logged in user in visual studio.
                 // Along with changing the server to IISExpress in visual studio profile.
-                // var tokenCredential = new VisualStudioCredential();
-                // MSITokenCache[resourceName] = tokenCredential.GetToken(new TokenRequestContext(new string[] { resourceName }), default);
-                var tokenCredential = new ManagedIdentityCredential();
-                MSITokenCache[resourceName] = tokenCredential.GetToken(new TokenRequestContext(new string[] { resourceName }));
+                var environment = Environment.GetEnvironmentVariable(Constants.ASPNETCoreEnvironmentKey);
+                TokenCredential tokenCredential = environment == Environments.Production ? new ManagedIdentityCredential() : new DefaultAzureCredential(); // CodeQL [SM05137] This is non-production testing code which doesn't get invoked in production.
+                MSITokenCache[resourceName] = tokenCredential.GetToken(new TokenRequestContext(new string[] { resourceName }), default);
             }
 
             return MSITokenCache[resourceName].Token;
