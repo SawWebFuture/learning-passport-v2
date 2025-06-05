@@ -745,7 +745,8 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                     .OrderBy(l => l.DisplayOrder)
                     .Select(l => l.Lesson.First().Title).ToList(),
                     ImportContentType = courseObj.ImportContentType,
-                    ImportContentURL = courseObj.ImportContentURL
+                    ImportContentURL = courseObj.ImportContentURL,
+                    CourseRegistrationFlow = (CourseRegistrationFlow)courseObj.CourseRegistrationFlow
                 };
             }
 

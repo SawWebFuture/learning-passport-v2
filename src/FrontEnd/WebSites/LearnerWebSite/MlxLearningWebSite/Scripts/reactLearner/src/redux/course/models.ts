@@ -88,6 +88,7 @@ export interface ICourseModal {
   CourseItems: [];
   ImportContentType: number;
   ImportContentURL: string;
+  CourseRegistrationFlow: string;
 }
 
 export interface IRegisterModalState {
@@ -167,6 +168,8 @@ export interface ICourseState {
   };
   modalInfo: IRegisterModalState;
   offlineDownloadingCourses: ICourseDownloadProgress;
+  error: AjaxError | undefined;
+  showCourseRegistrationModal: boolean;
 }
 
 export enum CertificateStatus {

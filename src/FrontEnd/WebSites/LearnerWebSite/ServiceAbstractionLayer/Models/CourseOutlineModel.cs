@@ -8,6 +8,8 @@ namespace Microsoft.Learning.Mlx.SAL.Models
 {
     using System.Collections.Generic;
     using Microsoft.Learning.Mlx.Models;
+    using Newtonsoft.Json;
+    using Newtonsoft.Json.Converters;
 
     /// <summary>
     /// Learner Course model
@@ -31,5 +33,11 @@ namespace Microsoft.Learning.Mlx.SAL.Models
         /// Gets or sets the import content url.
         /// </summary>
         public string ImportContentURL { get; set; }
+
+        /// <summary>
+        /// Gets or sets the course registration flow.
+        /// </summary>
+        [JsonConverter(typeof(StringEnumConverter))]
+        public CourseRegistrationFlow CourseRegistrationFlow { get; set; }
     }
 }

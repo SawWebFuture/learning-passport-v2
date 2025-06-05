@@ -1,19 +1,22 @@
 import { ActionTypes } from '../actionTypes';
 import { AjaxError } from 'rxjs/ajax';
 import { IContent, ExternalContentMetadata } from './models';
-import { PostCourseForRegisterRequest } from '../../redux/course/actions';
 import { AppRuntimeContext } from '../ui/models';
 
 export class GetCourseContentRequest {
   public readonly type = ActionTypes['@lesson/GET_COURSE_CONTENT_REQUEST'];
   public static create(payload: {
     courseId: number;
+    isUserRegistered?: boolean;
   }): GetCourseContentRequest {
     return Object.assign({}, new GetCourseContentRequest(payload));
   }
-  constructor (public payload: {
-    courseId: number;
-  }) {}
+  constructor(
+    public payload: {
+      courseId: number;
+      isUserRegistered?: boolean;
+    }
+  ) {}
 }
 
 export class GetCourseContentRecieve {
@@ -39,24 +42,23 @@ export class ResetActiveCourse {
 }
 
 export class GetCourseContentError {
-  public readonly type = ActionTypes['@lesson/GET_COURSE_CONTENT_ERROR'];
+  public readonly type = ActionTypes["@lesson/GET_COURSE_CONTENT_ERROR"];  
   public static create(payload: {
     courseId: number;
     error: AjaxError;
-    appRuntimeContext: AppRuntimeContext
-  }): GetCourseContentError | PostCourseForRegisterRequest {
-    if (payload.error && payload.error.response && payload.error.response.ErrorCode &&
-      (payload.error.response.ErrorCode === 1312 || payload.error.response.ErrorCode === 1313)) {
-        return Object.assign({}, new PostCourseForRegisterRequest({courseId : payload.courseId}));
-      } else {
-        return Object.assign({}, new GetCourseContentError(payload));
-      }
+    isUserRegistered?: boolean;
+    appRuntimeContext: AppRuntimeContext;
+  }): GetCourseContentError {
+    return Object.assign({}, new GetCourseContentError(payload));
   }
-  constructor (public payload: {
-    courseId: number;
-    error: AjaxError;
-    appRuntimeContext: AppRuntimeContext
-  }) {}
+  constructor(
+    public payload: {
+      courseId: number;
+      error: AjaxError;
+      isUserRegistered?: boolean;
+      appRuntimeContext: AppRuntimeContext;
+    }
+  ) {}
 }
 
 export class GetCourseContentClearError {

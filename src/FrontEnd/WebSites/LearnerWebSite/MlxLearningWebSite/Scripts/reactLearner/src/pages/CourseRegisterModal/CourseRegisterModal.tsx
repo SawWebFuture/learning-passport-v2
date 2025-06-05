@@ -154,6 +154,10 @@ class CourseRegisterModal extends React.Component<IProps, IState> {
    */
   private _CloseModal(): void {
     this.props.dispatch(CloseRegisterModal.create({}));
+
+    if (window.location.hash.match(/course\/\d+\/item/)) {
+      window.location.hash = "#";
+    }
   }
 }
 

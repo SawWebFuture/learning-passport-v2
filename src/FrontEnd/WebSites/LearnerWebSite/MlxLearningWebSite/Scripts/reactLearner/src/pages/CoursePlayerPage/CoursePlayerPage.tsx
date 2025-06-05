@@ -99,7 +99,7 @@ import {
   GetCourseCertificateRequest,
 } from "../../redux/lesson/actions";
 import { ICourse } from "../../redux/course/models";
-import { PostCourseModuleStatusRequest } from "../../redux/course/actions";
+import { GetCourseModalClearError, GetCourseModalRequest, PostCourseModuleStatusRequest } from "../../redux/course/actions";
 import { NavLink } from "react-router-dom";
 import {
   IconButton,
@@ -228,6 +228,8 @@ interface IProps extends RouteComponentProps<IRouteParams> {
   courseImage: string;
   isCertificateEnabled: boolean;
   parentCourseId: number;
+  showProfilePanel: boolean;
+  showCourseRegistrationModal: boolean;
 }
 interface IState {
   isScrollUp?: boolean;
@@ -315,6 +317,7 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
     this.checkCourseDownloaded = this.checkCourseDownloaded.bind(this);
     this._updateCourseDowloadedStatus = this._updateCourseDowloadedStatus.bind(this);
     this._handleScroll = this._handleScroll.bind(this);
+    this._isPermissionDeniedForCourse = this._isPermissionDeniedForCourse.bind(this);
     this.overflowRef = React.createRef();
     // Media query event listner
     window.addEventListener("resize", this._HandleMediaQuery.bind(this));
@@ -372,7 +375,10 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
       this.updateLastCompletedIndex();
     } else {
       this.props.dispatch(
-        GetCourseContentRequest.create({ courseId: parseInt(courseId, 10) })
+        GetCourseContentRequest.create({
+          courseId: parseInt(courseId, 10),
+          isUserRegistered: !this.props.showProfilePanel,
+        })
       );
     }
 
@@ -443,6 +449,17 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
     const { courseId, lessonId } = this.props.match.params;
     const { certificateCallCount, certItemId } = this.state;
     const courseContent = this.props.courseContent[courseId];
+
+    if (!this.props.showProfilePanel && this.props.showCourseRegistrationModal) {
+      this.props.dispatch(
+        GetCourseModalRequest.create({
+          courseId: parseInt(courseId, 10),
+          courseItemId: 0,
+          checkRegistrationType: true,
+        })
+      );
+    }
+
     if ((prevState.lessonsList.length !== this.state.lessonsList.length)) {
       this.checkCourseDownloaded(this.props.match.params.courseId);
     }
@@ -467,6 +484,7 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
     document.title = this.props.courseName;
     const setupCourseContent = () => {
       this.props.dispatch(GetCourseContentClearError.create({})); // TODO Needs to be handled better
+      this.props.dispatch(GetCourseModalClearError.create({}));
       this.props.dispatch(
         GetCourseContentRequest.create({ courseId: parseInt(courseId, 10) })
       );
@@ -615,6 +633,7 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
   };
 
   public componentWillUnmount(): void {
+    this.props.dispatch(GetCourseModalClearError.create({}));
     this.props.dispatch(ShowOrHideCoursePagePanel.create({ status: false }));
     this.props.dispatch(
       SetLearningPathLocation.create({ learningPathLocation: "" })
@@ -646,7 +665,7 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
     }
     const { showOffline, showServerError, showStaleError } =
       getErrorDisplayFlags(error, showStaleDataError);
-    const isDataLoaded = !loading || !cacheLoading;
+    const isDataLoaded = !loading || !cacheLoading || this._isPermissionDeniedForCourse(showServerError);
     return (
       <React.Fragment>
         {isDataLoaded && (
@@ -3059,29 +3078,53 @@ class CoursePlayerPage extends React.Component<IProps, IState> {
       ? this.props.learningPathLocation
       : "/";
   };
+
+  /**
+   * Returns if permission is denied for course registration
+   *
+   * @private
+   * @memberof CoursePlayerPage
+   */
+  private _isPermissionDeniedForCourse = (error: any): boolean => {
+    if (error && error.message && error.message === "Invalid registration type") {
+      return true;
+    }
+
+    return false;
+  };
 }
 
-const mapStateToProps = (state: IAppState) => ({
-  courseContent: state.lessons.courseContent,
-  lessons: state.lessons.lessons,
-  courses: state.courses.courses,
-  offlineCourseState: state.courses.offlineDownloadingCourses,
-  loading: state.lessons.loading,
-  cacheLoading: state.lessons.cacheLoading,
-  quizState: state.quiz,
-  error: state.lessons.error,
-  courseName: state.lessons.courseName,
-  courseDescription: state.lessons.courseDescription,
-  contentLanguage: state.lessons.contentLanguage,
-  courseImage: state.lessons.courseImage,
-  isCertificateEnabled: state.lessons.isCertificateEnabled,
-  parentCourseId: state.lessons.parentCourseId,
-  learningFlowType: state.lessons.learningFlowType,
-  feedbackFormUrl: state.lessons.feedbackFormUrl,
-  currentLanguage: state.user.currentLanguage,
-  learningPathLocation: state.learningPath.learningPathLocation,
-  shouldReloadCourseContent: state.lessons.shouldReloadCourseContent,
-});
+const mapStateToProps = (state: IAppState) => {
+  // Prefer lesson error if present, otherwise course error
+  var errorMessage = state.lessons.error;
+  if(!errorMessage && state.courses.error) {
+    errorMessage = state.courses.error;
+  }
+
+  return {
+    courseContent: state.lessons.courseContent,
+    lessons: state.lessons.lessons,
+    courses: state.courses.courses,
+    offlineCourseState: state.courses.offlineDownloadingCourses,
+    loading: state.lessons.loading,
+    cacheLoading: state.lessons.cacheLoading,
+    quizState: state.quiz,
+    error: errorMessage,
+    courseName: state.lessons.courseName,
+    courseDescription: state.lessons.courseDescription,
+    contentLanguage: state.lessons.contentLanguage,
+    courseImage: state.lessons.courseImage,
+    isCertificateEnabled: state.lessons.isCertificateEnabled,
+    parentCourseId: state.lessons.parentCourseId,
+    learningFlowType: state.lessons.learningFlowType,
+    feedbackFormUrl: state.lessons.feedbackFormUrl,
+    currentLanguage: state.user.currentLanguage,
+    learningPathLocation: state.learningPath.learningPathLocation,
+    shouldReloadCourseContent: state.lessons.shouldReloadCourseContent,
+    showProfilePanel: state.ui.showProfilePanel,
+    showCourseRegistrationModal: state.courses.showCourseRegistrationModal,
+  };
+};
 
 const ConnectedComponent = connect(mapStateToProps)(CoursePlayerPage);
 export default ConnectedComponent;

@@ -48,6 +48,8 @@ const initial: ICourseState = {
     loading: false,
     opened: false,
   },
+  error: undefined,
+  showCourseRegistrationModal: false
 };
 
 const courseReducer = (state: ICourseState = initial, action: AppActions) => {
@@ -208,10 +210,31 @@ const courseReducer = (state: ICourseState = initial, action: AppActions) => {
           ...state.modalInfo,
           courseModal: undefined,
           courseId: 0,
-          courseItemId:0,
+          courseItemId: 0,
           opened: true,
           loading: true,
         },
+        showCourseRegistrationModal: false,
+      };
+    case ActionTypes["@course/SET_COURSE_MODAL_REQUEST"]:
+      return {
+        ...state,
+        showCourseRegistrationModal: true,
+      };
+    case ActionTypes["@course/GET_COURSE_MODAL_ERROR"]:
+      return {
+        ...state,
+        error: action.payload.error,
+        modalInfo: {
+          ...state.modalInfo,
+          opened: false,
+          loading: false,
+        },
+      };
+    case ActionTypes["@course/GET_COURSE_MODAL_CLEAR_ERROR"]:
+      return {
+        ...state,
+        error: undefined,
       };
     case ActionTypes["@course/GET_COURSE_MODAL_RECIEVE"]:
       return {
@@ -220,7 +243,7 @@ const courseReducer = (state: ICourseState = initial, action: AppActions) => {
           ...state.modalInfo,
           courseModal: action.payload.courseItem,
           courseId: action.payload.courseId,
-          courseItemId:action.payload.courseItemId,
+          courseItemId: action.payload.courseItemId,
           opened: true,
           loading: false,
         },

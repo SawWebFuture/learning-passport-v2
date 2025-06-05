@@ -153,15 +153,30 @@ export class GetAllCertificatesError {
 // get course register modal actions
 export class GetCourseModalRequest {
   public readonly type = ActionTypes["@course/GET_COURSE_MODAL_REQUEST"];
-  public static create(payload: { courseId: number,courseItemId:number }): GetCourseModalRequest {
+  public static create(
+    payload: {
+      courseId: number;
+      courseItemId: number;
+      checkRegistrationType?: boolean;
+    } = { courseId: 0, courseItemId: 0, checkRegistrationType: false }
+  ): GetCourseModalRequest {
     return Object.assign({}, new GetCourseModalRequest(payload));
   }
   constructor(
     public payload: {
       courseId: number;
-      courseItemId:number;
+      courseItemId: number;
+      checkRegistrationType?: boolean;
     }
   ) {}
+}
+
+export class SetCourseModalRequest {
+  public readonly type = ActionTypes["@course/SET_COURSE_MODAL_REQUEST"];
+  public static create(payload: {}): SetCourseModalRequest {
+    return Object.assign({}, new SetCourseModalRequest(payload));
+  }
+  constructor(public payload: {}) {}
 }
 
 export class GetCourseModalRecieve {
@@ -192,6 +207,15 @@ export class GetCourseModalError {
       error: AjaxError;
     }
   ) {}
+}
+
+export class GetCourseModalClearError {
+  public readonly type = ActionTypes["@course/GET_COURSE_MODAL_CLEAR_ERROR"];
+  public static create(payload: {}): GetCourseModalClearError {
+    return Object.assign({}, new GetCourseModalClearError(payload));
+  }
+  constructor(
+    public payload: {}) {}
 }
 
 export class CloseRegisterModal {
@@ -392,8 +416,10 @@ export type CourseActions =
   | GetAllCertificatesRecieve
   | GetAllCertificatesError
   | GetCourseModalRequest
+  | SetCourseModalRequest
   | GetCourseModalRecieve
   | GetCourseModalError
+  | GetCourseModalClearError
   | CloseRegisterModal
   | PostCourseForRegisterRequest
   | PostCourseForRegisterRecieve

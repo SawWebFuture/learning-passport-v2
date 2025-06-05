@@ -200,14 +200,24 @@ const GetModalRegisterEpic = (
     ofType(ActionTypes["@course/GET_COURSE_MODAL_REQUEST"]),
     mergeMap((action: GetCourseModalRequest) =>
       getModalRegisterApi(action.payload.courseId).pipe(
-        map((response: ICourseModal) =>
-          GetCourseModalRecieve.create({
+        map((response: ICourseModal) => {
+          if (action.payload.checkRegistrationType && response.CourseRegistrationFlow !== "SelfSignup") {
+            throw new Error("Invalid registration type");
+          }
+          return GetCourseModalRecieve.create({
             courseItem: response,
             courseId: action.payload.courseId,
-            courseItemId:action.payload.courseItemId,
-          })
-        ),
-        catchError((error: AjaxError) => {
+            courseItemId: action.payload.courseItemId,
+          });
+        }),
+        catchError((error: AjaxError | Error) => {
+          if (error instanceof Error) {
+            return of(
+              GetCourseModalError.create({
+                error: { response: { message: error.message } } as any,
+              })
+            );
+          }
           trackException(error, "GET_COURSE_MODAL_REQUEST");
           return of(GetCourseModalError.create({ error }));
         })

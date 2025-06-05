@@ -5,12 +5,13 @@ import { mergeMap, map, catchError, ignoreElements, filter } from 'rxjs/operator
 import { getCourseContent, getCourseCertificateApi, saveLessonProgressCheckpointApi, getLessonSASToken } from '../../api';
 import { GetCourseContentRequest, GetCourseContentRecieve, GetCourseContentError, GetCourseContentCacheRecieve, GetCacheCourseContentError, GetCourseCertificateRequest, GetCourseCertificateReceive, GetCourseCertificateError, SaveLessonProgressCheckpointRequest, GetLessonSASTokenRequest, GetLessonSASTokenRecieve, GetLessonSASTokenError } from './actions';
 import { AjaxError } from 'rxjs/ajax';
-import { of } from 'rxjs';
+import { Observable, of } from 'rxjs';
 import { IContent } from './models';
 import { trackException } from '../../utils/AppInsightHelper';
 import { getCourseContentFromOfflineStore, updateCourseContentCache, updateCourseCertificateCache } from '../../offline/lesson/OfflineLessonManager';
 import { AppRuntimeContext } from '../ui/models';
 import { GetAppRuntimeContext } from '../../utils/AppRuntimeContextHelper';
+import { GetCourseModalRequest, SetCourseModalRequest } from '../course/actions';
 
 /**
  * Epic GetCourseContent Request
@@ -18,19 +19,32 @@ import { GetAppRuntimeContext } from '../../utils/AppRuntimeContextHelper';
  * @param {ActionsObservable<AppActions>} action$
  */
 const GetCourseContentEpic = (action$: ActionsObservable<GetCourseContentRequest>) => action$.pipe(
-  ofType(ActionTypes['@lesson/GET_COURSE_CONTENT_REQUEST']),
-  mergeMap((action: GetCourseContentRequest) =>
+    ofType(ActionTypes['@lesson/GET_COURSE_CONTENT_REQUEST']),
+    mergeMap((action: GetCourseContentRequest) =>
     getCourseContent(action.payload.courseId).pipe(
       map((response: IContent) => GetCourseContentRecieve.create({
         content: response,
         courseId: action.payload.courseId
       })),
-      catchError((error: AjaxError) => {
+      catchError((error: AjaxError): Observable<GetCourseContentError | GetCourseModalRequest | SetCourseModalRequest> => {
         trackException(error, 'GET_COURSE_CONTENT_REQUEST');
+        
+        if (error.response?.error?.code === "Forbidden") {
+          if (action.payload.isUserRegistered) {
+            return of(GetCourseModalRequest.create({
+              courseId: action.payload.courseId,
+              courseItemId: 0,
+              checkRegistrationType: true,
+            }));
+          }
+          return of(SetCourseModalRequest.create({}));
+        }
+        
         return of(
           GetCourseContentError.create({
             error,
             courseId: action.payload.courseId,
+            isUserRegistered: action.payload.isUserRegistered,
             appRuntimeContext: GetAppRuntimeContext(),
           })
         );
