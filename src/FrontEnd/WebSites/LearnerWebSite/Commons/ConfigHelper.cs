@@ -1241,8 +1241,8 @@ namespace Microsoft.Learning.Mlx.Commons
             CognitiveServicesApiKey = configuration["CognitiveServicesApiKey"] ?? string.Empty;
 
             // [ToDo] Need to do some refactoring in the Webjobs code to inject configuration instead of using static variables
-            AzureADTenant = configuration["idp:AzureADExternalAuthTenant"] ?? string.Empty;
-            AzureADClientId = configuration["idp:AzureADExternalAuthClientId"] ?? string.Empty;
+            AzureADTenant = configuration.GetSection("AzureAd")["TenantId"] ?? string.Empty;
+            AzureADClientId = configuration.GetSection("AzureAd")["ClientId"] ?? string.Empty;
             PhoneAuthenticationIdpEndpoint = configuration["PhoneAuthenticationIdpEndpoint"] ?? "https://phoneverification.azurefd.net";
             CustomLoginParameters = configuration["CustomLoginParameters"] ?? (DeploymentType == DeploymentType.MicrosoftTeams ? "login_hint;" : string.Empty);
 
