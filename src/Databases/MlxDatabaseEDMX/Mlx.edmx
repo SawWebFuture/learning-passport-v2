@@ -4651,6 +4651,7 @@ warning 6035: The relationship 'FK1_LMP_CourseItem_Course' has columns that are 
 					<Property Type="Int32" Name="AssessmentsCompleted" Nullable="false" />
 					<Property Type="String" Name="ModuleCompletion" Nullable="true" />
 					<Property Type="String" Name="AverageScore" Nullable="true" />
+					<Property Type="DateTime" Name="CourseEndDateTime" Nullable="true" Precision="23" />
 					<Property Type="String" Name="Phone" Nullable="true" MaxLength="15" />
 					<Property Type="DateTime" Name="SiteRegistrationDate" Nullable="false" Precision="23" />
 					<Property Type="DateTime" Name="CertificateDate" Nullable="true" Precision="23" />
@@ -7171,6 +7172,7 @@ warning 6035: The relationship 'FK1_LMP_CourseItem_Course' has columns that are 
 								<ScalarProperty Name="AssessmentsCompleted" ColumnName="AssessmentsCompleted" />
 								<ScalarProperty Name="ModuleCompletion" ColumnName="ModuleCompletion" />
 								<ScalarProperty Name="AverageScore" ColumnName="AverageScore" />
+								<ScalarProperty Name="CourseEndDateTime" ColumnName="CourseEndDateTime" />
 								<ScalarProperty Name="Phone" ColumnName="Phone" />
 								<ScalarProperty Name="SiteRegistrationDate" ColumnName="SiteRegistrationDate" />
 								<ScalarProperty Name="CertificateDate" ColumnName="CertificateDate" />

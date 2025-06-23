@@ -33,6 +33,7 @@ BEGIN
 		ISNULL(LR.QuizzesCompleted, 0) AS AssessmentsCompleted,
 		LR.CourseCompletionPercentage AS ModuleCompletion,
 		LR.AverageScore AS AverageScore,
+		LCA.CourseEndDatetime As 'CourseEndDateTime',
 		U.Phone,
 		U.CreateDatetime as 'SiteRegistrationDate',
 		LCA.CertificateDate as 'CertificateDate',

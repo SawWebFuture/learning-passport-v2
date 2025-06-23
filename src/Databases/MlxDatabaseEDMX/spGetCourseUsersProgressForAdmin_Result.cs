@@ -24,6 +24,7 @@ namespace Microsoft.Learning.Mlx.DataAccess.Entities
         public int AssessmentsCompleted { get; set; }
         public string ModuleCompletion { get; set; }
         public string AverageScore { get; set; }
+        public Nullable<System.DateTime> CourseEndDateTime { get; set; }
         public string Phone { get; set; }
         public System.DateTime SiteRegistrationDate { get; set; }
         public Nullable<System.DateTime> CertificateDate { get; set; }

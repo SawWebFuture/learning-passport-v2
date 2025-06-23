@@ -62,6 +62,11 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         private const string DefaultFileName = "Report.csv";
 
         /// <summary>
+        /// The string to display when course is not completed
+        /// </summary>
+        private const string CourseNotCompleted = "Course Not Completed";
+
+        /// <summary>
         /// Instance of IDataAccessFactory
         /// </summary>
         private readonly IDataAccessFactory dataAccessFactory;
@@ -89,9 +94,9 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         /// <param name="commonHelper">AccessCheck instance used for CommonHelper.</param>
         /// <param name="maskingHelper">The masking helper.</param>
         public ReportsServiceInternal(
-            IDataAccessFactory dataAccessFactory, 
-            AuthorizationManager authorizationManager, 
-            CommonHelper commonHelper, 
+            IDataAccessFactory dataAccessFactory,
+            AuthorizationManager authorizationManager,
+            CommonHelper commonHelper,
             MaskingHelper maskingHelper)
         {
             this.dataAccessFactory = dataAccessFactory;
@@ -212,7 +217,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                         CultureInfo.CurrentCulture,
                         "{0},{1}",
                         CultureInfo.CurrentCulture.TextInfo.ToTitleCase(selectedInstitutionTypeNames[5].ToLower()),
-                        "Contact,Name,Lessons Completed,Quizzes Completed,Course Completion Percentage,Average Score"));
+                        "Contact,Name,Lessons Completed,Quizzes Completed,Course Completion Percentage,Average Score,Course Completed Date Time"));
 
                 if (ConfigHelper.ReportsIncludePiiData)
                 {
@@ -231,14 +236,15 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
                     writer.Write(
                         string.Format(
                             CultureInfo.CurrentCulture,
-                            "{0},{1},{2},{3},{4},{5},{6}",
+                            "{0},{1},{2},{3},{4},{5},{6},{7}",
                             data.CourseName.Replace(',', ' '),
                             data.EmailAddress,
                             string.Format(CultureInfo.CurrentCulture, "{0} {1}", data.FirstName ?? string.Empty, data.LastName ?? string.Empty).Replace(',', ' '),
                             data.LessonsCompleted,
                             data.AssessmentsCompleted,
                             (data.ModuleCompletion ?? string.Empty).Replace(',', ' '),
-                            (data.AverageScore ?? string.Empty).Replace(',', ' ')));
+                            (data.AverageScore ?? string.Empty).Replace(',', ' '),
+                            data.CourseEndDateTime.HasValue ? data.CourseEndDateTime.Value.ToString("yyyy-MM-dd HH:mm:ss") : CourseNotCompleted));
 
                     if (ConfigHelper.ReportsIncludePiiData)
                     {
@@ -1554,6 +1560,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
 
                         finalResultsMap[data.UserID].ContentLanguage = data.ContentLanguage;
                         finalResultsMap[data.UserID].AssessmentsCompleted = data.AssessmentsCompleted;
+                        finalResultsMap[data.UserID].CourseEndDateTime = data.CourseEndDateTime;
                     }
 
                     if (data.ParentCourseId == data.CourseID)
