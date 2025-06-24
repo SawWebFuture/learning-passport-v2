@@ -80,6 +80,8 @@ resource sqlCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
                 }
                 enableStaging: false
                 validateDataConsistency: true
+                dataIntegrationUnits: 4
+                parallelCopies: 16
                 translator: {
                   value: '@if(contains(pipeline().parameters.ColumnMappings, item().tableName), pipeline().parameters.ColumnMappings[item().tableName], pipeline().parameters.DefaultColumnMapping)'
                   type: 'Expression'
