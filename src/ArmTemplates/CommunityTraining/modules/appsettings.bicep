@@ -69,7 +69,6 @@ var baseAppSettings = {
   DistributedCacheEnabled: 'true'
   idpSelection: identityType == 'AzureADB2C' ? '1' : '4'
   MlxStorageConnectionString: storageConnectionStringSecret.properties.secretUriWithVersion
-  IsAsyncDisabled: 'false'
   AppInsightsInstrumentationKey: appInsightsConnectionString
   APPLICATIONINSIGHTS_CONNECTION_STRING: appInsightsConnectionString
   FFMpegEncodingServiceBusNamespace: serviceBusNameSpaceName
