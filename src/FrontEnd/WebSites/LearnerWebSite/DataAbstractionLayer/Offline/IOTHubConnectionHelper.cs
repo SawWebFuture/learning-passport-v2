@@ -82,9 +82,10 @@ namespace Microsoft.Learning.Mlx.DAL.Offline
             this.cloudStorageHelper = cloudStorageHelper;
             this.dataAccessFactory = dataAccessFactory;
 
-            if (registryManager == null && !string.IsNullOrWhiteSpace(ConfigHelper.IotHubHostname))
+            if (registryManager == null && (!string.IsNullOrWhiteSpace(ConfigHelper.IotHubHostname) || !string.IsNullOrWhiteSpace(Secrets.GetIotHubConnectionString())))
             {
-                this.registryManager = RegistryManager.Create(ConfigHelper.IotHubHostname, tokenCredential);
+                this.registryManager = !string.IsNullOrWhiteSpace(ConfigHelper.IotHubHostname) ? RegistryManager.Create(ConfigHelper.IotHubHostname, tokenCredential) 
+                    : RegistryManager.CreateFromConnectionString(Secrets.GetIotHubConnectionString());
             }
             else
             {

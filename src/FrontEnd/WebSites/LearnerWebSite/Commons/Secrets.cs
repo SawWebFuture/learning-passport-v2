@@ -55,6 +55,11 @@ namespace Microsoft.Learning.Mlx.Commons
         private static string WebsitePassword = string.Empty;
 
         /// <summary>
+        /// For the offline deployment, represents the connection string for the iot hub to which all edge devices are connected.
+        /// </summary>
+        private static string IotHubConnectionString = string.Empty;
+
+        /// <summary>
         /// Assessments migration token.
         /// </summary>
         private static string AssessmentsMigrationToken = string.Empty;
@@ -149,6 +154,15 @@ namespace Microsoft.Learning.Mlx.Commons
         public static string GetIotHubDeviceConnectionString()
         {
             return IotHubDeviceConnectionString;
+        }
+
+        /// <summary>
+        /// Get connection string for IOT hub for the offline deployment.
+        /// </summary>
+        /// <returns>IOT hub connection string.</returns>
+        public static string GetIotHubConnectionString()
+        {
+            return IotHubConnectionString;
         }
 
         /// <summary>
@@ -266,6 +280,15 @@ namespace Microsoft.Learning.Mlx.Commons
         public static void SetIotHubDeviceConnectionString(string iotHubDeviceConnectionString)
         {
             IotHubDeviceConnectionString = iotHubDeviceConnectionString;
+        }
+
+        /// <summary>
+        /// Sets connection string for IOT hub for the offline deployment.
+        /// </summary>
+        /// <param name="iotHubConnectionString">The IoT Hub connection string.</param>
+        public static void SetIotHubConnectionString(string iotHubConnectionString)
+        {
+            IotHubConnectionString = iotHubConnectionString;
         }
 
         /// <summary>
