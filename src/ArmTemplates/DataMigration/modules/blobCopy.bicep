@@ -15,7 +15,7 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
         type: 'ForEach'
         dependsOn: [
           {
-            activity: 'FilterContainers'
+            activity: 'FilterCondition'
             dependencyConditions: [
               'Succeeded'
             ]
@@ -24,7 +24,7 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
         userProperties: []
         typeProperties: {
           items: {
-            value: '@activity(\'FilterContainers\').output.Value'
+            value: '@variables(\'validContainers\')'
             type: 'Expression'
           }
           activities: [
@@ -63,6 +63,7 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
                   dataInconsistency: true
                 }
                 validateDataConsistency: true
+                dataIntegrationUnits: 32
               }
               inputs: [
                 {
@@ -153,8 +154,8 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
         }
       }
       {
-        name: 'FilterContainers'
-        type: 'Filter'
+        name: 'FilterCondition'
+        type: 'IfCondition'
         dependsOn: [
           {
             activity: 'ListContainers'
@@ -165,14 +166,94 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
         ]
         userProperties: []
         typeProperties: {
-          items: {
-            value: '@activity(\'ListContainers\').output.childItems'
+          expression: {
+            value: '@pipeline().parameters.defaultContainers'
             type: 'Expression'
           }
-          condition: {
-            value: '@or(contains(variables(\'containers\'), item().name), startswith(item().name, \'output\'))'
-            type: 'Expression'
-          }
+          ifFalseActivities: [
+            {
+              name: 'FilterContainers - Non Default'
+              type: 'Filter'
+              dependsOn: []
+              userProperties: []
+              typeProperties: {
+                items: {
+                  value: '@activity(\'ListContainers\').output.childItems'
+                  type: 'Expression'
+                }
+                condition: {
+                  value: '@and(not(contains(variables(\'containers\'), item().name)), not(startswith(item().name, \'output\')))'
+                  type: 'Expression'
+                }
+              }
+            }
+            {
+              name: 'Set Containers - Non Default'
+              type: 'SetVariable'
+              dependsOn: [
+                {
+                  activity: 'FilterContainers - Non Default'
+                  dependencyConditions: [
+                    'Succeeded'
+                  ]
+                }
+              ]
+              policy: {
+                secureOutput: false
+                secureInput: false
+              }
+              userProperties: []
+              typeProperties: {
+                variableName: 'validContainers'
+                value: {
+                  value: '@activity(\'FilterContainers - Non Default\').output.Value'
+                  type: 'Expression'
+                }
+              }
+            }
+          ]
+          ifTrueActivities: [
+            {
+              name: 'FilterContainers - Default'
+              type: 'Filter'
+              dependsOn: []
+              userProperties: []
+              typeProperties: {
+                items: {
+                  value: '@activity(\'ListContainers\').output.childItems'
+                  type: 'Expression'
+                }
+                condition: {
+                  value: '@or(contains(variables(\'containers\'), item().name), startswith(item().name, \'output\'))'
+                  type: 'Expression'
+                }
+              }
+            }
+            {
+              name: 'Set Containers - Default'
+              type: 'SetVariable'
+              dependsOn: [
+                {
+                  activity: 'FilterContainers - Default'
+                  dependencyConditions: [
+                    'Succeeded'
+                  ]
+                }
+              ]
+              policy: {
+                secureOutput: false
+                secureInput: false
+              }
+              userProperties: []
+              typeProperties: {
+                variableName: 'validContainers'
+                value: {
+                  value: '@activity(\'FilterContainers - Default\').output.Value'
+                  type: 'Expression'
+                }
+              }
+            }
+          ]
         }
       }
     ]
@@ -185,6 +266,10 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
       }
       vaultBaseUrl: {
         type: 'string'
+      }
+      defaultContainers: {
+        type: 'bool'
+        defaultValue: true
       }
     }
     variables: {
@@ -202,6 +287,9 @@ resource blobCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
           'usersbulkupload'
           'videos'
         ]
+      }
+      validContainers: {
+        type: 'Array'
       }
     }
   }
