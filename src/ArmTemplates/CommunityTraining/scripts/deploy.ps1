@@ -54,10 +54,7 @@ param(
     [string] $dacpacUrl,
 
     [Parameter(Mandatory = $true)]
-    [string] $encodingJobPackageUrl,
-
-    [Parameter(Mandatory = $true)]
-    [string] $networkSecurityPerimeterName
+    [string] $encodingJobPackageUrl
 )
 
 function Get-ValidateParameter {
@@ -100,7 +97,6 @@ $env:CLIENT_SECRET = $clientSecret
 
 $env:APP_SERVICE_PLAN_SKU = $appServicePlanSku
 $env:SQL_DATABASE_SKU = $sqlDatabaseSku
-$env:NSP_NAME = $networkSecurityPerimeterName
 
 $env:ZIP_DEPLOY_PACKAGE_URL = $zipDeployPackageUrl
 $env:SQL_PACKAGE_URL = $sqlPackageUrl

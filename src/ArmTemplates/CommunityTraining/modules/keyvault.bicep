@@ -106,5 +106,3 @@ resource keyVault 'Microsoft.KeyVault/vaults@2023-02-01' = {
 }
 
 output keyVaultBaseUrl string = keyVault.properties.vaultUri
-output keyVaultId string = keyVault.id
-output keyVaultName string = keyVault.name
