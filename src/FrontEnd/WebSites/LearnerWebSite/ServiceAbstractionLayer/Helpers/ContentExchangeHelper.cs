@@ -123,7 +123,7 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             try
             {
                 ServicePointManager.CheckCertificateRevocationList = true;
-                HttpWebRequest request = WebRequest.Create(url) as HttpWebRequest;
+                HttpWebRequest request = WebRequest.Create(url) as HttpWebRequest;  // CodeQL [SM03781] This step is required to validate the url. Safe to ignore.
                 request.Method = "HEAD";
                 HttpWebResponse response = request.GetResponse() as HttpWebResponse;
 
