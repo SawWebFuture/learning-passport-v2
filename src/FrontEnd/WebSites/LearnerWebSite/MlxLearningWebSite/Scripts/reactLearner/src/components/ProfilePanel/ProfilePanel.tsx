@@ -420,7 +420,7 @@ class ProfilePanel extends React.Component<IProps, IState> {
                       currentLanguage={this.props.currentLanguage}
                       profileFormState={formState}
                       translate={translate}
-                      isProfileFieldsEditable={this.state.isMobile?this.props.isProfileEditable:true}
+                      isProfileFieldsEditable={true}
                     />
                   </FormWrapperDiv>
                 </Shimmer>
@@ -719,16 +719,7 @@ class ProfilePanel extends React.Component<IProps, IState> {
                 ariaLabel={translate("Close", engTranslateOption)}
               />
             )}
-            {!this.props.isProfileEditable && this.state.isMobile && (
-              <IconButton
-                styles={IconButtonChromeClose}
-                iconProps={{ iconName: "Edit" }}
-                onClick={() => this.props.dispatch(AllowProfileEdit.create({}))}
-                role="button"
-                ariaLabel={"Edit Profile"}
-              />
-            )}
-            {this.props.isProfileEditable && this.state.isMobile && (
+            {this.state.isMobile && (
               <IconButton
               disabled={this._DisableDoneButton()}
               styles={IconButtonChromeClose}

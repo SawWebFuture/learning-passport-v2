@@ -503,7 +503,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
 
                         if (Uri.IsWellFormedUriString(blobSasUri, UriKind.Absolute))
                         {
-                            using HttpResponseMessage response = await client.GetAsync(blobSasUri);
+                            using HttpResponseMessage response = await client.GetAsync(blobSasUri); // CodeQL [SM03781] - This URI is fetched from the database, not directly provided by the user; safe to ignore.
                             response.EnsureSuccessStatusCode();
                             pdfTemplate = await response.Content.ReadAsByteArrayAsync();
                         }

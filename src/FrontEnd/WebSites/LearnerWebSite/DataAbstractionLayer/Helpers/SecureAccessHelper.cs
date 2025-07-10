@@ -129,7 +129,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
             // Get link with blob storage endpoint for creating SAS token
             blobUrl = ContentDeliveryHelper.ReplaceContentEndpoint(blobUrl, blobEndpoint);
             
-            var blob = new CloudBlockBlob(new Uri(blobUrl), credentials);
+            var blob = new CloudBlockBlob(new Uri(blobUrl), credentials);   // CodeQL [SM03781] This step is required to validate the url. Safe to ignore.
             var uriCacheKey = blob.Container.Name;
 
             int contentSecurityTimeout = Constants.MediaContentSecurityTimeout;
