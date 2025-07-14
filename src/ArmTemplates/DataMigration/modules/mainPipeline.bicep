@@ -354,6 +354,10 @@ resource mainPipeline 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
                     value: '@pipeline().parameters.vaultBaseUrl'
                     type: 'Expression'
                   }
+                  sourceStorageAccountName: {
+                    value: '@pipeline().parameters.sourceAccountName'
+                    type: 'Expression'
+                  }
                 }
               }
             }

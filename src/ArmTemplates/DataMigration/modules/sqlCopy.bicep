@@ -53,14 +53,6 @@ resource sqlCopy 'Microsoft.DataFactory/factories/pipelines@2018-06-01' = {
                       value: '@{item().dynamicPartitionKey}'
                       type: 'Expression'
                     }
-                    partitionUpperBound: {
-                      value: '@{string(add(activity(\'dynamic-partitionkey-bounds\').output.firstRow.upperBound, 1))}'
-                      type: 'Expression'
-                    }
-                    partitionLowerBound: {
-                      value: '@activity(\'dynamic-partitionkey-bounds\').output.firstRow.lowerBound'
-                      type: 'Expression'
-                    }
                   }
                 }
                 sink: {
