@@ -102,6 +102,15 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
                     Secrets.SetOpenAIAPIKey(GetSecretFromKeyVault(configuration["OpenAI:APIKey"], accessToken, "OpenAIAPIKey"));
                     Secrets.SetCognitiveSearchAdminApiKey(GetSecretFromKeyVault(configuration["CognitiveSearch:AdminApiKey"], accessToken, "CognitiveSearchAdminApiKey"));
                 }
+
+                if (ConfigHelper.OfflineCloud)
+                {
+                    string iotHubConnectionString = configuration["IotHubConnectionString"];
+                    if (!string.IsNullOrEmpty(iotHubConnectionString))
+                    {
+                        Secrets.SetIotHubConnectionString(GetSecretFromKeyVault(iotHubConnectionString, accessToken, "IotHubConnectionString"));
+                    }
+                }
             }
             else
             {
@@ -109,6 +118,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
                 Secrets.SetDatabaseConnectionString(configuration.GetConnectionString("MlxContainer"));
                 Secrets.SetStorageConnectionString(configuration["MlxStorageConnectionString"]);
                 Secrets.SetIotHubDeviceConnectionString(configuration["IotHubDeviceConnectionString"]);
+                Secrets.SetIotHubConnectionString(configuration["IotHubConnectionString"]);
                 Secrets.SetOpenAIAPIKey(configuration["OpenAI:APIKey"]);
                 Secrets.SetCognitiveSearchAdminApiKey(configuration["CognitiveSearch:AdminApiKey"]);
             }

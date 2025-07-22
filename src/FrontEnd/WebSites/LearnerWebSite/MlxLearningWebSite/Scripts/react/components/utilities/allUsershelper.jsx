@@ -198,7 +198,7 @@ export function bulkCSVImportUserAjax(fileRef, organization, self, pagelimit, ca
                         csvUploadError: undefined,
                         csvUploadSuccess: true
                     })
-                    getAllUsersAjax(0, pagelimit, translate, AppConfig.defaultOrganizationFilter, callback);
+                    getAllUsersAjax(0, pagelimit, translate, organization ? organization : AppConfig.defaultOrganizationFilter, callback);
                 }
                 else {
                     Alert.error(translate('ErrorUpdating'));

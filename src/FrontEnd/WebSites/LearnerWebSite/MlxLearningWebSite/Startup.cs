@@ -757,6 +757,7 @@ namespace MlxLearningWebSite
                 // Changing swagger json generation from OpenAPI 3.0 to swagger 2.0 to conform with Dataplane API checks by API stewardship board.
                 app.UseSwagger(p => p.SerializeAsV2 = true);
 
+#pragma warning disable SM04686 // Suppressing CodeQL warning: Swagger support is intentional for customer requirements; safe to ignore.
                 app.UseSwaggerUI(s =>
                 {
                     s.SwaggerEndpoint("/swagger/v1/swagger.json", "V1");

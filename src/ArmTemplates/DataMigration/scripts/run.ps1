@@ -30,7 +30,7 @@ Set-AzContext -Subscription $SubscriptionId
 # 3. Invoke Azure Data Factory Pipeline
 Write-Host "Triggering Azure Data Factory pipeline..." -ForegroundColor Cyan
 
-$tables = $env:TABLE_LIST -split ";"
+$tables = $env:TABLE_LIST.Split([char[]]';' , [System.StringSplitOptions]::RemoveEmptyEntries)
 
 # Start the pipeline run
 $pipelineParameters = @{

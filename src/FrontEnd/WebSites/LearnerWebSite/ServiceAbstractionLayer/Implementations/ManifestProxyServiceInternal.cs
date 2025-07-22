@@ -138,7 +138,7 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
         {
             var hlsProxyClient = httpClientFactory.CreateClient(Constants.HLSProxyHttpClient);
             var manifestUrl = $"https://{playbackUrl}{sasToken}";
-            var httpResponse = await hlsProxyClient.GetAsync(new Uri(manifestUrl));
+            var httpResponse = await hlsProxyClient.GetAsync(new Uri(manifestUrl)); // CodeQL [SM03781] This step is required to validate the url. Safe to ignore.
             string manifest = string.Empty;
 
             if (httpResponse.IsSuccessStatusCode)

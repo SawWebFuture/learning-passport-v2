@@ -187,22 +187,29 @@ runs:
             --logger "trx" `
             --filter "FullyQualifiedName!~Database"
 
-    # Step 29: to run the publish-artifact.ps1 script
+    # Step 29: Publish artifacts
     - name: Publish Artifacts
       shell: pwsh
       run: |
         pwsh -ExecutionPolicy Bypass -File ${{ github.workspace }}/publish-artifact.ps1
 
-    # Step 30: to upload deployment artifacts after the publish-artifact.ps1 runs
+    # Step 30: Upload deployment artifacts
     - name: Upload Deployment Artifacts
       uses: actions/upload-artifact@v4
       with:
-       name: deployment-artifacts
-       path: |
-        ${{ github.workspace }}/Deployment/*
-        ${{ github.workspace }}/docs/*
-        ${{ github.workspace }}/IoT/*
-        ${{ github.workspace }}/ARMTemplates/*
-        ${{ github.workspace }}/APITests/*
-        ${{ github.workspace }}/UITests/*
-        ${{ github.workspace }}/LoadTests/*
+        name: Deployment-Artifacts
+        path: |
+          ${{ github.workspace }}/Deployment
+          ${{ github.workspace }}/IoT
+          
+    - name: Upload Miscellaneous Artifacts
+      uses: actions/upload-artifact@v4
+      with:
+        name: Miscellaneous
+        path: |
+          ${{ github.workspace }}/docs
+          ${{ github.workspace }}/ARMTemplates
+          ${{ github.workspace }}/APITests
+          ${{ github.workspace }}/UITests
+          ${{ github.workspace }}/LoadTests
+          ${{ github.workspace }}/loc

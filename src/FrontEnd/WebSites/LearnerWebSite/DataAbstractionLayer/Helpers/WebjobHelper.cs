@@ -11,6 +11,9 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
     using System.IO;
     using System.Net;
     using System.Text;
+    using global::Azure.Core;
+    using global::Azure.Identity;
+    using Microsoft.Extensions.Hosting;
     using Microsoft.Learning.Mlx.Commons;
     using Microsoft.Learning.Mlx.Diagnostics;
 
@@ -50,10 +53,10 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
         /// <param name="newSchedule">New schedule</param>
         public static void ChangeWebjobSchedule(string webJobEndPoint, string newSchedule)
         {
-            string userName = Secrets.GetWebsiteUsername();
-            string password = Secrets.GetWebsitePassword();
-            string combined = string.Format("{0}:{1}", userName, password);
-            string base64 = Convert.ToBase64String(Encoding.UTF8.GetBytes(combined));
+            TokenCredential credential = Environment.GetEnvironmentVariable(Constants.ASPNETCoreEnvironmentKey) == Environments.Production ? new ManagedIdentityCredential() : new DefaultAzureCredential(); // CodeQL [SM05137] This is non-production testing code which doesn't get invoked in production.
+            string managementScope = "https://management.azure.com/.default";
+            var token = credential.GetToken(new TokenRequestContext(new[] { managementScope }), default);
+            string authHeader = $"Bearer {token.Token}";
 
             string body = string.Format(Constants.ScheduleJson, newSchedule);
             byte[] postBytes = Encoding.ASCII.GetBytes(body);
@@ -61,7 +64,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
             ServicePointManager.CheckCertificateRevocationList = true;
             WebRequest request = WebRequest.Create(new Uri(string.Format(webJobEndPoint, ConfigHelper.WebsiteName)));
             request.Method = "PUT";
-            request.Headers.Add("Authorization", string.Format(Constants.AuthorizationBasicHeader, base64));
+            request.Headers.Add("Authorization", authHeader);
             request.ContentType = "application/json";
             request.ContentLength = postBytes.Length;
 

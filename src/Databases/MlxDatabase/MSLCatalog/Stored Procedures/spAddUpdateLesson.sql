@@ -80,6 +80,7 @@ BEGIN
 								DownloadUrl = @DownloadUrl,
 								ThumbnailUrl = @ThumbnailUrl,
 								LessonType = @LessonType,
+								Metadata = @Metadata,
 								FileExtension = @FileExtension,
 								PlaybackUrl = @PlaybackUrl
 							WHERE

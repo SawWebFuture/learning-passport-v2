@@ -472,7 +472,8 @@ namespace Microsoft.Learning.Mlx.SAL.Helpers
             {
                 logger.LogInformation("Checking if migration script needs to be run for edge device registration.");
                 string IotHubHostname = ConfigHelper.IotHubHostname;
-                if (ConfigHelper.OfflineCloud && !string.IsNullOrWhiteSpace(IotHubHostname))
+                string iotHubConnectionString = Secrets.GetIotHubConnectionString();
+                if (ConfigHelper.OfflineCloud && (!string.IsNullOrWhiteSpace(IotHubHostname) || !string.IsNullOrWhiteSpace(iotHubConnectionString)))
                 {
                     logger.LogInformation("Instance is an offline cloud. Running migration for edge device registration...");
                     List<Azure.Devices.Shared.Twin> deviceList = await iotHubConnectionHelper.FetchEdgeDeviceTwinsAsync();

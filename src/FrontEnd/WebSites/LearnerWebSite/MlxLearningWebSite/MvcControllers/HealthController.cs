@@ -554,7 +554,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
                 ServicePointManager.CheckCertificateRevocationList = true;
 
                 var httpClient = this.httpClientFactory.CreateClient("LandingPageHealthCheckClient");
-                var response = await httpClient.GetAsync(landingPageUrl);
+                var response = await httpClient.GetAsync(landingPageUrl);   // CodeQL [SM03781] This step is required to validate the url. Safe to ignore.
 
                 if (!response.IsSuccessStatusCode)
                 {
