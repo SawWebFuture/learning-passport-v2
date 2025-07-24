@@ -758,7 +758,7 @@ namespace MlxLearningWebSite
                 app.UseSwagger(p => p.SerializeAsV2 = true);
 
 #pragma warning disable SM04686 // Suppressing CodeQL warning: Swagger support is intentional for customer requirements; safe to ignore.
-                app.UseSwaggerUI(s =>
+                app.UseSwaggerUI(s => // CodeQL [SM04686] This is intentional for customer requirements; safe to ignore.
                 {
                     s.SwaggerEndpoint("/swagger/v1/swagger.json", "V1");
                     s.SwaggerEndpoint("/swagger/v2/swagger.json", "V2");

@@ -68,7 +68,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
             blobUrl = ContentDeliveryHelper.ReplaceContentEndpoint(blobUrl, cloudStorageHelper.Storage.BlobEndpoint);
 
             ////Get a reference to a blob within the container.
-            CloudBlockBlob blob = new CloudBlockBlob(new Uri(blobUrl), cloudStorageHelper.Storage.GetCloudBlobClient().Credentials);
+            CloudBlockBlob blob = new CloudBlockBlob(new Uri(blobUrl), cloudStorageHelper.Storage.GetCloudBlobClient().Credentials); // CodeQL [SM04255] This step is required to validate the url. Safe to ignore.
             string absUriCacheKey;
 
             if (Constants.ImagesBlobContainerSet.Contains(blob.Container.Name))
