@@ -47,7 +47,7 @@ jobs:
       - name: Download Deployment Artifacts
         uses: actions/download-artifact@v4
         with:
-            name: deployment-artifacts
+            name: Deployment-Artifacts
             path: ./.github
 
       # Step 5: Create GitHub Release using dynamically retrieved artifact files
