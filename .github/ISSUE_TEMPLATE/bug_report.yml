@@ -23,14 +23,42 @@ body:
       placeholder: 1.0.0
     validations:
       required: true
- 
-  - type: input
+      
+  - type: dropdown
     id: regression
     attributes:
-      label: Regression From
-      description: Was this working in a previous version? If so, which one?
-      placeholder: 1.0.0
- 
+      label: Was this working in a preview version?
+      options:
+        - 'Yes'
+        - 'No'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: Priority
+    attributes:
+      label: What is the priority of bug?
+      options:
+        - 1(Very High)
+        - 2(High)
+        - 3(Medium)
+        - 4(Low)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: Severity
+    attributes:
+      label: What is the severity of bug?
+      options:
+        - 1(Critical)
+        - 2(High)
+        - 3(Medium)
+        - 4(Low)
+    validations:
+      required: true
+
+      
   - type: input
     id: build-number
     attributes:
