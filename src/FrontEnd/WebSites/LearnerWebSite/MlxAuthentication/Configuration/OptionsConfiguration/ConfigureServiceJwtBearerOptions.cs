@@ -21,6 +21,8 @@ namespace Microsoft.Learning.Mlx.Auth.Configuration.OptionsConfiguration;
 /// </summary>
 public class ConfigureServiceJwtBearerOptions : IConfigureNamedOptions<JwtBearerOptions>
 {
+    private static readonly string AzureADMetadataAddress = "https://login.microsoftonline.com/{0}/v2.0/.well-known/openid-configuration";
+
     private readonly IConfiguration configuration;
 
     /// <summary>
@@ -48,7 +50,7 @@ public class ConfigureServiceJwtBearerOptions : IConfigureNamedOptions<JwtBearer
     /// <inheritdoc />
     public void Configure(JwtBearerOptions options)
     {
-        options.MetadataAddress = string.Format(this.configuration.GetValue<string>("AzureADMetadataAddress"), this.configuration.GetValue<string>("ServiceAuthTenantName"));
+        options.MetadataAddress = string.Format(AzureADMetadataAddress, this.configuration.GetValue<string>("ServiceAuthTenantName"));
         options.TokenValidationParameters = new TokenValidationParameters()
         {
             ValidateAudience = true,
