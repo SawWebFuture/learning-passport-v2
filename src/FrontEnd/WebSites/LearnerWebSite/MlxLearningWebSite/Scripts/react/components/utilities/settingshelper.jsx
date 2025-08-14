@@ -417,3 +417,40 @@ export const UserAuthMigration = async (fileRef, translate) => {
     return isSuccess;
   }
 };
+
+export const getMigrationLinks = async (callback) => {
+  try {
+    const result = await new Promise((resolve, reject) => {
+      $.ajax({
+        url: '/api/v1/manifest/container/usercontactmigration',
+        type: 'GET',
+        headers: window.AntiforgeryHeader,
+        success: function(links, textStatus, jqXHR) {
+          if (jqXHR.status === 200) {          
+            const processedLinks = links.map(url => {
+              const urlWithoutSAS = url.split('?')[0];
+              const title = decodeURIComponent(urlWithoutSAS.split('/').pop());
+              return {
+                url: url, 
+                title: title
+              };
+            });
+            resolve(processedLinks);
+          } else {
+            resolve([]);
+          }
+        },
+        error: function(jqXHR, textStatus, errorThrown) {
+          reject(errorThrown);
+        }
+      });
+    });
+
+    callback(result);
+    return result;
+  } catch (error) {
+    trackException(error, 'getMigrationLinks');
+    callback([]);
+    return [];
+  }
+};

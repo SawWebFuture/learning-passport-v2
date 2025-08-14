@@ -6,7 +6,7 @@ import { PrimaryButton, IconButton } from 'office-ui-fabric-react/lib/Button';
 import { TextField } from 'office-ui-fabric-react/lib/TextField';
 import { Toggle } from 'office-ui-fabric-react/lib/Toggle';
 import { Icon } from 'office-ui-fabric-react/lib/Icon';
-import { GeneralUpdatePrivacyTerms, GetOrganizationConfig, decodeString, getGlobalDefaultSettings, updateGlobalDefaultSettings, UserAuthMigration  } from '../utilities/settingshelper.jsx';
+import { GeneralUpdatePrivacyTerms, GetOrganizationConfig, decodeString, getGlobalDefaultSettings, updateGlobalDefaultSettings, UserAuthMigration, getMigrationLinks } from '../utilities/settingshelper.jsx';
 import { IsWebUrlValid } from '../utilities/courseContentHelper';
 import { Checkbox } from 'office-ui-fabric-react/lib/Checkbox';
 import { Dialog, DialogType} from 'office-ui-fabric-react/lib/Dialog';
@@ -38,7 +38,8 @@ class General extends React.Component {
       migrationCSVfile : {},
       migrationCSVstatus : { csvUploadLoading : false, csvUploadError: undefined, csvUploadSuccess: false },
       isMigrationSubmitDisabled : true,
-      isMigrationDialogHidden : true
+      isMigrationDialogHidden : true,
+      migrationLinks: []
     };
     this.txtPrivacyTermsRef = React.createRef();
     this.txtPortalNameRef = React.createRef();
@@ -59,8 +60,15 @@ class General extends React.Component {
     }
   }
 
+  loadMigrationLinks = () => {
+    getMigrationLinks((links) => {
+      this.setState({ migrationLinks: links });
+    });
+  };
+
  componentDidMount() {
   this.setGeneralSettings();
+  this.loadMigrationLinks();
 }
 
   componentDidUpdate(prevProps) {
@@ -518,6 +526,39 @@ class General extends React.Component {
                 >
                   {translate("MigrationIdentity")}
                 </h2>
+                <h3 className="ms-fontSize-l ms-fontWeight-regular ms-fontColor-neutralSecondary migrationCompletedSubHeader">
+                  {translate("CompletedMigrationsHeader")}
+                </h3>
+                <h3 className="ms-fontSize-m ms-fontWeight-regular ms-fontColor-neutralSecondary migrationCompletedText">
+                  {translate("MigrationLinksHeader")}
+                  <b>&nbsp;{translate("MigrationLinksMessage")}</b>
+                </h3>
+                <div className="migration-links-box ms-depth-8">
+                  {this.state.migrationLinks.length > 0 ? (
+                    <ul className="migration-links-list">
+                      {this.state.migrationLinks.map((link, index) => (
+                        <li key={index}>
+                          <Icon iconName="Link" className="ms-IconExample ms-fontSize-16" />
+                          <a 
+                            href={link.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="ms-Link paddingLeft-8"
+                          >
+                            {link.title}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <span className="ms-fontSize-m ms-fontColor-neutralSecondary">
+                      {translate("NoMigrationLinksAvailable")}
+                    </span>
+                  )}
+                </div>
+                <h3 className="ms-fontSize-l ms-fontWeight-regular ms-fontColor-neutralSecondary migrationNewSubHeader">
+                  {translate("NewMigrationsHeader")}
+                </h3>
                 <div>
                   <Dropzone 
                     onDrop={this.handleImportCSV} 

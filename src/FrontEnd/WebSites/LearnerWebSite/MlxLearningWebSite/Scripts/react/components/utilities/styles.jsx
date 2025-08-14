@@ -210,4 +210,44 @@ export const viewAsLearnerButtontStyles = {
         }
       }
     }
+  };
+
+export const migrationStyles = {
+  
+  migrationLinksBox: {
+    margin: '16px 0',
+    padding: '16px',
+    border: '1px solid #edebe9',
+    borderRadius: '2px',
+    backgroundColor: '#ffffff'
+  },
+
+  migrationLinksList: {
+    listStyle: 'none',
+    padding: 0,
+    margin: 0
+  },
+
+  migrationLinksListItem: {
+    marginBottom: '8px',
+    display: 'flex',
+    alignItems: 'center',
+    '&:lastChild': {
+      marginBottom: 0
+    }
+  },
+
+  migrationCompletedSubHeader: {
+    marginTop: '30px',
+    marginBottom: '20px'
+  },
+
+  migrationCompletedText: {
+    marginBottom: '20px'
+  },
+
+  migrationNewSubHeader: {
+    marginTop: '40px',
+    marginBottom: '20px'
   }
+};

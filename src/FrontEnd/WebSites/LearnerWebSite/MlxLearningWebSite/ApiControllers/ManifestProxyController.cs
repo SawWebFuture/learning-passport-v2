@@ -22,6 +22,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
     using Microsoft.Learning.Mlx.Commons.Exception;
     using Microsoft.Learning.Mlx.Commons.Helpers;
     using Microsoft.Learning.Mlx.FrontEnd.Controllers;
+    using Microsoft.Learning.Mlx.Models;
     using Microsoft.Learning.Mlx.SAL.Interfaces;
     using static Microsoft.Learning.Mlx.Diagnostics.LoggingConstants;
 
@@ -38,6 +39,11 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
         /// Content type header value for HLS streaming.
         /// </summary>
         private const string HLSStreamContentType = "application/vnd.apple.mpegurl";
+
+        /// <summary>
+        /// Name of the Azure storage container used for storing user contact migration status data.
+        /// </summary>
+        private const string ContactMigrationContainerName = "usercontactmigration";
 
         /// <summary>
         /// The manifest proxy service
@@ -191,6 +197,41 @@ namespace Microsoft.Learning.Mlx.FrontEnd.API
             }
 
             return Redirect(manifestProxyService.GetSecureBlobUrl(path)); // lgtm [cs/web/unvalidated-url-redirection] The request is coming from the client, and it is random path, so it is not validated.
+        }
+
+        /// <summary>
+        /// Lists all blobs in the specified container.
+        /// </summary>
+        /// <param name="containerName">The name of the container whose blobs are to be listed.</param>
+        /// <returns>A <see cref="Task{TResult}"/> representing the result of the asynchronous operation.</returns>
+        [HttpGet]
+        [MapToApiVersion("1.0")]
+        [Route("api/v{version:apiVersion}/Manifest/container/{*containerName}")]
+        [Authorize(Roles = Roles.SuperAdministrator)]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(string), StatusCodes.Status400BadRequest)]
+        [ProducesDefaultResponseType]
+        public async Task<IActionResult> ListContainerBlobsAsync([FromRoute][Required] string containerName)
+        {
+            if (string.IsNullOrWhiteSpace(containerName))
+            {
+                throw new HttpException(
+                        httpStatus: HttpStatusCode.BadRequest,
+                        code: ErrorCode.InvalidRequest.ToString(),
+                        message: "Container name cannot be empty");
+            }
+
+            // Checking only for this container as there is no other requirement for this functionality currently.
+            if (containerName != ContactMigrationContainerName)
+            {
+                throw new HttpException(
+                        httpStatus: HttpStatusCode.BadRequest,
+                        code: ErrorCode.InvalidRequest.ToString(),
+                        message: "Invalid container name");
+            }
+
+            var blobs = await manifestProxyService.ListBlobsInContainerAsync(containerName);
+            return Ok(blobs);
         }
         #endregion
 

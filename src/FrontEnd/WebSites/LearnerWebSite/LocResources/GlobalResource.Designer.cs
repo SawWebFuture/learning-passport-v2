@@ -2230,6 +2230,15 @@ namespace LocResources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Completed Migrations.
+        /// </summary>
+        public static string CompletedMigrationsHeader {
+            get {
+                return ResourceManager.GetString("CompletedMigrationsHeader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Completed On.
         /// </summary>
         public static string CompletedOn {
@@ -7187,8 +7196,8 @@ namespace LocResources {
                 return ResourceManager.GetString("LogsDownloadError", resourceCulture);
             }
         }
-
-        /// <summary>       
+        
+        /// <summary>
         ///   Looks up a localized string similar to The user is not part of the organization.
         /// </summary>
         public static string LPAddUserError {
@@ -7206,7 +7215,7 @@ namespace LocResources {
             }
         }
         
-        /// <summary>       
+        /// <summary>
         ///   Looks up a localized string similar to Learning Path deleted successfully..
         /// </summary>
         public static string LPDeletionSuccess {
@@ -7666,6 +7675,24 @@ namespace LocResources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Please refresh the page to view the latest migration status..
+        /// </summary>
+        public static string MigrationLinksHeader {
+            get {
+                return ResourceManager.GetString("MigrationLinksHeader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to It may take a few moments for the link to update while background processes complete..
+        /// </summary>
+        public static string MigrationLinksMessage {
+            get {
+                return ResourceManager.GetString("MigrationLinksMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Duplicate entries have been identified in the file. Please check the Notification for details. Resubmit the file with corrections..
         /// </summary>
         public static string MigrationUploadFailure {
@@ -7675,7 +7702,7 @@ namespace LocResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The user Migration job is submitted successfully. Please check Notifications for a status..
+        ///   Looks up a localized string similar to The user migration job is submitted successfully. Please refresh this page after some time for the status of the migration..
         /// </summary>
         public static string MigrationUploadSuccess {
             get {
@@ -7990,6 +8017,15 @@ namespace LocResources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to New Migration.
+        /// </summary>
+        public static string NewMigrationsHeader {
+            get {
+                return ResourceManager.GetString("NewMigrationsHeader", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to New Organization.
         /// </summary>
         public static string NewOrganization {
@@ -8175,6 +8211,15 @@ namespace LocResources {
         public static string NoLearningPathCreated {
             get {
                 return ResourceManager.GetString("NoLearningPathCreated", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No completed migrations available. Please refresh the page after some time to check for the status of completed migrations..
+        /// </summary>
+        public static string NoMigrationLinksAvailable {
+            get {
+                return ResourceManager.GetString("NoMigrationLinksAvailable", resourceCulture);
             }
         }
         

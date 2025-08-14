@@ -334,6 +334,38 @@ namespace Microsoft.Learning.Mlx.StAL
         }
 
         /// <summary>
+        /// Lists all blobs in the specified container asynchronously. This method handles pagination internally and returns a complete collection of all blobs.
+        /// </summary>
+        /// <param name="containerName">The name of the container to list blobs from</param>
+        /// <returns>A task that returns an enumerable collection of IListBlobItem representing all blobs in the container</returns>
+        public virtual async Task<IEnumerable<IListBlobItem>> ListContainerBlobsAsync(string containerName)
+        {
+            CloudBlobContainer container = this.Storage.GetContainerReference(containerName);
+
+            var blobs = new List<IListBlobItem>();
+            BlobContinuationToken blobContinuationToken = null;
+
+            do
+            {
+                var blobSegment = await container.ListBlobsSegmentedAsync(
+                        null, // No prefix for blobs
+                        true, // useFlatBlobListing - list all blobs recursively
+                        BlobListingDetails.None, // No details needed
+                        null, // maxResults - null means default
+                        blobContinuationToken,
+                        null,
+                        null)
+                    .ConfigureAwait(false);
+
+                blobs.AddRange(blobSegment.Results);
+                blobContinuationToken = blobSegment.ContinuationToken;
+            }
+            while (blobContinuationToken != null);
+
+            return blobs;
+        }
+
+        /// <summary>
         /// Deletes the given blob
         /// </summary>
         /// <param name="blobName">Uri of the blob to be deleted</param>

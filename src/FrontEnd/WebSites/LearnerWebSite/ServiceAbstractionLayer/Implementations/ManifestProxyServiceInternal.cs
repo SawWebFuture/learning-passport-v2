@@ -8,7 +8,9 @@
 namespace Microsoft.Learning.Mlx.SAL.Implementations
 {
     using System;
+    using System.Collections.Generic;
     using System.Globalization;
+    using System.Linq;
     using System.Net.Http;
     using System.Text.RegularExpressions;
     using System.Threading.Tasks;
@@ -202,6 +204,24 @@ namespace Microsoft.Learning.Mlx.SAL.Implementations
             string fileExtension = System.IO.Path.GetExtension(path).ToLower(CultureInfo.InvariantCulture);
 
             return MimeMapping.MimeUtility.GetMimeMapping(fileExtension);
+        }
+
+        /// <inheritdoc/>
+        public async Task<IEnumerable<string>> ListBlobsInContainerAsync(string containerName)
+        {
+            var blobs = await cloudStorageHelper.ListContainerBlobsAsync(containerName);
+            var blobPaths = blobs.Select(blob => blob.Uri.ToString());
+
+            // Transform paths to use content endpoint and add SAS token
+            var securedPaths = blobPaths.Select(path =>
+            {
+                var uri = new Uri(path);
+                var relativePath = uri.AbsolutePath.TrimStart('/');
+                var contentPath = $"{ContentDeliveryHelper.ContentEndpoint}/{relativePath}";
+                return secureAccessHelper.GetBlobSasUri(contentPath);
+            });
+
+            return securedPaths;
         }
 
         /// <summary>

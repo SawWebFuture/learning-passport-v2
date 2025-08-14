@@ -7,6 +7,7 @@
 
 namespace Microsoft.Learning.Mlx.SAL.Interfaces
 {
+    using System.Collections.Generic;
     using System.Threading.Tasks;
     using Microsoft.AspNetCore.Http;
 
@@ -60,5 +61,12 @@ namespace Microsoft.Learning.Mlx.SAL.Interfaces
         /// <param name="path">blob path</param>
         /// <returns>Content type of Blob path</returns>
         public string GetBlobContentType(string path);
+
+        /// <summary>
+        /// Lists all blobs in a specified container
+        /// </summary>
+        /// <param name="containerName">The name of the container to list blobs from</param>
+        /// <returns>A list of blob URIs present in the container</returns>
+        Task<IEnumerable<string>> ListBlobsInContainerAsync(string containerName);
     }
 }

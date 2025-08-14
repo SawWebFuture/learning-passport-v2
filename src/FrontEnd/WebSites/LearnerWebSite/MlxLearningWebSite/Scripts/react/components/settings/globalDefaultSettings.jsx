@@ -11,11 +11,12 @@ import {
 import {
   getGlobalDefaultSettings,
   updateGlobalDefaultSettings,
-  UserAuthMigration
+  UserAuthMigration,
+  getMigrationLinks
 } from "../utilities/settingshelper";
 import { Dialog, DialogType} from 'office-ui-fabric-react/lib/Dialog';
 import Dropzone from 'react-dropzone';
-import { styles } from "./../utilities/styles.jsx";
+import { styles, migrationStyles } from "./../utilities/styles.jsx";
 
 const divStyle = {
   background: styles.background,
@@ -29,11 +30,13 @@ const GlobalDefaultSettings = ({ translate }) => {
   const [migrationCSVstatus , setMigrationCSVstatus ] = useState({ csvUploadLoading : false, csvUploadError: undefined, csvUploadSuccess: false });
   const [isMigrationSubmitDisabled , setIsMigrationSubmitDisabled] = useState(false);
   const [isMigrationDialogHidden , setIsMigrationDialogHidden] = useState(true);
+  const [migrationLinks, setMigrationLinks] = useState([]);
   const toggleValue = useRef();
   const restrictedGroupToggleValue = useRef();
 
   useEffect(() => {
     globalDefaultSettingsGetter();
+    loadMigrationLinks();
   }, []);
 
   useEffect(()=>{
@@ -73,6 +76,11 @@ const GlobalDefaultSettings = ({ translate }) => {
       }
     });
     setIsApplyChageDisabled(true);
+  };
+
+  const loadMigrationLinks = async () => {
+    const links = await getMigrationLinks(() => {});
+    setMigrationLinks(links);
   };
 
   const checkUserAccess = (checked) => {
@@ -283,6 +291,39 @@ const GlobalDefaultSettings = ({ translate }) => {
               >
                 {translate("MigrationIdentity")}
               </h2>
+              <h3 className="ms-fontSize-l ms-fontWeight-regular ms-fontColor-neutralSecondary" style={migrationStyles.migrationCompletedSubHeader}>
+                {translate("CompletedMigrationsHeader")}
+              </h3>
+              <h3 className="ms-fontSize-m ms-fontWeight-regular ms-fontColor-neutralSecondary" style={migrationStyles.migrationCompletedText}>
+                {translate("MigrationLinksHeader")}
+                <b>&nbsp;{translate("MigrationLinksMessage")}</b>
+              </h3>
+              <div style={migrationStyles.migrationLinksBox} className="ms-depth-8">
+                {migrationLinks.length > 0 ? (
+                  <ul style={migrationStyles.migrationLinksList}>
+                    {migrationLinks.map((link, index) => (
+                      <li key={index} style={migrationStyles.migrationLinksListItem}>
+                        <Icon iconName="Link" className="ms-IconExample ms-fontSize-16" />
+                        <a 
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ms-Link paddingLeft-8"
+                        >
+                          {link.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <span className="ms-fontSize-m ms-fontColor-neutralSecondary">
+                    {translate("NoMigrationLinksAvailable")}
+                  </span>
+                )}
+              </div>
+              <h3 className="ms-fontSize-l ms-fontWeight-regular ms-fontColor-neutralSecondary" style={migrationStyles.migrationNewSubHeader}>
+                {translate("NewMigrationsHeader")}
+              </h3>
               <div>
                 <Dropzone 
                   onDrop={handleImportCSV} 
