@@ -109,11 +109,22 @@ namespace Microsoft.Learning.Mlx.DAL.Implementations
         public Task<List<double>> GetExamProgressForUserAsync(int userId, int courseId)
         {
             // Get scores for all exams and lessons having positive score
-            return (from lmp in this.DbContext.LearnerModuleProgress.Where(x => x.UserId == userId && x.CourseId == courseId)
-                    join quiz in this.DbContext.KC on lmp.CourseItemId equals quiz.CourseItemId into scores
-                    from quiz in scores.DefaultIfEmpty()
-                    where quiz.QuizType != 0 && lmp.Score > 0
-                    select lmp.Score).ToListAsync();
+            return this.DbContext.LearnerModuleProgress
+            .Join(
+                this.DbContext.KC,
+                lmp => lmp.CourseItemId,
+                a => a.CourseItemId,
+                (lmp, a)
+                    => new { lmp, a })
+            .AsNoTracking()
+            .Where(
+                j =>
+                    j.lmp.UserId == userId &&
+                    j.lmp.CourseId == courseId &&
+                    j.lmp.Score > 0 &&
+                    j.a.QuizType != 0)
+            .Select(j => j.lmp.Score)
+            .ToListAsync();
         }
 
         /// <summary>
