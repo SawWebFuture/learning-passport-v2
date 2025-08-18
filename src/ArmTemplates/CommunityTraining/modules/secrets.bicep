@@ -13,6 +13,7 @@ param sqlAdministratorLogin string
 @allowed([
   'AzureADB2C'
   'AzureAD'
+  'ExternalID'
 ])
 param identityType string
 
@@ -84,7 +85,7 @@ resource azureAD 'Microsoft.KeyVault/vaults/secrets@2023-02-01' = if(identityTyp
   }
 }
 
-resource azureADB2C 'Microsoft.KeyVault/vaults/secrets@2023-02-01' = if(identityType == 'AzureADB2C') {
+resource azureADB2C 'Microsoft.KeyVault/vaults/secrets@2023-02-01' = if(identityType == 'AzureADB2C' || identityType == 'ExternalID') {
   parent: keyVault
   name: 'AzureADB2CExternalAuthClientSecret'
   properties: {
@@ -92,7 +93,7 @@ resource azureADB2C 'Microsoft.KeyVault/vaults/secrets@2023-02-01' = if(identity
   }
 }
 
-output clientSecretUri string = identityType == 'AzureADB2C' ? azureADB2C.properties.secretUriWithVersion : azureAD.properties.secretUriWithVersion
+output clientSecretUri string = identityType == 'AzureAD' ? azureAD!.properties.secretUriWithVersion : azureADB2C!.properties.secretUriWithVersion
 output storageConnectionStringSecretUri string = storageConnectionString.properties.secretUriWithVersion
 output sqlConnectionStringSecretUri string = sqlConnectionStringSecret.properties.secretUriWithVersion
 output cacheConnectionStringSecretUri string = redisConnectionString.properties.secretUriWithVersion

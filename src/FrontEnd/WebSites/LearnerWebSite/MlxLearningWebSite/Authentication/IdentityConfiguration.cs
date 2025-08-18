@@ -18,11 +18,12 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
+using Microsoft.Identity.Web;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
 
 using Microsoft.Learning.Mlx.Auth;
+using Microsoft.Learning.Mlx.Auth.Extensions;
 using Microsoft.Learning.Mlx.Auth.ExternalAuthProviders;
-using Microsoft.Learning.Mlx.Auth.Helpers;
 using Microsoft.Learning.Mlx.Commons;
 using Microsoft.Learning.Mlx.DAL;
 using Microsoft.Learning.Mlx.DataAccess.Entities;
@@ -31,6 +32,8 @@ using Microsoft.Learning.Mlx.MCTEventFramework.Models.MessageBody;
 using Microsoft.Learning.Mlx.Models;
 
 using Microsoft.Net.Http.Headers;
+
+using Constants = Commons.Constants;
 
 /// <summary>
 /// Identity configuration methods.
@@ -114,8 +117,7 @@ public class IdentityConfiguration
     /// <returns>Task.</returns>
     public static async Task OnB2cTokenValidatedAsync(TokenValidatedContext context)
     {
-        AuthenticationIdentity authenticationIdentity = (AuthenticationIdentity)ConfigHelper.IdpSelection;
-        var fedUser = GetFederatedUserFromContext(context, authenticationIdentity);
+        var fedUser = BuildFederatedUser(context.Principal);
 
         var dataAccessFactory = context.HttpContext.RequestServices.GetRequiredService<IDataAccessFactory>();
 
@@ -156,8 +158,7 @@ public class IdentityConfiguration
         var configuration = context.HttpContext.RequestServices.GetRequiredService<IConfiguration>();
         ValidateTenantId(configuration, context.SecurityToken.Claims);
 
-        AuthenticationIdentity authenticationIdentity = (AuthenticationIdentity)ConfigHelper.IdpSelection;
-        var fedUser = GetFederatedUserFromContext(context, authenticationIdentity);
+        var fedUser = BuildFederatedUser(context.Principal);
 
         var dataAccessFactory = context.HttpContext.RequestServices.GetRequiredService<IDataAccessFactory>();
 
@@ -261,6 +262,41 @@ public class IdentityConfiguration
         }
 
         return forwardSelector;
+    }
+
+    /// <summary>
+    /// Constructs a <see cref="FederatedUser"/> instance from the specified <see cref="ClaimsPrincipal"/>.
+    /// </summary>
+    /// <remarks>The method extracts user identity details such as Object ID and contact information from the
+    /// provided <see cref="ClaimsPrincipal"/>. If the identity type is Azure AD, the Tenant ID is also
+    /// extracted.</remarks>
+    /// <param name="userClaimsPrincipal">The claims principal containing user identity information.</param>
+    /// <returns>A <see cref="FederatedUser"/> object populated with identity and contact details from the claims principal.</returns>
+    /// <exception cref="IdentityConfigurationException">Thrown if the contact identifier cannot be retrieved from the claims principal.</exception>
+    public static FederatedUser BuildFederatedUser(ClaimsPrincipal userClaimsPrincipal)
+    {
+        var identityType = (AuthenticationIdentity)ConfigHelper.IdpSelection;
+        var federatedUser = new FederatedUser
+        {
+            FirstName = string.Empty,
+            LastName = string.Empty,
+            ProfileImage = string.Empty,
+            ObjectID = userClaimsPrincipal.GetObjectId(),
+        };
+
+        var userContact = userClaimsPrincipal.GetUserContact(identityType);
+        if (string.IsNullOrWhiteSpace(userContact))
+        {
+            throw new IdentityConfigurationException(ErrorResource.ContactIdentifierException, IdpConstants.PrepareFedUser, IdpConstants.Email, ErrorResourceCode.ErrorInvalidContactIdentifier);
+        }
+
+        if (identityType == AuthenticationIdentity.AzureAD)
+        {
+            federatedUser.TenantId = userClaimsPrincipal.GetTenantId();
+        }
+
+        federatedUser.Email = userContact;
+        return federatedUser;
     }
 
     /// <summary>
@@ -391,14 +427,6 @@ public class IdentityConfiguration
         }
 
         return Task.CompletedTask;
-    }
-
-    private static FederatedUser GetFederatedUserFromContext(TokenValidatedContext context, AuthenticationIdentity authenticationIdentity)
-    {
-        var logger = context.HttpContext.RequestServices.GetRequiredService<ILogger<IdentityConfiguration>>();
-
-        var federatedLoginHelper = new FedLoginHelper(logger, context.HttpContext, authenticationIdentity);
-        return federatedLoginHelper.PrepareFedUser([.. context.Principal.Claims]);
     }
 
     private static void LogRestrictedUserAccess(HttpContext context)

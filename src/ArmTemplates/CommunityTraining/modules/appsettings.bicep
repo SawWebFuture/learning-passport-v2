@@ -10,6 +10,7 @@ param serviceBusNameSpaceName string
 @allowed([
   'AzureADB2C'
   'AzureAD'
+  'ExternalID'
 ])
 param identityType string
 param identityConfiguration object
@@ -67,7 +68,7 @@ var baseAppSettings = {
   SubscriptionId: subscription().subscriptionId
   deploymentType: teamsEnabled
   DistributedCacheEnabled: 'true'
-  idpSelection: identityType == 'AzureADB2C' ? '1' : '4'
+  idpSelection: identityType == 'AzureAD' ? '4' : '1'
   MlxStorageConnectionString: storageConnectionStringSecret.properties.secretUriWithVersion
   AppInsightsInstrumentationKey: appInsightsConnectionString
   APPLICATIONINSIGHTS_CONNECTION_STRING: appInsightsConnectionString
@@ -78,9 +79,19 @@ var b2cIdentitySettings = {
   AzureAdb2c__Instance: 'https://${identityConfiguration.domainName}.b2clogin.com'
   AzureAdb2c__Domain: '${identityConfiguration.domainName}.onmicrosoft.com'
   AzureAdb2c__ClientId: identityConfiguration.clientId
+  AzureAdb2c__TenantId: identityConfiguration.tenantId
   AzureAdb2c__ClientSecret: '@Microsoft.KeyVault(SecretUri=${b2ClientSecret.properties.secretUriWithVersion})'
   AzureAdb2c__SignUpSignInPolicyId: identityConfiguration.b2cAuthenticationPolicy
   AzureAdb2c__Scope__0: identityConfiguration.clientId
+}
+
+var externalIDIdentitySettings = {
+  AzureAdb2c__Instance: 'https://${identityConfiguration.domainName}.ciamlogin.com'
+  AzureAdb2c__Domain: '${identityConfiguration.domainName}.onmicrosoft.com'
+  AzureAdb2c__ClientId: identityConfiguration.clientId
+  AzureAdb2c__TenantId: identityConfiguration.tenantId
+  AzureAdb2c__ClientSecret: '@Microsoft.KeyVault(SecretUri=${b2ClientSecret.properties.secretUriWithVersion})'
+  AzureAdb2c__Scope__0: 'api://${identityConfiguration.clientId}/access_as_user'
 }
 
 var adIdentitySettings = {
@@ -92,7 +103,8 @@ var adIdentitySettings = {
   AzureAd__AllowedTenantIds: identityConfiguration.tenantId
 }
 
-var mergedAppSettings = identityType == 'AzureADB2C' ? union(baseAppSettings, b2cIdentitySettings) : union(baseAppSettings, adIdentitySettings)
+var mergedAppSettings = (identityType == 'AzureADB2C') ? union(baseAppSettings, b2cIdentitySettings)
+  : ((identityType == 'AzureAD') ? union(baseAppSettings, adIdentitySettings) : union(baseAppSettings, externalIDIdentitySettings))
 
 resource prodAppsettings 'Microsoft.Web/sites/config@2022-09-01' = {
   parent: appServiceProd

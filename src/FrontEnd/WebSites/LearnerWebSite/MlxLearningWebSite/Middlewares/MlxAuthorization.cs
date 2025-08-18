@@ -27,6 +27,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Middlewares
     using Microsoft.Learning.Mlx.DAL.Triggers.UserLogin;
     using Microsoft.Learning.Mlx.DataAccess.Entities;
     using Microsoft.Learning.Mlx.Diagnostics;
+    using Microsoft.Learning.Mlx.FrontEnd.Authentication;
     using Microsoft.Learning.Mlx.FrontEnd.Security;
     using Microsoft.Learning.Mlx.Models;
 
@@ -119,12 +120,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Middlewares
                 }
                 else
                 {
-                    ISingleSignInAuthentication provider = new SingleSignInAuthenticationProvider(
-                        logger,
-                        context,
-                        (AuthenticationIdentity)ConfigHelper.IdpSelection);
-
-                    learner = provider.SignedUserClaim();
+                    learner = GetAuthenticatedUser(context);
                     databaseUser = await userInstance.GetUserBasedOnObjectIDorContactAsync(learner.ObjectID, learner.Email);
 
                     // If the user exists but the objectId is not populated, we update it here
@@ -188,10 +184,10 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Middlewares
                     CollegeId = databaseUser.CollegeId,
                     StateName = databaseUser.StateName,
                     CityName = databaseUser.CityName,
-                    ProfilePicUrl = !string.IsNullOrWhiteSpace(databaseUser.ProfilePicUrl) ? 
+                    ProfilePicUrl = !string.IsNullOrWhiteSpace(databaseUser.ProfilePicUrl) ?
                                         string.Format(
-                                            ManifestBlobStorageHelper.GetManifestBlobApiPath(databaseUser.ProfilePicUrl), 
-                                            string.Concat(context.Request.Scheme, Uri.SchemeDelimiter, context.Request.Host.Value)) : 
+                                            ManifestBlobStorageHelper.GetManifestBlobApiPath(databaseUser.ProfilePicUrl),
+                                            string.Concat(context.Request.Scheme, Uri.SchemeDelimiter, context.Request.Host.Value)) :
                                         databaseUser.ProfilePicUrl,
                     IsComplete = databaseUser.IsComplete == true,
                     OrganizationId = databaseUser.OrganizationID,
@@ -223,7 +219,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Middlewares
                         : Roles.AnonymousAuthenticatedUser;
                     context.SetCurrentUserRole(highestRole);
 
-                    HashSet<string> userRoles = this.GetAllRolesForUser(user);
+                    HashSet<string> userRoles = GetAllRolesForUser(user);
                     context.SetCurrentUserRoles(userRoles);
                 }
 
@@ -291,7 +287,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Middlewares
         /// <summary>Gets all allowed roles for user.</summary>
         /// <param name="user">The user.</param>
         /// <returns> List of all roles.</returns>
-        private HashSet<string> GetAllRolesForUser(IPrincipal user)
+        private static HashSet<string> GetAllRolesForUser(IPrincipal user)
         {
             HashSet<string> userRoles = new HashSet<string>();
 
@@ -304,6 +300,24 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Middlewares
             }
 
             return userRoles;
+        }
+
+        private static SAL.Models.User GetAuthenticatedUser(HttpContext context)
+        {
+            if (!context.User.Identity.IsAuthenticated)
+            {
+                return default;
+            }
+
+            var federatedUser = IdentityConfiguration.BuildFederatedUser(context.User);
+            return new SAL.Models.User
+            {
+                FirstName = federatedUser.FirstName,
+                LastName = federatedUser.LastName,
+                Email = federatedUser.Email,
+                ObjectID = federatedUser.ObjectID,
+                TenantId = federatedUser.TenantId,
+            };
         }
     }
 }

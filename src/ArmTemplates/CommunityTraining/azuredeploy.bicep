@@ -29,6 +29,7 @@ param teamsEnabled bool = false
 @allowed([
   'AzureADB2C'
   'AzureAD'
+  'ExternalID'
 ])
 param identityType string
 param tenantId string

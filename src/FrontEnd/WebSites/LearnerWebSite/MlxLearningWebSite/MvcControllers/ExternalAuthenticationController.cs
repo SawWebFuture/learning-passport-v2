@@ -22,6 +22,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
     using Microsoft.Learning.Mlx.DAL.Contracts;
     using Microsoft.Learning.Mlx.DataAccess.Entities;
     using Microsoft.Learning.Mlx.Diagnostics;
+    using Microsoft.Learning.Mlx.FrontEnd.Authentication;
     using Microsoft.Learning.Mlx.Models;
     using static Microsoft.Learning.Mlx.Diagnostics.LoggingConstants;
 
@@ -64,15 +65,9 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
         /// <summary>
         /// Callback after authentication
         /// </summary>
-        public async Task Callback()
+        public async Task CallbackAsync()
         {
-            FedLoginHelper loginhelper = new FedLoginHelper(
-                logger,
-                HttpContext,
-                (AuthenticationIdentity)Enum.ToObject(typeof(AuthenticationIdentity), ConfigHelper.IdpSelection));
-            List<Claim> userClaims = loginhelper.ReadUserClaims();
-            FederatedUser federatedUser = loginhelper.PrepareFedUser(userClaims);
-
+            var federatedUser = IdentityConfiguration.BuildFederatedUser(HttpContext.User);
             var claimsIdentity = HttpContext.User.Identity;
 
             if (claimsIdentity.IsAuthenticated)
@@ -102,7 +97,7 @@ namespace Microsoft.Learning.Mlx.FrontEnd.Controllers
                             case AuthenticationIdentity.Offline:
                                 Response.Redirect(string.Format(
                                     Constants.RedirectUrl,
-                                    await HttpContext.GetTokenAsync(IdpConstants.IdTokenKey), 
+                                    await HttpContext.GetTokenAsync(IdpConstants.IdTokenKey),
                                     await HttpContext.GetTokenAsync(IdpConstants.RefreshTokenKey)));
                                 break;
 
