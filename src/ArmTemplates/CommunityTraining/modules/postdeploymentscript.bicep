@@ -5,6 +5,8 @@ param trainingPortalName string
 param storageAccountName string
 param subnetId string
 param functionAppName string
+
+@secure()
 param functionAppPackageUrl string
 
 resource dsUserAssignedIdentity 'Microsoft.ManagedIdentity/userAssignedIdentities@2023-01-31' existing = {

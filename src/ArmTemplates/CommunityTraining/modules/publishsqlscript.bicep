@@ -5,8 +5,13 @@ param storageAccountName string
 param subnetId string
 param sqlServerName string
 param sqlDatabaseName string
+
+@secure()
 param sqlPackageUrl string
+
+@secure()
 param dacpacUrl string
+
 param portalAdminEmailAddress string
 
 @secure()
