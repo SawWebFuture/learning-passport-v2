@@ -40,3 +40,7 @@ trademarks or logos is subject to and must follow
 [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general).
 Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship.
 Any use of third-party trademarks or logos are subject to those third-party's policies.
+
+## 🌟 Acknowledgements
+
+This project would not be possible without the generous, ongoing support from key organizations that champion the open-source community and its projects. We are incredibly grateful for the leadership and commitment of the **Sijbrandij Foundation**.
