@@ -43,4 +43,4 @@ Any use of third-party trademarks or logos are subject to those third-party's po
 
 ## 🌟 Acknowledgements
 
-This project would not be possible without the generous, ongoing support from key organizations that champion the open-source community and its projects. We are incredibly grateful for the leadership and commitment of the **Sijbrandij Foundation**.
+This project continues to thrive because of the ongoing support of the **Sijbrandij Foundation**.
