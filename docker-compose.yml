@@ -1,0 +1,75 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: mlx-sqlserver
+    platform: linux/amd64
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Developer"
+      SA_PASSWORD: "Your_password123"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+      - ./src/Databases/MlxDatabase/MLXDB.bak:/var/opt/mssql/backup/MLXDB.bak:ro
+
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite
+    container_name: mlx-azurite
+    command: "azurite --blobHost 0.0.0.0 --queueHost 0.0.0.0 --tableHost 0.0.0.0 --loose"
+    environment:
+      AZURITE_ACCOUNTS: "devstoreaccount1:tKE9v80gm6n/S7VUQWLDgVeCb/2m+B6tvptkEhCRsGM="
+    ports:
+      - "10000:10000"
+      - "10001:10001"
+      - "10002:10002"
+    volumes:
+      - azurite_data:/data
+
+  mlxweb:
+    build:
+      context: ./src
+      dockerfile: ./FrontEnd/WebSites/LearnerWebSite/MlxLearningWebSite/Dockerfile.dev
+    container_name: mlx-learning-website
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      UseLocalSecrets: "true"
+      KeyVaultIntegrated: "false"
+      HubDevice: "false"
+      idpSelection: "1"
+      AzureAdb2c__Instance: "https://contoso.b2clogin.com"
+      AzureAdb2c__Domain: "contoso.onmicrosoft.com"
+      AzureAdb2c__ClientId: "00000000-0000-0000-0000-000000000000"
+      AzureAdb2c__ClientSecret: "dummy"
+      AzureAdb2c__SignUpSignInPolicyId: "B2C_1_signupsignin"
+      APPLICATIONINSIGHTS_CONNECTION_STRING: "InstrumentationKey=00000000-0000-0000-0000-000000000000"
+      ConnectionStrings__MlxContainer: "metadata=res://*/Mlx.csdl|res://*/Mlx.ssdl|res://*/Mlx.msl;provider=System.Data.SqlClient;provider connection string='Server=sqlserver;Database=MlxDevelopment;User Id=sa;Password=Your_password123;MultipleActiveResultSets=true;TrustServerCertificate=True;Encrypt=False'"
+      ConnectionStrings__CacheConnectionString: "DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=tKE9v80gm6n/S7VUQWLDgVeCb/2m+B6tvptkEhCRsGM=;BlobEndpoint=http://azurite:10000/devstoreaccount1;QueueEndpoint=http://azurite:10001/devstoreaccount1;TableEndpoint=http://azurite:10002/devstoreaccount1;"
+      MlxStorageConnectionString: "DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=tKE9v80gm6n/S7VUQWLDgVeCb/2m+B6tvptkEhCRsGM=;BlobEndpoint=http://azurite:10000/devstoreaccount1;QueueEndpoint=http://azurite:10001/devstoreaccount1;TableEndpoint=http://azurite:10002/devstoreaccount1;"
+    ports:
+      - "8080:8080"
+    depends_on:
+      - sqlserver
+      - azurite
+
+  init-db:
+    image: mcr.microsoft.com/mssql-tools
+    container_name: mlx-init-db
+    platform: linux/amd64
+    depends_on:
+      - sqlserver
+    environment:
+      SA_PASSWORD: "Your_password123"
+      FORCE_SCHEMA_PUBLISH: "1"
+      ADMIN_EMAIL_ADDRESS: "admin@local"
+      MLXSQLSERVICE_PASSWORD: "Your_password123!"
+    volumes:
+      - ./docker/init-db.sh:/init-db.sh:ro
+      - ./docker/mlx-schema.sql:/mlx-schema.sql:ro
+      - ./src/Databases/MlxDatabase/MLXDB.bak:/var/opt/mssql/backup/MLXDB.bak:ro
+      - ./docker/out:/out
+    entrypoint: ["/bin/bash", "/init-db.sh"]
+
+volumes:
+  sqlserver_data:
+  azurite_data:

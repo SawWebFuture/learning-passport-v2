@@ -13,6 +13,10 @@ const ImageMinimizerPlugin = require("image-minimizer-webpack-plugin");
 
 const additionalPrecacheFiles = require('./additionalPrecacheFiles.ts');
 
+// Check Node.js version - @squoosh/lib has issues with Node v24+
+const nodeVersion = process.version.match(/^v(\d+)/)?.[1];
+const isNode24Plus = nodeVersion && parseInt(nodeVersion, 10) >= 24;
+
 module.exports = {
   entry: {
     app: path.resolve(__dirname, "src/index.tsx"),
@@ -129,34 +133,37 @@ module.exports = {
       }
     },
     minimizer: [
-      new ImageMinimizerPlugin({
-        minimizer: {
-          implementation: ImageMinimizerPlugin.squooshMinify,
-          options: {
-            encodeOptions: {
-              mozjpeg: {
-                progressive: true,
-                quality: 65
-              },
-              // optipng.enabled: false will disable optipng
-              optipng: {
-                enabled: false,
-              },
-              pngquant: {
-                quality: [0.65, 0.90],
-                speed: 4
-              },
-              gifsicle: {
-                interlaced: false,
-              },
-              // the webp option will enable WEBP
-              webp: {
-                quality: 75
+      // Conditionally include ImageMinimizerPlugin - @squoosh/lib doesn't work with Node v24+
+      ...(isNode24Plus ? [] : [
+        new ImageMinimizerPlugin({
+          minimizer: {
+            implementation: ImageMinimizerPlugin.squooshMinify,
+            options: {
+              encodeOptions: {
+                mozjpeg: {
+                  progressive: true,
+                  quality: 65
+                },
+                // optipng.enabled: false will disable optipng
+                optipng: {
+                  enabled: false,
+                },
+                pngquant: {
+                  quality: [0.65, 0.90],
+                  speed: 4
+                },
+                gifsicle: {
+                  interlaced: false,
+                },
+                // the webp option will enable WEBP
+                webp: {
+                  quality: 75
+                }
               }
             }
           }
-        }
-      })
+        })
+      ])
     ]
   }
 };
