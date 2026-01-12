@@ -229,7 +229,7 @@ namespace Microsoft.Learning.Mlx.DAL.Helpers
         }
 
         /// <summary>
-        /// Get value of a secret from Key Vault
+        /// Get value of a secret from Key Vault -
         /// </summary>
         /// <param name="secretUri">Secret's URI</param>
         /// <param name="accessToken">Access token for Key Vault</param>
